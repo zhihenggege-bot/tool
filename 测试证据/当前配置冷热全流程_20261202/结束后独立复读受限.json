@@ -1,0 +1,14 @@
+{
+  "recorded_at": "2026-12-02T19:08:03.966073+08:00",
+  "action": "post-run independent readonly verification",
+  "completed": false,
+  "reason": "COM6 not present; USB enumeration found no serial ports or ST-Link probes. User confirmed boards disconnected.",
+  "user_reply": "已经断开了",
+  "ports": [],
+  "probes": [],
+  "runner_final_time": "2026-12-02T17:12:31.864+08:00",
+  "runner_final_restoration_checked": true,
+  "independent_parameter_shadow_check_completed": false,
+  "actual_power_cycle_test_completed": false,
+  "next_action": "No further online operation; preserve runner restoration evidence and report independent re-read incomplete."
+}

@@ -1,0 +1,8276 @@
+{
+  "hardware_access": false,
+  "flashed": false,
+  "passed": true,
+  "checks": [
+    {
+      "name": "F01 environment phase0: old fault phase dependency",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "F01 environment phase0: fixed no poststart drop",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "F01 initial two-fan start order unchanged",
+      "actual": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ],
+      "expected": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "F01 coil phase0: old fault phase dependency",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "F01 coil phase0: fixed no poststart drop",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "F01 initial two-fan start order unchanged",
+      "actual": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ],
+      "expected": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "F01 environment phase100: old fault phase dependency",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "F01 environment phase100: fixed no poststart drop",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "F01 initial two-fan start order unchanged",
+      "actual": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ],
+      "expected": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "F01 coil phase100: old fault phase dependency",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "F01 coil phase100: fixed no poststart drop",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "F01 initial two-fan start order unchanged",
+      "actual": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ],
+      "expected": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "F01 environment phase200: old fault phase dependency",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "F01 environment phase200: fixed no poststart drop",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "F01 initial two-fan start order unchanged",
+      "actual": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ],
+      "expected": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "F01 coil phase200: old fault phase dependency",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "F01 coil phase200: fixed no poststart drop",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "F01 initial two-fan start order unchanged",
+      "actual": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ],
+      "expected": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "F01 environment phase300: old fault phase dependency",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "F01 environment phase300: fixed no poststart drop",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "F01 initial two-fan start order unchanged",
+      "actual": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ],
+      "expected": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "F01 coil phase300: old fault phase dependency",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "F01 coil phase300: fixed no poststart drop",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "F01 initial two-fan start order unchanged",
+      "actual": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ],
+      "expected": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "F01 environment phase400: old fault phase dependency",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "F01 environment phase400: fixed no poststart drop",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "F01 initial two-fan start order unchanged",
+      "actual": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ],
+      "expected": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "F01 coil phase400: old fault phase dependency",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "F01 coil phase400: fixed no poststart drop",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "F01 initial two-fan start order unchanged",
+      "actual": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ],
+      "expected": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "F01 environment phase500: old fault phase dependency",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "F01 environment phase500: fixed no poststart drop",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "F01 initial two-fan start order unchanged",
+      "actual": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ],
+      "expected": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "F01 coil phase500: old fault phase dependency",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "F01 coil phase500: fixed no poststart drop",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "F01 initial two-fan start order unchanged",
+      "actual": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ],
+      "expected": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "F01 environment phase600: old fault phase dependency",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "F01 environment phase600: fixed no poststart drop",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "F01 initial two-fan start order unchanged",
+      "actual": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ],
+      "expected": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "F01 coil phase600: old fault phase dependency",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "F01 coil phase600: fixed no poststart drop",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "F01 initial two-fan start order unchanged",
+      "actual": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ],
+      "expected": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "F01 environment phase700: old fault phase dependency",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "F01 environment phase700: fixed no poststart drop",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "F01 initial two-fan start order unchanged",
+      "actual": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ],
+      "expected": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "F01 coil phase700: old fault phase dependency",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "F01 coil phase700: fixed no poststart drop",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "F01 initial two-fan start order unchanged",
+      "actual": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ],
+      "expected": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "F01 environment phase800: old fault phase dependency",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "F01 environment phase800: fixed no poststart drop",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "F01 initial two-fan start order unchanged",
+      "actual": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ],
+      "expected": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "F01 coil phase800: old fault phase dependency",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "F01 coil phase800: fixed no poststart drop",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "F01 initial two-fan start order unchanged",
+      "actual": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ],
+      "expected": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "F01 environment phase900: old fault phase dependency",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "F01 environment phase900: fixed no poststart drop",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "F01 initial two-fan start order unchanged",
+      "actual": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ],
+      "expected": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "F01 coil phase900: old fault phase dependency",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "F01 coil phase900: fixed no poststart drop",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "F01 initial two-fan start order unchanged",
+      "actual": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ],
+      "expected": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "F01 equal-hours selection does not reintroduce drop",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "F01 equal-hours selection does not reintroduce drop",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "F01 false high condition releases handover",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "F01 false high condition releases handover",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "F01 strict equality does not start second fan",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F01 strict equality does not start second fan",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F01 strict equality does not start second fan",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F01 environment normal debounce before boundary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F01 environment normal debounce before boundary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F01 environment normal debounce before boundary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F01 environment normal debounce before boundary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F01 environment normal debounce before boundary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F01 environment normal debounce before boundary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F01 environment normal debounce before boundary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F01 environment normal debounce before boundary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F01 environment normal debounce before boundary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F01 environment normal debounce before boundary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F01 environment normal debounce before boundary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F01 environment normal debounce before boundary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F01 environment normal debounce before boundary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F01 environment normal debounce before boundary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F01 environment normal debounce before boundary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F01 environment normal debounce before boundary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F01 environment normal debounce before boundary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F01 environment normal debounce before boundary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F01 environment normal debounce before boundary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F01 environment normal debounce before boundary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F01 environment normal debounce before boundary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F01 environment normal debounce before boundary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F01 environment normal debounce before boundary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F01 environment normal debounce before boundary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F01 environment normal debounce before boundary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F01 environment normal debounce before boundary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F01 environment normal debounce before boundary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F01 environment normal debounce before boundary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F01 environment normal debounce before boundary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F01 environment normal debounce at boundary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "F01 environment second fan after debounce and sequential gates",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F01 coil normal debounce before boundary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F01 coil normal debounce before boundary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F01 coil normal debounce before boundary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F01 coil normal debounce before boundary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F01 coil normal debounce at boundary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "F01 coil second fan after debounce and sequential gates",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 actual start captures both timers",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay20/origin100000/elapsed1",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay20/origin100000/elapsed999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay20/origin100000/elapsed1000",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay20/origin100000/elapsed19999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay20 exact boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 holds energized beyond boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 actual start captures both timers",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay20/origin100001/elapsed1",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay20/origin100001/elapsed999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay20/origin100001/elapsed1000",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay20/origin100001/elapsed19999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay20 exact boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 holds energized beyond boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 actual start captures both timers",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay20/origin100300/elapsed1",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay20/origin100300/elapsed999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay20/origin100300/elapsed1000",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay20/origin100300/elapsed19999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay20 exact boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 holds energized beyond boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 actual start captures both timers",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay20/origin100999/elapsed1",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay20/origin100999/elapsed999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay20/origin100999/elapsed1000",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay20/origin100999/elapsed19999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay20 exact boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 holds energized beyond boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 actual start captures both timers",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay20/origin4294962296/elapsed1",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay20/origin4294962296/elapsed999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay20/origin4294962296/elapsed1000",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay20/origin4294962296/elapsed19999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay20 exact boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 holds energized beyond boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 actual start captures both timers",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay20/origin4294967419/elapsed1",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay20/origin4294967419/elapsed999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay20/origin4294967419/elapsed1000",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay20/origin4294967419/elapsed19999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay20 exact boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 holds energized beyond boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 actual start captures both timers",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay20/origin281474976710779/elapsed1",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay20/origin281474976710779/elapsed999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay20/origin281474976710779/elapsed1000",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay20/origin281474976710779/elapsed19999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay20 exact boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 holds energized beyond boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 actual start captures both timers",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay30/origin100000/elapsed1",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay30/origin100000/elapsed999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay30/origin100000/elapsed1000",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay30/origin100000/elapsed29999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay30 exact boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 holds energized beyond boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 actual start captures both timers",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay30/origin100001/elapsed1",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay30/origin100001/elapsed999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay30/origin100001/elapsed1000",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay30/origin100001/elapsed29999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay30 exact boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 holds energized beyond boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 actual start captures both timers",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay30/origin100300/elapsed1",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay30/origin100300/elapsed999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay30/origin100300/elapsed1000",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay30/origin100300/elapsed29999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay30 exact boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 holds energized beyond boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 actual start captures both timers",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay30/origin100999/elapsed1",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay30/origin100999/elapsed999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay30/origin100999/elapsed1000",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay30/origin100999/elapsed29999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay30 exact boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 holds energized beyond boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 actual start captures both timers",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay30/origin4294962296/elapsed1",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay30/origin4294962296/elapsed999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay30/origin4294962296/elapsed1000",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay30/origin4294962296/elapsed29999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay30 exact boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 holds energized beyond boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 actual start captures both timers",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay30/origin4294967419/elapsed1",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay30/origin4294967419/elapsed999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay30/origin4294967419/elapsed1000",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay30/origin4294967419/elapsed29999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay30 exact boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 holds energized beyond boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 actual start captures both timers",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay30/origin281474976710779/elapsed1",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay30/origin281474976710779/elapsed999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay30/origin281474976710779/elapsed1000",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay30/origin281474976710779/elapsed29999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay30 exact boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 holds energized beyond boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 actual start captures both timers",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay60/origin100000/elapsed1",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay60/origin100000/elapsed999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay60/origin100000/elapsed1000",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay60/origin100000/elapsed59999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay60 exact boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 holds energized beyond boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 actual start captures both timers",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay60/origin100001/elapsed1",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay60/origin100001/elapsed999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay60/origin100001/elapsed1000",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay60/origin100001/elapsed59999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay60 exact boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 holds energized beyond boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 actual start captures both timers",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay60/origin100300/elapsed1",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay60/origin100300/elapsed999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay60/origin100300/elapsed1000",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay60/origin100300/elapsed59999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay60 exact boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 holds energized beyond boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 actual start captures both timers",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay60/origin100999/elapsed1",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay60/origin100999/elapsed999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay60/origin100999/elapsed1000",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay60/origin100999/elapsed59999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay60 exact boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 holds energized beyond boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 actual start captures both timers",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay60/origin4294962296/elapsed1",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay60/origin4294962296/elapsed999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay60/origin4294962296/elapsed1000",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay60/origin4294962296/elapsed59999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay60 exact boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 holds energized beyond boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 actual start captures both timers",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay60/origin4294967419/elapsed1",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay60/origin4294967419/elapsed999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay60/origin4294967419/elapsed1000",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay60/origin4294967419/elapsed59999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay60 exact boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 holds energized beyond boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 actual start captures both timers",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay60/origin281474976710779/elapsed1",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay60/origin281474976710779/elapsed999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay60/origin281474976710779/elapsed1000",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay60/origin281474976710779/elapsed59999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay60 exact boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 holds energized beyond boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 actual start captures both timers",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay120/origin100000/elapsed1",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay120/origin100000/elapsed999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay120/origin100000/elapsed1000",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay120/origin100000/elapsed119999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay120 exact boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 holds energized beyond boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 actual start captures both timers",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay120/origin100001/elapsed1",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay120/origin100001/elapsed999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay120/origin100001/elapsed1000",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay120/origin100001/elapsed119999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay120 exact boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 holds energized beyond boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 actual start captures both timers",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay120/origin100300/elapsed1",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay120/origin100300/elapsed999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay120/origin100300/elapsed1000",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay120/origin100300/elapsed119999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay120 exact boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 holds energized beyond boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 actual start captures both timers",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay120/origin100999/elapsed1",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay120/origin100999/elapsed999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay120/origin100999/elapsed1000",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay120/origin100999/elapsed119999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay120 exact boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 holds energized beyond boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 actual start captures both timers",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay120/origin4294962296/elapsed1",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay120/origin4294962296/elapsed999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay120/origin4294962296/elapsed1000",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay120/origin4294962296/elapsed119999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay120 exact boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 holds energized beyond boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 actual start captures both timers",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay120/origin4294967419/elapsed1",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay120/origin4294967419/elapsed999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay120/origin4294967419/elapsed1000",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay120/origin4294967419/elapsed119999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay120 exact boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 holds energized beyond boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 actual start captures both timers",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay120/origin281474976710779/elapsed1",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay120/origin281474976710779/elapsed999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay120/origin281474976710779/elapsed1000",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay120/origin281474976710779/elapsed119999",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 delay120 exact boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 holds energized beyond boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 old pulse count reproduces early boundary",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "F03 fixed only allows full delay",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "F03 old pulse count reproduces early boundary",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "F03 fixed only allows full delay",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "F03 old pulse count reproduces early boundary",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "F03 fixed only allows full delay",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "F03 old pulse count reproduces early boundary",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "F03 fixed only allows full delay",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "F03 old pulse count reproduces early boundary",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "F03 fixed only allows full delay",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "F03 staggered independent channel1 boundary",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 staggered channel2 before boundary",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 staggered channel2 exact boundary",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "F03 actual stop clears fourway request",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F03 actual stop new startup cannot reuse timer",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F03 actual stop full timer completes",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "F03 cooling clears fourway request",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F03 cooling new startup cannot reuse timer",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F03 cooling full timer completes",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "F03 defrost clears fourway request",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F03 defrost new startup cannot reuse timer",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F03 defrost full timer completes",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "F03 atomic clock read masks all loads",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "F03 atomic clock restores caller mask",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F03 atomic clock read masks all loads",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "F03 atomic clock restores caller mask",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "F02 count0/shadow0/state0 stable",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 count0/shadow0/state1 stable",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 count0/shadow0/state2 stable",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 count0/shadow0/state3 stable",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 count0/shadow2/state0 stable",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "F02 count0/shadow2/state1 stable",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "F02 count0/shadow2/state2 stable",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "F02 count0/shadow2/state3 stable",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "F02 count0/shadow8/state0 stable",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "name": "F02 count0/shadow8/state1 stable",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "name": "F02 count0/shadow8/state2 stable",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "name": "F02 count0/shadow8/state3 stable",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "name": "F02 count1/shadow0/state0 stable",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 count1/shadow0/state1 stable",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 count1/shadow0/state2 stable",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 count1/shadow0/state3 stable",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 count1/shadow2/state0 stable",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "F02 count1/shadow2/state1 stable",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "F02 count1/shadow2/state2 stable",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "F02 count1/shadow2/state3 stable",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "F02 count1/shadow8/state0 stable",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "name": "F02 count1/shadow8/state1 stable",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "name": "F02 count1/shadow8/state2 stable",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "name": "F02 count1/shadow8/state3 stable",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "name": "F02 count2/shadow0/state0 stable",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 count2/shadow0/state1 stable",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 count2/shadow0/state2 stable",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 count2/shadow0/state3 stable",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 count2/shadow2/state0 stable",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "F02 count2/shadow2/state1 stable",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "F02 count2/shadow2/state2 stable",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "F02 count2/shadow2/state3 stable",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "F02 count2/shadow8/state0 stable",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "name": "F02 count2/shadow8/state1 stable",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "name": "F02 count2/shadow8/state2 stable",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "name": "F02 count2/shadow8/state3 stable",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "name": "F02 count3/shadow0/state0 stable",
+      "actual": 3,
+      "expected": 3,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 count3/shadow0/state1 stable",
+      "actual": 3,
+      "expected": 3,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 count3/shadow0/state2 stable",
+      "actual": 3,
+      "expected": 3,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 count3/shadow0/state3 stable",
+      "actual": 3,
+      "expected": 3,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 count3/shadow2/state0 stable",
+      "actual": 3,
+      "expected": 3,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "F02 count3/shadow2/state1 stable",
+      "actual": 3,
+      "expected": 3,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "F02 count3/shadow2/state2 stable",
+      "actual": 3,
+      "expected": 3,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "F02 count3/shadow2/state3 stable",
+      "actual": 3,
+      "expected": 3,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "F02 count3/shadow8/state0 stable",
+      "actual": 3,
+      "expected": 3,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "name": "F02 count3/shadow8/state1 stable",
+      "actual": 3,
+      "expected": 3,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "name": "F02 count3/shadow8/state2 stable",
+      "actual": 3,
+      "expected": 3,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "name": "F02 count3/shadow8/state3 stable",
+      "actual": 3,
+      "expected": 3,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "name": "F02 count4/shadow0/state0 stable",
+      "actual": 4,
+      "expected": 4,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 count4/shadow0/state1 stable",
+      "actual": 4,
+      "expected": 4,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 count4/shadow0/state2 stable",
+      "actual": 4,
+      "expected": 4,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 count4/shadow0/state3 stable",
+      "actual": 4,
+      "expected": 4,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 count4/shadow2/state0 stable",
+      "actual": 4,
+      "expected": 4,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "F02 count4/shadow2/state1 stable",
+      "actual": 4,
+      "expected": 4,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "F02 count4/shadow2/state2 stable",
+      "actual": 4,
+      "expected": 4,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "F02 count4/shadow2/state3 stable",
+      "actual": 4,
+      "expected": 4,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "F02 count4/shadow8/state0 stable",
+      "actual": 4,
+      "expected": 4,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "name": "F02 count4/shadow8/state1 stable",
+      "actual": 4,
+      "expected": 4,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "name": "F02 count4/shadow8/state2 stable",
+      "actual": 4,
+      "expected": 4,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "name": "F02 count4/shadow8/state3 stable",
+      "actual": 4,
+      "expected": 4,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "name": "F02 count5/shadow0/state0 stable",
+      "actual": 5,
+      "expected": 5,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 count5/shadow0/state1 stable",
+      "actual": 5,
+      "expected": 5,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 count5/shadow0/state2 stable",
+      "actual": 5,
+      "expected": 5,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 count5/shadow0/state3 stable",
+      "actual": 5,
+      "expected": 5,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 count5/shadow2/state0 stable",
+      "actual": 5,
+      "expected": 5,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "F02 count5/shadow2/state1 stable",
+      "actual": 5,
+      "expected": 5,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "F02 count5/shadow2/state2 stable",
+      "actual": 5,
+      "expected": 5,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "F02 count5/shadow2/state3 stable",
+      "actual": 5,
+      "expected": 5,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "F02 count5/shadow8/state0 stable",
+      "actual": 5,
+      "expected": 5,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "name": "F02 count5/shadow8/state1 stable",
+      "actual": 5,
+      "expected": 5,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "name": "F02 count5/shadow8/state2 stable",
+      "actual": 5,
+      "expected": 5,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "name": "F02 count5/shadow8/state3 stable",
+      "actual": 5,
+      "expected": 5,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "name": "F02 count6/shadow0/state0 stable",
+      "actual": 6,
+      "expected": 6,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 count6/shadow0/state1 stable",
+      "actual": 6,
+      "expected": 6,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 count6/shadow0/state2 stable",
+      "actual": 6,
+      "expected": 6,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 count6/shadow0/state3 stable",
+      "actual": 6,
+      "expected": 6,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 count6/shadow2/state0 stable",
+      "actual": 6,
+      "expected": 6,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "F02 count6/shadow2/state1 stable",
+      "actual": 6,
+      "expected": 6,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "F02 count6/shadow2/state2 stable",
+      "actual": 6,
+      "expected": 6,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "F02 count6/shadow2/state3 stable",
+      "actual": 6,
+      "expected": 6,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "F02 count6/shadow8/state0 stable",
+      "actual": 6,
+      "expected": 6,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "name": "F02 count6/shadow8/state1 stable",
+      "actual": 6,
+      "expected": 6,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "name": "F02 count6/shadow8/state2 stable",
+      "actual": 6,
+      "expected": 6,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "name": "F02 count6/shadow8/state3 stable",
+      "actual": 6,
+      "expected": 6,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "name": "F02 count7/shadow0/state0 stable",
+      "actual": 7,
+      "expected": 7,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 count7/shadow0/state1 stable",
+      "actual": 7,
+      "expected": 7,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 count7/shadow0/state2 stable",
+      "actual": 7,
+      "expected": 7,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 count7/shadow0/state3 stable",
+      "actual": 7,
+      "expected": 7,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 count7/shadow2/state0 stable",
+      "actual": 7,
+      "expected": 7,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "F02 count7/shadow2/state1 stable",
+      "actual": 7,
+      "expected": 7,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "F02 count7/shadow2/state2 stable",
+      "actual": 7,
+      "expected": 7,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "F02 count7/shadow2/state3 stable",
+      "actual": 7,
+      "expected": 7,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "F02 count7/shadow8/state0 stable",
+      "actual": 7,
+      "expected": 7,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "name": "F02 count7/shadow8/state1 stable",
+      "actual": 7,
+      "expected": 7,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "name": "F02 count7/shadow8/state2 stable",
+      "actual": 7,
+      "expected": 7,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "name": "F02 count7/shadow8/state3 stable",
+      "actual": 7,
+      "expected": 7,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "name": "F02 count8/shadow0/state0 stable",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 count8/shadow0/state1 stable",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 count8/shadow0/state2 stable",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 count8/shadow0/state3 stable",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 count8/shadow2/state0 stable",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "F02 count8/shadow2/state1 stable",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "F02 count8/shadow2/state2 stable",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "F02 count8/shadow2/state3 stable",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "F02 count8/shadow8/state0 stable",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "name": "F02 count8/shadow8/state1 stable",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "name": "F02 count8/shadow8/state2 stable",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "name": "F02 count8/shadow8/state3 stable",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "name": "F02119 causes no EEPROM I/O",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "F02119 never retained as save job",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 reserved saved shadow untouched",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "name": "F02 original rollback / fixed stable comparison",
+      "actual": [
+        2,
+        3
+      ],
+      "expected": [
+        2,
+        3
+      ],
+      "passed": true
+    },
+    {
+      "name": "F02 original rollback / fixed stable comparison",
+      "actual": [
+        2,
+        4
+      ],
+      "expected": [
+        2,
+        4
+      ],
+      "passed": true
+    },
+    {
+      "name": "F02 original rollback / fixed stable comparison",
+      "actual": [
+        2,
+        8
+      ],
+      "expected": [
+        2,
+        8
+      ],
+      "passed": true
+    },
+    {
+      "name": "F02 scanner skips119 and selects real setting",
+      "actual": 160,
+      "expected": 160,
+      "passed": true
+    },
+    {
+      "name": "F02 ordinary settings save/rollback retained",
+      "actual": 260,
+      "expected": 260,
+      "passed": true
+    },
+    {
+      "name": "F02 ordinary setting transaction leaves119 intact",
+      "actual": 4,
+      "expected": 4,
+      "passed": true
+    },
+    {
+      "name": "F02 EEPROM accesses remain in160 slot",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "F02 real storage error reporting retained",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 scanner skips119 and selects real setting",
+      "actual": 160,
+      "expected": 160,
+      "passed": true
+    },
+    {
+      "name": "F02 ordinary settings save/rollback retained",
+      "actual": 270,
+      "expected": 270,
+      "passed": true
+    },
+    {
+      "name": "F02 ordinary setting transaction leaves119 intact",
+      "actual": 4,
+      "expected": 4,
+      "passed": true
+    },
+    {
+      "name": "F02 EEPROM accesses remain in160 slot",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "F02 real storage error reporting retained",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 scanner skips119 and selects real setting",
+      "actual": 160,
+      "expected": 160,
+      "passed": true
+    },
+    {
+      "name": "F02 ordinary settings save/rollback retained",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 ordinary setting transaction leaves119 intact",
+      "actual": 4,
+      "expected": 4,
+      "passed": true
+    },
+    {
+      "name": "F02 EEPROM accesses remain in160 slot",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "F02 real storage error reporting retained",
+      "actual": 160,
+      "expected": 160,
+      "passed": true
+    },
+    {
+      "name": "F02 scanner skips119 and selects real setting",
+      "actual": 160,
+      "expected": 160,
+      "passed": true
+    },
+    {
+      "name": "F02 ordinary settings save/rollback retained",
+      "actual": 270,
+      "expected": 270,
+      "passed": true
+    },
+    {
+      "name": "F02 ordinary setting transaction leaves119 intact",
+      "actual": 4,
+      "expected": 4,
+      "passed": true
+    },
+    {
+      "name": "F02 EEPROM accesses remain in160 slot",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "F02 real storage error reporting retained",
+      "actual": 160,
+      "expected": 160,
+      "passed": true
+    },
+    {
+      "name": "F02 scanner skips119 and selects real setting",
+      "actual": 160,
+      "expected": 160,
+      "passed": true
+    },
+    {
+      "name": "F02 ordinary settings save/rollback retained",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 ordinary setting transaction leaves119 intact",
+      "actual": 4,
+      "expected": 4,
+      "passed": true
+    },
+    {
+      "name": "F02 EEPROM accesses remain in160 slot",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "F02 real storage error reporting retained",
+      "actual": 160,
+      "expected": 160,
+      "passed": true
+    },
+    {
+      "name": "F02 scanner skips119 and selects real setting",
+      "actual": 160,
+      "expected": 160,
+      "passed": true
+    },
+    {
+      "name": "F02 ordinary settings save/rollback retained",
+      "actual": 270,
+      "expected": 270,
+      "passed": true
+    },
+    {
+      "name": "F02 ordinary setting transaction leaves119 intact",
+      "actual": 4,
+      "expected": 4,
+      "passed": true
+    },
+    {
+      "name": "F02 EEPROM accesses remain in160 slot",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "F02 real storage error reporting retained",
+      "actual": 160,
+      "expected": 160,
+      "passed": true
+    },
+    {
+      "name": "F02 scanner skips119 and selects real setting",
+      "actual": 160,
+      "expected": 160,
+      "passed": true
+    },
+    {
+      "name": "F02 ordinary settings save/rollback retained",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 ordinary setting transaction leaves119 intact",
+      "actual": 4,
+      "expected": 4,
+      "passed": true
+    },
+    {
+      "name": "F02 EEPROM accesses remain in160 slot",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "F02 real storage error reporting retained",
+      "actual": 160,
+      "expected": 160,
+      "passed": true
+    },
+    {
+      "name": "F02 scanner skips119 and selects real setting",
+      "actual": 160,
+      "expected": 160,
+      "passed": true
+    },
+    {
+      "name": "F02 ordinary settings save/rollback retained",
+      "actual": 270,
+      "expected": 270,
+      "passed": true
+    },
+    {
+      "name": "F02 ordinary setting transaction leaves119 intact",
+      "actual": 4,
+      "expected": 4,
+      "passed": true
+    },
+    {
+      "name": "F02 EEPROM accesses remain in160 slot",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "F02 real storage error reporting retained",
+      "actual": 160,
+      "expected": 160,
+      "passed": true
+    },
+    {
+      "name": "F02 actual feedback count matches status",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 real count retained across storage call",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "F02 actual feedback count matches status",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "F02 real count retained across storage call",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "F02 actual feedback count matches status",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "F02 real count retained across storage call",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "F02 actual feedback count matches status",
+      "actual": 3,
+      "expected": 3,
+      "passed": true
+    },
+    {
+      "name": "F02 real count retained across storage call",
+      "actual": 3,
+      "expected": 3,
+      "passed": true
+    },
+    {
+      "name": "F02 actual feedback count matches status",
+      "actual": 4,
+      "expected": 4,
+      "passed": true
+    },
+    {
+      "name": "F02 real count retained across storage call",
+      "actual": 4,
+      "expected": 4,
+      "passed": true
+    },
+    {
+      "name": "F02 actual feedback count matches status",
+      "actual": 5,
+      "expected": 5,
+      "passed": true
+    },
+    {
+      "name": "F02 real count retained across storage call",
+      "actual": 5,
+      "expected": 5,
+      "passed": true
+    },
+    {
+      "name": "F02 actual feedback count matches status",
+      "actual": 6,
+      "expected": 6,
+      "passed": true
+    },
+    {
+      "name": "F02 real count retained across storage call",
+      "actual": 6,
+      "expected": 6,
+      "passed": true
+    },
+    {
+      "name": "F02 actual feedback count matches status",
+      "actual": 7,
+      "expected": 7,
+      "passed": true
+    },
+    {
+      "name": "F02 real count retained across storage call",
+      "actual": 7,
+      "expected": 7,
+      "passed": true
+    },
+    {
+      "name": "F02 actual feedback count matches status",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "name": "F02 real count retained across storage call",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    }
+  ],
+  "details": [
+    {
+      "case": "F01",
+      "condition": "environment",
+      "phase": 0,
+      "old": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ],
+      "fixed": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ]
+    },
+    {
+      "case": "F01",
+      "condition": "coil",
+      "phase": 0,
+      "old": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ],
+      "fixed": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ]
+    },
+    {
+      "case": "F01",
+      "condition": "environment",
+      "phase": 100,
+      "old": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 45200,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 28,
+          "hold": 0
+        },
+        {
+          "ms": 75300,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 1,
+          "environment_count": 30,
+          "hold": 0
+        }
+      ],
+      "fixed": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ]
+    },
+    {
+      "case": "F01",
+      "condition": "coil",
+      "phase": 100,
+      "old": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ],
+      "fixed": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ]
+    },
+    {
+      "case": "F01",
+      "condition": "environment",
+      "phase": 200,
+      "old": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 45200,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 28,
+          "hold": 0
+        },
+        {
+          "ms": 75300,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 1,
+          "environment_count": 30,
+          "hold": 0
+        }
+      ],
+      "fixed": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ]
+    },
+    {
+      "case": "F01",
+      "condition": "coil",
+      "phase": 200,
+      "old": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ],
+      "fixed": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ]
+    },
+    {
+      "case": "F01",
+      "condition": "environment",
+      "phase": 300,
+      "old": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 45200,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 28,
+          "hold": 0
+        },
+        {
+          "ms": 75300,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 1,
+          "environment_count": 30,
+          "hold": 0
+        }
+      ],
+      "fixed": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ]
+    },
+    {
+      "case": "F01",
+      "condition": "coil",
+      "phase": 300,
+      "old": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ],
+      "fixed": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ]
+    },
+    {
+      "case": "F01",
+      "condition": "environment",
+      "phase": 400,
+      "old": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 45200,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 28,
+          "hold": 0
+        },
+        {
+          "ms": 75300,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 1,
+          "environment_count": 30,
+          "hold": 0
+        }
+      ],
+      "fixed": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ]
+    },
+    {
+      "case": "F01",
+      "condition": "coil",
+      "phase": 400,
+      "old": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ],
+      "fixed": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ]
+    },
+    {
+      "case": "F01",
+      "condition": "environment",
+      "phase": 500,
+      "old": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 45200,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 28,
+          "hold": 0
+        },
+        {
+          "ms": 75300,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 1,
+          "environment_count": 30,
+          "hold": 0
+        }
+      ],
+      "fixed": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ]
+    },
+    {
+      "case": "F01",
+      "condition": "coil",
+      "phase": 500,
+      "old": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ],
+      "fixed": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ]
+    },
+    {
+      "case": "F01",
+      "condition": "environment",
+      "phase": 600,
+      "old": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 45200,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 28,
+          "hold": 0
+        },
+        {
+          "ms": 75300,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 1,
+          "environment_count": 30,
+          "hold": 0
+        }
+      ],
+      "fixed": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ]
+    },
+    {
+      "case": "F01",
+      "condition": "coil",
+      "phase": 600,
+      "old": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ],
+      "fixed": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ]
+    },
+    {
+      "case": "F01",
+      "condition": "environment",
+      "phase": 700,
+      "old": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 45200,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 28,
+          "hold": 0
+        },
+        {
+          "ms": 75300,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 1,
+          "environment_count": 30,
+          "hold": 0
+        }
+      ],
+      "fixed": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ]
+    },
+    {
+      "case": "F01",
+      "condition": "coil",
+      "phase": 700,
+      "old": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ],
+      "fixed": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ]
+    },
+    {
+      "case": "F01",
+      "condition": "environment",
+      "phase": 800,
+      "old": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 45200,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 28,
+          "hold": 0
+        },
+        {
+          "ms": 75300,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 1,
+          "environment_count": 30,
+          "hold": 0
+        }
+      ],
+      "fixed": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ]
+    },
+    {
+      "case": "F01",
+      "condition": "coil",
+      "phase": 800,
+      "old": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ],
+      "fixed": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ]
+    },
+    {
+      "case": "F01",
+      "condition": "environment",
+      "phase": 900,
+      "old": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 45200,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 28,
+          "hold": 0
+        },
+        {
+          "ms": 75300,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 1,
+          "environment_count": 30,
+          "hold": 0
+        }
+      ],
+      "fixed": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ]
+    },
+    {
+      "case": "F01",
+      "condition": "coil",
+      "phase": 900,
+      "old": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ],
+      "fixed": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ]
+    },
+    {
+      "case": "F01 condition removed",
+      "ambient": 265,
+      "coil": 95,
+      "edges": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 45200,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ]
+    },
+    {
+      "case": "F01 condition removed",
+      "ambient": 200,
+      "coil": 460,
+      "edges": [
+        {
+          "ms": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 15100,
+          "fans": [
+            1,
+            1
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        },
+        {
+          "ms": 45200,
+          "fans": [
+            1,
+            0
+          ],
+          "high": 0,
+          "environment_count": 0,
+          "hold": 0
+        }
+      ]
+    },
+    {
+      "case": "F03 phase comparison",
+      "phase": 0,
+      "old_ms": 29000,
+      "fixed_first_scan_ms": 30000
+    },
+    {
+      "case": "F03 phase comparison",
+      "phase": 100,
+      "old_ms": 29900,
+      "fixed_first_scan_ms": 30900
+    },
+    {
+      "case": "F03 phase comparison",
+      "phase": 300,
+      "old_ms": 29700,
+      "fixed_first_scan_ms": 30700
+    },
+    {
+      "case": "F03 phase comparison",
+      "phase": 500,
+      "old_ms": 29500,
+      "fixed_first_scan_ms": 30500
+    },
+    {
+      "case": "F03 phase comparison",
+      "phase": 900,
+      "old_ms": 29100,
+      "fixed_first_scan_ms": 30100
+    }
+  ],
+  "images": {
+    "PSC330_V10.88_PRODUCTION.axf": "59756d35692991c0760c17fb2129a18e3c9a2a375d2d1683e528f802296eb256",
+    "PSC316_V12.61_PRODUCTION.axf": "d75afaf3821b40849d8c44f5720102bc6b6545dfe6b3388fe33663cd8e12e1de",
+    "PSC330_V10.89_PRODUCTION.axf": "40fc9e03a7081c04ed86c68dd278c4eeb6a7e9dbf90e5350229bfd3602098e00",
+    "PSC316_V12.62_PRODUCTION.axf": "4796797be08396ac2a66fb4e03b104ad625099c335a5690a619dd22e6cb2f042"
+  },
+  "count": 819
+}

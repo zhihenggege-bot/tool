@@ -1,0 +1,17 @@
+{
+  "hardware_access": false,
+  "normal_configured_and_running_compressors": 4,
+  "count_after_refresh": 4,
+  "parameter_max119": 2,
+  "saved_shadow119": 2,
+  "count_after_storage_validation": 2,
+  "count_after_next_refresh": 4,
+  "states": [
+    2,
+    2,
+    2,
+    2
+  ],
+  "source_root": "119 is a live count but remains in the persistent parameter block with legacy max2. When the EEPROM writer reaches119 at3/4, it restores Old_Parameter[119]; the next count refresh restores the real value.",
+  "reproduced": true
+}

@@ -1,0 +1,140 @@
+--- PSC316RK-V12-外机/WELLTHINKER/User/UserAction.c baseline
++++ PSC316RK-V12-外机/WELLTHINKER/User/UserAction.c fixed
+@@ -1097,13 +1097,15 @@
+ 	/* [V12.28] Hand-over hold. It is armed only on the falling edge of
+ 	   pre-start, and it only SUPPRESSES a reduction -- it never starts a fan
+ 	   early, so the 30 s / 5 s up-debounce keeps its original meaning.
+-	   Both up paths are covered: each counter is 0 whenever its condition is
+-	   false, so >0 means "condition still true, debounce not finished yet".
++	   V12.62: inspect the live up-condition, not its counter. The first
++	   running scan can precede uc1s, when a true condition still has a
++	   zero counter. Do not drop an already-started fan in that scan.
+ 	   V12.27 instead forced DesiredStage=2 and cut the debounce to 1 s. */
+ 	if(OutdoorFanHandoverHold)
+ 	{
+ 		if((DesiredStage == 1)
+-			&& ((OutdoorTypeIEnvHighCount > 0) || (OutdoorTypeICondHighCount > 0))
++			&& ((EnviTempAI0Disp > 250)
++				|| (CondTemp > (CondFanTLSet + CondFanTLDSet)))
+ 			&& FanOpenSet && FanOpenSet2)
+ 			return;
+ 		OutdoorFanHandoverHold = 0;
+--- PSC316RK-V12-外机/WELLTHINKER/User/moduleAction.c baseline
++++ PSC316RK-V12-外机/WELLTHINKER/User/moduleAction.c fixed
+@@ -194,10 +194,23 @@
+ //只要修改相应的输出
+ //编写日期：2012-07-05
+ /******************************************************************************/
++/* V12.62: actual-output four-way delay uses complete milliseconds.
++   SysTick owns the64-bit clock; snapshot it atomically in main. */
++static uint64_t ModuleFourWayNowMs(void)
++{
++    uint32_t mask=__get_PRIMASK();
++    uint64_t now;
++    __disable_irq();
++    now=Systick_1ms;
++    __set_PRIMASK(mask);
++    return now;
++}
++
+ void ModuleCompAction(void)
+ {
+ 	static unsigned int FanRunTime[5]={0},FanStopTime[5]={0};	
+-	static unsigned int FourDelayTime[5]={0};
++	static uint64_t FourActualStartTick[2]={0,0};
++	static unsigned char FourActualStartValid[2]={0,0};
+ 	static unsigned int NormalCompStartGap=NORMAL_COMP_START_INTERVAL;
+ 	static unsigned char LastActualRun[2]={0,0};
+     static unsigned char FanElapsedValid[2]={0,0};
+@@ -205,6 +218,7 @@
+ 	static unsigned int FourOutSet;	
+ 	unsigned int i=0;
+ 	unsigned char ActualRun[2];
++	uint64_t fourNow=ModuleFourWayNowMs();
+ 
+ 	if(UserWorkModeSet==0)	FourOutSet=0;
+ 	else FourOutSet=1;
+@@ -279,7 +293,7 @@
+ 			{	
+ 					Comp[i]=0; 
+ 					Four[i]=0;
+-					FourDelayTime[i]=0;
++					FourActualStartValid[i]=0;
+ 					FanStopTime[i]+=uc1s;				
+ 					if(FanStopTime[i]>1000)FanStopTime[i]=1000;
+ 					if(!OutdoorCompPrepareRequested(i) && FanStopTime[i] >=(FanONLaySet+FourValveLaySet)){Fan[i]=0;}
+@@ -289,23 +303,27 @@
+ 
+ 			if((FourOutSet==1)&&ActualRun[i])
+ 			{
+-				FourDelayTime[i]+=uc1s;
+-				if(FourDelayTime[i]>=FourWayValveDelaySet)
++				if(!FourActualStartValid[i])
+ 				{
+-					FourDelayTime[i]=FourWayValveDelaySet;
++					FourActualStartTick[i]=fourNow;
++					FourActualStartValid[i]=1;
++				}
++				if(fourNow-FourActualStartTick[i]>=
++				   (uint64_t)FourWayValveDelaySet*1000U)
++				{
+ 					Four[i]=1;
+ 				}
+ 				else Four[i]=0;
+ 			}
+ 			else
+ 			{
+-				FourDelayTime[i]=0;
++				FourActualStartValid[i]=0;
+ 				Four[i]=0;
+ 			}
+ 		}
+ 		else
+ 		{
+-			FourDelayTime[i]=0;
++			FourActualStartValid[i]=0;
+ 			Four[i]=0;
+ 		}
+ 	}
+--- PSC316RK-V12-外机/WELLTHINKER/User/User.h baseline
++++ PSC316RK-V12-外机/WELLTHINKER/User/User.h fixed
+@@ -33,7 +33,7 @@
+ #define PSC316_VERSION_MODEL 316
+ #define PSC316_VERSION_MAJOR 12
+ #define PSC316_BUS_BAUD               19200
+-#define PSC316_VERSION_MINOR 61
++#define PSC316_VERSION_MINOR 62
+ #define PSC316_VERSION_YEAR 2026
+ #define PSC316_VERSION_MONTH 12
+ #define PSC316_VERSION_DAY 2
+--- PSC330RK-V10-内机/User/UserHead/User.h baseline
++++ PSC330RK-V10-内机/User/UserHead/User.h fixed
+@@ -1674,7 +1674,7 @@
+ #define PSC330_VERSION_MODEL        330
+ #define PSC330_VERSION_MAJOR        10
+ #define PSC316_BUS_BAUD               19200
+-#define PSC330_VERSION_MINOR        88
++#define PSC330_VERSION_MINOR        89
+ #define PSC330_VERSION_YEAR         2026
+ #define PSC330_VERSION_MONTH        12
+ #define PSC330_VERSION_DAY          2
+--- PSC330RK-V10-内机/User/wellthinker/src/sys.c baseline
++++ PSC330RK-V10-内机/User/wellthinker/src/sys.c fixed
+@@ -39,11 +39,17 @@
+     unsigned char bytes[2];
+     int16_t stored;
+     if(IndoorAiStorageBusy())return;
++    /* V10.89:119 is live actual compressor count, never a setting.
++       Keep its EEPROM slot reserved; never validate, write or roll
++       it back. Also retire any stale in-flight job for that slot. */
++    if(IndoorParameterSaveState && IndoorParameterSaveIndex==119U)
++    {IndoorParameterSaveState=0;return;}
+     switch(IndoorParameterSaveState)
+     {
+     case 0:
+         for(i=1;i<ParameterSaveSize;i++)
+         {
++            if(i==119U)continue;
+             if(Old_Parameter[i] != Parameter[i])
+             {
+                 IndoorParameterSaveIndex=i;

@@ -1,0 +1,33 @@
+{
+  "hardware_access": false,
+  "function": "ModuleCompAction",
+  "configured_fourway_delay_s": 30,
+  "cases": [
+    {
+      "actual_start_tick": 100000,
+      "elapsed_ms_until_fourway_request": 29000,
+      "early_ms": 1000
+    },
+    {
+      "actual_start_tick": 100100,
+      "elapsed_ms_until_fourway_request": 29900,
+      "early_ms": 100
+    },
+    {
+      "actual_start_tick": 100300,
+      "elapsed_ms_until_fourway_request": 29700,
+      "early_ms": 300
+    },
+    {
+      "actual_start_tick": 100500,
+      "elapsed_ms_until_fourway_request": 29500,
+      "early_ms": 500
+    },
+    {
+      "actual_start_tick": 100900,
+      "elapsed_ms_until_fourway_request": 29100,
+      "early_ms": 900
+    }
+  ],
+  "fractional_first_second_counted_as_full": true
+}

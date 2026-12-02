@@ -1,0 +1,8608 @@
+{
+  "hardware_access": false,
+  "image": ".codex-tmp\\fan_clock_v1261_20261202\\PRODUCTION\\PSC316_V12.61_PRODUCTION.axf",
+  "image_sha256": "d75afaf3821b40849d8c44f5720102bc6b6545dfe6b3388fe33663cd8e12e1de",
+  "case": "Offline ARM phase comparison for the observed dual-fixed-fan interruption.\n\nNo connected hardware. Executes the exact V12.61 OutdoorBoardFanControl ARM\nfunction with normal request->running transitions. The1-second pulse phase is\nthe only difference between cases; no source code is changed.\n",
+  "cases": [
+    {
+      "compressor_start_ms": 17000,
+      "first_running_scan_has_uc1s": true,
+      "poststart_fan_reduction": false,
+      "edges": [
+        {
+          "elapsed_ms": 0,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 15100,
+          "first_compressor_running": false,
+          "uc1s": 0,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        }
+      ],
+      "trace": [
+        {
+          "elapsed_ms": 0,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 1000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 2000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 3000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 4000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 5000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 6000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 7000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 8000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 9000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 10000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 11000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 12000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 13000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 14000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 15000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 16000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 16800,
+          "first_compressor_running": false,
+          "uc1s": 0,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 16900,
+          "first_compressor_running": false,
+          "uc1s": 0,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 17000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 1,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 17100,
+          "first_compressor_running": true,
+          "uc1s": 0,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 1,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 17200,
+          "first_compressor_running": true,
+          "uc1s": 0,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 1,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 18000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 2,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 19000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 3,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 20000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 4,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 21000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 5,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 22000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 6,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 23000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 7,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 24000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 8,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 25000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 9,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 26000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 10,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 27000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 11,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 28000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 12,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 29000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 13,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 30000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 14,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 31000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 15,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 32000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 16,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 33000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 17,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 34000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 18,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 35000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 19,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 36000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 20,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 37000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 21,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 38000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 22,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 39000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 23,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 40000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 24,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 41000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 25,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 42000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 26,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 43000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 27,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 44000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 28,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 45000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 29,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 46000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 47000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 48000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 49000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 50000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 51000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 52000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 53000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 54000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 55000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 56000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 57000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 58000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 59000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 60000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 61000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 62000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 63000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 64000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 65000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 66000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 67000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 68000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 69000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 70000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 71000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 72000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 73000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 74000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 75000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 76000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 77000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 78000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 79000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 80000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 81000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 82000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 83000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 84000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 85000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 86000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 87000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 88000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 89000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 90000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 91000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 92000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 93000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 94000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 95000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 96000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 97000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 98000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 99000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 100000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 101000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 102000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 103000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 104000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 105000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 106000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 107000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 108000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 109000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 110000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        }
+      ]
+    },
+    {
+      "compressor_start_ms": 17100,
+      "first_running_scan_has_uc1s": false,
+      "poststart_fan_reduction": true,
+      "edges": [
+        {
+          "elapsed_ms": 0,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 15100,
+          "first_compressor_running": false,
+          "uc1s": 0,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 45200,
+          "first_compressor_running": true,
+          "uc1s": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 28,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 75300,
+          "first_compressor_running": true,
+          "uc1s": 0,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        }
+      ],
+      "trace": [
+        {
+          "elapsed_ms": 0,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 1000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 2000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 3000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 4000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 5000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 6000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 7000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 8000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 9000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 10000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 11000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 12000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 13000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 14000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 15000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 16000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 16900,
+          "first_compressor_running": false,
+          "uc1s": 0,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 17000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 17100,
+          "first_compressor_running": true,
+          "uc1s": 0,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 17200,
+          "first_compressor_running": true,
+          "uc1s": 0,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 17300,
+          "first_compressor_running": true,
+          "uc1s": 0,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 18000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 1,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 19000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 2,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 20000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 3,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 21000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 4,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 22000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 5,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 23000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 6,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 24000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 7,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 25000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 8,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 26000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 9,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 27000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 10,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 28000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 11,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 29000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 12,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 30000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 13,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 31000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 14,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 32000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 15,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 33000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 16,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 34000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 17,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 35000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 18,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 36000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 19,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 37000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 20,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 38000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 21,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 39000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 22,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 40000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 23,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 41000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 24,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 42000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 25,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 43000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 26,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 44000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 27,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 45000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 28,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 46000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 29,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 47000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 48000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 49000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 50000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 51000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 52000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 53000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 54000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 55000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 56000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 57000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 58000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 59000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 60000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 61000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 62000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 63000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 64000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 65000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 66000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 67000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 68000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 69000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 70000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 71000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 72000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 73000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 74000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 75000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 76000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 77000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 78000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 79000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 80000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 81000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 82000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 83000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 84000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 85000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 86000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 87000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 88000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 89000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 90000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 91000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 92000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 93000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 94000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 95000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 96000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 97000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 98000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 99000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 100000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 101000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 102000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 103000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 104000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 105000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 106000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 107000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 108000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 109000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 110000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        }
+      ]
+    },
+    {
+      "compressor_start_ms": 17500,
+      "first_running_scan_has_uc1s": false,
+      "poststart_fan_reduction": true,
+      "edges": [
+        {
+          "elapsed_ms": 0,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 15100,
+          "first_compressor_running": false,
+          "uc1s": 0,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 45200,
+          "first_compressor_running": true,
+          "uc1s": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 28,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 75300,
+          "first_compressor_running": true,
+          "uc1s": 0,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        }
+      ],
+      "trace": [
+        {
+          "elapsed_ms": 0,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 1000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 2000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 3000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 4000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 5000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 6000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 7000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 8000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 9000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 10000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 11000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 12000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 13000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 14000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 15000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 16000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 17000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 17300,
+          "first_compressor_running": false,
+          "uc1s": 0,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 17400,
+          "first_compressor_running": false,
+          "uc1s": 0,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 17500,
+          "first_compressor_running": true,
+          "uc1s": 0,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 17600,
+          "first_compressor_running": true,
+          "uc1s": 0,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 17700,
+          "first_compressor_running": true,
+          "uc1s": 0,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 18000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 1,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 19000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 2,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 20000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 3,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 21000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 4,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 22000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 5,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 23000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 6,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 24000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 7,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 25000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 8,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 26000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 9,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 27000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 10,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 28000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 11,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 29000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 12,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 30000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 13,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 31000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 14,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 32000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 15,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 33000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 16,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 34000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 17,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 35000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 18,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 36000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 19,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 37000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 20,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 38000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 21,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 39000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 22,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 40000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 23,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 41000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 24,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 42000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 25,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 43000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 26,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 44000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 27,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 45000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 28,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 46000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 29,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 47000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 48000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 49000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 50000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 51000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 52000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 53000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 54000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 55000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 56000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 57000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 58000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 59000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 60000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 61000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 62000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 63000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 64000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 65000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 66000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 67000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 68000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 69000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 70000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 71000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 72000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 73000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 74000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 75000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 76000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 77000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 78000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 79000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 80000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 81000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 82000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 83000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 84000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 85000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 86000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 87000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 88000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 89000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 90000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 91000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 92000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 93000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 94000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 95000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 96000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 97000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 98000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 99000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 100000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 101000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 102000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 103000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 104000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 105000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 106000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 107000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 108000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 109000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 110000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        }
+      ]
+    },
+    {
+      "compressor_start_ms": 17700,
+      "first_running_scan_has_uc1s": false,
+      "poststart_fan_reduction": true,
+      "edges": [
+        {
+          "elapsed_ms": 0,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 15100,
+          "first_compressor_running": false,
+          "uc1s": 0,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 45200,
+          "first_compressor_running": true,
+          "uc1s": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 28,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 75300,
+          "first_compressor_running": true,
+          "uc1s": 0,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        }
+      ],
+      "trace": [
+        {
+          "elapsed_ms": 0,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 1000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 2000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 3000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 4000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 5000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 6000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 7000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 8000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 9000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 10000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 11000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 12000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 13000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 14000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 15000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 16000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 17000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 17500,
+          "first_compressor_running": false,
+          "uc1s": 0,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 17600,
+          "first_compressor_running": false,
+          "uc1s": 0,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 17700,
+          "first_compressor_running": true,
+          "uc1s": 0,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 17800,
+          "first_compressor_running": true,
+          "uc1s": 0,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 17900,
+          "first_compressor_running": true,
+          "uc1s": 0,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 18000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 1,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 19000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 2,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 20000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 3,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 21000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 4,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 22000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 5,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 23000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 6,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 24000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 7,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 25000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 8,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 26000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 9,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 27000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 10,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 28000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 11,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 29000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 12,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 30000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 13,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 31000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 14,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 32000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 15,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 33000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 16,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 34000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 17,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 35000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 18,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 36000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 19,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 37000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 20,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 38000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 21,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 39000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 22,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 40000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 23,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 41000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 24,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 42000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 25,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 43000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 26,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 44000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 27,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 45000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 28,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 46000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 29,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 47000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 48000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 49000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 50000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 51000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 52000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 53000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 54000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 55000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 56000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 57000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 58000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 59000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 60000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 61000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 62000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 63000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 64000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 65000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 66000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 67000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 68000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 69000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 70000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 71000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 72000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 73000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 74000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 75000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 76000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 77000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 78000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 79000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 80000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 81000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 82000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 83000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 84000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 85000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 86000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 87000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 88000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 89000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 90000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 91000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 92000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 93000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 94000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 95000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 96000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 97000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 98000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 99000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 100000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 101000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 102000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 103000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 104000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 105000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 106000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 107000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 108000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 109000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 110000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        }
+      ]
+    },
+    {
+      "compressor_start_ms": 17900,
+      "first_running_scan_has_uc1s": false,
+      "poststart_fan_reduction": true,
+      "edges": [
+        {
+          "elapsed_ms": 0,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 15100,
+          "first_compressor_running": false,
+          "uc1s": 0,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 45200,
+          "first_compressor_running": true,
+          "uc1s": 0,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 28,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 75300,
+          "first_compressor_running": true,
+          "uc1s": 0,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        }
+      ],
+      "trace": [
+        {
+          "elapsed_ms": 0,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 1000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 2000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 3000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 4000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 5000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 6000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 7000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 8000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 9000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 10000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 11000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 12000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 13000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 14000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 15000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 16000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 17000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 17700,
+          "first_compressor_running": false,
+          "uc1s": 0,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 17800,
+          "first_compressor_running": false,
+          "uc1s": 0,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 17900,
+          "first_compressor_running": true,
+          "uc1s": 0,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 18000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 1,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 18100,
+          "first_compressor_running": true,
+          "uc1s": 0,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 1,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 19000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 2,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 20000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 3,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 21000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 4,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 22000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 5,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 23000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 6,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 24000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 7,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 25000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 8,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 26000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 9,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 27000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 10,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 28000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 11,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 29000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 12,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 30000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 13,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 31000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 14,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 32000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 15,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 33000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 16,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 34000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 17,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 35000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 18,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 36000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 19,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 37000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 20,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 38000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 21,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 39000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 22,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 40000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 23,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 41000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 24,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 42000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 25,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 43000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 26,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 44000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 27,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 45000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 28,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 46000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 29,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 47000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 48000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 49000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 50000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 51000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 52000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 53000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 54000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 55000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 56000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 57000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 58000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 59000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 60000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 61000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 62000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 63000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 64000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 65000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 66000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 67000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 68000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 69000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 70000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 71000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 72000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 73000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 74000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 75000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 76000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 77000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 78000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 79000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 80000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 81000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 82000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 83000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 84000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 85000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 86000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 87000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 88000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 89000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 90000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 91000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 92000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 93000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 94000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 95000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 96000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 97000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 98000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 99000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 100000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 101000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 102000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 103000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 104000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 105000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 106000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 107000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 108000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 109000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 110000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        }
+      ]
+    },
+    {
+      "compressor_start_ms": 18000,
+      "first_running_scan_has_uc1s": true,
+      "poststart_fan_reduction": false,
+      "edges": [
+        {
+          "elapsed_ms": 0,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 15100,
+          "first_compressor_running": false,
+          "uc1s": 0,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        }
+      ],
+      "trace": [
+        {
+          "elapsed_ms": 0,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 1000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 2000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 3000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 4000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 5000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 6000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 7000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 8000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 9000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 10000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 11000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 12000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 13000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 14000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 15000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            0
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 16000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 17000,
+          "first_compressor_running": false,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 17800,
+          "first_compressor_running": false,
+          "uc1s": 0,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 17900,
+          "first_compressor_running": false,
+          "uc1s": 0,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 0,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 18000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 1,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 18100,
+          "first_compressor_running": true,
+          "uc1s": 0,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 1,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 18200,
+          "first_compressor_running": true,
+          "uc1s": 0,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 1,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 19000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 2,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 20000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 3,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 21000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 4,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 22000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 5,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 23000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 6,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 24000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 7,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 25000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 8,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 26000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 9,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 27000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 10,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 28000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 11,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 29000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 12,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 30000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 13,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 31000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 14,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 32000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 15,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 33000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 16,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 34000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 17,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 35000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 18,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 36000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 19,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 37000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 20,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 38000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 21,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 39000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 22,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 40000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 23,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 41000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 24,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 42000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 25,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 43000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 26,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 44000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 27,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 45000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 28,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 46000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 0,
+          "env_count": 29,
+          "handover": 1
+        },
+        {
+          "elapsed_ms": 47000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 48000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 49000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 50000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 51000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 52000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 53000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 54000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 55000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 56000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 57000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 58000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 59000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 60000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 61000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 62000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 63000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 64000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 65000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 66000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 67000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 68000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 69000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 70000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 71000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 72000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 73000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 74000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 75000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 76000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 77000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 78000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 79000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 80000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 81000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 82000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 83000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 84000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 85000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 86000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 87000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 88000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 89000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 90000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 91000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 92000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 93000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 94000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 95000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 96000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 97000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 98000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 99000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 100000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 101000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 102000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 103000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 104000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 105000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 106000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 107000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 108000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 109000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        },
+        {
+          "elapsed_ms": 110000,
+          "first_compressor_running": true,
+          "uc1s": 1,
+          "fans": [
+            1,
+            1
+          ],
+          "stage": 1,
+          "env_count": 30,
+          "handover": 0
+        }
+      ]
+    }
+  ],
+  "phase_dependency_reproduced": true,
+  "source_root": "OutdoorFanTypeI requires a positive debounce counter to retain handover; first running scan with uc1s=0 leaves that counter0 and cancels the hold. The stage reaches two fans after30seconds, but a fan may already have stopped and must now wait the normal30-second minimum stop."
+}
