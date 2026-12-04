@@ -1,0 +1,98 @@
+{
+  "at": "2026-12-03T09:24:42.354+08:00",
+  "passed": true,
+  "live_modbus": true,
+  "method": "Execute current monitor OutdoorUnitFrame.update_values using live words and stand-in text variables; no GUI window or packaged EXE screenshot",
+  "values": {
+    "2602": 8,
+    "2603": 54859,
+    "2604": 8,
+    "2605": 54882,
+    "2606": 9,
+    "2607": 24012,
+    "2608": 9,
+    "2609": 24027,
+    "2670": 2,
+    "2671": 6923,
+    "2672": 2,
+    "2673": 6363,
+    "2876": 1,
+    "2877": 23824,
+    "2878": 1,
+    "2879": 26633,
+    "2880": 1,
+    "2881": 32006,
+    "2882": 1,
+    "2883": 29750,
+    "2622": 330,
+    "2623": 10,
+    "2624": 89,
+    "2625": 2026,
+    "2626": 12,
+    "2627": 2,
+    "2628": 316,
+    "2629": 12,
+    "2630": 62,
+    "2631": 2026,
+    "2632": 12,
+    "2633": 2,
+    "2634": 316,
+    "2635": 12,
+    "2636": 62,
+    "2637": 2026,
+    "2638": 12,
+    "2639": 2
+  },
+  "units": [
+    {
+      "unit": 1,
+      "seconds": {
+        "compressors": [
+          579147,
+          579170
+        ],
+        "fans": [
+          89360,
+          92169
+        ]
+      },
+      "monitor_rendered": {
+        "board": "38h 19m 55s",
+        "compressors": [
+          "160h 52m 27s",
+          "160h 52m 50s"
+        ],
+        "fans": [
+          "24h 49m 20s",
+          "25h 36m 09s"
+        ]
+      },
+      "poll_blocks_cover_all_words": true
+    },
+    {
+      "unit": 2,
+      "seconds": {
+        "compressors": [
+          613836,
+          613851
+        ],
+        "fans": [
+          97542,
+          95286
+        ]
+      },
+      "monitor_rendered": {
+        "board": "38h 10m 35s",
+        "compressors": [
+          "170h 30m 36s",
+          "170h 30m 51s"
+        ],
+        "fans": [
+          "27h 05m 42s",
+          "26h 28m 06s"
+        ]
+      },
+      "poll_blocks_cover_all_words": true
+    }
+  ]
+}

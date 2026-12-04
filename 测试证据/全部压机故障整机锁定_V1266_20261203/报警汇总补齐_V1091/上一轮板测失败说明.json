@@ -1,0 +1,10 @@
+{
+  "source": "板测_1796287563163783900.json",
+  "firmware": {
+    "330": "10.90",
+    "316": "12.66"
+  },
+  "confirmed_defect": "Individual LP alarms cleared while both316 unit latches and3302598/2599 bit4 remained set, but330861 and Y05 cleared. Fix only330 display alarm aggregation.",
+  "sample_assertion": "Original protected() read per-scan UnitLevelFault at its normal clear/recompute window: unit1 latch1, published1501=16, GPIO off, transient UnitLevelFault0. Keep first sample and re-read this diagnostic on the rerun; never force flags.",
+  "cleanup": "Original run restored parameters and stopped normally; no cleanup error."
+}

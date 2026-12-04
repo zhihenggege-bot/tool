@@ -1,0 +1,506 @@
+{
+  "started": "2026-12-03T11:56:33.826+08:00",
+  "passed": false,
+  "boards": [
+    {
+      "name": "外机1",
+      "verified_bytes": 84316,
+      "sha256": "5c40eb6e0eecdb8809ea6f0624c7df75667d5154bc2d31db0fcf528dc67a88e7",
+      "unexpected_configuration_differences": {},
+      "gpio": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "faults": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ambient_offset": 0,
+      "runtime_seconds": {
+        "CompTotalRunSeconds": [
+          582069,
+          582123
+        ],
+        "OutdoorFanTotalRun": [
+          93650,
+          93131
+        ]
+      }
+    },
+    {
+      "name": "外机2",
+      "verified_bytes": 84316,
+      "sha256": "5c40eb6e0eecdb8809ea6f0624c7df75667d5154bc2d31db0fcf528dc67a88e7",
+      "unexpected_configuration_differences": {},
+      "gpio": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "faults": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ambient_offset": 0,
+      "runtime_seconds": {
+        "CompTotalRunSeconds": [
+          616429,
+          616595
+        ],
+        "OutdoorFanTotalRun": [
+          98638,
+          99194
+        ]
+      }
+    },
+    {
+      "name": "330",
+      "verified_bytes": 145236,
+      "sha256": "385291986c804cd84f823336eb0d38e72d6721ce0af0150700520e40282fd478",
+      "unexpected_configuration_differences": {},
+      "output": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "faults": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "state": {
+        "119": 0,
+        "398": 0,
+        "709": 0,
+        "710": 0,
+        "861": 0,
+        "1298": 300,
+        "1299": 0,
+        "1300": 0,
+        "1345": 0
+      },
+      "restored_settings_save_shadow_matches": true
+    }
+  ],
+  "fault_analysis": [
+    {
+      "label": "HP1 mechanical high pressure",
+      "unit": 1,
+      "active_input": "2026-12-03T11:00:13.548+08:00",
+      "alarm": "2026-12-03T11:00:13.548+08:00",
+      "gpio_off": "2026-12-03T11:00:13.548+08:00",
+      "input_to_alarm_s": 0.0,
+      "input_to_gpio_off_s": 0.0,
+      "healthy_partner_held_continuously": true
+    },
+    {
+      "label": "HP1 mechanical high pressure",
+      "unit": 2,
+      "active_input": "2026-12-03T11:00:20.702+08:00",
+      "alarm": "2026-12-03T11:00:20.702+08:00",
+      "gpio_off": "2026-12-03T11:00:20.702+08:00",
+      "input_to_alarm_s": 0.0,
+      "input_to_gpio_off_s": 0.0,
+      "healthy_partner_held_continuously": true
+    },
+    {
+      "label": "HP2 mechanical high pressure",
+      "unit": 1,
+      "active_input": "2026-12-03T11:03:40.592+08:00",
+      "alarm": "2026-12-03T11:03:40.592+08:00",
+      "gpio_off": "2026-12-03T11:03:40.592+08:00",
+      "input_to_alarm_s": 0.0,
+      "input_to_gpio_off_s": 0.0,
+      "healthy_partner_held_continuously": true
+    },
+    {
+      "label": "HP2 mechanical high pressure",
+      "unit": 2,
+      "active_input": "2026-12-03T11:03:40.676+08:00",
+      "alarm": "2026-12-03T11:03:40.676+08:00",
+      "gpio_off": "2026-12-03T11:03:40.676+08:00",
+      "input_to_alarm_s": 0.0,
+      "input_to_gpio_off_s": 0.0,
+      "healthy_partner_held_continuously": true
+    },
+    {
+      "label": "LP1 low pressure without active reset",
+      "unit": 1,
+      "active_input": "2026-12-03T11:20:21.574+08:00",
+      "alarm": "2026-12-03T11:20:29.795+08:00",
+      "gpio_off": "2026-12-03T11:20:29.795+08:00",
+      "input_to_alarm_s": 8.219,
+      "input_to_gpio_off_s": 8.219,
+      "healthy_partner_held_continuously": true
+    },
+    {
+      "label": "LP1 low pressure without active reset",
+      "unit": 2,
+      "active_input": "2026-12-03T11:20:28.705+08:00",
+      "alarm": "2026-12-03T11:20:36.914+08:00",
+      "gpio_off": "2026-12-03T11:20:36.914+08:00",
+      "input_to_alarm_s": 8.219,
+      "input_to_gpio_off_s": 8.219,
+      "healthy_partner_held_continuously": true
+    },
+    {
+      "label": "LP2 low pressure without active reset",
+      "unit": 1,
+      "active_input": "2026-12-03T11:24:30.008+08:00",
+      "alarm": "2026-12-03T11:24:38.252+08:00",
+      "gpio_off": "2026-12-03T11:24:38.252+08:00",
+      "input_to_alarm_s": 8.25,
+      "input_to_gpio_off_s": 8.25,
+      "healthy_partner_held_continuously": true
+    },
+    {
+      "label": "LP2 low pressure without active reset",
+      "unit": 2,
+      "active_input": "2026-12-03T11:24:26.549+08:00",
+      "alarm": "2026-12-03T11:24:34.805+08:00",
+      "gpio_off": "2026-12-03T11:24:34.805+08:00",
+      "input_to_alarm_s": 8.265,
+      "input_to_gpio_off_s": 8.265,
+      "healthy_partner_held_continuously": true
+    },
+    {
+      "label": "OL1 compressor overload",
+      "unit": 1,
+      "active_input": "2026-12-03T11:28:00.555+08:00",
+      "alarm": "2026-12-03T11:28:04.146+08:00",
+      "gpio_off": "2026-12-03T11:28:04.146+08:00",
+      "input_to_alarm_s": 3.594,
+      "input_to_gpio_off_s": 3.594,
+      "healthy_partner_held_continuously": true
+    },
+    {
+      "label": "OL1 compressor overload",
+      "unit": 2,
+      "active_input": "2026-12-03T11:28:00.639+08:00",
+      "alarm": "2026-12-03T11:28:03.633+08:00",
+      "gpio_off": "2026-12-03T11:28:03.633+08:00",
+      "input_to_alarm_s": 3.0,
+      "input_to_gpio_off_s": 3.0,
+      "healthy_partner_held_continuously": true
+    },
+    {
+      "label": "OL2 compressor overload",
+      "unit": 1,
+      "active_input": "2026-12-03T11:31:35.160+08:00",
+      "alarm": "2026-12-03T11:31:38.085+08:00",
+      "gpio_off": "2026-12-03T11:31:38.085+08:00",
+      "input_to_alarm_s": 2.921,
+      "input_to_gpio_off_s": 2.921,
+      "healthy_partner_held_continuously": true
+    },
+    {
+      "label": "OL2 compressor overload",
+      "unit": 2,
+      "active_input": "2026-12-03T11:31:31.726+08:00",
+      "alarm": "2026-12-03T11:31:34.657+08:00",
+      "gpio_off": "2026-12-03T11:31:34.657+08:00",
+      "input_to_alarm_s": 2.922,
+      "input_to_gpio_off_s": 2.922,
+      "healthy_partner_held_continuously": true
+    },
+    {
+      "label": "FAN1 overload",
+      "unit": 1,
+      "active_input": "2026-12-03T11:34:58.877+08:00",
+      "alarm": "2026-12-03T11:35:01.819+08:00",
+      "gpio_off": "2026-12-03T11:35:01.819+08:00",
+      "input_to_alarm_s": 2.953,
+      "input_to_gpio_off_s": 2.953,
+      "healthy_partner_held_continuously": true
+    },
+    {
+      "label": "FAN1 overload",
+      "unit": 2,
+      "active_input": "2026-12-03T11:35:05.413+08:00",
+      "alarm": "2026-12-03T11:35:08.929+08:00",
+      "gpio_off": "2026-12-03T11:35:08.929+08:00",
+      "input_to_alarm_s": 3.515,
+      "input_to_gpio_off_s": 3.515,
+      "healthy_partner_held_continuously": true
+    },
+    {
+      "label": "FAN2 overload",
+      "unit": 1,
+      "active_input": "2026-12-03T11:39:32.209+08:00",
+      "alarm": "2026-12-03T11:39:35.714+08:00",
+      "gpio_off": "2026-12-03T11:39:35.714+08:00",
+      "input_to_alarm_s": 3.5,
+      "input_to_gpio_off_s": 3.5,
+      "healthy_partner_held_continuously": true
+    },
+    {
+      "label": "FAN2 overload",
+      "unit": 2,
+      "active_input": "2026-12-03T11:39:32.293+08:00",
+      "alarm": "2026-12-03T11:39:35.798+08:00",
+      "gpio_off": "2026-12-03T11:39:35.798+08:00",
+      "input_to_alarm_s": 3.5,
+      "input_to_gpio_off_s": 3.5,
+      "healthy_partner_held_continuously": true
+    }
+  ],
+  "checks": {
+    "four_normal_rounds_independently_passed": true,
+    "restore_alarm_cause_independently_verified": true,
+    "normal_and_fault_settings_restored": true,
+    "10_main_fault_groups_passed_and_recovered": true,
+    "active_LP_reset_failure_preserved_and_ARM_reproduced": true,
+    "failed_running_probe_alarm_case_preserved": true,
+    "dense_stopped_probe_recheck_complete_restored": true,
+    "all3_raw_input_stimuli_released": true,
+    "verified_images_match_current_sources": true,
+    "HP1 mechanical high pressure_unit1_partner_continuity": true,
+    "HP1 mechanical high pressure_unit2_partner_continuity": true,
+    "HP2 mechanical high pressure_unit1_partner_continuity": true,
+    "HP2 mechanical high pressure_unit2_partner_continuity": true,
+    "LP1 low pressure without active reset_unit1_partner_continuity": true,
+    "LP1 low pressure without active reset_unit2_partner_continuity": true,
+    "LP2 low pressure without active reset_unit1_partner_continuity": true,
+    "LP2 low pressure without active reset_unit2_partner_continuity": true,
+    "OL1 compressor overload_unit1_partner_continuity": true,
+    "OL1 compressor overload_unit2_partner_continuity": true,
+    "OL2 compressor overload_unit1_partner_continuity": true,
+    "OL2 compressor overload_unit2_partner_continuity": true,
+    "FAN1 overload_unit1_partner_continuity": true,
+    "FAN1 overload_unit2_partner_continuity": true,
+    "FAN2 overload_unit1_partner_continuity": true,
+    "FAN2 overload_unit2_partner_continuity": true,
+    "normal_gate_and_formal_profile_in_fault_trace": true
+  },
+  "actual_power_cycle": false,
+  "restore_phase_alarm_preserved": {
+    "original_all_capture_alarm_free_check": false,
+    "evidence": "恢复期间Y05原因ARM与原始记录对照.json",
+    "note": "四轮正常运行通过；恢复时超出制热启动环温条件的Y05脉冲单列，未将原始全程零报警判据改成通过"
+  },
+  "unfixed_findings": [
+    {
+      "id": "LP_RESET",
+      "title": "低压输入仍故障时正常复位清除报警；停机检测门槛未立即重新置位",
+      "board_units": [
+        1,
+        2
+      ],
+      "board_system": 1,
+      "arm_systems": [
+        1,
+        2
+      ],
+      "firmware_fixed": false,
+      "prior_failed_case": "LP1 low pressure existing5s confirmation",
+      "board_evidence": "板测_1796266313258435100.json",
+      "arm_evidence": "低压未解除复位缺陷_当前ARM对照.json"
+    }
+  ],
+  "pending_probe_finding": {
+    "label": "unit2 system1 exhaust probe failure",
+    "running_alarm_sustained_check": false,
+    "trace": "板测_1796267493155805400_外机2_1796269797074216900_原始采样.jsonl",
+    "rows": 140,
+    "max_stimulus_gap_s": 0.07800000000133878,
+    "all_samples_invalid": true,
+    "alarm_cleared_during_invalid_capture": true,
+    "affected_comp_always_off_after_initial_trip": true,
+    "root_cause": "not_confirmed_input_continuity_or_reset_chain_pending",
+    "dense_stopped_result": {
+      "source": "探头差异复核\\板测_1796270067520634800.json",
+      "passed": true,
+      "cases": [
+        {
+          "label": "unit2 exhaust1 invalid probe dense stopped35s",
+          "checks": {
+            "invalid_temperature": true,
+            "invalid_sensor_status": true,
+            "probe_alarm_sustained": true,
+            "stopped_outputs": true
+          },
+          "passed": true
+        }
+      ]
+    }
+  },
+  "modbus_final": {
+    "119": [
+      0
+    ],
+    "398": [
+      0
+    ],
+    "709": [
+      0,
+      0
+    ],
+    "861": [
+      0
+    ],
+    "1298": [
+      300,
+      0,
+      0
+    ],
+    "2622": [
+      330,
+      10,
+      90,
+      2026,
+      12,
+      3,
+      316,
+      12,
+      63,
+      2026,
+      12,
+      3,
+      316,
+      12,
+      63,
+      2026,
+      12,
+      3
+    ],
+    "2602": [
+      8,
+      57781,
+      8,
+      57835,
+      9,
+      26605,
+      9,
+      26771
+    ],
+    "2876": [
+      1,
+      28114,
+      1,
+      27595,
+      1,
+      33102,
+      1,
+      33658
+    ]
+  },
+  "acceptance_completed": true,
+  "covered_checks_passed": true,
+  "status": "completed_low_pressure_reset_confirmed_and_running_probe_alarm_pending",
+  "finished": "2026-12-03T11:57:02.648+08:00"
+}

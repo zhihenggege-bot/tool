@@ -1,0 +1,1003 @@
+{
+  "hardware_access": false,
+  "passed": true,
+  "checks": [
+    {
+      "label": "low fault confirmed after5s",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1,
+      "fixed": false
+    },
+    {
+      "label": "reset with active low input",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 1,
+      "fixed": false
+    },
+    {
+      "label": "stopped140s active alarm after reset",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 1,
+      "fixed": false
+    },
+    {
+      "label": "low fault confirmed after5s",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1,
+      "fixed": true
+    },
+    {
+      "label": "reset with active low input",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1,
+      "fixed": true
+    },
+    {
+      "label": "stopped140s active alarm after reset",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1,
+      "fixed": true
+    },
+    {
+      "label": "repeated reset cannot release active alarm",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1
+    },
+    {
+      "label": "fault still stops corresponding command",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 1
+    },
+    {
+      "label": "healthy partner remains commanded",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1
+    },
+    {
+      "label": "original automatic recovery after valid input returns",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 1
+    },
+    {
+      "label": "low fault confirmed after5s",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2,
+      "fixed": false
+    },
+    {
+      "label": "reset with active low input",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 2,
+      "fixed": false
+    },
+    {
+      "label": "stopped140s active alarm after reset",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 2,
+      "fixed": false
+    },
+    {
+      "label": "low fault confirmed after5s",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2,
+      "fixed": true
+    },
+    {
+      "label": "reset with active low input",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2,
+      "fixed": true
+    },
+    {
+      "label": "stopped140s active alarm after reset",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2,
+      "fixed": true
+    },
+    {
+      "label": "repeated reset cannot release active alarm",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2
+    },
+    {
+      "label": "fault still stops corresponding command",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 2
+    },
+    {
+      "label": "healthy partner remains commanded",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2
+    },
+    {
+      "label": "original automatic recovery after valid input returns",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 2
+    },
+    {
+      "label": "same-scan reset and recovery validity",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1,
+      "pressure_mode": 1,
+      "cause": "switch"
+    },
+    {
+      "label": "validity retained after probe confirmation interval",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1,
+      "pressure_mode": 1,
+      "cause": "switch"
+    },
+    {
+      "label": "same-scan reset and recovery validity",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1,
+      "pressure_mode": 1,
+      "cause": "pressure_low"
+    },
+    {
+      "label": "validity retained after probe confirmation interval",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1,
+      "pressure_mode": 1,
+      "cause": "pressure_low"
+    },
+    {
+      "label": "same-scan reset and recovery validity",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1,
+      "pressure_mode": 1,
+      "cause": "raw_invalid"
+    },
+    {
+      "label": "validity retained after probe confirmation interval",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1,
+      "pressure_mode": 1,
+      "cause": "raw_invalid"
+    },
+    {
+      "label": "same-scan reset and recovery validity",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1,
+      "pressure_mode": 1,
+      "cause": "configured_invalid"
+    },
+    {
+      "label": "validity retained after probe confirmation interval",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1,
+      "pressure_mode": 1,
+      "cause": "configured_invalid"
+    },
+    {
+      "label": "same-scan reset and recovery validity",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1,
+      "pressure_mode": 1,
+      "cause": "disabled"
+    },
+    {
+      "label": "validity retained after probe confirmation interval",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1,
+      "pressure_mode": 1,
+      "cause": "disabled"
+    },
+    {
+      "label": "same-scan reset and recovery validity",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1,
+      "pressure_mode": 1,
+      "cause": "zero_span"
+    },
+    {
+      "label": "validity retained after probe confirmation interval",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1,
+      "pressure_mode": 1,
+      "cause": "zero_span"
+    },
+    {
+      "label": "same-scan reset and recovery validity",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1,
+      "pressure_mode": 1,
+      "cause": "sentinel"
+    },
+    {
+      "label": "validity retained after probe confirmation interval",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1,
+      "pressure_mode": 1,
+      "cause": "sentinel"
+    },
+    {
+      "label": "same-scan reset and recovery validity",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 1,
+      "pressure_mode": 1,
+      "cause": "healthy"
+    },
+    {
+      "label": "validity retained after probe confirmation interval",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 1,
+      "pressure_mode": 1,
+      "cause": "healthy"
+    },
+    {
+      "label": "same-scan reset and recovery validity",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 1,
+      "pressure_mode": 1,
+      "cause": "threshold"
+    },
+    {
+      "label": "validity retained after probe confirmation interval",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 1,
+      "pressure_mode": 1,
+      "cause": "threshold"
+    },
+    {
+      "label": "same-scan reset and recovery validity",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1,
+      "pressure_mode": 2,
+      "cause": "switch"
+    },
+    {
+      "label": "validity retained after probe confirmation interval",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1,
+      "pressure_mode": 2,
+      "cause": "switch"
+    },
+    {
+      "label": "same-scan reset and recovery validity",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1,
+      "pressure_mode": 2,
+      "cause": "pressure_low"
+    },
+    {
+      "label": "validity retained after probe confirmation interval",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1,
+      "pressure_mode": 2,
+      "cause": "pressure_low"
+    },
+    {
+      "label": "same-scan reset and recovery validity",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1,
+      "pressure_mode": 2,
+      "cause": "raw_invalid"
+    },
+    {
+      "label": "validity retained after probe confirmation interval",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1,
+      "pressure_mode": 2,
+      "cause": "raw_invalid"
+    },
+    {
+      "label": "same-scan reset and recovery validity",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1,
+      "pressure_mode": 2,
+      "cause": "configured_invalid"
+    },
+    {
+      "label": "validity retained after probe confirmation interval",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1,
+      "pressure_mode": 2,
+      "cause": "configured_invalid"
+    },
+    {
+      "label": "same-scan reset and recovery validity",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1,
+      "pressure_mode": 2,
+      "cause": "disabled"
+    },
+    {
+      "label": "validity retained after probe confirmation interval",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1,
+      "pressure_mode": 2,
+      "cause": "disabled"
+    },
+    {
+      "label": "same-scan reset and recovery validity",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1,
+      "pressure_mode": 2,
+      "cause": "zero_span"
+    },
+    {
+      "label": "validity retained after probe confirmation interval",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1,
+      "pressure_mode": 2,
+      "cause": "zero_span"
+    },
+    {
+      "label": "same-scan reset and recovery validity",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1,
+      "pressure_mode": 2,
+      "cause": "sentinel"
+    },
+    {
+      "label": "validity retained after probe confirmation interval",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1,
+      "pressure_mode": 2,
+      "cause": "sentinel"
+    },
+    {
+      "label": "same-scan reset and recovery validity",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 1,
+      "pressure_mode": 2,
+      "cause": "healthy"
+    },
+    {
+      "label": "validity retained after probe confirmation interval",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 1,
+      "pressure_mode": 2,
+      "cause": "healthy"
+    },
+    {
+      "label": "same-scan reset and recovery validity",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 1,
+      "pressure_mode": 2,
+      "cause": "threshold"
+    },
+    {
+      "label": "validity retained after probe confirmation interval",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 1,
+      "pressure_mode": 2,
+      "cause": "threshold"
+    },
+    {
+      "label": "same-scan reset and recovery validity",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2,
+      "pressure_mode": 1,
+      "cause": "switch"
+    },
+    {
+      "label": "validity retained after probe confirmation interval",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2,
+      "pressure_mode": 1,
+      "cause": "switch"
+    },
+    {
+      "label": "same-scan reset and recovery validity",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2,
+      "pressure_mode": 1,
+      "cause": "pressure_low"
+    },
+    {
+      "label": "validity retained after probe confirmation interval",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2,
+      "pressure_mode": 1,
+      "cause": "pressure_low"
+    },
+    {
+      "label": "same-scan reset and recovery validity",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2,
+      "pressure_mode": 1,
+      "cause": "raw_invalid"
+    },
+    {
+      "label": "validity retained after probe confirmation interval",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2,
+      "pressure_mode": 1,
+      "cause": "raw_invalid"
+    },
+    {
+      "label": "same-scan reset and recovery validity",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2,
+      "pressure_mode": 1,
+      "cause": "configured_invalid"
+    },
+    {
+      "label": "validity retained after probe confirmation interval",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2,
+      "pressure_mode": 1,
+      "cause": "configured_invalid"
+    },
+    {
+      "label": "same-scan reset and recovery validity",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2,
+      "pressure_mode": 1,
+      "cause": "disabled"
+    },
+    {
+      "label": "validity retained after probe confirmation interval",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2,
+      "pressure_mode": 1,
+      "cause": "disabled"
+    },
+    {
+      "label": "same-scan reset and recovery validity",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2,
+      "pressure_mode": 1,
+      "cause": "zero_span"
+    },
+    {
+      "label": "validity retained after probe confirmation interval",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2,
+      "pressure_mode": 1,
+      "cause": "zero_span"
+    },
+    {
+      "label": "same-scan reset and recovery validity",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2,
+      "pressure_mode": 1,
+      "cause": "sentinel"
+    },
+    {
+      "label": "validity retained after probe confirmation interval",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2,
+      "pressure_mode": 1,
+      "cause": "sentinel"
+    },
+    {
+      "label": "same-scan reset and recovery validity",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 2,
+      "pressure_mode": 1,
+      "cause": "healthy"
+    },
+    {
+      "label": "validity retained after probe confirmation interval",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 2,
+      "pressure_mode": 1,
+      "cause": "healthy"
+    },
+    {
+      "label": "same-scan reset and recovery validity",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 2,
+      "pressure_mode": 1,
+      "cause": "threshold"
+    },
+    {
+      "label": "validity retained after probe confirmation interval",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 2,
+      "pressure_mode": 1,
+      "cause": "threshold"
+    },
+    {
+      "label": "same-scan reset and recovery validity",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2,
+      "pressure_mode": 2,
+      "cause": "switch"
+    },
+    {
+      "label": "validity retained after probe confirmation interval",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2,
+      "pressure_mode": 2,
+      "cause": "switch"
+    },
+    {
+      "label": "same-scan reset and recovery validity",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2,
+      "pressure_mode": 2,
+      "cause": "pressure_low"
+    },
+    {
+      "label": "validity retained after probe confirmation interval",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2,
+      "pressure_mode": 2,
+      "cause": "pressure_low"
+    },
+    {
+      "label": "same-scan reset and recovery validity",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2,
+      "pressure_mode": 2,
+      "cause": "raw_invalid"
+    },
+    {
+      "label": "validity retained after probe confirmation interval",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2,
+      "pressure_mode": 2,
+      "cause": "raw_invalid"
+    },
+    {
+      "label": "same-scan reset and recovery validity",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2,
+      "pressure_mode": 2,
+      "cause": "configured_invalid"
+    },
+    {
+      "label": "validity retained after probe confirmation interval",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2,
+      "pressure_mode": 2,
+      "cause": "configured_invalid"
+    },
+    {
+      "label": "same-scan reset and recovery validity",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2,
+      "pressure_mode": 2,
+      "cause": "disabled"
+    },
+    {
+      "label": "validity retained after probe confirmation interval",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2,
+      "pressure_mode": 2,
+      "cause": "disabled"
+    },
+    {
+      "label": "same-scan reset and recovery validity",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2,
+      "pressure_mode": 2,
+      "cause": "zero_span"
+    },
+    {
+      "label": "validity retained after probe confirmation interval",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2,
+      "pressure_mode": 2,
+      "cause": "zero_span"
+    },
+    {
+      "label": "same-scan reset and recovery validity",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2,
+      "pressure_mode": 2,
+      "cause": "sentinel"
+    },
+    {
+      "label": "validity retained after probe confirmation interval",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2,
+      "pressure_mode": 2,
+      "cause": "sentinel"
+    },
+    {
+      "label": "same-scan reset and recovery validity",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 2,
+      "pressure_mode": 2,
+      "cause": "healthy"
+    },
+    {
+      "label": "validity retained after probe confirmation interval",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 2,
+      "pressure_mode": 2,
+      "cause": "healthy"
+    },
+    {
+      "label": "same-scan reset and recovery validity",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 2,
+      "pressure_mode": 2,
+      "cause": "threshold"
+    },
+    {
+      "label": "validity retained after probe confirmation interval",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 2,
+      "pressure_mode": 2,
+      "cause": "threshold"
+    },
+    {
+      "label": "mechanical-only mode does not require uninstalled AI",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 1
+    },
+    {
+      "label": "mechanical-only active switch retained",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1
+    },
+    {
+      "label": "reset creates no new LP alarm during ordinary startup mask",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 1
+    },
+    {
+      "label": "original startup mask strict boundary retained",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 1,
+      "mode": 0
+    },
+    {
+      "label": "original5s confirmation not shortened",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 1,
+      "mode": 0
+    },
+    {
+      "label": "original5s confirmation reached",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1,
+      "mode": 0
+    },
+    {
+      "label": "original startup mask strict boundary retained",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 1,
+      "mode": 1
+    },
+    {
+      "label": "original5s confirmation not shortened",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 1,
+      "mode": 1
+    },
+    {
+      "label": "original5s confirmation reached",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1,
+      "mode": 1
+    },
+    {
+      "label": "mechanical-only mode does not require uninstalled AI",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 2
+    },
+    {
+      "label": "mechanical-only active switch retained",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2
+    },
+    {
+      "label": "reset creates no new LP alarm during ordinary startup mask",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 2
+    },
+    {
+      "label": "original startup mask strict boundary retained",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 2,
+      "mode": 0
+    },
+    {
+      "label": "original5s confirmation not shortened",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 2,
+      "mode": 0
+    },
+    {
+      "label": "original5s confirmation reached",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2,
+      "mode": 0
+    },
+    {
+      "label": "original startup mask strict boundary retained",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 2,
+      "mode": 1
+    },
+    {
+      "label": "original5s confirmation not shortened",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 2,
+      "mode": 1
+    },
+    {
+      "label": "original5s confirmation reached",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2,
+      "mode": 1
+    },
+    {
+      "label": "both LP alarms retained independently",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "label": "high pressure reset policy preserved",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 1
+    },
+    {
+      "label": "high pressure reset policy preserved",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1
+    },
+    {
+      "label": "high pressure reset policy preserved",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 2
+    },
+    {
+      "label": "high pressure reset policy preserved",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2
+    }
+  ],
+  "regressions": [
+    {
+      "name": "S02_S04",
+      "checks": 349
+    },
+    {
+      "name": "S05",
+      "checks": 102
+    },
+    {
+      "name": "fan_clock",
+      "checks": 520
+    },
+    {
+      "name": "fourway",
+      "checks": 44
+    }
+  ],
+  "check_count": 115
+}

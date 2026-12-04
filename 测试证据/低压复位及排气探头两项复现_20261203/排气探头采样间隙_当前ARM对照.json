@@ -1,0 +1,200 @@
+{
+  "image": "D:\\Companty\\WEll thinker\\F\\code\\.codex-tmp\\s01_ntc_v1090_v1263_20261203\\PRODUCTION\\PSC316_V12.63_PRODUCTION.axf",
+  "hardware_access": false,
+  "continuous_invalid100s_alarm_held": true,
+  "trials": [
+    {
+      "normal_filter_slots": 0,
+      "before": {
+        "alarm": 1,
+        "count": 50,
+        "status": 1,
+        "raw": 0
+      },
+      "transient": {
+        "alarm": 1,
+        "count": 50,
+        "status": 1,
+        "raw": 0,
+        "ntc": 9999,
+        "reset": 0
+      },
+      "injection_resumed": {
+        "alarm": 1,
+        "count": 50,
+        "status": 1,
+        "raw": 0
+      },
+      "alarm_after5s_invalid": 1
+    },
+    {
+      "normal_filter_slots": 1,
+      "before": {
+        "alarm": 1,
+        "count": 50,
+        "status": 1,
+        "raw": 0
+      },
+      "transient": {
+        "alarm": 1,
+        "count": 50,
+        "status": 1,
+        "raw": 0,
+        "ntc": 9999,
+        "reset": 0
+      },
+      "injection_resumed": {
+        "alarm": 1,
+        "count": 50,
+        "status": 1,
+        "raw": 0
+      },
+      "alarm_after5s_invalid": 1
+    },
+    {
+      "normal_filter_slots": 5,
+      "before": {
+        "alarm": 1,
+        "count": 50,
+        "status": 1,
+        "raw": 0
+      },
+      "transient": {
+        "alarm": 1,
+        "count": 50,
+        "status": 1,
+        "raw": 0,
+        "ntc": 9999,
+        "reset": 0
+      },
+      "injection_resumed": {
+        "alarm": 1,
+        "count": 50,
+        "status": 1,
+        "raw": 0
+      },
+      "alarm_after5s_invalid": 1
+    },
+    {
+      "normal_filter_slots": 6,
+      "before": {
+        "alarm": 1,
+        "count": 50,
+        "status": 1,
+        "raw": 0
+      },
+      "transient": {
+        "alarm": 0,
+        "count": 0,
+        "status": 0,
+        "raw": 1622,
+        "ntc": 1206,
+        "reset": 0
+      },
+      "injection_resumed": {
+        "alarm": 0,
+        "count": 1,
+        "status": 1,
+        "raw": 0
+      },
+      "alarm_after5s_invalid": 1
+    },
+    {
+      "normal_filter_slots": 7,
+      "before": {
+        "alarm": 1,
+        "count": 50,
+        "status": 1,
+        "raw": 0
+      },
+      "transient": {
+        "alarm": 0,
+        "count": 0,
+        "status": 0,
+        "raw": 3244,
+        "ntc": 922,
+        "reset": 0
+      },
+      "injection_resumed": {
+        "alarm": 0,
+        "count": 1,
+        "status": 1,
+        "raw": 0
+      },
+      "alarm_after5s_invalid": 1
+    },
+    {
+      "normal_filter_slots": 8,
+      "before": {
+        "alarm": 1,
+        "count": 50,
+        "status": 1,
+        "raw": 0
+      },
+      "transient": {
+        "alarm": 0,
+        "count": 0,
+        "status": 0,
+        "raw": 4866,
+        "ntc": 761,
+        "reset": 0
+      },
+      "injection_resumed": {
+        "alarm": 0,
+        "count": 1,
+        "status": 1,
+        "raw": 0
+      },
+      "alarm_after5s_invalid": 1
+    },
+    {
+      "normal_filter_slots": 10,
+      "before": {
+        "alarm": 1,
+        "count": 50,
+        "status": 1,
+        "raw": 0
+      },
+      "transient": {
+        "alarm": 0,
+        "count": 0,
+        "status": 0,
+        "raw": 8111,
+        "ntc": 558,
+        "reset": 0
+      },
+      "injection_resumed": {
+        "alarm": 0,
+        "count": 1,
+        "status": 1,
+        "raw": 0
+      },
+      "alarm_after5s_invalid": 1
+    },
+    {
+      "normal_filter_slots": 20,
+      "before": {
+        "alarm": 1,
+        "count": 50,
+        "status": 1,
+        "raw": 0
+      },
+      "transient": {
+        "alarm": 0,
+        "count": 0,
+        "status": 0,
+        "raw": 16222,
+        "ntc": 250,
+        "reset": 0
+      },
+      "injection_resumed": {
+        "alarm": 0,
+        "count": 1,
+        "status": 1,
+        "raw": 0
+      },
+      "alarm_after5s_invalid": 1
+    }
+  ],
+  "conclusion": "单次正常探头判定会立即清615和确认计数；恢复无效后必须重新连续确认5秒。是否解释原板测必须与本轮高速采样对照。"
+}

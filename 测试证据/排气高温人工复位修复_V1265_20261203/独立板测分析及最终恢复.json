@@ -1,0 +1,980 @@
+{
+  "started": "2026-12-03T15:15:05.278+08:00",
+  "passed": true,
+  "source": "板测_1796280190072728600.json",
+  "cases": [
+    {
+      "name": "外机1",
+      "system": 1,
+      "alarm": 602,
+      "trace": "板测_1796280190072728600_外机1_1796280721781605800_原始采样.jsonl",
+      "stages": [
+        {
+          "stage": "135C high-temperature trip",
+          "first_at": "2026-12-03T14:52:02.609+08:00",
+          "last_at": "2026-12-03T14:52:11.304+08:00",
+          "sample_count": 14,
+          "span_s": 8.687,
+          "max_refresh_gap_s": 0.0319999999992433,
+          "alarm_values": [
+            1
+          ],
+          "tail_comp_GPIO": [
+            0
+          ],
+          "tail_fourway_GPIO": [
+            0
+          ],
+          "healthy_partner_held": true,
+          "other_outdoor_held": true,
+          "production": true,
+          "passed": true
+        },
+        {
+          "stage": "hot reset rejected",
+          "first_at": "2026-12-03T14:52:11.966+08:00",
+          "last_at": "2026-12-03T14:52:25.305+08:00",
+          "sample_count": 21,
+          "span_s": 13.328,
+          "max_refresh_gap_s": 0.0319999999992433,
+          "alarm_values": [
+            1
+          ],
+          "tail_comp_GPIO": [
+            0
+          ],
+          "tail_fourway_GPIO": [
+            0
+          ],
+          "healthy_partner_held": true,
+          "other_outdoor_held": true,
+          "production": true,
+          "passed": true
+        },
+        {
+          "stage": "between trip and recovery retained",
+          "first_at": "2026-12-03T14:52:25.977+08:00",
+          "last_at": "2026-12-03T14:52:29.298+08:00",
+          "sample_count": 6,
+          "span_s": 3.328,
+          "max_refresh_gap_s": 0.0319999999992433,
+          "alarm_values": [
+            1
+          ],
+          "tail_comp_GPIO": [
+            0
+          ],
+          "tail_fourway_GPIO": [
+            0
+          ],
+          "healthy_partner_held": true,
+          "other_outdoor_held": true,
+          "production": true,
+          "passed": true
+        },
+        {
+          "stage": "reset above recovery rejected",
+          "first_at": "2026-12-03T14:52:29.951+08:00",
+          "last_at": "2026-12-03T14:52:43.872+08:00",
+          "sample_count": 22,
+          "span_s": 13.921,
+          "max_refresh_gap_s": 0.0319999999992433,
+          "alarm_values": [
+            1
+          ],
+          "tail_comp_GPIO": [
+            0
+          ],
+          "tail_fourway_GPIO": [
+            0
+          ],
+          "healthy_partner_held": true,
+          "other_outdoor_held": true,
+          "production": true,
+          "passed": true
+        },
+        {
+          "stage": "probe invalid high alarm retained",
+          "first_at": "2026-12-03T14:52:44.536+08:00",
+          "last_at": "2026-12-03T14:52:51.822+08:00",
+          "sample_count": 12,
+          "span_s": 7.281,
+          "max_refresh_gap_s": 0.0319999999992433,
+          "alarm_values": [
+            1
+          ],
+          "tail_comp_GPIO": [
+            0
+          ],
+          "tail_fourway_GPIO": [
+            0
+          ],
+          "healthy_partner_held": true,
+          "other_outdoor_held": true,
+          "production": true,
+          "passed": true
+        },
+        {
+          "stage": "invalid probe reset rejected",
+          "first_at": "2026-12-03T14:52:52.491+08:00",
+          "last_at": "2026-12-03T14:53:06.432+08:00",
+          "sample_count": 22,
+          "span_s": 13.937,
+          "max_refresh_gap_s": 0.0319999999992433,
+          "alarm_values": [
+            1
+          ],
+          "tail_comp_GPIO": [
+            0
+          ],
+          "tail_fourway_GPIO": [
+            0
+          ],
+          "healthy_partner_held": true,
+          "other_outdoor_held": true,
+          "production": true,
+          "passed": true
+        },
+        {
+          "stage": "below recovery125s without reset",
+          "first_at": "2026-12-03T14:53:07.093+08:00",
+          "last_at": "2026-12-03T14:55:11.521+08:00",
+          "sample_count": 188,
+          "span_s": 124.422,
+          "max_refresh_gap_s": 0.0319999999992433,
+          "alarm_values": [
+            1
+          ],
+          "tail_comp_GPIO": [
+            0
+          ],
+          "tail_fourway_GPIO": [
+            0
+          ],
+          "healthy_partner_held": true,
+          "other_outdoor_held": true,
+          "production": true,
+          "passed": true
+        },
+        {
+          "stage": "valid cooled manual reset accepted",
+          "first_at": "2026-12-03T14:55:12.188+08:00",
+          "last_at": "2026-12-03T14:55:25.553+08:00",
+          "sample_count": 21,
+          "span_s": 13.359,
+          "max_refresh_gap_s": 0.0319999999992433,
+          "alarm_values": [
+            0
+          ],
+          "tail_comp_GPIO": [
+            0
+          ],
+          "tail_fourway_GPIO": [
+            0
+          ],
+          "healthy_partner_held": true,
+          "other_outdoor_held": true,
+          "production": true,
+          "passed": true
+        }
+      ],
+      "resets": [
+        {
+          "stage": "hot",
+          "at": "2026-12-03T14:52:11.300+08:00",
+          "address": 524,
+          "value": 0
+        },
+        {
+          "stage": "above_recovery",
+          "at": "2026-12-03T14:52:29.710+08:00",
+          "address": 524,
+          "value": 1
+        },
+        {
+          "stage": "invalid_probe",
+          "at": "2026-12-03T14:52:52.277+08:00",
+          "address": 524,
+          "value": 0
+        },
+        {
+          "stage": "valid_cooled",
+          "at": "2026-12-03T14:55:11.789+08:00",
+          "address": 524,
+          "value": 1
+        }
+      ],
+      "passed": true,
+      "reloaded_at": "2026-12-03T14:56:05.536+08:00"
+    },
+    {
+      "name": "外机2",
+      "system": 1,
+      "alarm": 602,
+      "trace": "板测_1796280190072728600_外机2_1796280969743657200_原始采样.jsonl",
+      "stages": [
+        {
+          "stage": "135C high-temperature trip",
+          "first_at": "2026-12-03T14:56:10.573+08:00",
+          "last_at": "2026-12-03T14:56:19.215+08:00",
+          "sample_count": 14,
+          "span_s": 8.656,
+          "max_refresh_gap_s": 0.0319999999992433,
+          "alarm_values": [
+            1
+          ],
+          "tail_comp_GPIO": [
+            0
+          ],
+          "tail_fourway_GPIO": [
+            0
+          ],
+          "healthy_partner_held": true,
+          "other_outdoor_held": true,
+          "production": true,
+          "passed": true
+        },
+        {
+          "stage": "hot reset rejected",
+          "first_at": "2026-12-03T14:56:19.917+08:00",
+          "last_at": "2026-12-03T14:56:33.187+08:00",
+          "sample_count": 21,
+          "span_s": 13.281,
+          "max_refresh_gap_s": 0.0319999999992433,
+          "alarm_values": [
+            1
+          ],
+          "tail_comp_GPIO": [
+            0
+          ],
+          "tail_fourway_GPIO": [
+            0
+          ],
+          "healthy_partner_held": true,
+          "other_outdoor_held": true,
+          "production": true,
+          "passed": true
+        },
+        {
+          "stage": "between trip and recovery retained",
+          "first_at": "2026-12-03T14:56:33.860+08:00",
+          "last_at": "2026-12-03T14:56:37.190+08:00",
+          "sample_count": 6,
+          "span_s": 3.328,
+          "max_refresh_gap_s": 0.0319999999992433,
+          "alarm_values": [
+            1
+          ],
+          "tail_comp_GPIO": [
+            0
+          ],
+          "tail_fourway_GPIO": [
+            0
+          ],
+          "healthy_partner_held": true,
+          "other_outdoor_held": true,
+          "production": true,
+          "passed": true
+        },
+        {
+          "stage": "reset above recovery rejected",
+          "first_at": "2026-12-03T14:56:37.845+08:00",
+          "last_at": "2026-12-03T14:56:51.810+08:00",
+          "sample_count": 22,
+          "span_s": 13.969,
+          "max_refresh_gap_s": 0.0319999999992433,
+          "alarm_values": [
+            1
+          ],
+          "tail_comp_GPIO": [
+            0
+          ],
+          "tail_fourway_GPIO": [
+            0
+          ],
+          "healthy_partner_held": true,
+          "other_outdoor_held": true,
+          "production": true,
+          "passed": true
+        },
+        {
+          "stage": "probe invalid high alarm retained",
+          "first_at": "2026-12-03T14:56:52.470+08:00",
+          "last_at": "2026-12-03T14:56:59.781+08:00",
+          "sample_count": 12,
+          "span_s": 7.313,
+          "max_refresh_gap_s": 0.0319999999992433,
+          "alarm_values": [
+            1
+          ],
+          "tail_comp_GPIO": [
+            0
+          ],
+          "tail_fourway_GPIO": [
+            0
+          ],
+          "healthy_partner_held": true,
+          "other_outdoor_held": true,
+          "production": true,
+          "passed": true
+        },
+        {
+          "stage": "invalid probe reset rejected",
+          "first_at": "2026-12-03T14:57:00.437+08:00",
+          "last_at": "2026-12-03T14:57:13.757+08:00",
+          "sample_count": 21,
+          "span_s": 13.312,
+          "max_refresh_gap_s": 0.0319999999992433,
+          "alarm_values": [
+            1
+          ],
+          "tail_comp_GPIO": [
+            0
+          ],
+          "tail_fourway_GPIO": [
+            0
+          ],
+          "healthy_partner_held": true,
+          "other_outdoor_held": true,
+          "production": true,
+          "passed": true
+        },
+        {
+          "stage": "below recovery125s without reset",
+          "first_at": "2026-12-03T14:57:14.426+08:00",
+          "last_at": "2026-12-03T14:59:19.113+08:00",
+          "sample_count": 189,
+          "span_s": 124.688,
+          "max_refresh_gap_s": 0.0319999999992433,
+          "alarm_values": [
+            1
+          ],
+          "tail_comp_GPIO": [
+            0
+          ],
+          "tail_fourway_GPIO": [
+            0
+          ],
+          "healthy_partner_held": true,
+          "other_outdoor_held": true,
+          "production": true,
+          "passed": true
+        },
+        {
+          "stage": "valid cooled manual reset accepted",
+          "first_at": "2026-12-03T14:59:19.802+08:00",
+          "last_at": "2026-12-03T14:59:33.074+08:00",
+          "sample_count": 21,
+          "span_s": 13.282,
+          "max_refresh_gap_s": 0.0319999999992433,
+          "alarm_values": [
+            0
+          ],
+          "tail_comp_GPIO": [
+            0
+          ],
+          "tail_fourway_GPIO": [
+            0
+          ],
+          "healthy_partner_held": true,
+          "other_outdoor_held": true,
+          "production": true,
+          "passed": true
+        }
+      ],
+      "resets": [
+        {
+          "stage": "hot",
+          "at": "2026-12-03T14:56:19.279+08:00",
+          "address": 524,
+          "value": 0
+        },
+        {
+          "stage": "above_recovery",
+          "at": "2026-12-03T14:56:37.626+08:00",
+          "address": 524,
+          "value": 1
+        },
+        {
+          "stage": "invalid_probe",
+          "at": "2026-12-03T14:57:00.215+08:00",
+          "address": 524,
+          "value": 0
+        },
+        {
+          "stage": "valid_cooled",
+          "at": "2026-12-03T14:59:19.323+08:00",
+          "address": 524,
+          "value": 1
+        }
+      ],
+      "passed": true,
+      "reloaded_at": "2026-12-03T15:00:11.728+08:00"
+    },
+    {
+      "name": "外机1",
+      "system": 2,
+      "alarm": 603,
+      "trace": "板测_1796280190072728600_外机1_1796281215835575200_原始采样.jsonl",
+      "stages": [
+        {
+          "stage": "135C high-temperature trip",
+          "first_at": "2026-12-03T15:00:16.664+08:00",
+          "last_at": "2026-12-03T15:00:25.298+08:00",
+          "sample_count": 14,
+          "span_s": 8.64,
+          "max_refresh_gap_s": 0.0319999999992433,
+          "alarm_values": [
+            1
+          ],
+          "tail_comp_GPIO": [
+            0
+          ],
+          "tail_fourway_GPIO": [
+            0
+          ],
+          "healthy_partner_held": true,
+          "other_outdoor_held": true,
+          "production": true,
+          "passed": true
+        },
+        {
+          "stage": "hot reset rejected",
+          "first_at": "2026-12-03T15:00:25.998+08:00",
+          "last_at": "2026-12-03T15:00:39.266+08:00",
+          "sample_count": 21,
+          "span_s": 13.266,
+          "max_refresh_gap_s": 0.0319999999992433,
+          "alarm_values": [
+            1
+          ],
+          "tail_comp_GPIO": [
+            0
+          ],
+          "tail_fourway_GPIO": [
+            0
+          ],
+          "healthy_partner_held": true,
+          "other_outdoor_held": true,
+          "production": true,
+          "passed": true
+        },
+        {
+          "stage": "between trip and recovery retained",
+          "first_at": "2026-12-03T15:00:39.966+08:00",
+          "last_at": "2026-12-03T15:00:43.285+08:00",
+          "sample_count": 6,
+          "span_s": 3.313,
+          "max_refresh_gap_s": 0.0319999999992433,
+          "alarm_values": [
+            1
+          ],
+          "tail_comp_GPIO": [
+            0
+          ],
+          "tail_fourway_GPIO": [
+            0
+          ],
+          "healthy_partner_held": true,
+          "other_outdoor_held": true,
+          "production": true,
+          "passed": true
+        },
+        {
+          "stage": "reset above recovery rejected",
+          "first_at": "2026-12-03T15:00:43.941+08:00",
+          "last_at": "2026-12-03T15:00:57.860+08:00",
+          "sample_count": 22,
+          "span_s": 13.922,
+          "max_refresh_gap_s": 0.0319999999992433,
+          "alarm_values": [
+            1
+          ],
+          "tail_comp_GPIO": [
+            0
+          ],
+          "tail_fourway_GPIO": [
+            0
+          ],
+          "healthy_partner_held": true,
+          "other_outdoor_held": true,
+          "production": true,
+          "passed": true
+        },
+        {
+          "stage": "probe invalid high alarm retained",
+          "first_at": "2026-12-03T15:00:58.514+08:00",
+          "last_at": "2026-12-03T15:01:05.828+08:00",
+          "sample_count": 12,
+          "span_s": 7.313,
+          "max_refresh_gap_s": 0.0319999999992433,
+          "alarm_values": [
+            1
+          ],
+          "tail_comp_GPIO": [
+            0
+          ],
+          "tail_fourway_GPIO": [
+            0
+          ],
+          "healthy_partner_held": true,
+          "other_outdoor_held": true,
+          "production": true,
+          "passed": true
+        },
+        {
+          "stage": "invalid probe reset rejected",
+          "first_at": "2026-12-03T15:01:06.486+08:00",
+          "last_at": "2026-12-03T15:01:20.422+08:00",
+          "sample_count": 22,
+          "span_s": 13.937,
+          "max_refresh_gap_s": 0.046999999998661224,
+          "alarm_values": [
+            1
+          ],
+          "tail_comp_GPIO": [
+            0
+          ],
+          "tail_fourway_GPIO": [
+            0
+          ],
+          "healthy_partner_held": true,
+          "other_outdoor_held": true,
+          "production": true,
+          "passed": true
+        },
+        {
+          "stage": "below recovery125s without reset",
+          "first_at": "2026-12-03T15:01:21.086+08:00",
+          "last_at": "2026-12-03T15:03:25.727+08:00",
+          "sample_count": 189,
+          "span_s": 124.64,
+          "max_refresh_gap_s": 0.046999999998661224,
+          "alarm_values": [
+            1
+          ],
+          "tail_comp_GPIO": [
+            0
+          ],
+          "tail_fourway_GPIO": [
+            0
+          ],
+          "healthy_partner_held": true,
+          "other_outdoor_held": true,
+          "production": true,
+          "passed": true
+        },
+        {
+          "stage": "valid cooled manual reset accepted",
+          "first_at": "2026-12-03T15:03:26.501+08:00",
+          "last_at": "2026-12-03T15:03:39.782+08:00",
+          "sample_count": 21,
+          "span_s": 13.282,
+          "max_refresh_gap_s": 0.046999999998661224,
+          "alarm_values": [
+            0
+          ],
+          "tail_comp_GPIO": [
+            0
+          ],
+          "tail_fourway_GPIO": [
+            0
+          ],
+          "healthy_partner_held": true,
+          "other_outdoor_held": true,
+          "production": true,
+          "passed": true
+        }
+      ],
+      "resets": [
+        {
+          "stage": "hot",
+          "at": "2026-12-03T15:00:25.391+08:00",
+          "address": 524,
+          "value": 0
+        },
+        {
+          "stage": "above_recovery",
+          "at": "2026-12-03T15:00:43.722+08:00",
+          "address": 524,
+          "value": 1
+        },
+        {
+          "stage": "invalid_probe",
+          "at": "2026-12-03T15:01:06.281+08:00",
+          "address": 524,
+          "value": 0
+        },
+        {
+          "stage": "valid_cooled",
+          "at": "2026-12-03T15:03:25.857+08:00",
+          "address": 524,
+          "value": 1
+        }
+      ],
+      "passed": true,
+      "reloaded_at": "2026-12-03T15:04:21.492+08:00"
+    },
+    {
+      "name": "外机2",
+      "system": 2,
+      "alarm": 603,
+      "trace": "板测_1796280190072728600_外机2_1796281465728980900_原始采样.jsonl",
+      "stages": [
+        {
+          "stage": "135C high-temperature trip",
+          "first_at": "2026-12-03T15:04:26.544+08:00",
+          "last_at": "2026-12-03T15:04:35.206+08:00",
+          "sample_count": 14,
+          "span_s": 8.657,
+          "max_refresh_gap_s": 0.0319999999992433,
+          "alarm_values": [
+            1
+          ],
+          "tail_comp_GPIO": [
+            0
+          ],
+          "tail_fourway_GPIO": [
+            0
+          ],
+          "healthy_partner_held": true,
+          "other_outdoor_held": true,
+          "production": true,
+          "passed": true
+        },
+        {
+          "stage": "hot reset rejected",
+          "first_at": "2026-12-03T15:04:35.954+08:00",
+          "last_at": "2026-12-03T15:04:49.228+08:00",
+          "sample_count": 21,
+          "span_s": 13.265,
+          "max_refresh_gap_s": 0.046999999998661224,
+          "alarm_values": [
+            1
+          ],
+          "tail_comp_GPIO": [
+            0
+          ],
+          "tail_fourway_GPIO": [
+            0
+          ],
+          "healthy_partner_held": true,
+          "other_outdoor_held": true,
+          "production": true,
+          "passed": true
+        },
+        {
+          "stage": "between trip and recovery retained",
+          "first_at": "2026-12-03T15:04:49.927+08:00",
+          "last_at": "2026-12-03T15:04:53.202+08:00",
+          "sample_count": 6,
+          "span_s": 3.282,
+          "max_refresh_gap_s": 0.046999999998661224,
+          "alarm_values": [
+            1
+          ],
+          "tail_comp_GPIO": [
+            0
+          ],
+          "tail_fourway_GPIO": [
+            0
+          ],
+          "healthy_partner_held": true,
+          "other_outdoor_held": true,
+          "production": true,
+          "passed": true
+        },
+        {
+          "stage": "reset above recovery rejected",
+          "first_at": "2026-12-03T15:04:53.904+08:00",
+          "last_at": "2026-12-03T15:05:07.878+08:00",
+          "sample_count": 22,
+          "span_s": 13.968,
+          "max_refresh_gap_s": 0.046999999998661224,
+          "alarm_values": [
+            1
+          ],
+          "tail_comp_GPIO": [
+            0
+          ],
+          "tail_fourway_GPIO": [
+            0
+          ],
+          "healthy_partner_held": true,
+          "other_outdoor_held": true,
+          "production": true,
+          "passed": true
+        },
+        {
+          "stage": "probe invalid high alarm retained",
+          "first_at": "2026-12-03T15:05:08.534+08:00",
+          "last_at": "2026-12-03T15:05:15.841+08:00",
+          "sample_count": 12,
+          "span_s": 7.312,
+          "max_refresh_gap_s": 0.046999999998661224,
+          "alarm_values": [
+            1
+          ],
+          "tail_comp_GPIO": [
+            0
+          ],
+          "tail_fourway_GPIO": [
+            0
+          ],
+          "healthy_partner_held": true,
+          "other_outdoor_held": true,
+          "production": true,
+          "passed": true
+        },
+        {
+          "stage": "invalid probe reset rejected",
+          "first_at": "2026-12-03T15:05:16.509+08:00",
+          "last_at": "2026-12-03T15:05:30.474+08:00",
+          "sample_count": 22,
+          "span_s": 13.969,
+          "max_refresh_gap_s": 0.046999999998661224,
+          "alarm_values": [
+            1
+          ],
+          "tail_comp_GPIO": [
+            0
+          ],
+          "tail_fourway_GPIO": [
+            0
+          ],
+          "healthy_partner_held": true,
+          "other_outdoor_held": true,
+          "production": true,
+          "passed": true
+        },
+        {
+          "stage": "below recovery125s without reset",
+          "first_at": "2026-12-03T15:05:31.120+08:00",
+          "last_at": "2026-12-03T15:07:35.837+08:00",
+          "sample_count": 189,
+          "span_s": 124.704,
+          "max_refresh_gap_s": 0.046999999998661224,
+          "alarm_values": [
+            1
+          ],
+          "tail_comp_GPIO": [
+            0
+          ],
+          "tail_fourway_GPIO": [
+            0
+          ],
+          "healthy_partner_held": true,
+          "other_outdoor_held": true,
+          "production": true,
+          "passed": true
+        },
+        {
+          "stage": "valid cooled manual reset accepted",
+          "first_at": "2026-12-03T15:07:36.587+08:00",
+          "last_at": "2026-12-03T15:07:49.792+08:00",
+          "sample_count": 21,
+          "span_s": 13.203,
+          "max_refresh_gap_s": 0.046999999998661224,
+          "alarm_values": [
+            0
+          ],
+          "tail_comp_GPIO": [
+            0
+          ],
+          "tail_fourway_GPIO": [
+            0
+          ],
+          "healthy_partner_held": true,
+          "other_outdoor_held": true,
+          "production": true,
+          "passed": true
+        }
+      ],
+      "resets": [
+        {
+          "stage": "hot",
+          "at": "2026-12-03T15:04:35.319+08:00",
+          "address": 524,
+          "value": 0
+        },
+        {
+          "stage": "above_recovery",
+          "at": "2026-12-03T15:04:53.723+08:00",
+          "address": 524,
+          "value": 1
+        },
+        {
+          "stage": "invalid_probe",
+          "at": "2026-12-03T15:05:16.311+08:00",
+          "address": 524,
+          "value": 0
+        },
+        {
+          "stage": "valid_cooled",
+          "at": "2026-12-03T15:07:35.899+08:00",
+          "address": 524,
+          "value": 1
+        }
+      ],
+      "passed": true,
+      "reloaded_at": "2026-12-03T15:08:28.421+08:00"
+    }
+  ],
+  "boards": [
+    {
+      "name": "330",
+      "verified_bytes": 145236,
+      "image_sha256": "385291986c804cd84f823336eb0d38e72d6721ce0af0150700520e40282fd478",
+      "unexpected_configuration_differences": {},
+      "faults": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "state": {
+        "398": 0,
+        "709": 0,
+        "710": 0,
+        "861": 0,
+        "1298": 300,
+        "1299": 0,
+        "1300": 0
+      },
+      "restored_parameter_save_shadow_matches": true
+    },
+    {
+      "name": "外机1",
+      "verified_bytes": 84576,
+      "image_sha256": "335f38ea3ffef287a94ea31fc92ad932217b27c041b3ae6bbd1677c9ade37423",
+      "unexpected_configuration_differences": {},
+      "faults": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "gpio": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ambient_offset": 0
+    },
+    {
+      "name": "外机2",
+      "verified_bytes": 84576,
+      "image_sha256": "335f38ea3ffef287a94ea31fc92ad932217b27c041b3ae6bbd1677c9ade37423",
+      "unexpected_configuration_differences": {},
+      "faults": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "gpio": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ambient_offset": 0
+    }
+  ],
+  "checks": {
+    "sequence_completed": true,
+    "four_cases_complete": true,
+    "four_exhaust_manual_reset_trace_pass": true,
+    "three_boards_restored": true,
+    "source_matches_manifest": true
+  },
+  "analysis_method": "Use complete immutable JSONL phase, including final in-flight sample; original truncated-summary analysis retained separately.",
+  "finished": "2026-12-03T15:15:32.738+08:00"
+}

@@ -1,0 +1,973 @@
+{
+  "hardware_access": false,
+  "checks": [
+    {
+      "name": "old ARM reproduces both unused alarms with masks0",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "unused both mode0 mask0",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "unused timers cleared",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "raw fault diagnostics preserved",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "unused both mode0 mask1",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "unused timers cleared",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "raw fault diagnostics preserved",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "unused both mode1 mask0",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "unused timers cleared",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "raw fault diagnostics preserved",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "unused both mode1 mask1",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "unused timers cleared",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "raw fault diagnostics preserved",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "unused both mode2 mask0",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "unused timers cleared",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "raw fault diagnostics preserved",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "unused both mode2 mask1",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "unused timers cleared",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "raw fault diagnostics preserved",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "unused both mode3 mask0",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "unused timers cleared",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "raw fault diagnostics preserved",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "unused both mode3 mask1",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "unused timers cleared",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "raw fault diagnostics preserved",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "unused both mode4 mask0",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "unused timers cleared",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "raw fault diagnostics preserved",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "unused both mode4 mask1",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "unused timers cleared",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "raw fault diagnostics preserved",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "unused both mode5 mask0",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "unused timers cleared",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "raw fault diagnostics preserved",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "unused both mode5 mask1",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "unused timers cleared",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "raw fault diagnostics preserved",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "ambient compressor mask0 fault membership",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "ambient compressor partial stop preserved",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "ambient compressor mask1 fault membership",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "ambient compressor partial stop preserved",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "water antifreeze mask0 fault membership",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "water antifreeze partial stop preserved",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "water antifreeze mask1 fault membership",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "water antifreeze partial stop preserved",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "AO preheat ambient mask0 fault membership",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "AO preheat ambient partial stop preserved",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "AO preheat ambient mask1 fault membership",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "AO preheat ambient partial stop preserved",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "staged preheat ambient mask0 fault membership",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "staged preheat ambient partial stop preserved",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "staged preheat ambient mask1 fault membership",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "staged preheat ambient partial stop preserved",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "three-stage preheat ambient mask0 fault membership",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "three-stage preheat ambient partial stop preserved",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "three-stage preheat ambient mask1 fault membership",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "three-stage preheat ambient partial stop preserved",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "SCR preheat ambient mask0 fault membership",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "SCR preheat ambient partial stop preserved",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "SCR preheat ambient mask1 fault membership",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "SCR preheat ambient partial stop preserved",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "AO preheat post PID mask0 fault membership",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "AO preheat post PID partial stop preserved",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "AO preheat post PID mask1 fault membership",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "AO preheat post PID partial stop preserved",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "enthalpy fresh valve mask0 fault membership",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "enthalpy fresh valve partial stop preserved",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "enthalpy fresh valve mask1 fault membership",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "enthalpy fresh valve partial stop preserved",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "enthalpy exhaust valve mask0 fault membership",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "enthalpy exhaust valve partial stop preserved",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "enthalpy exhaust valve mask1 fault membership",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "enthalpy exhaust valve partial stop preserved",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "enthalpy mix valve mask0 fault membership",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "enthalpy mix valve partial stop preserved",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "enthalpy mix valve mask1 fault membership",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "enthalpy mix valve partial stop preserved",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "both antifreeze and post PID mask0 fault membership",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "both antifreeze and post PID partial stop preserved",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "both antifreeze and post PID mask1 fault membership",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "both antifreeze and post PID partial stop preserved",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "NTC2 4.9s no early fault",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "NTC2 full5s confirms fault",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "NTC2 restored input keeps required latch",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "NTC2 normal reset clears healthy fault",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "NTC3 4.9s no early fault",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "NTC3 full5s confirms fault",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "NTC3 restored input keeps required latch",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "NTC3 normal reset clears healthy fault",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "disable last consumer clears stale latch",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "reenable starts new confirmation at0",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "reenable fault after full confirmation",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "other NTC0 fault/timer unchanged",
+      "actual": [
+        1,
+        50
+      ],
+      "expected": [
+        1,
+        50
+      ],
+      "passed": true
+    },
+    {
+      "name": "other NTC1 fault/timer unchanged",
+      "actual": [
+        1,
+        50
+      ],
+      "expected": [
+        1,
+        50
+      ],
+      "passed": true
+    },
+    {
+      "name": "other NTC4 fault/timer unchanged",
+      "actual": [
+        1,
+        50
+      ],
+      "expected": [
+        1,
+        50
+      ],
+      "passed": true
+    },
+    {
+      "name": "other NTC5 fault/timer unchanged",
+      "actual": [
+        1,
+        50
+      ],
+      "expected": [
+        1,
+        50
+      ],
+      "passed": true
+    },
+    {
+      "name": "other NTC6 fault/timer unchanged",
+      "actual": [
+        1,
+        50
+      ],
+      "expected": [
+        1,
+        50
+      ],
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "count": 97
+}

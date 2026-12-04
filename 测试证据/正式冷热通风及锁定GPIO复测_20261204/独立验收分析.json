@@ -1,0 +1,2548 @@
+{
+  "source": "板测_1796345050585201600.json",
+  "execution_completed": true,
+  "restored": true,
+  "source_bound": {
+    "330": true,
+    "316": true
+  },
+  "errors": null,
+  "raw_failures": [],
+  "modes": [
+    {
+      "mode": "heating",
+      "sequences_completed": true
+    },
+    {
+      "mode": "cooling",
+      "sequences_completed": true
+    },
+    {
+      "mode": "ventilation",
+      "sequences_completed": true
+    }
+  ],
+  "probe_completed": [
+    "外机1",
+    "外机2"
+  ],
+  "eev": [
+    {
+      "name": "外机1",
+      "trace": "板测_1796345050585201600_外机1_1796345619968341800_raw.jsonl",
+      "coil_trace": "板测_1796345050585201600_外机1_1796345619968341800_raw.bin",
+      "stages": [
+        {
+          "stage": "highSH opening",
+          "from_at": "2026-12-04T08:53:44.626+08:00",
+          "to_at": "2026-12-04T08:54:24.604+08:00",
+          "samples": 742,
+          "channels": [
+            {
+              "system": 1,
+              "pins": [
+                "PC7",
+                "PC6",
+                "PD15",
+                "PD14"
+              ],
+              "patterns": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                6,
+                8,
+                9,
+                12
+              ],
+              "legal_energized_patterns": [
+                1,
+                2,
+                3,
+                4,
+                6,
+                8,
+                9,
+                12
+              ],
+              "transitions": 27,
+              "target_first": 175,
+              "target_last": 207,
+              "position_first": 175,
+              "position_last": 207,
+              "passed": true
+            },
+            {
+              "system": 2,
+              "pins": [
+                "PB4",
+                "PD4",
+                "PD1",
+                "PD0"
+              ],
+              "patterns": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                6,
+                8,
+                9,
+                12
+              ],
+              "legal_energized_patterns": [
+                1,
+                2,
+                3,
+                4,
+                6,
+                8,
+                9,
+                12
+              ],
+              "transitions": 28,
+              "target_first": 178,
+              "target_last": 213,
+              "position_first": 178,
+              "position_last": 213,
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "stage": "lowSH closing",
+          "from_at": "2026-12-04T08:54:25.106+08:00",
+          "to_at": "2026-12-04T08:55:04.944+08:00",
+          "samples": 744,
+          "channels": [
+            {
+              "system": 1,
+              "pins": [
+                "PC7",
+                "PC6",
+                "PD15",
+                "PD14"
+              ],
+              "patterns": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                6,
+                8,
+                9,
+                12
+              ],
+              "legal_energized_patterns": [
+                1,
+                2,
+                3,
+                4,
+                6,
+                8,
+                9,
+                12
+              ],
+              "transitions": 22,
+              "target_first": 207,
+              "target_last": 182,
+              "position_first": 207,
+              "position_last": 182,
+              "passed": true
+            },
+            {
+              "system": 2,
+              "pins": [
+                "PB4",
+                "PD4",
+                "PD1",
+                "PD0"
+              ],
+              "patterns": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                6,
+                8,
+                9,
+                12
+              ],
+              "legal_energized_patterns": [
+                1,
+                2,
+                3,
+                4,
+                6,
+                8,
+                9,
+                12
+              ],
+              "transitions": 16,
+              "target_first": 213,
+              "target_last": 191,
+              "position_first": 213,
+              "position_last": 191,
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "外机2",
+      "trace": "板测_1796345050585201600_外机2_1796345998571508400_raw.jsonl",
+      "coil_trace": "板测_1796345050585201600_外机2_1796345998571508400_raw.bin",
+      "stages": [
+        {
+          "stage": "highSH opening",
+          "from_at": "2026-12-04T09:00:03.126+08:00",
+          "to_at": "2026-12-04T09:00:43.117+08:00",
+          "samples": 739,
+          "channels": [
+            {
+              "system": 1,
+              "pins": [
+                "PC7",
+                "PC6",
+                "PD15",
+                "PD14"
+              ],
+              "patterns": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                6,
+                8,
+                9,
+                12
+              ],
+              "legal_energized_patterns": [
+                1,
+                2,
+                3,
+                4,
+                6,
+                8,
+                9,
+                12
+              ],
+              "transitions": 29,
+              "target_first": 217,
+              "target_last": 247,
+              "position_first": 217,
+              "position_last": 247,
+              "passed": true
+            },
+            {
+              "system": 2,
+              "pins": [
+                "PB4",
+                "PD4",
+                "PD1",
+                "PD0"
+              ],
+              "patterns": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                6,
+                8,
+                9,
+                12
+              ],
+              "legal_energized_patterns": [
+                1,
+                2,
+                3,
+                4,
+                6,
+                8,
+                9,
+                12
+              ],
+              "transitions": 27,
+              "target_first": 216,
+              "target_last": 250,
+              "position_first": 216,
+              "position_last": 250,
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "stage": "lowSH closing",
+          "from_at": "2026-12-04T09:00:43.618+08:00",
+          "to_at": "2026-12-04T09:01:23.562+08:00",
+          "samples": 733,
+          "channels": [
+            {
+              "system": 1,
+              "pins": [
+                "PC7",
+                "PC6",
+                "PD15",
+                "PD14"
+              ],
+              "patterns": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                6,
+                8,
+                9,
+                12
+              ],
+              "legal_energized_patterns": [
+                1,
+                2,
+                3,
+                4,
+                6,
+                8,
+                9,
+                12
+              ],
+              "transitions": 21,
+              "target_first": 249,
+              "target_last": 225,
+              "position_first": 249,
+              "position_last": 225,
+              "passed": true
+            },
+            {
+              "system": 2,
+              "pins": [
+                "PB4",
+                "PD4",
+                "PD1",
+                "PD0"
+              ],
+              "patterns": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                6,
+                8,
+                9,
+                12
+              ],
+              "legal_energized_patterns": [
+                1,
+                2,
+                3,
+                4,
+                6,
+                8,
+                9,
+                12
+              ],
+              "transitions": 14,
+              "target_first": 250,
+              "target_last": 228,
+              "position_first": 250,
+              "position_last": 228,
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    }
+  ],
+  "timing": [
+    {
+      "phase": "heating1",
+      "unit": 1,
+      "outputs": {
+        "压机1": {
+          "at": "2026-12-04T08:50:27.866+08:00",
+          "t": 114039.187,
+          "observation_gap": 0.46900000001187436
+        },
+        "压机2": {
+          "at": "2026-12-04T08:50:59.941+08:00",
+          "t": 114071.265,
+          "observation_gap": 0.46899999999732245
+        },
+        "风机1": {
+          "at": "2026-12-04T08:50:11.101+08:00",
+          "t": 114022.421,
+          "observation_gap": 0.48399999999674037
+        },
+        "四通阀1": {
+          "at": "2026-12-04T08:50:57.549+08:00",
+          "t": 114068.875,
+          "observation_gap": 0.4850000000005821
+        },
+        "四通阀2": {
+          "at": "2026-12-04T08:51:29.773+08:00",
+          "t": 114101.093,
+          "observation_gap": 0.46799999999348074
+        }
+      },
+      "compressor_start_gap_s": 32.07799999999406,
+      "fourway1_after_comp_s": 29.687999999994645,
+      "fourway2_after_comp_s": 29.827999999994063
+    },
+    {
+      "phase": "heating1",
+      "unit": 2,
+      "outputs": {
+        "压机1": {
+          "at": "2026-12-04T08:51:30.830+08:00",
+          "t": 114102.156,
+          "observation_gap": 0.4850000000005821
+        },
+        "压机2": {
+          "at": "2026-12-04T08:52:02.077+08:00",
+          "t": 114133.406,
+          "observation_gap": 0.4850000000005821
+        },
+        "风机2": {
+          "at": "2026-12-04T08:51:01.463+08:00",
+          "t": 114072.796,
+          "observation_gap": 0.48399999999674037
+        },
+        "四通阀1": {
+          "at": "2026-12-04T08:52:00.639+08:00",
+          "t": 114131.968,
+          "observation_gap": 0.48399999999674037
+        },
+        "四通阀2": {
+          "at": "2026-12-04T08:52:31.640+08:00",
+          "t": 114162.968,
+          "observation_gap": 0.48399999999674037
+        }
+      },
+      "compressor_start_gap_s": 31.25,
+      "fourway1_after_comp_s": 29.811999999990803,
+      "fourway2_after_comp_s": 29.561999999990803
+    },
+    {
+      "phase": "heating2",
+      "unit": 1,
+      "outputs": {
+        "压机1": {
+          "at": "2026-12-04T09:09:28.764+08:00",
+          "t": 115180.093,
+          "observation_gap": 0.48399999999674037
+        },
+        "压机2": {
+          "at": "2026-12-04T09:10:30.782+08:00",
+          "t": 115242.109,
+          "observation_gap": 0.48399999999674037
+        },
+        "风机1": {
+          "at": "2026-12-04T09:09:11.944+08:00",
+          "t": 115163.265,
+          "observation_gap": 0.46899999999732245
+        },
+        "四通阀1": {
+          "at": "2026-12-04T09:09:58.539+08:00",
+          "t": 115209.859,
+          "observation_gap": 0.46899999999732245
+        },
+        "四通阀2": {
+          "at": "2026-12-04T09:11:00.637+08:00",
+          "t": 115271.968,
+          "observation_gap": 0.48399999999674037
+        }
+      },
+      "compressor_start_gap_s": 62.01600000000326,
+      "fourway1_after_comp_s": 29.76600000000326,
+      "fourway2_after_comp_s": 29.85899999999674
+    },
+    {
+      "phase": "heating2",
+      "unit": 2,
+      "outputs": {
+        "压机1": {
+          "at": "2026-12-04T09:11:38.787+08:00",
+          "t": 115310.109,
+          "observation_gap": 0.48399999999674037
+        },
+        "压机2": {
+          "at": "2026-12-04T09:12:10.285+08:00",
+          "t": 115341.609,
+          "observation_gap": 0.5
+        },
+        "风机1": {
+          "at": "2026-12-04T09:11:21.915+08:00",
+          "t": 115293.234,
+          "observation_gap": 0.46899999999732245
+        },
+        "四通阀1": {
+          "at": "2026-12-04T09:12:08.816+08:00",
+          "t": 115340.14,
+          "observation_gap": 0.48399999999674037
+        },
+        "四通阀2": {
+          "at": "2026-12-04T09:12:40.059+08:00",
+          "t": 115371.39,
+          "observation_gap": 0.48399999999674037
+        }
+      },
+      "compressor_start_gap_s": 31.5,
+      "fourway1_after_comp_s": 30.031000000002678,
+      "fourway2_after_comp_s": 29.781000000002678
+    },
+    {
+      "phase": "cooling1",
+      "unit": 1,
+      "outputs": {
+        "压机1": {
+          "at": "2026-12-04T09:18:23.974+08:00",
+          "t": 115715.296,
+          "observation_gap": 0.46800000000803266
+        },
+        "压机2": {
+          "at": "2026-12-04T09:18:54.766+08:00",
+          "t": 115746.093,
+          "observation_gap": 0.48399999999674037
+        },
+        "风机1": {
+          "at": "2026-12-04T09:18:07.161+08:00",
+          "t": 115698.484,
+          "observation_gap": 0.46899999999732245
+        },
+        "风机2": {
+          "at": "2026-12-04T09:18:22.051+08:00",
+          "t": 115713.375,
+          "observation_gap": 0.46899999999732245
+        }
+      },
+      "compressor_start_gap_s": 30.796999999991385
+    },
+    {
+      "phase": "cooling1",
+      "unit": 2,
+      "outputs": {
+        "压机1": {
+          "at": "2026-12-04T09:19:26.127+08:00",
+          "t": 115777.453,
+          "observation_gap": 0.4850000000005821
+        },
+        "压机2": {
+          "at": "2026-12-04T09:19:56.969+08:00",
+          "t": 115808.296,
+          "observation_gap": 0.48399999999674037
+        },
+        "风机1": {
+          "at": "2026-12-04T09:19:11.698+08:00",
+          "t": 115763.031,
+          "observation_gap": 0.4850000000005821
+        },
+        "风机2": {
+          "at": "2026-12-04T09:18:56.766+08:00",
+          "t": 115748.093,
+          "observation_gap": 0.48399999999674037
+        }
+      },
+      "compressor_start_gap_s": 30.843000000008033
+    },
+    {
+      "phase": "cooling2",
+      "unit": 1,
+      "outputs": {
+        "压机1": {
+          "at": "2026-12-04T09:23:43.249+08:00",
+          "t": 116034.578,
+          "observation_gap": 0.4850000000005821
+        },
+        "压机2": {
+          "at": "2026-12-04T09:24:15.038+08:00",
+          "t": 116066.359,
+          "observation_gap": 0.46899999999732245
+        },
+        "风机1": {
+          "at": "2026-12-04T09:23:41.329+08:00",
+          "t": 116032.656,
+          "observation_gap": 0.4850000000005821
+        },
+        "风机2": {
+          "at": "2026-12-04T09:23:26.455+08:00",
+          "t": 116017.781,
+          "observation_gap": 0.4850000000005821
+        }
+      },
+      "compressor_start_gap_s": 31.781000000002678
+    },
+    {
+      "phase": "cooling2",
+      "unit": 2,
+      "outputs": {
+        "压机1": {
+          "at": "2026-12-04T09:25:10.921+08:00",
+          "t": 116122.25,
+          "observation_gap": 0.4850000000005821
+        },
+        "压机2": {
+          "at": "2026-12-04T09:25:41.741+08:00",
+          "t": 116153.062,
+          "observation_gap": 0.4840000000112923
+        },
+        "风机1": {
+          "at": "2026-12-04T09:25:07.555+08:00",
+          "t": 116118.875,
+          "observation_gap": 0.46899999999732245
+        },
+        "风机2": {
+          "at": "2026-12-04T09:24:52.603+08:00",
+          "t": 116103.921,
+          "observation_gap": 0.48399999999674037
+        }
+      },
+      "compressor_start_gap_s": 30.812000000005355
+    }
+  ],
+  "indoor_steps": [
+    {
+      "at": "2026-12-04T08:44:37.687+08:00",
+      "phase": "baseline",
+      "mode": 0,
+      "step": 0,
+      "command": 0,
+      "supply_fan": 0
+    },
+    {
+      "at": "2026-12-04T08:44:44.418+08:00",
+      "phase": "ambient stimulus 16.5C received",
+      "mode": 1,
+      "step": 0,
+      "command": 0,
+      "supply_fan": 0
+    },
+    {
+      "at": "2026-12-04T08:49:44.214+08:00",
+      "phase": "heating indoor startup complete",
+      "mode": 1,
+      "step": 1,
+      "command": 1,
+      "supply_fan": 0
+    },
+    {
+      "at": "2026-12-04T08:50:04.391+08:00",
+      "phase": "heating indoor startup complete",
+      "mode": 1,
+      "step": 2,
+      "command": 1,
+      "supply_fan": 1
+    },
+    {
+      "at": "2026-12-04T09:13:45.401+08:00",
+      "phase": "heating complete normal stop complete normal shutdown",
+      "mode": 1,
+      "step": 3,
+      "command": 0,
+      "supply_fan": 1
+    },
+    {
+      "at": "2026-12-04T09:17:04.676+08:00",
+      "phase": "heating complete normal stop complete normal shutdown",
+      "mode": 1,
+      "step": 4,
+      "command": 0,
+      "supply_fan": 0
+    },
+    {
+      "at": "2026-12-04T09:17:34.539+08:00",
+      "phase": "heating complete normal stop complete normal shutdown",
+      "mode": 1,
+      "step": 0,
+      "command": 0,
+      "supply_fan": 0
+    },
+    {
+      "at": "2026-12-04T09:17:41.143+08:00",
+      "phase": "ambient stimulus 26.5C received",
+      "mode": 0,
+      "step": 0,
+      "command": 0,
+      "supply_fan": 0
+    },
+    {
+      "at": "2026-12-04T09:17:41.641+08:00",
+      "phase": "cooling indoor startup complete",
+      "mode": 0,
+      "step": 1,
+      "command": 1,
+      "supply_fan": 0
+    },
+    {
+      "at": "2026-12-04T09:18:01.860+08:00",
+      "phase": "cooling indoor startup complete",
+      "mode": 0,
+      "step": 2,
+      "command": 1,
+      "supply_fan": 1
+    },
+    {
+      "at": "2026-12-04T09:26:47.445+08:00",
+      "phase": "cooling complete normal stop complete normal shutdown",
+      "mode": 0,
+      "step": 3,
+      "command": 0,
+      "supply_fan": 1
+    },
+    {
+      "at": "2026-12-04T09:29:43.889+08:00",
+      "phase": "cooling complete normal stop complete normal shutdown",
+      "mode": 0,
+      "step": 4,
+      "command": 0,
+      "supply_fan": 0
+    },
+    {
+      "at": "2026-12-04T09:30:13.871+08:00",
+      "phase": "cooling complete normal stop complete normal shutdown",
+      "mode": 0,
+      "step": 0,
+      "command": 0,
+      "supply_fan": 0
+    },
+    {
+      "at": "2026-12-04T09:30:19.755+08:00",
+      "phase": "ventilation indoor startup complete",
+      "mode": 2,
+      "step": 1,
+      "command": 1,
+      "supply_fan": 0
+    },
+    {
+      "at": "2026-12-04T09:30:39.796+08:00",
+      "phase": "ventilation indoor startup complete",
+      "mode": 2,
+      "step": 2,
+      "command": 1,
+      "supply_fan": 1
+    },
+    {
+      "at": "2026-12-04T09:32:40.687+08:00",
+      "phase": "ventilation complete normal stop complete normal shutdown",
+      "mode": 2,
+      "step": 4,
+      "command": 0,
+      "supply_fan": 0
+    },
+    {
+      "at": "2026-12-04T09:33:10.918+08:00",
+      "phase": "ventilation complete normal stop complete normal shutdown",
+      "mode": 2,
+      "step": 0,
+      "command": 0,
+      "supply_fan": 0
+    },
+    {
+      "at": "2026-12-04T09:33:18.255+08:00",
+      "phase": "independent original parameter and stopped verification",
+      "mode": 0,
+      "step": 0,
+      "command": 0,
+      "supply_fan": 0
+    }
+  ],
+  "single_sample_sensor_observations": [
+    {
+      "first": {
+        "at": "2026-12-04T08:52:41.796+08:00",
+        "phase": "heating1 startup and all DO timing continuous loaded observation",
+        "indoor": {
+          "620": 1
+        },
+        "outdoor": {
+          "1": {},
+          "2": {}
+        },
+        "alarm": 0
+      },
+      "neighbors": [
+        {
+          "at": "2026-12-04T08:52:41.315+08:00",
+          "faults": {
+            "620": 0
+          },
+          "alarm": 0,
+          "protective_stop": 0,
+          "indoor_Y05": 0
+        },
+        {
+          "at": "2026-12-04T08:52:41.796+08:00",
+          "faults": {
+            "620": 1
+          },
+          "alarm": 0,
+          "protective_stop": 0,
+          "indoor_Y05": 0
+        },
+        {
+          "at": "2026-12-04T08:52:42.291+08:00",
+          "faults": {
+            "620": 0
+          },
+          "alarm": 0,
+          "protective_stop": 0,
+          "indoor_Y05": 0
+        }
+      ],
+      "next_read_clear": true,
+      "no_alarm_or_protective_stop": true
+    },
+    {
+      "first": {
+        "at": "2026-12-04T09:05:25.908+08:00",
+        "phase": "外机2 dual exhaust probe lockout production restart gates all four compressors and fourways reloaded",
+        "indoor": {
+          "627": 1
+        },
+        "outdoor": {
+          "1": {},
+          "2": {}
+        },
+        "alarm": 0
+      },
+      "neighbors": [
+        {
+          "at": "2026-12-04T09:05:25.424+08:00",
+          "faults": {
+            "627": 0
+          },
+          "alarm": 0,
+          "protective_stop": 0,
+          "indoor_Y05": 0
+        },
+        {
+          "at": "2026-12-04T09:05:25.908+08:00",
+          "faults": {
+            "627": 1
+          },
+          "alarm": 0,
+          "protective_stop": 0,
+          "indoor_Y05": 0
+        },
+        {
+          "at": "2026-12-04T09:05:26.401+08:00",
+          "faults": {
+            "627": 0
+          },
+          "alarm": 0,
+          "protective_stop": 0,
+          "indoor_Y05": 0
+        }
+      ],
+      "next_read_clear": true,
+      "no_alarm_or_protective_stop": true
+    },
+    {
+      "first": {
+        "at": "2026-12-04T09:08:53.981+08:00",
+        "phase": "heating PID demand unloading no-demand no-restart observation",
+        "indoor": {
+          "619": 1
+        },
+        "outdoor": {
+          "1": {},
+          "2": {}
+        },
+        "alarm": 0
+      },
+      "neighbors": [
+        {
+          "at": "2026-12-04T09:08:53.503+08:00",
+          "faults": {
+            "619": 0
+          },
+          "alarm": 0,
+          "protective_stop": 0,
+          "indoor_Y05": 0
+        },
+        {
+          "at": "2026-12-04T09:08:53.981+08:00",
+          "faults": {
+            "619": 1
+          },
+          "alarm": 0,
+          "protective_stop": 0,
+          "indoor_Y05": 0
+        },
+        {
+          "at": "2026-12-04T09:08:54.474+08:00",
+          "faults": {
+            "619": 0
+          },
+          "alarm": 0,
+          "protective_stop": 0,
+          "indoor_Y05": 0
+        }
+      ],
+      "next_read_clear": true,
+      "no_alarm_or_protective_stop": true
+    },
+    {
+      "first": {
+        "at": "2026-12-04T09:12:09.506+08:00",
+        "phase": "heating2 normal minimumOFF restart four compressor GPIO ON",
+        "indoor": {
+          "627": 1
+        },
+        "outdoor": {
+          "1": {},
+          "2": {}
+        },
+        "alarm": 0
+      },
+      "neighbors": [
+        {
+          "at": "2026-12-04T09:12:09.022+08:00",
+          "faults": {
+            "627": 0
+          },
+          "alarm": 0,
+          "protective_stop": 0,
+          "indoor_Y05": 0
+        },
+        {
+          "at": "2026-12-04T09:12:09.506+08:00",
+          "faults": {
+            "627": 1
+          },
+          "alarm": 0,
+          "protective_stop": 0,
+          "indoor_Y05": 0
+        },
+        {
+          "at": "2026-12-04T09:12:10.009+08:00",
+          "faults": {
+            "627": 0
+          },
+          "alarm": 0,
+          "protective_stop": 0,
+          "indoor_Y05": 0
+        }
+      ],
+      "next_read_clear": true,
+      "no_alarm_or_protective_stop": true
+    },
+    {
+      "first": {
+        "at": "2026-12-04T09:21:17.577+08:00",
+        "phase": "cooling PID demand unloading all compressor GPIO OFF",
+        "indoor": {
+          "627": 1
+        },
+        "outdoor": {
+          "1": {},
+          "2": {}
+        },
+        "alarm": 0
+      },
+      "neighbors": [
+        {
+          "at": "2026-12-04T09:21:17.095+08:00",
+          "faults": {
+            "627": 0
+          },
+          "alarm": 0,
+          "protective_stop": 0,
+          "indoor_Y05": 0
+        },
+        {
+          "at": "2026-12-04T09:21:17.577+08:00",
+          "faults": {
+            "627": 1
+          },
+          "alarm": 0,
+          "protective_stop": 0,
+          "indoor_Y05": 0
+        },
+        {
+          "at": "2026-12-04T09:21:18.098+08:00",
+          "faults": {
+            "627": 0
+          },
+          "alarm": 0,
+          "protective_stop": 0,
+          "indoor_Y05": 0
+        }
+      ],
+      "next_read_clear": true,
+      "no_alarm_or_protective_stop": true
+    },
+    {
+      "first": {
+        "at": "2026-12-04T09:22:07.571+08:00",
+        "phase": "cooling PID demand unloading all compressor GPIO OFF",
+        "indoor": {
+          "620": 1
+        },
+        "outdoor": {
+          "1": {},
+          "2": {}
+        },
+        "alarm": 0
+      },
+      "neighbors": [
+        {
+          "at": "2026-12-04T09:22:07.092+08:00",
+          "faults": {
+            "620": 0
+          },
+          "alarm": 0,
+          "protective_stop": 0,
+          "indoor_Y05": 0
+        },
+        {
+          "at": "2026-12-04T09:22:07.571+08:00",
+          "faults": {
+            "620": 1
+          },
+          "alarm": 0,
+          "protective_stop": 0,
+          "indoor_Y05": 0
+        },
+        {
+          "at": "2026-12-04T09:22:08.083+08:00",
+          "faults": {
+            "620": 0
+          },
+          "alarm": 0,
+          "protective_stop": 0,
+          "indoor_Y05": 0
+        }
+      ],
+      "next_read_clear": true,
+      "no_alarm_or_protective_stop": true
+    },
+    {
+      "first": {
+        "at": "2026-12-04T09:23:53.177+08:00",
+        "phase": "cooling2 normal minimumOFF restart four compressor GPIO ON",
+        "indoor": {
+          "627": 1
+        },
+        "outdoor": {
+          "1": {},
+          "2": {}
+        },
+        "alarm": 0
+      },
+      "neighbors": [
+        {
+          "at": "2026-12-04T09:23:52.697+08:00",
+          "faults": {
+            "627": 0
+          },
+          "alarm": 0,
+          "protective_stop": 0,
+          "indoor_Y05": 0
+        },
+        {
+          "at": "2026-12-04T09:23:53.177+08:00",
+          "faults": {
+            "627": 1
+          },
+          "alarm": 0,
+          "protective_stop": 0,
+          "indoor_Y05": 0
+        },
+        {
+          "at": "2026-12-04T09:23:53.687+08:00",
+          "faults": {
+            "627": 0
+          },
+          "alarm": 0,
+          "protective_stop": 0,
+          "indoor_Y05": 0
+        }
+      ],
+      "next_read_clear": true,
+      "no_alarm_or_protective_stop": true
+    }
+  ],
+  "heating_eev_preopen": [
+    {
+      "phase": "heating1",
+      "unit": 1,
+      "system": 1,
+      "target200": {
+        "at": "2026-12-04T08:50:11.101+08:00",
+        "t": 114022.39
+      },
+      "position200": {
+        "at": "2026-12-04T08:50:17.829+08:00",
+        "t": 114029.109
+      },
+      "compressor_on": {
+        "at": "2026-12-04T08:50:27.866+08:00",
+        "t": 114039.156
+      },
+      "arrival_to_comp_first_observed_s": 10.047000000005937,
+      "movement_first_observed_s": 6.7189999999973224
+    },
+    {
+      "phase": "heating1",
+      "unit": 1,
+      "system": 2,
+      "target200": {
+        "at": "2026-12-04T08:50:29.299+08:00",
+        "t": 114040.578
+      },
+      "position200": {
+        "at": "2026-12-04T08:50:36.484+08:00",
+        "t": 114047.765
+      },
+      "compressor_on": {
+        "at": "2026-12-04T08:50:59.941+08:00",
+        "t": 114071.234
+      },
+      "arrival_to_comp_first_observed_s": 23.468999999997322,
+      "movement_first_observed_s": 7.187000000005355
+    },
+    {
+      "phase": "heating1",
+      "unit": 2,
+      "system": 1,
+      "target200": {
+        "at": "2026-12-04T08:51:01.463+08:00",
+        "t": 114072.75
+      },
+      "position200": {
+        "at": "2026-12-04T08:51:08.658+08:00",
+        "t": 114079.937
+      },
+      "compressor_on": {
+        "at": "2026-12-04T08:51:30.830+08:00",
+        "t": 114102.109
+      },
+      "arrival_to_comp_first_observed_s": 22.171999999991385,
+      "movement_first_observed_s": 7.187000000005355
+    },
+    {
+      "phase": "heating1",
+      "unit": 2,
+      "system": 2,
+      "target200": {
+        "at": "2026-12-04T08:51:31.316+08:00",
+        "t": 114102.609
+      },
+      "position200": {
+        "at": "2026-12-04T08:51:38.042+08:00",
+        "t": 114109.328
+      },
+      "compressor_on": {
+        "at": "2026-12-04T08:52:02.077+08:00",
+        "t": 114133.359
+      },
+      "arrival_to_comp_first_observed_s": 24.031000000002678,
+      "movement_first_observed_s": 6.7189999999973224
+    },
+    {
+      "phase": "heating2",
+      "unit": 1,
+      "system": 1,
+      "target200": {
+        "at": "2026-12-04T09:09:11.944+08:00",
+        "t": 115163.234
+      },
+      "position200": {
+        "at": "2026-12-04T09:09:18.648+08:00",
+        "t": 115169.937
+      },
+      "compressor_on": {
+        "at": "2026-12-04T09:09:28.764+08:00",
+        "t": 115180.046
+      },
+      "arrival_to_comp_first_observed_s": 10.10899999999674,
+      "movement_first_observed_s": 6.703000000008615
+    },
+    {
+      "phase": "heating2",
+      "unit": 1,
+      "system": 2,
+      "target200": {
+        "at": "2026-12-04T09:10:12.482+08:00",
+        "t": 115223.765
+      },
+      "position200": {
+        "at": "2026-12-04T09:10:20.663+08:00",
+        "t": 115231.953
+      },
+      "compressor_on": {
+        "at": "2026-12-04T09:10:30.782+08:00",
+        "t": 115242.062
+      },
+      "arrival_to_comp_first_observed_s": 10.109000000011292,
+      "movement_first_observed_s": 8.187999999994645
+    },
+    {
+      "phase": "heating2",
+      "unit": 2,
+      "system": 1,
+      "target200": {
+        "at": "2026-12-04T09:11:21.915+08:00",
+        "t": 115293.203
+      },
+      "position200": {
+        "at": "2026-12-04T09:11:28.635+08:00",
+        "t": 115299.921
+      },
+      "compressor_on": {
+        "at": "2026-12-04T09:11:38.787+08:00",
+        "t": 115310.078
+      },
+      "arrival_to_comp_first_observed_s": 10.156999999991967,
+      "movement_first_observed_s": 6.718000000008033
+    },
+    {
+      "phase": "heating2",
+      "unit": 2,
+      "system": 2,
+      "target200": {
+        "at": "2026-12-04T09:11:52.340+08:00",
+        "t": 115323.625
+      },
+      "position200": {
+        "at": "2026-12-04T09:11:59.129+08:00",
+        "t": 115330.421
+      },
+      "compressor_on": {
+        "at": "2026-12-04T09:12:10.285+08:00",
+        "t": 115341.578
+      },
+      "arrival_to_comp_first_observed_s": 11.156999999991967,
+      "movement_first_observed_s": 6.7960000000020955
+    }
+  ],
+  "raw_acquisition": [
+    {
+      "trace": "板测_1796345050585201600_外机1_1796345619968341800_raw.jsonl",
+      "samples": 188,
+      "max_feed_gap_s": 0.03200000000651926,
+      "passed": true
+    },
+    {
+      "trace": "板测_1796345050585201600_外机1_1796345713673650300_raw.jsonl",
+      "samples": 451,
+      "max_feed_gap_s": 0.03200000000651926,
+      "passed": true
+    },
+    {
+      "trace": "板测_1796345050585201600_外机2_1796345998571508400_raw.jsonl",
+      "samples": 188,
+      "max_feed_gap_s": 0.03200000000651926,
+      "passed": true
+    },
+    {
+      "trace": "板测_1796345050585201600_外机2_1796346092396175900_raw.jsonl",
+      "samples": 451,
+      "max_feed_gap_s": 0.04700000000593718,
+      "passed": true
+    }
+  ],
+  "global_start_order": [
+    {
+      "phase": "heating1",
+      "unit": 1,
+      "system": 1,
+      "at": "2026-12-04T08:50:27.866+08:00",
+      "gap_s": null
+    },
+    {
+      "phase": "heating1",
+      "unit": 1,
+      "system": 2,
+      "at": "2026-12-04T08:50:59.941+08:00",
+      "gap_s": 32.07799999999406
+    },
+    {
+      "phase": "heating1",
+      "unit": 2,
+      "system": 1,
+      "at": "2026-12-04T08:51:30.830+08:00",
+      "gap_s": 30.89100000000326
+    },
+    {
+      "phase": "heating1",
+      "unit": 2,
+      "system": 2,
+      "at": "2026-12-04T08:52:02.077+08:00",
+      "gap_s": 31.25
+    },
+    {
+      "phase": "heating2",
+      "unit": 1,
+      "system": 1,
+      "at": "2026-12-04T09:09:28.764+08:00",
+      "gap_s": null
+    },
+    {
+      "phase": "heating2",
+      "unit": 1,
+      "system": 2,
+      "at": "2026-12-04T09:10:30.782+08:00",
+      "gap_s": 62.01600000000326
+    },
+    {
+      "phase": "heating2",
+      "unit": 2,
+      "system": 1,
+      "at": "2026-12-04T09:11:38.787+08:00",
+      "gap_s": 68.0
+    },
+    {
+      "phase": "heating2",
+      "unit": 2,
+      "system": 2,
+      "at": "2026-12-04T09:12:10.285+08:00",
+      "gap_s": 31.5
+    },
+    {
+      "phase": "cooling1",
+      "unit": 1,
+      "system": 1,
+      "at": "2026-12-04T09:18:23.974+08:00",
+      "gap_s": null
+    },
+    {
+      "phase": "cooling1",
+      "unit": 1,
+      "system": 2,
+      "at": "2026-12-04T09:18:54.766+08:00",
+      "gap_s": 30.796999999991385
+    },
+    {
+      "phase": "cooling1",
+      "unit": 2,
+      "system": 1,
+      "at": "2026-12-04T09:19:26.127+08:00",
+      "gap_s": 31.360000000000582
+    },
+    {
+      "phase": "cooling1",
+      "unit": 2,
+      "system": 2,
+      "at": "2026-12-04T09:19:56.969+08:00",
+      "gap_s": 30.843000000008033
+    },
+    {
+      "phase": "cooling2",
+      "unit": 1,
+      "system": 1,
+      "at": "2026-12-04T09:23:43.249+08:00",
+      "gap_s": null
+    },
+    {
+      "phase": "cooling2",
+      "unit": 1,
+      "system": 2,
+      "at": "2026-12-04T09:24:15.038+08:00",
+      "gap_s": 31.781000000002678
+    },
+    {
+      "phase": "cooling2",
+      "unit": 2,
+      "system": 1,
+      "at": "2026-12-04T09:25:10.921+08:00",
+      "gap_s": 55.89100000000326
+    },
+    {
+      "phase": "cooling2",
+      "unit": 2,
+      "system": 2,
+      "at": "2026-12-04T09:25:41.741+08:00",
+      "gap_s": 30.812000000005355
+    }
+  ],
+  "minimum_compressor_times": [
+    {
+      "unit": 1,
+      "system": 1,
+      "kind": "stop",
+      "from_at": "2026-12-04T09:06:52.213+08:00",
+      "to_at": "2026-12-04T09:09:28.764+08:00",
+      "from_phase": "heating PID demand unloading all compressor GPIO OFF",
+      "to_phase": "heating2 normal minimumOFF restart four compressor GPIO ON",
+      "observed_s": 156.5619999999908,
+      "lower_s": 156.07799999999406,
+      "upper_s": 157.03099999998813,
+      "required_s": 120,
+      "conclusion": "pass"
+    },
+    {
+      "unit": 1,
+      "system": 1,
+      "kind": "run",
+      "from_at": "2026-12-04T09:09:28.764+08:00",
+      "to_at": "2026-12-04T09:14:46.813+08:00",
+      "from_phase": "heating2 normal minimumOFF restart four compressor GPIO ON",
+      "to_phase": "heating complete normal stop complete normal shutdown",
+      "observed_s": 318.04700000000594,
+      "lower_s": 317.5630000000092,
+      "upper_s": 318.5310000000027,
+      "required_s": 180,
+      "conclusion": "pass"
+    },
+    {
+      "unit": 1,
+      "system": 1,
+      "kind": "stop",
+      "from_at": "2026-12-04T09:14:46.813+08:00",
+      "to_at": "2026-12-04T09:18:23.974+08:00",
+      "from_phase": "heating complete normal stop complete normal shutdown",
+      "to_phase": "cooling1 startup and all DO timing four compressor GPIO ON",
+      "observed_s": 217.15600000000268,
+      "lower_s": 216.68799999999464,
+      "upper_s": 217.63999999999942,
+      "required_s": 120,
+      "conclusion": "pass"
+    },
+    {
+      "unit": 1,
+      "system": 1,
+      "kind": "run",
+      "from_at": "2026-12-04T09:18:23.974+08:00",
+      "to_at": "2026-12-04T09:21:25.000+08:00",
+      "from_phase": "cooling1 startup and all DO timing four compressor GPIO ON",
+      "to_phase": "cooling PID demand unloading all compressor GPIO OFF",
+      "observed_s": 181.03199999999197,
+      "lower_s": 180.54699999999139,
+      "upper_s": 181.5,
+      "required_s": 180,
+      "conclusion": "pass"
+    },
+    {
+      "unit": 1,
+      "system": 1,
+      "kind": "stop",
+      "from_at": "2026-12-04T09:21:25.000+08:00",
+      "to_at": "2026-12-04T09:23:43.249+08:00",
+      "from_phase": "cooling PID demand unloading all compressor GPIO OFF",
+      "to_phase": "cooling2 normal minimumOFF restart four compressor GPIO ON",
+      "observed_s": 138.25,
+      "lower_s": 137.76499999999942,
+      "upper_s": 138.73500000000058,
+      "required_s": 120,
+      "conclusion": "pass"
+    },
+    {
+      "unit": 1,
+      "system": 1,
+      "kind": "run",
+      "from_at": "2026-12-04T09:23:43.249+08:00",
+      "to_at": "2026-12-04T09:26:47.571+08:00",
+      "from_phase": "cooling2 normal minimumOFF restart four compressor GPIO ON",
+      "to_phase": "cooling complete normal stop complete normal shutdown",
+      "observed_s": 184.32800000000861,
+      "lower_s": 183.82800000000861,
+      "upper_s": 184.8130000000092,
+      "required_s": 180,
+      "conclusion": "pass"
+    },
+    {
+      "unit": 1,
+      "system": 2,
+      "kind": "stop",
+      "from_at": "2026-12-04T09:06:21.454+08:00",
+      "to_at": "2026-12-04T09:10:30.782+08:00",
+      "from_phase": "heating PID demand unloading PID target0",
+      "to_phase": "heating2 normal minimumOFF restart four compressor GPIO ON",
+      "observed_s": 249.32799999999406,
+      "lower_s": 248.84399999999732,
+      "upper_s": 249.81299999999464,
+      "required_s": 120,
+      "conclusion": "pass"
+    },
+    {
+      "unit": 1,
+      "system": 2,
+      "kind": "run",
+      "from_at": "2026-12-04T09:10:30.782+08:00",
+      "to_at": "2026-12-04T09:14:15.896+08:00",
+      "from_phase": "heating2 normal minimumOFF restart four compressor GPIO ON",
+      "to_phase": "heating complete normal stop complete normal shutdown",
+      "observed_s": 225.10899999999674,
+      "lower_s": 224.625,
+      "upper_s": 225.59299999999348,
+      "required_s": 180,
+      "conclusion": "pass"
+    },
+    {
+      "unit": 1,
+      "system": 2,
+      "kind": "stop",
+      "from_at": "2026-12-04T09:14:15.896+08:00",
+      "to_at": "2026-12-04T09:18:54.766+08:00",
+      "from_phase": "heating complete normal stop complete normal shutdown",
+      "to_phase": "cooling1 startup and all DO timing four compressor GPIO ON",
+      "observed_s": 278.875,
+      "lower_s": 278.39100000000326,
+      "upper_s": 279.35899999999674,
+      "required_s": 120,
+      "conclusion": "pass"
+    },
+    {
+      "unit": 1,
+      "system": 2,
+      "kind": "run",
+      "from_at": "2026-12-04T09:18:54.766+08:00",
+      "to_at": "2026-12-04T09:21:56.202+08:00",
+      "from_phase": "cooling1 startup and all DO timing four compressor GPIO ON",
+      "to_phase": "cooling PID demand unloading all compressor GPIO OFF",
+      "observed_s": 181.4380000000092,
+      "lower_s": 180.95300000000861,
+      "upper_s": 181.92200000000594,
+      "required_s": 180,
+      "conclusion": "pass"
+    },
+    {
+      "unit": 1,
+      "system": 2,
+      "kind": "stop",
+      "from_at": "2026-12-04T09:21:56.202+08:00",
+      "to_at": "2026-12-04T09:24:15.038+08:00",
+      "from_phase": "cooling PID demand unloading all compressor GPIO OFF",
+      "to_phase": "cooling2 normal minimumOFF restart four compressor GPIO ON",
+      "observed_s": 138.82799999999406,
+      "lower_s": 138.35899999999674,
+      "upper_s": 139.31299999999464,
+      "required_s": 120,
+      "conclusion": "pass"
+    },
+    {
+      "unit": 1,
+      "system": 2,
+      "kind": "run",
+      "from_at": "2026-12-04T09:24:15.038+08:00",
+      "to_at": "2026-12-04T09:27:18.480+08:00",
+      "from_phase": "cooling2 normal minimumOFF restart four compressor GPIO ON",
+      "to_phase": "cooling complete normal stop complete normal shutdown",
+      "observed_s": 183.45300000000861,
+      "lower_s": 182.96899999999732,
+      "upper_s": 183.92200000000594,
+      "required_s": 180,
+      "conclusion": "pass"
+    },
+    {
+      "unit": 2,
+      "system": 1,
+      "kind": "stop",
+      "from_at": "2026-12-04T09:08:16.023+08:00",
+      "to_at": "2026-12-04T09:11:38.787+08:00",
+      "from_phase": "heating PID demand unloading all compressor GPIO OFF",
+      "to_phase": "heating2 normal minimumOFF restart four compressor GPIO ON",
+      "observed_s": 202.76600000000326,
+      "lower_s": 202.28200000000652,
+      "upper_s": 203.23399999999674,
+      "required_s": 120,
+      "conclusion": "pass"
+    },
+    {
+      "unit": 2,
+      "system": 1,
+      "kind": "run",
+      "from_at": "2026-12-04T09:11:38.787+08:00",
+      "to_at": "2026-12-04T09:15:48.174+08:00",
+      "from_phase": "heating2 normal minimumOFF restart four compressor GPIO ON",
+      "to_phase": "heating complete normal stop complete normal shutdown",
+      "observed_s": 249.39100000000326,
+      "lower_s": 248.90600000000268,
+      "upper_s": 249.875,
+      "required_s": 180,
+      "conclusion": "pass"
+    },
+    {
+      "unit": 2,
+      "system": 1,
+      "kind": "stop",
+      "from_at": "2026-12-04T09:15:48.174+08:00",
+      "to_at": "2026-12-04T09:19:26.127+08:00",
+      "from_phase": "heating complete normal stop complete normal shutdown",
+      "to_phase": "cooling1 startup and all DO timing four compressor GPIO ON",
+      "observed_s": 217.95299999999406,
+      "lower_s": 217.46799999999348,
+      "upper_s": 218.43799999999464,
+      "required_s": 120,
+      "conclusion": "pass"
+    },
+    {
+      "unit": 2,
+      "system": 1,
+      "kind": "run",
+      "from_at": "2026-12-04T09:19:26.127+08:00",
+      "to_at": "2026-12-04T09:22:27.051+08:00",
+      "from_phase": "cooling1 startup and all DO timing four compressor GPIO ON",
+      "to_phase": "cooling PID demand unloading all compressor GPIO OFF",
+      "observed_s": 180.92200000000594,
+      "lower_s": 180.43700000000536,
+      "upper_s": 181.40700000000652,
+      "required_s": 180,
+      "conclusion": "pass"
+    },
+    {
+      "unit": 2,
+      "system": 1,
+      "kind": "stop",
+      "from_at": "2026-12-04T09:22:27.051+08:00",
+      "to_at": "2026-12-04T09:25:10.921+08:00",
+      "from_phase": "cooling PID demand unloading all compressor GPIO OFF",
+      "to_phase": "cooling2 normal minimumOFF restart four compressor GPIO ON",
+      "observed_s": 163.875,
+      "lower_s": 163.38999999999942,
+      "upper_s": 164.36000000000058,
+      "required_s": 120,
+      "conclusion": "pass"
+    },
+    {
+      "unit": 2,
+      "system": 1,
+      "kind": "run",
+      "from_at": "2026-12-04T09:25:10.921+08:00",
+      "to_at": "2026-12-04T09:28:11.452+08:00",
+      "from_phase": "cooling2 normal minimumOFF restart four compressor GPIO ON",
+      "to_phase": "cooling complete normal stop complete normal shutdown",
+      "observed_s": 180.53100000000268,
+      "lower_s": 180.0460000000021,
+      "upper_s": 181.01600000000326,
+      "required_s": 180,
+      "conclusion": "pass"
+    },
+    {
+      "unit": 2,
+      "system": 2,
+      "kind": "stop",
+      "from_at": "2026-12-04T09:08:46.834+08:00",
+      "to_at": "2026-12-04T09:12:10.285+08:00",
+      "from_phase": "heating PID demand unloading all compressor GPIO OFF",
+      "to_phase": "heating2 normal minimumOFF restart four compressor GPIO ON",
+      "observed_s": 203.45299999999406,
+      "lower_s": 202.95299999999406,
+      "upper_s": 203.93799999999464,
+      "required_s": 120,
+      "conclusion": "pass"
+    },
+    {
+      "unit": 2,
+      "system": 2,
+      "kind": "run",
+      "from_at": "2026-12-04T09:12:10.285+08:00",
+      "to_at": "2026-12-04T09:15:17.291+08:00",
+      "from_phase": "heating2 normal minimumOFF restart four compressor GPIO ON",
+      "to_phase": "heating complete normal stop complete normal shutdown",
+      "observed_s": 187.01600000000326,
+      "lower_s": 186.53100000000268,
+      "upper_s": 187.51600000000326,
+      "required_s": 180,
+      "conclusion": "pass"
+    },
+    {
+      "unit": 2,
+      "system": 2,
+      "kind": "stop",
+      "from_at": "2026-12-04T09:15:17.291+08:00",
+      "to_at": "2026-12-04T09:19:56.969+08:00",
+      "from_phase": "heating complete normal stop complete normal shutdown",
+      "to_phase": "cooling1 startup and all DO timing four compressor GPIO ON",
+      "observed_s": 279.6710000000021,
+      "lower_s": 279.18700000000536,
+      "upper_s": 280.1560000000027,
+      "required_s": 120,
+      "conclusion": "pass"
+    },
+    {
+      "unit": 2,
+      "system": 2,
+      "kind": "run",
+      "from_at": "2026-12-04T09:19:56.969+08:00",
+      "to_at": "2026-12-04T09:22:58.362+08:00",
+      "from_phase": "cooling1 startup and all DO timing four compressor GPIO ON",
+      "to_phase": "cooling PID demand unloading all compressor GPIO OFF",
+      "observed_s": 181.39100000000326,
+      "lower_s": 180.90699999999197,
+      "upper_s": 181.875,
+      "required_s": 180,
+      "conclusion": "pass"
+    },
+    {
+      "unit": 2,
+      "system": 2,
+      "kind": "stop",
+      "from_at": "2026-12-04T09:22:58.362+08:00",
+      "to_at": "2026-12-04T09:25:41.741+08:00",
+      "from_phase": "cooling PID demand unloading all compressor GPIO OFF",
+      "to_phase": "cooling2 normal minimumOFF restart four compressor GPIO ON",
+      "observed_s": 163.375,
+      "lower_s": 162.8909999999887,
+      "upper_s": 163.8590000000113,
+      "required_s": 120,
+      "conclusion": "pass"
+    },
+    {
+      "unit": 2,
+      "system": 2,
+      "kind": "run",
+      "from_at": "2026-12-04T09:25:41.741+08:00",
+      "to_at": "2026-12-04T09:28:42.310+08:00",
+      "from_phase": "cooling2 normal minimumOFF restart four compressor GPIO ON",
+      "to_phase": "cooling complete normal stop complete normal shutdown",
+      "observed_s": 180.57799999999406,
+      "lower_s": 180.09399999999732,
+      "upper_s": 181.06200000000536,
+      "required_s": 180,
+      "conclusion": "pass"
+    }
+  ],
+  "normal_mode_sequences_complete": true,
+  "supplement_complete": true,
+  "independent_final_readback": {
+    "started": "2026-12-04T09:34:38.007+08:00",
+    "source": "板测_1796345050585201600.json",
+    "snapshots": [
+      {
+        "at": "2026-12-04T09:34:39.411+08:00",
+        "hmi": {
+          "398": [
+            0
+          ],
+          "709": [
+            0,
+            0
+          ],
+          "861": [
+            0
+          ],
+          "1298": [
+            300,
+            0,
+            0
+          ],
+          "1153": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "2598": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "2622": [
+            330,
+            10,
+            91,
+            2026,
+            12,
+            3,
+            316,
+            12,
+            66,
+            2026,
+            12,
+            3,
+            316,
+            12,
+            66,
+            2026,
+            12,
+            3
+          ]
+        },
+        "outdoor": {
+          "外机1": {
+            "gpio": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "eev_coil_GPIO_ODR": {
+              "PB": 907,
+              "PC": 0,
+              "PD": 0
+            },
+            "parameters": {
+              "197": 1,
+              "334": 0,
+              "346": 0,
+              "805": 0,
+              "806": 0,
+              "809": 0,
+              "810": 0,
+              "1501": 0,
+              "1586": 0
+            },
+            "alarms": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "unit_latch": 0
+          },
+          "外机2": {
+            "gpio": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "eev_coil_GPIO_ODR": {
+              "PB": 907,
+              "PC": 0,
+              "PD": 0
+            },
+            "parameters": {
+              "197": 2,
+              "334": 0,
+              "346": 0,
+              "805": 0,
+              "806": 0,
+              "809": 0,
+              "810": 0,
+              "1501": 0,
+              "1586": 0
+            },
+            "alarms": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "unit_latch": 0
+          }
+        },
+        "changed": {
+          "236": {
+            "original": 0,
+            "actual": 0,
+            "equal": true
+          },
+          "495": {
+            "original": 0,
+            "actual": 0,
+            "equal": true
+          },
+          "2534": {
+            "original": 0,
+            "actual": 0,
+            "equal": true
+          },
+          "2550": {
+            "original": 0,
+            "actual": 0,
+            "equal": true
+          },
+          "2712": {
+            "original": 0,
+            "actual": 0,
+            "equal": true
+          },
+          "2724": {
+            "original": 0,
+            "actual": 0,
+            "equal": true
+          },
+          "2761": {
+            "original": 0,
+            "actual": 0,
+            "equal": true
+          },
+          "2773": {
+            "original": 0,
+            "actual": 0,
+            "equal": true
+          },
+          "161": {
+            "original": 310,
+            "actual": 310,
+            "equal": true
+          },
+          "160": {
+            "original": 160,
+            "actual": 160,
+            "equal": true
+          }
+        },
+        "indoor_outputs": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "indoor_AO": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "at": "2026-12-04T09:34:44.677+08:00",
+        "hmi": {
+          "398": [
+            0
+          ],
+          "709": [
+            0,
+            0
+          ],
+          "861": [
+            0
+          ],
+          "1298": [
+            300,
+            0,
+            0
+          ],
+          "1153": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "2598": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "2622": [
+            330,
+            10,
+            91,
+            2026,
+            12,
+            3,
+            316,
+            12,
+            66,
+            2026,
+            12,
+            3,
+            316,
+            12,
+            66,
+            2026,
+            12,
+            3
+          ]
+        },
+        "outdoor": {
+          "外机1": {
+            "gpio": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "eev_coil_GPIO_ODR": {
+              "PB": 907,
+              "PC": 0,
+              "PD": 0
+            },
+            "parameters": {
+              "197": 1,
+              "334": 0,
+              "346": 0,
+              "805": 0,
+              "806": 0,
+              "809": 0,
+              "810": 0,
+              "1501": 0,
+              "1586": 0
+            },
+            "alarms": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "unit_latch": 0
+          },
+          "外机2": {
+            "gpio": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "eev_coil_GPIO_ODR": {
+              "PB": 907,
+              "PC": 8,
+              "PD": 0
+            },
+            "parameters": {
+              "197": 2,
+              "334": 0,
+              "346": 0,
+              "805": 0,
+              "806": 0,
+              "809": 0,
+              "810": 0,
+              "1501": 0,
+              "1586": 0
+            },
+            "alarms": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "unit_latch": 0
+          }
+        },
+        "changed": {
+          "236": {
+            "original": 0,
+            "actual": 0,
+            "equal": true
+          },
+          "495": {
+            "original": 0,
+            "actual": 0,
+            "equal": true
+          },
+          "2534": {
+            "original": 0,
+            "actual": 0,
+            "equal": true
+          },
+          "2550": {
+            "original": 0,
+            "actual": 0,
+            "equal": true
+          },
+          "2712": {
+            "original": 0,
+            "actual": 0,
+            "equal": true
+          },
+          "2724": {
+            "original": 0,
+            "actual": 0,
+            "equal": true
+          },
+          "2761": {
+            "original": 0,
+            "actual": 0,
+            "equal": true
+          },
+          "2773": {
+            "original": 0,
+            "actual": 0,
+            "equal": true
+          },
+          "161": {
+            "original": 310,
+            "actual": 310,
+            "equal": true
+          },
+          "160": {
+            "original": 160,
+            "actual": 160,
+            "equal": true
+          }
+        },
+        "indoor_outputs": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "indoor_AO": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "at": "2026-12-04T09:34:49.928+08:00",
+        "hmi": {
+          "398": [
+            0
+          ],
+          "709": [
+            0,
+            0
+          ],
+          "861": [
+            0
+          ],
+          "1298": [
+            300,
+            0,
+            0
+          ],
+          "1153": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "2598": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "2622": [
+            330,
+            10,
+            91,
+            2026,
+            12,
+            3,
+            316,
+            12,
+            66,
+            2026,
+            12,
+            3,
+            316,
+            12,
+            66,
+            2026,
+            12,
+            3
+          ]
+        },
+        "outdoor": {
+          "外机1": {
+            "gpio": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "eev_coil_GPIO_ODR": {
+              "PB": 907,
+              "PC": 8,
+              "PD": 0
+            },
+            "parameters": {
+              "197": 1,
+              "334": 0,
+              "346": 0,
+              "805": 0,
+              "806": 0,
+              "809": 0,
+              "810": 0,
+              "1501": 0,
+              "1586": 0
+            },
+            "alarms": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "unit_latch": 0
+          },
+          "外机2": {
+            "gpio": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "eev_coil_GPIO_ODR": {
+              "PB": 907,
+              "PC": 8,
+              "PD": 0
+            },
+            "parameters": {
+              "197": 2,
+              "334": 0,
+              "346": 0,
+              "805": 0,
+              "806": 0,
+              "809": 0,
+              "810": 0,
+              "1501": 0,
+              "1586": 0
+            },
+            "alarms": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "unit_latch": 0
+          }
+        },
+        "changed": {
+          "236": {
+            "original": 0,
+            "actual": 0,
+            "equal": true
+          },
+          "495": {
+            "original": 0,
+            "actual": 0,
+            "equal": true
+          },
+          "2534": {
+            "original": 0,
+            "actual": 0,
+            "equal": true
+          },
+          "2550": {
+            "original": 0,
+            "actual": 0,
+            "equal": true
+          },
+          "2712": {
+            "original": 0,
+            "actual": 0,
+            "equal": true
+          },
+          "2724": {
+            "original": 0,
+            "actual": 0,
+            "equal": true
+          },
+          "2761": {
+            "original": 0,
+            "actual": 0,
+            "equal": true
+          },
+          "2773": {
+            "original": 0,
+            "actual": 0,
+            "equal": true
+          },
+          "161": {
+            "original": 310,
+            "actual": 310,
+            "equal": true
+          },
+          "160": {
+            "original": 160,
+            "actual": 160,
+            "equal": true
+          }
+        },
+        "indoor_outputs": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "indoor_AO": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      }
+    ],
+    "passed": true,
+    "saved_parameter_shadow_reads": [
+      {
+        "at": "2026-12-04T09:34:39.411+08:00",
+        "values": {
+          "330": {
+            "236": 0,
+            "495": 0,
+            "161": 310,
+            "160": 160
+          },
+          "外机1": {
+            "334": 0,
+            "346": 0,
+            "493": 0
+          },
+          "外机2": {
+            "334": 0,
+            "346": 0,
+            "493": 0
+          }
+        },
+        "equal": true
+      }
+    ],
+    "finished": "2026-12-04T09:34:50.275+08:00"
+  },
+  "all_requested_items_passed": true
+}

@@ -1,0 +1,82 @@
+--- PSC316RK-V12-外机/WELLTHINKER/User/ErrorCheck.c before
++++ PSC316RK-V12-外机/WELLTHINKER/User/ErrorCheck.c after
+@@ -57,6 +57,24 @@
+ 	if((LowPressConfirmSet < 1) || (LowPressConfirmSet > 30)) return 50u;     /* invalid -> spec 5 s */
+ 	return (unsigned int)LowPressConfirmSet * 10u;                           /* seconds -> 100 ms ticks */
+ }
++/* V12.64: use one recovery predicate before and after a normal reset.
++   A valid pressure recovery is required only when pressure sensors are fitted.
++   In particular, the invalid9999 sentinel must not release an existing LP trip. */
++static unsigned char OutdoorLowPressRecovered(unsigned char SysNo)
++{
++    unsigned char channel;
++    signed int pressure;
++    if(SysNo >= 2)return 0;
++    channel = (unsigned char)(SysNo + 2);
++    if((SysNo == 0 ? Comp1LowX01 : Comp2LowX03) != 0)return 0;
++    if(SensorErr[channel] != 0)return 0;
++    pressure = (SysNo == 0) ? LowPressDisp1 : LowPressDisp2;
++    if((PressSensor == 1) || (PressSensor == 2))
++    {
++        if(!AiCfgEnable(channel) || OutdoorAiChannelFault(channel) || (pressure == 9999))return 0;
++    }
++    return (pressure >= LowPressWarn) ? 1 : 0;
++}
+ static void OutdoorLowPressCheck(unsigned char SysNo,unsigned char InErrFlag,unsigned char RecoverFlag,unsigned int *LowPressCount,unsigned int ConfirmTicks)
+ {
+ 	if(ConfirmTicks < 10)ConfirmTicks = 10;
+@@ -213,6 +231,8 @@
+ 	unsigned int i=0;
+ 	unsigned char KeepComp1High=0;
+ 	unsigned char KeepComp2High=0;
++	unsigned char KeepComp1Low=0;
++	unsigned char KeepComp2Low=0;
+ 	//只进去一次
+ 	if(SysErrorReset)
+ 	{
+@@ -231,6 +251,8 @@
+ 		{
+ 			KeepComp2High=1;
+ 		}
++		KeepComp1Low = (CompLowPress1Err && !OutdoorLowPressRecovered(0)) ? 1 : 0;
++		KeepComp2Low = (CompLowPress2Err && !OutdoorLowPressRecovered(1)) ? 1 : 0;
+ 		for(i=0;i<30;i++)	//一小时发生3次
+ 		{
+ 			//压缩机高低压过载 一小时故障处理需要的变量
+@@ -249,6 +271,8 @@
+ 		for(i=0;i<128;i++) Parameter[LIMIT+i]= 0;	
+ 		if(KeepComp1High) Comp1HightPressErr=1;
+ 		if(KeepComp2High) Comp2HightPressErr=1;
++		if(KeepComp1Low) CompLowPress1Err=1;
++		if(KeepComp2Low) CompLowPress2Err=1;
+ 		
+ 		VVFErrorReset=1;//增加变频器故障复位20200408A
+ 		VVFErrorReset2=1;//增加变频器故障复位20200424C
+@@ -549,14 +573,14 @@
+ 			((CompRunTime[0] > LowPressDelayTimeSet)
+ 			&&(((LowPressDisp1 < LowPressWarn)&&(SensorErr[2]==0)&&((PressSensor==1)||(PressSensor==2))) || (Comp1LowX01))
+ 			&& EnableCheckLow[0]),
+-			((Comp1LowX01==0)&&(SensorErr[2]==0)&&(LowPressDisp1>=LowPressWarn)),
++			OutdoorLowPressRecovered(0),
+ 			LowPressCount, LowPressConfirmTicks);
+ 
+ 		OutdoorLowPressCheck(1,
+ 			((CompRunTime[1] > LowPressDelayTimeSet)
+ 			&&(((LowPressDisp2 < LowPressWarn)&&(SensorErr[3]==0)&&((PressSensor==1)||(PressSensor==2))) || (Comp2LowX03))
+ 			&& EnableCheckLow[1]),
+-			((Comp2LowX03==0)&&(SensorErr[3]==0)&&(LowPressDisp2>=LowPressWarn)),
++			OutdoorLowPressRecovered(1),
+ 			LowPressCount, LowPressConfirmTicks);
+ 	}
+ 		}
+--- PSC316RK-V12-外机/WELLTHINKER/User/User.h before
++++ PSC316RK-V12-外机/WELLTHINKER/User/User.h after
+@@ -33,7 +33,7 @@
+ #define PSC316_VERSION_MODEL 316
+ #define PSC316_VERSION_MAJOR 12
+ #define PSC316_BUS_BAUD               19200
+-#define PSC316_VERSION_MINOR 63
++#define PSC316_VERSION_MINOR 64
+ #define PSC316_VERSION_YEAR 2026
+ #define PSC316_VERSION_MONTH 12
+ #define PSC316_VERSION_DAY 3

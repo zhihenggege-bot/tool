@@ -1,0 +1,121 @@
+{
+  "hardware_access": false,
+  "image": "D:\\Companty\\WEll thinker\\F\\code\\.codex-tmp\\s01_ntc_v1090_v1263_20261203\\PRODUCTION\\PSC316_V12.63_PRODUCTION.axf",
+  "reproduced": true,
+  "firmware_fixed": false,
+  "checks": [
+    {
+      "label": "LP1 before5s alarm0",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "label": "LP1 5s alarm1",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "label": "LP1 active fault remains while stopped without reset",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "label": "LP1 reset erroneously clears still-active alarm",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "label": "LP1 stopped detection gate does not immediately reassert",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "label": "LP1 actual low-pressure input remains active",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "label": "LP1 detects again only after running gate qualifies",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "label": "LP2 before5s alarm0",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "label": "LP2 5s alarm1",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "label": "LP2 active fault remains while stopped without reset",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "label": "LP2 reset erroneously clears still-active alarm",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "label": "LP2 stopped detection gate does not immediately reassert",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "label": "LP2 actual low-pressure input remains active",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "label": "LP2 detects again only after running gate qualifies",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    }
+  ],
+  "cases": [
+    {
+      "system": 1,
+      "before_reset": {
+        "alarm": 1,
+        "input": 1,
+        "runtime": 0
+      },
+      "after_reset_still_low": {
+        "alarm": 0,
+        "input": 1,
+        "runtime": 0
+      }
+    },
+    {
+      "system": 2,
+      "before_reset": {
+        "alarm": 1,
+        "input": 1,
+        "runtime": 0
+      },
+      "after_reset_still_low": {
+        "alarm": 0,
+        "input": 1,
+        "runtime": 0
+      }
+    }
+  ],
+  "conclusion": "低压故障未解除时复位可清600/601；停机使CompRunTime归零，重新检测被启动屏蔽挡住。板上已在两台一号系统复现。未证明真实负载或本轮曾发生压机再次带故障启动。"
+}

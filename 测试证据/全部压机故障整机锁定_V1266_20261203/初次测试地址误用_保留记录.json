@@ -1,0 +1,176 @@
+{
+  "hardware_access": false,
+  "passed": false,
+  "checks": [
+    {
+      "name": "both low alarms stop whole outdoor",
+      "actual": [
+        1,
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "passed": true,
+      "fixed": false
+    },
+    {
+      "name": "individual low alarm auto-clears",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true,
+      "fixed": false
+    },
+    {
+      "name": "only one recovered still holds whole outdoor",
+      "actual": [
+        0,
+        1,
+        0
+      ],
+      "expected": [
+        0,
+        1,
+        0
+      ],
+      "passed": true,
+      "fixed": false
+    },
+    {
+      "name": "all individual alarms clear without reset",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true,
+      "fixed": false
+    },
+    {
+      "name": "whole outdoor cannot auto-recover150s later",
+      "actual": [
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "fixed": false
+    },
+    {
+      "name": "both low alarms stop whole outdoor",
+      "actual": [
+        1,
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "passed": true,
+      "fixed": true
+    },
+    {
+      "name": "individual low alarm auto-clears",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true,
+      "fixed": true
+    },
+    {
+      "name": "only one recovered still holds whole outdoor",
+      "actual": [
+        1,
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "passed": true,
+      "fixed": true
+    },
+    {
+      "name": "all individual alarms clear without reset",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true,
+      "fixed": true
+    },
+    {
+      "name": "whole outdoor cannot auto-recover150s later",
+      "actual": [
+        1,
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "passed": true,
+      "fixed": true
+    },
+    {
+      "name": "renewed output requests cannot defeat latch",
+      "actual": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "existing fault status bit4 remains set",
+      "actual": 0,
+      "expected": 16,
+      "passed": false
+    }
+  ],
+  "error": "Traceback (most recent call last):\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\test_all_comp_latch_v1266_20261203.py\", line 210, in main\n    focused()\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\test_all_comp_latch_v1266_20261203.py\", line 77, in focused\n    ck('existing fault status bit4 remains set', f.p(1481) & 16, 16)\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\test_all_comp_latch_v1266_20261203.py\", line 16, in ck\n    assert row['passed'], row\n           ~~~^^^^^^^^^^\nAssertionError: {'name': 'existing fault status bit4 remains set', 'actual': 0, 'expected': 16, 'passed': False}\n",
+  "count": 12
+}

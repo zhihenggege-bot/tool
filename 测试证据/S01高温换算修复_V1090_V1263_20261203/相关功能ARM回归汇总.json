@@ -1,0 +1,37 @@
+{
+  "hardware_access": false,
+  "flashed": false,
+  "passed": true,
+  "images": {
+    "PSC330_V10.90_PRODUCTION.axf": "ea38b3cca27563b9ce7d33cec14b22e22ccb09c524c059085749a09e87013788",
+    "PSC316_V12.63_PRODUCTION.axf": "872911eea9a6ad732132ce39e886acd50af194c39651436f905687e1b02ee042"
+  },
+  "suites": [
+    {
+      "name": "optional_ntc",
+      "count": 97,
+      "passed": true
+    },
+    {
+      "name": "pid",
+      "count": 308,
+      "passed": true
+    },
+    {
+      "name": "fan_clock",
+      "count": 520,
+      "passed": true
+    },
+    {
+      "name": "S02_S04",
+      "count": 349,
+      "passed": true
+    },
+    {
+      "name": "S05",
+      "count": 102,
+      "passed": true
+    }
+  ],
+  "count": 1376
+}

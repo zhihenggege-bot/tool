@@ -1,0 +1,463 @@
+{
+  "hardware_access": false,
+  "passed": true,
+  "checks": [
+    {
+      "label": "cooling150s without reset",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 1,
+      "fixed": false
+    },
+    {
+      "label": "cooling150s without reset",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1,
+      "fixed": true
+    },
+    {
+      "label": "reset only at/below valid recovery",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 1,
+      "temperature": 899
+    },
+    {
+      "label": "reset only at/below valid recovery",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 1,
+      "temperature": 900
+    },
+    {
+      "label": "reset only at/below valid recovery",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1,
+      "temperature": 901
+    },
+    {
+      "label": "reset only at/below valid recovery",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1,
+      "temperature": 1000
+    },
+    {
+      "label": "reset only at/below valid recovery",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1,
+      "temperature": 1100
+    },
+    {
+      "label": "reset only at/below valid recovery",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1,
+      "temperature": 1350
+    },
+    {
+      "label": "reset only at/below valid recovery",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1,
+      "temperature": 9999
+    },
+    {
+      "label": "invalid probe cannot reset high exhaust",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1,
+      "cause": "raw_fault"
+    },
+    {
+      "label": "probe recovery alone cannot reset high exhaust",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1,
+      "cause": "raw_fault"
+    },
+    {
+      "label": "fresh reset after valid cool probe succeeds",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 1,
+      "cause": "raw_fault"
+    },
+    {
+      "label": "invalid probe cannot reset high exhaust",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1,
+      "cause": "confirmed_fault"
+    },
+    {
+      "label": "probe recovery alone cannot reset high exhaust",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1,
+      "cause": "confirmed_fault"
+    },
+    {
+      "label": "fresh reset after valid cool probe succeeds",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 1,
+      "cause": "confirmed_fault"
+    },
+    {
+      "label": "invalid probe cannot reset high exhaust",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1,
+      "cause": "both"
+    },
+    {
+      "label": "probe recovery alone cannot reset high exhaust",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1,
+      "cause": "both"
+    },
+    {
+      "label": "fresh reset after valid cool probe succeeds",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 1,
+      "cause": "both"
+    },
+    {
+      "label": "repeated hot reset retains alarm",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1
+    },
+    {
+      "label": "earlier hot reset does not authorize subsequent cool clear",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1
+    },
+    {
+      "label": "not dependent on old three-event latch",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1
+    },
+    {
+      "label": "matching compressor off healthy partner retained",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true,
+      "system": 1
+    },
+    {
+      "label": "cool valid manual reset clears",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 1
+    },
+    {
+      "label": "existing2s boundary remains untripped",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 1
+    },
+    {
+      "label": "existing next100ms trip retained",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1
+    },
+    {
+      "label": "cooling150s without reset",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 2,
+      "fixed": false
+    },
+    {
+      "label": "cooling150s without reset",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2,
+      "fixed": true
+    },
+    {
+      "label": "reset only at/below valid recovery",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 2,
+      "temperature": 899
+    },
+    {
+      "label": "reset only at/below valid recovery",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 2,
+      "temperature": 900
+    },
+    {
+      "label": "reset only at/below valid recovery",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2,
+      "temperature": 901
+    },
+    {
+      "label": "reset only at/below valid recovery",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2,
+      "temperature": 1000
+    },
+    {
+      "label": "reset only at/below valid recovery",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2,
+      "temperature": 1100
+    },
+    {
+      "label": "reset only at/below valid recovery",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2,
+      "temperature": 1350
+    },
+    {
+      "label": "reset only at/below valid recovery",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2,
+      "temperature": 9999
+    },
+    {
+      "label": "invalid probe cannot reset high exhaust",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2,
+      "cause": "raw_fault"
+    },
+    {
+      "label": "probe recovery alone cannot reset high exhaust",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2,
+      "cause": "raw_fault"
+    },
+    {
+      "label": "fresh reset after valid cool probe succeeds",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 2,
+      "cause": "raw_fault"
+    },
+    {
+      "label": "invalid probe cannot reset high exhaust",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2,
+      "cause": "confirmed_fault"
+    },
+    {
+      "label": "probe recovery alone cannot reset high exhaust",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2,
+      "cause": "confirmed_fault"
+    },
+    {
+      "label": "fresh reset after valid cool probe succeeds",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 2,
+      "cause": "confirmed_fault"
+    },
+    {
+      "label": "invalid probe cannot reset high exhaust",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2,
+      "cause": "both"
+    },
+    {
+      "label": "probe recovery alone cannot reset high exhaust",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2,
+      "cause": "both"
+    },
+    {
+      "label": "fresh reset after valid cool probe succeeds",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 2,
+      "cause": "both"
+    },
+    {
+      "label": "repeated hot reset retains alarm",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2
+    },
+    {
+      "label": "earlier hot reset does not authorize subsequent cool clear",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2
+    },
+    {
+      "label": "not dependent on old three-event latch",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2
+    },
+    {
+      "label": "matching compressor off healthy partner retained",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true,
+      "system": 2
+    },
+    {
+      "label": "cool valid manual reset clears",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 2
+    },
+    {
+      "label": "existing2s boundary remains untripped",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 2
+    },
+    {
+      "label": "existing next100ms trip retained",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2
+    },
+    {
+      "label": "both high exhaust faults stop outdoor unit",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "label": "reset clears only recovered system",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "label": "other system needs own eligible manual reset",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "label": "both restored after valid manual reset",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    }
+  ],
+  "regressions": [
+    {
+      "name": "LP_reset_and_high_pressure",
+      "count": 115
+    },
+    {
+      "name": "S02_S04",
+      "count": 349
+    },
+    {
+      "name": "S05_exhaust_gate_manual_policy",
+      "count": 102
+    },
+    {
+      "name": "fan_clock",
+      "count": 520
+    },
+    {
+      "name": "fourway",
+      "count": 44
+    }
+  ],
+  "count": 1184
+}

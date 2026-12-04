@@ -1,0 +1,30 @@
+--- PSC330RK-V10-内机/User/UserSrc/DispAction.c before
++++ PSC330RK-V10-内机/User/UserSrc/DispAction.c after
+@@ -323,6 +323,16 @@
+ 	}
+ 
+ 	if(OutdoorAmbientAlarmActive())	ErrTotal++;
++    /* V10.91: individual alarms may auto-clear while316 still requires a
++       manual unit reset. Count its live unit-fault bit, not alarm history or
++       ordinary ambient qualification (bits5/7). No control/timing changes. */
++    for(i=1;(i<ModuleNumSet)&&(i<=PSC316_HMI_UNIT_NUM);i++)
++    {
++        if(!UnitCommErr[i] &&
++           ((uint16_t)Parameter[PSC316_FAULT_STATUS_HMI_BASE+i-1] & 0x0010U))
++            ErrTotal++;
++    }
++
+ 	
+ 	if(Innercoil1Err)	ErrTotal++;
+ 	if(Innercoil2Err)	ErrTotal++;
+--- PSC330RK-V10-内机/User/UserHead/User.h before
++++ PSC330RK-V10-内机/User/UserHead/User.h after
+@@ -1674,7 +1674,7 @@
+ #define PSC330_VERSION_MODEL        330
+ #define PSC330_VERSION_MAJOR        10
+ #define PSC316_BUS_BAUD               19200
+-#define PSC330_VERSION_MINOR        90
++#define PSC330_VERSION_MINOR        91
+ #define PSC330_VERSION_YEAR         2026
+ #define PSC330_VERSION_MONTH        12
+ #define PSC330_VERSION_DAY          3

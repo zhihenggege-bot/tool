@@ -1,0 +1,148 @@
+[
+  {
+    "event": {
+      "at": "2026-12-03T10:16:49.417+08:00",
+      "phase": "cooling1 current configuration four compressor GPIO ON",
+      "indoor": {
+        "620": 1
+      },
+      "outdoor": {
+        "1": {},
+        "2": {}
+      },
+      "alarm": 0
+    },
+    "adjacent": [
+      {
+        "at": "2026-12-03T10:16:48.873+08:00",
+        "phase": "cooling1 current configuration four compressor GPIO ON",
+        "faults": {
+          "619": 0,
+          "620": 0,
+          "861": 0
+        },
+        "gpio": {
+          "1": [
+            1,
+            1
+          ],
+          "2": [
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "at": "2026-12-03T10:16:49.417+08:00",
+        "phase": "cooling1 current configuration four compressor GPIO ON",
+        "faults": {
+          "619": 0,
+          "620": 1,
+          "861": 0
+        },
+        "gpio": {
+          "1": [
+            1,
+            1
+          ],
+          "2": [
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "at": "2026-12-03T10:16:49.947+08:00",
+        "phase": "cooling1 current configuration four compressor GPIO ON",
+        "faults": {
+          "619": 0,
+          "620": 0,
+          "861": 0
+        },
+        "gpio": {
+          "1": [
+            1,
+            1
+          ],
+          "2": [
+            0,
+            0
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "event": {
+      "at": "2026-12-03T10:20:04.594+08:00",
+      "phase": "cooling1 all compressor GPIO OFF",
+      "indoor": {
+        "619": 1
+      },
+      "outdoor": {
+        "1": {},
+        "2": {}
+      },
+      "alarm": 0
+    },
+    "adjacent": [
+      {
+        "at": "2026-12-03T10:20:04.070+08:00",
+        "phase": "cooling1 all compressor GPIO OFF",
+        "faults": {
+          "619": 0,
+          "620": 0,
+          "861": 0
+        },
+        "gpio": {
+          "1": [
+            0,
+            0
+          ],
+          "2": [
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "at": "2026-12-03T10:20:04.594+08:00",
+        "phase": "cooling1 all compressor GPIO OFF",
+        "faults": {
+          "619": 1,
+          "620": 0,
+          "861": 0
+        },
+        "gpio": {
+          "1": [
+            0,
+            0
+          ],
+          "2": [
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "at": "2026-12-03T10:20:05.123+08:00",
+        "phase": "cooling1 all compressor GPIO OFF",
+        "faults": {
+          "619": 0,
+          "620": 0,
+          "861": 0
+        },
+        "gpio": {
+          "1": [
+            0,
+            0
+          ],
+          "2": [
+            1,
+            0
+          ]
+        }
+      }
+    ]
+  }
+]

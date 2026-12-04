@@ -1,0 +1,267 @@
+{
+  "hardware_access": false,
+  "passed": true,
+  "checks": [
+    {
+      "name": "reset ignores uninstalled/disabled system probes",
+      "actual": [
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "pressure_mode": 0,
+      "disabled_system": null
+    },
+    {
+      "name": "reset ignores uninstalled/disabled system probes",
+      "actual": [
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "pressure_mode": 0,
+      "disabled_system": 0
+    },
+    {
+      "name": "reset ignores uninstalled/disabled system probes",
+      "actual": [
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "pressure_mode": 0,
+      "disabled_system": 1
+    },
+    {
+      "name": "reset ignores uninstalled/disabled system probes",
+      "actual": [
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "pressure_mode": 1,
+      "disabled_system": null
+    },
+    {
+      "name": "reset ignores uninstalled/disabled system probes",
+      "actual": [
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "pressure_mode": 1,
+      "disabled_system": 0
+    },
+    {
+      "name": "reset ignores uninstalled/disabled system probes",
+      "actual": [
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "pressure_mode": 1,
+      "disabled_system": 1
+    },
+    {
+      "name": "reset ignores uninstalled/disabled system probes",
+      "actual": [
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "pressure_mode": 2,
+      "disabled_system": null
+    },
+    {
+      "name": "reset ignores uninstalled/disabled system probes",
+      "actual": [
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "pressure_mode": 2,
+      "disabled_system": 0
+    },
+    {
+      "name": "reset ignores uninstalled/disabled system probes",
+      "actual": [
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "pressure_mode": 2,
+      "disabled_system": 1
+    },
+    {
+      "name": "other active unit protection rejects unlock",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "fault": "communication"
+    },
+    {
+      "name": "unit protection recovery cannot reuse earlier reset",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "fault": "communication"
+    },
+    {
+      "name": "new reset after unit protection repaired succeeds",
+      "actual": [
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "fault": "communication"
+    },
+    {
+      "name": "other active unit protection rejects unlock",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "fault": "ambient"
+    },
+    {
+      "name": "unit protection recovery cannot reuse earlier reset",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "fault": "ambient"
+    },
+    {
+      "name": "new reset after unit protection repaired succeeds",
+      "actual": [
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "fault": "ambient"
+    },
+    {
+      "name": "other active unit protection rejects unlock",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "fault": "fan"
+    },
+    {
+      "name": "unit protection recovery cannot reuse earlier reset",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "fault": "fan"
+    },
+    {
+      "name": "new reset after unit protection repaired succeeds",
+      "actual": [
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "fault": "fan"
+    },
+    {
+      "name": "other active unit protection rejects unlock",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "fault": "emergency"
+    },
+    {
+      "name": "unit protection recovery cannot reuse earlier reset",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "fault": "emergency"
+    },
+    {
+      "name": "new reset after unit protection repaired succeeds",
+      "actual": [
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "fault": "emergency"
+    }
+  ],
+  "count": 21
+}

@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "source_inventory_matches": true,
+  "artifact_hashes_match": true,
+  "checks": 1294,
+  "changed_sources": [
+    "PSC316RK-V12-外机/WELLTHINKER/User/ErrorCheck.c",
+    "PSC316RK-V12-外机/WELLTHINKER/User/User.h"
+  ],
+  "flashed": false,
+  "hardware_access": false,
+  "preserved_original_line_endings": {
+    "PSC316RK-V12-外机/WELLTHINKER/User/ErrorCheck.c": {
+      "original_bare_lf": 17,
+      "current_bare_lf": 17,
+      "original_crlf": 1002,
+      "current_crlf": 1036
+    },
+    "PSC316RK-V12-外机/WELLTHINKER/User/User.h": {
+      "original_bare_lf": 0,
+      "current_bare_lf": 0,
+      "original_crlf": 1016,
+      "current_crlf": 1016
+    }
+  },
+  "note": "Initial verifier incorrectly required all original lines to be CRLF; original files already contain bare LF. Corrected verifier checks that original bare-LF counts are preserved. No firmware edit or rebuild resulted.",
+  "test_scripts": {
+    "build_all_comp_latch_v1266_20261203.py": "e1eb54aefcb8c7254b7687bc6125c84681167acf0300f54f07068792b63accda",
+    "test_all_comp_latch_v1266_20261203.py": "68665c41e0a72cce5e1eae69da6f1dca3aa145500044a2e8b2c9ad160f8e02b1"
+  }
+}

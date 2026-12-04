@@ -1,0 +1,114 @@
+{
+  "hardware_access": false,
+  "firmware_changed": false,
+  "current_source_matches_manifest": true,
+  "image": "D:\\Companty\\WEll thinker\\F\\code\\.codex-tmp\\lp_reset_v1264_20261203\\PRODUCTION\\PSC316_V12.64_PRODUCTION.axf",
+  "rows": [
+    {
+      "case": "both_low_pressure",
+      "before": {
+        "comp_faults": [
+          1,
+          1
+        ],
+        "unit_fault": 1,
+        "faults": {
+          "600": 1,
+          "601": 1,
+          "612": 0,
+          "615": 0,
+          "616": 0
+        }
+      },
+      "after_input_recovery_without_reset": {
+        "comp_faults": [
+          0,
+          0
+        ],
+        "unit_fault": 0,
+        "reset_command": 0,
+        "faults": {
+          "600": 0,
+          "601": 0,
+          "612": 0,
+          "615": 0,
+          "616": 0
+        }
+      },
+      "conclusion": "unit-level fault clears automatically; no all-compressors-failed reset latch"
+    },
+    {
+      "case": "both_exhaust_probes",
+      "before": {
+        "comp_faults": [
+          1,
+          1
+        ],
+        "unit_fault": 1,
+        "faults": {
+          "600": 0,
+          "601": 0,
+          "612": 0,
+          "615": 1,
+          "616": 1
+        }
+      },
+      "after_input_recovery_without_reset": {
+        "comp_faults": [
+          0,
+          0
+        ],
+        "unit_fault": 0,
+        "reset_command": 0,
+        "faults": {
+          "600": 0,
+          "601": 0,
+          "612": 0,
+          "615": 0,
+          "616": 0
+        }
+      },
+      "conclusion": "unit-level fault clears automatically; no all-compressors-failed reset latch"
+    },
+    {
+      "case": "ambient_probe",
+      "before": {
+        "comp_faults": [
+          1,
+          1
+        ],
+        "unit_fault": 1,
+        "faults": {
+          "600": 0,
+          "601": 0,
+          "612": 1,
+          "615": 0,
+          "616": 0
+        }
+      },
+      "after_input_recovery_without_reset": {
+        "comp_faults": [
+          0,
+          0
+        ],
+        "unit_fault": 0,
+        "reset_command": 0,
+        "faults": {
+          "600": 0,
+          "601": 0,
+          "612": 0,
+          "615": 0,
+          "616": 0
+        }
+      },
+      "conclusion": "unit-level fault clears automatically; no all-compressors-failed reset latch"
+    },
+    {
+      "case": "exhaust_high_temperature",
+      "before": 1,
+      "after_cooling_without_reset": 0,
+      "conclusion": "before three-event latch, high exhaust auto-clears below recovery temperature"
+    }
+  ],
+  "note": "These are observed differences, not all requirements passed. Board evidence separately proves LP raw-terminal trip about8s due to3s DI+5s confirmation. No new board run in this audit."
+}

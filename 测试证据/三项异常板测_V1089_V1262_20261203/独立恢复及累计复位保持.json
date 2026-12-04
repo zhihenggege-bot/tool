@@ -1,0 +1,151 @@
+{
+  "started": "2026-12-03T09:23:51.945+08:00",
+  "passed": true,
+  "software_reset_only": true,
+  "actual_power_cycle": false,
+  "boards": [
+    {
+      "board": "外机1",
+      "verified_bytes": 84300,
+      "configuration_differences": {},
+      "unexpected_configuration_differences": {},
+      "runtime_unsaved_seconds": 0,
+      "runtime_before_reset": {
+        "compressors": [
+          579147,
+          579170
+        ],
+        "fans": [
+          89360,
+          92169
+        ]
+      },
+      "runtime_sequence": 1838,
+      "ambient_offset_restored": 0,
+      "runtime_after_reset": {
+        "compressors": [
+          579147,
+          579170
+        ],
+        "fans": [
+          89360,
+          92169
+        ]
+      },
+      "gpio_after_reset": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "board": "外机2",
+      "verified_bytes": 84300,
+      "configuration_differences": {},
+      "unexpected_configuration_differences": {},
+      "runtime_unsaved_seconds": 0,
+      "runtime_before_reset": {
+        "compressors": [
+          613836,
+          613851
+        ],
+        "fans": [
+          97542,
+          95286
+        ]
+      },
+      "runtime_sequence": 2424,
+      "ambient_offset_restored": 0,
+      "runtime_after_reset": {
+        "compressors": [
+          613836,
+          613851
+        ],
+        "fans": [
+          97542,
+          95286
+        ]
+      },
+      "gpio_after_reset": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "board": "330",
+      "verified_bytes": 145248,
+      "configuration_differences": {},
+      "unexpected_configuration_differences": {},
+      "changed_settings_saved_shadow_matches": true,
+      "extended_restored": {
+        "41": 30,
+        "1298": 300,
+        "1299": 0,
+        "1300": 0,
+        "1345": 0
+      }
+    }
+  ],
+  "source_inventory_matches_verified_images": true,
+  "final_modbus": {
+    "119": 0,
+    "398": 0,
+    "709": 0,
+    "710": 0,
+    "861": 0,
+    "1298": 300,
+    "1299": 0,
+    "1300": 0,
+    "1345": 0,
+    "2602": 8,
+    "2603": 54859,
+    "2604": 8,
+    "2605": 54882,
+    "2606": 9,
+    "2607": 24012,
+    "2608": 9,
+    "2609": 24027,
+    "2670": 2,
+    "2671": 6923,
+    "2672": 2,
+    "2673": 6363,
+    "2876": 1,
+    "2877": 23824,
+    "2878": 1,
+    "2879": 26633,
+    "2880": 1,
+    "2881": 32006,
+    "2882": 1,
+    "2883": 29750,
+    "2622": 330,
+    "2623": 10,
+    "2624": 89,
+    "2625": 2026,
+    "2626": 12,
+    "2627": 2,
+    "2628": 316,
+    "2629": 12,
+    "2630": 62,
+    "2631": 2026,
+    "2632": 12,
+    "2633": 2,
+    "2634": 316,
+    "2635": 12,
+    "2636": 62,
+    "2637": 2026,
+    "2638": 12,
+    "2639": 2
+  },
+  "finished": "2026-12-03T09:24:41.049+08:00"
+}

@@ -1,0 +1,1060 @@
+{
+  "hardware_access": false,
+  "passed": false,
+  "checks": [
+    {
+      "name": "both low alarms stop whole outdoor",
+      "actual": [
+        1,
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "passed": true,
+      "fixed": false
+    },
+    {
+      "name": "individual low alarm auto-clears",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true,
+      "fixed": false
+    },
+    {
+      "name": "only one recovered still holds whole outdoor",
+      "actual": [
+        0,
+        1,
+        0
+      ],
+      "expected": [
+        0,
+        1,
+        0
+      ],
+      "passed": true,
+      "fixed": false
+    },
+    {
+      "name": "all individual alarms clear without reset",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true,
+      "fixed": false
+    },
+    {
+      "name": "whole outdoor cannot auto-recover150s later",
+      "actual": [
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "fixed": false
+    },
+    {
+      "name": "both low alarms stop whole outdoor",
+      "actual": [
+        1,
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "passed": true,
+      "fixed": true
+    },
+    {
+      "name": "individual low alarm auto-clears",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true,
+      "fixed": true
+    },
+    {
+      "name": "only one recovered still holds whole outdoor",
+      "actual": [
+        1,
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "passed": true,
+      "fixed": true
+    },
+    {
+      "name": "all individual alarms clear without reset",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true,
+      "fixed": true
+    },
+    {
+      "name": "whole outdoor cannot auto-recover150s later",
+      "actual": [
+        1,
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "passed": true,
+      "fixed": true
+    },
+    {
+      "name": "renewed output requests cannot defeat latch",
+      "actual": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "existing fault status bit4 remains set",
+      "actual": 16,
+      "expected": 16,
+      "passed": true
+    },
+    {
+      "name": "fresh reset after complete repair clears latch",
+      "actual": [
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "active fault rejects repeated reset",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "remaining": 0
+    },
+    {
+      "name": "earlier reset not applied after subsequent recovery",
+      "actual": [
+        1,
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "passed": true,
+      "remaining": 0
+    },
+    {
+      "name": "new eligible reset succeeds",
+      "actual": [
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "remaining": 0
+    },
+    {
+      "name": "active fault rejects repeated reset",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "remaining": 1
+    },
+    {
+      "name": "earlier reset not applied after subsequent recovery",
+      "actual": [
+        1,
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "passed": true,
+      "remaining": 1
+    },
+    {
+      "name": "new eligible reset succeeds",
+      "actual": [
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "remaining": 1
+    },
+    {
+      "name": "active fault rejects repeated reset",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "remaining": 2
+    },
+    {
+      "name": "earlier reset not applied after subsequent recovery",
+      "actual": [
+        1,
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "passed": true,
+      "remaining": 2
+    },
+    {
+      "name": "new eligible reset succeeds",
+      "actual": [
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "remaining": 2
+    },
+    {
+      "name": "two probe faults latch whole outdoor",
+      "actual": [
+        1,
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "passed": true,
+      "channels": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "raw invalid probes reject reset despite cleared counters",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channels": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "probe alarm recovery is still automatic",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true,
+      "channels": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "repaired probes still require new unit reset",
+      "actual": [
+        1,
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "passed": true,
+      "channels": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "repaired probe reset unlocks whole outdoor",
+      "actual": [
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "channels": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "two probe faults latch whole outdoor",
+      "actual": [
+        1,
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "passed": true,
+      "channels": [
+        2,
+        3
+      ]
+    },
+    {
+      "name": "raw invalid probes reject reset despite cleared counters",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channels": [
+        2,
+        3
+      ]
+    },
+    {
+      "name": "probe alarm recovery is still automatic",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true,
+      "channels": [
+        2,
+        3
+      ]
+    },
+    {
+      "name": "repaired probes still require new unit reset",
+      "actual": [
+        1,
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "passed": true,
+      "channels": [
+        2,
+        3
+      ]
+    },
+    {
+      "name": "repaired probe reset unlocks whole outdoor",
+      "actual": [
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "channels": [
+        2,
+        3
+      ]
+    },
+    {
+      "name": "two probe faults latch whole outdoor",
+      "actual": [
+        1,
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "passed": true,
+      "channels": [
+        7,
+        8
+      ]
+    },
+    {
+      "name": "raw invalid probes reject reset despite cleared counters",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channels": [
+        7,
+        8
+      ]
+    },
+    {
+      "name": "probe alarm recovery is still automatic",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true,
+      "channels": [
+        7,
+        8
+      ]
+    },
+    {
+      "name": "repaired probes still require new unit reset",
+      "actual": [
+        1,
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "passed": true,
+      "channels": [
+        7,
+        8
+      ]
+    },
+    {
+      "name": "repaired probe reset unlocks whole outdoor",
+      "actual": [
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "channels": [
+        7,
+        8
+      ]
+    },
+    {
+      "name": "two probe faults latch whole outdoor",
+      "actual": [
+        1,
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "passed": true,
+      "channels": [
+        9,
+        10
+      ]
+    },
+    {
+      "name": "raw invalid probes reject reset despite cleared counters",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channels": [
+        9,
+        10
+      ]
+    },
+    {
+      "name": "probe alarm recovery is still automatic",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true,
+      "channels": [
+        9,
+        10
+      ]
+    },
+    {
+      "name": "repaired probes still require new unit reset",
+      "actual": [
+        1,
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "passed": true,
+      "channels": [
+        9,
+        10
+      ]
+    },
+    {
+      "name": "repaired probe reset unlocks whole outdoor",
+      "actual": [
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "channels": [
+        9,
+        10
+      ]
+    },
+    {
+      "name": "two probe faults latch whole outdoor",
+      "actual": [
+        1,
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "passed": true,
+      "channels": [
+        11,
+        12
+      ]
+    },
+    {
+      "name": "raw invalid probes reject reset despite cleared counters",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channels": [
+        11,
+        12
+      ]
+    },
+    {
+      "name": "probe alarm recovery is still automatic",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true,
+      "channels": [
+        11,
+        12
+      ]
+    },
+    {
+      "name": "repaired probes still require new unit reset",
+      "actual": [
+        1,
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "passed": true,
+      "channels": [
+        11,
+        12
+      ]
+    },
+    {
+      "name": "repaired probe reset unlocks whole outdoor",
+      "actual": [
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "channels": [
+        11,
+        12
+      ]
+    },
+    {
+      "name": "two probe faults latch whole outdoor",
+      "actual": [
+        1,
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "passed": true,
+      "channels": [
+        2,
+        10
+      ]
+    },
+    {
+      "name": "raw invalid probes reject reset despite cleared counters",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channels": [
+        2,
+        10
+      ]
+    },
+    {
+      "name": "probe alarm recovery is still automatic",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true,
+      "channels": [
+        2,
+        10
+      ]
+    },
+    {
+      "name": "repaired probes still require new unit reset",
+      "actual": [
+        1,
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "passed": true,
+      "channels": [
+        2,
+        10
+      ]
+    },
+    {
+      "name": "repaired probe reset unlocks whole outdoor",
+      "actual": [
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "channels": [
+        2,
+        10
+      ]
+    },
+    {
+      "name": "unconfirmed live invalid input cannot unlock",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "cause": "raw_low"
+    },
+    {
+      "name": "unconfirmed live invalid input cannot unlock",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "cause": "custom_low"
+    },
+    {
+      "name": "unconfirmed live invalid input cannot unlock",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "cause": "disabled_low"
+    },
+    {
+      "name": "unconfirmed live invalid input cannot unlock",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "cause": "sentinel_low"
+    },
+    {
+      "name": "unconfirmed live invalid input cannot unlock",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "cause": "raw_high"
+    },
+    {
+      "name": "unconfirmed live invalid input cannot unlock",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "cause": "custom_high"
+    },
+    {
+      "name": "unconfirmed live invalid input cannot unlock",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "cause": "zero_span_high"
+    },
+    {
+      "name": "unconfirmed live invalid input cannot unlock",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "cause": "sentinel_high"
+    },
+    {
+      "name": "unconfirmed live invalid input cannot unlock",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "cause": "ambient"
+    },
+    {
+      "name": "unconfirmed live invalid input cannot unlock",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "cause": "fin"
+    },
+    {
+      "name": "unconfirmed live invalid input cannot unlock",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "cause": "exhaust"
+    },
+    {
+      "name": "unconfirmed live invalid input cannot unlock",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "cause": "suction"
+    },
+    {
+      "name": "single fault leaves healthy partner available",
+      "actual": [
+        1,
+        0,
+        0
+      ],
+      "expected": [
+        1,
+        0,
+        0
+      ],
+      "passed": true,
+      "system": 1
+    },
+    {
+      "name": "single low fault retains original automatic recovery",
+      "actual": [
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "system": 1
+    },
+    {
+      "name": "one enabled compressor fault is all configured failed",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1
+    },
+    {
+      "name": "disabled partner does not bypass latch",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 1
+    },
+    {
+      "name": "one enabled healthy compressor can be reset",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 1
+    },
+    {
+      "name": "single fault leaves healthy partner available",
+      "actual": [
+        0,
+        1,
+        0
+      ],
+      "expected": [
+        0,
+        1,
+        0
+      ],
+      "passed": true,
+      "system": 2
+    },
+    {
+      "name": "single low fault retains original automatic recovery",
+      "actual": [
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "system": 2
+    },
+    {
+      "name": "one enabled compressor fault is all configured failed",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2
+    },
+    {
+      "name": "disabled partner does not bypass latch",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "system": 2
+    },
+    {
+      "name": "one enabled healthy compressor can be reset",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "system": 2
+    },
+    {
+      "name": "configuration/initialization is not manual reset",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "cause": "disable_unit"
+    },
+    {
+      "name": "configuration/initialization is not manual reset",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "cause": "disable_both"
+    },
+    {
+      "name": "zero enabled compressors cannot release latch",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "configuration/initialization is not manual reset",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "cause": "mode_switch"
+    },
+    {
+      "name": "configuration/initialization is not manual reset",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "cause": "startup_reset99"
+    },
+    {
+      "name": "unit-only fault still stops whole outdoor",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "kind": "ambient"
+    },
+    {
+      "name": "unit-only recovery policy unchanged",
+      "actual": [
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "kind": "ambient"
+    },
+    {
+      "name": "unit-only fault still stops whole outdoor",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "kind": "communication"
+    },
+    {
+      "name": "unit-only recovery policy unchanged",
+      "actual": [
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "kind": "communication"
+    },
+    {
+      "name": "shared low sensor faults both systems",
+      "actual": [
+        1,
+        0,
+        0
+      ],
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "passed": false,
+      "pressure_mode": 1
+    }
+  ],
+  "error": "Traceback (most recent call last):\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\test_all_comp_latch_v1266_20261203.py\", line 210, in main\n    focused()\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\test_all_comp_latch_v1266_20261203.py\", line 185, in focused\n    ck('shared low sensor faults both systems', layer(f), [1, 1, 1], pressure_mode=mode)\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\test_all_comp_latch_v1266_20261203.py\", line 16, in ck\n    assert row['passed'], row\n           ~~~^^^^^^^^^^\nAssertionError: {'name': 'shared low sensor faults both systems', 'actual': [1, 0, 0], 'expected': [1, 1, 1], 'passed': False, 'pressure_mode': 1}\n",
+  "count": 84
+}

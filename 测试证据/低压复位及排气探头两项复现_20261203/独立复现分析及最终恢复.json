@@ -1,0 +1,474 @@
+{
+  "source": "板测_1796274243614191600.json",
+  "sequence_completed": true,
+  "error": null,
+  "firmware_modified": false,
+  "actual_loaded_machinery": false,
+  "boards": [
+    {
+      "name": "330",
+      "verified_image_bytes": 145236,
+      "image_sha256": "385291986c804cd84f823336eb0d38e72d6721ce0af0150700520e40282fd478",
+      "unexpected_setting_differences": {},
+      "faults": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "state": {
+        "398": 0,
+        "709": 0,
+        "710": 0,
+        "861": 0,
+        "1298": 300,
+        "1299": 0,
+        "1300": 0
+      }
+    },
+    {
+      "name": "外机1",
+      "verified_image_bytes": 84316,
+      "image_sha256": "5c40eb6e0eecdb8809ea6f0624c7df75667d5154bc2d31db0fcf528dc67a88e7",
+      "unexpected_setting_differences": {},
+      "faults": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "gpio": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "外机2",
+      "verified_image_bytes": 84316,
+      "image_sha256": "5c40eb6e0eecdb8809ea6f0624c7df75667d5154bc2d31db0fcf528dc67a88e7",
+      "unexpected_setting_differences": {},
+      "faults": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "gpio": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "LP": [
+    {
+      "unit": 1,
+      "alarm_at": "2026-12-03T13:13:05.465+08:00",
+      "reset_at": "2026-12-03T13:13:10.279+08:00",
+      "cleared_at": "2026-12-03T13:13:10.481+08:00",
+      "restart_at": "2026-12-03T13:15:24.496+08:00",
+      "retrip_at": "2026-12-03T13:16:30.727+08:00",
+      "actual_off_s": 139.625,
+      "restart_to_retrip_s": 66.234,
+      "still_active_on_restart": true,
+      "healthy_partner_always_on": true,
+      "observation_gap_s": 0.6100000000005821,
+      "gpio_off_at": "2026-12-03T13:13:04.877+08:00"
+    },
+    {
+      "unit": 2,
+      "alarm_at": "2026-12-03T13:13:04.961+08:00",
+      "reset_at": "2026-12-03T13:13:10.279+08:00",
+      "cleared_at": "2026-12-03T13:13:10.565+08:00",
+      "restart_at": "2026-12-03T13:15:56.889+08:00",
+      "retrip_at": "2026-12-03T13:17:02.624+08:00",
+      "actual_off_s": 171.922,
+      "restart_to_retrip_s": 65.735,
+      "still_active_on_restart": true,
+      "healthy_partner_always_on": true,
+      "observation_gap_s": 0.6100000000005821,
+      "gpio_off_at": "2026-12-03T13:13:04.961+08:00"
+    }
+  ],
+  "probe": [
+    {
+      "label": "original multi-probe capture running probe",
+      "dense": false,
+      "trace": "板测_1796274243614191600_外机2_1796275194762535600_原始采样.jsonl",
+      "held": false,
+      "alarm_falls": 6,
+      "normal_status_samples": 3,
+      "normal_status_examples": [
+        {
+          "at": "2026-12-03T13:20:21.135+08:00",
+          "t": 43834.296,
+          "where": "pre_injection",
+          "raw3": 1564,
+          "status9": 0,
+          "count9": 0,
+          "err9": 0,
+          "alarm615": 0,
+          "reset1402": 0
+        },
+        {
+          "at": "2026-12-03T13:20:27.008+08:00",
+          "t": 43840.171,
+          "where": "pre_injection",
+          "raw3": 1564,
+          "status9": 0,
+          "count9": 0,
+          "err9": 0,
+          "alarm615": 0,
+          "reset1402": 0
+        },
+        {
+          "at": "2026-12-03T13:20:46.668+08:00",
+          "t": 43859.843,
+          "where": "pre_injection",
+          "raw3": 1565,
+          "status9": 0,
+          "count9": 0,
+          "err9": 0,
+          "alarm615": 0,
+          "reset1402": 0
+        }
+      ],
+      "counter_drops": [
+        {
+          "before": {
+            "at": "2026-12-03T13:20:11.301+08:00",
+            "t": 43824.468,
+            "where": "pre_injection",
+            "raw3": 0,
+            "status9": 1,
+            "count9": 50,
+            "err9": 1,
+            "alarm615": 1,
+            "reset1402": 0
+          },
+          "after": {
+            "at": "2026-12-03T13:20:11.331+08:00",
+            "t": 43824.5,
+            "where": "pre_injection",
+            "raw3": 0,
+            "status9": 1,
+            "count9": 1,
+            "err9": 0,
+            "alarm615": 0,
+            "reset1402": 0
+          }
+        },
+        {
+          "before": {
+            "at": "2026-12-03T13:20:21.119+08:00",
+            "t": 43834.281,
+            "where": "after_sample",
+            "raw3": 0,
+            "status9": 1,
+            "count9": 50,
+            "err9": 1,
+            "alarm615": 0,
+            "reset1402": 0
+          },
+          "after": {
+            "at": "2026-12-03T13:20:21.135+08:00",
+            "t": 43834.296,
+            "where": "pre_injection",
+            "raw3": 1564,
+            "status9": 0,
+            "count9": 0,
+            "err9": 0,
+            "alarm615": 0,
+            "reset1402": 0
+          }
+        },
+        {
+          "before": {
+            "at": "2026-12-03T13:20:26.984+08:00",
+            "t": 43840.156,
+            "where": "after_sample",
+            "raw3": 0,
+            "status9": 1,
+            "count9": 50,
+            "err9": 1,
+            "alarm615": 1,
+            "reset1402": 0
+          },
+          "after": {
+            "at": "2026-12-03T13:20:27.008+08:00",
+            "t": 43840.171,
+            "where": "pre_injection",
+            "raw3": 1564,
+            "status9": 0,
+            "count9": 0,
+            "err9": 0,
+            "alarm615": 0,
+            "reset1402": 0
+          }
+        },
+        {
+          "before": {
+            "at": "2026-12-03T13:20:33.109+08:00",
+            "t": 43846.281,
+            "where": "pre_injection",
+            "raw3": 0,
+            "status9": 1,
+            "count9": 50,
+            "err9": 1,
+            "alarm615": 1,
+            "reset1402": 0
+          },
+          "after": {
+            "at": "2026-12-03T13:20:33.140+08:00",
+            "t": 43846.312,
+            "where": "pre_injection",
+            "raw3": 0,
+            "status9": 1,
+            "count9": 1,
+            "err9": 0,
+            "alarm615": 0,
+            "reset1402": 0
+          }
+        },
+        {
+          "before": {
+            "at": "2026-12-03T13:20:46.644+08:00",
+            "t": 43859.812,
+            "where": "after_sample",
+            "raw3": 0,
+            "status9": 1,
+            "count9": 50,
+            "err9": 1,
+            "alarm615": 1,
+            "reset1402": 0
+          },
+          "after": {
+            "at": "2026-12-03T13:20:46.668+08:00",
+            "t": 43859.843,
+            "where": "pre_injection",
+            "raw3": 1565,
+            "status9": 0,
+            "count9": 0,
+            "err9": 0,
+            "alarm615": 0,
+            "reset1402": 0
+          }
+        },
+        {
+          "before": {
+            "at": "2026-12-03T13:20:48.829+08:00",
+            "t": 43862.0,
+            "where": "pre_injection",
+            "raw3": 0,
+            "status9": 1,
+            "count9": 22,
+            "err9": 0,
+            "alarm615": 0,
+            "reset1402": 0
+          },
+          "after": {
+            "at": "2026-12-03T13:20:48.860+08:00",
+            "t": 43862.031,
+            "where": "pre_injection",
+            "raw3": 0,
+            "status9": 1,
+            "count9": 0,
+            "err9": 0,
+            "alarm615": 0,
+            "reset1402": 0
+          }
+        },
+        {
+          "before": {
+            "at": "2026-12-03T13:20:52.769+08:00",
+            "t": 43865.937,
+            "where": "pre_injection",
+            "raw3": 0,
+            "status9": 1,
+            "count9": 39,
+            "err9": 0,
+            "alarm615": 0,
+            "reset1402": 0
+          },
+          "after": {
+            "at": "2026-12-03T13:20:52.800+08:00",
+            "t": 43865.968,
+            "where": "pre_injection",
+            "raw3": 0,
+            "status9": 1,
+            "count9": 0,
+            "err9": 0,
+            "alarm615": 0,
+            "reset1402": 0
+          }
+        },
+        {
+          "before": {
+            "at": "2026-12-03T13:21:08.443+08:00",
+            "t": 43881.609,
+            "where": "pre_injection",
+            "raw3": 0,
+            "status9": 1,
+            "count9": 50,
+            "err9": 1,
+            "alarm615": 1,
+            "reset1402": 0
+          },
+          "after": {
+            "at": "2026-12-03T13:21:08.474+08:00",
+            "t": 43881.64,
+            "where": "pre_injection",
+            "raw3": 0,
+            "status9": 1,
+            "count9": 0,
+            "err9": 0,
+            "alarm615": 0,
+            "reset1402": 0
+          }
+        }
+      ],
+      "all_reset_commands_zero": true,
+      "max_injection_gap_s": 0.10899999999674037,
+      "affected_GPIO_off_after8s": true,
+      "healthy_partner_GPIO_on": true,
+      "micro_trace": "板测_1796274243614191600_外机2_1796275194762535600_原始采样_高速保护链.jsonl"
+    },
+    {
+      "label": "dense running probe",
+      "dense": true,
+      "trace": "板测_1796274243614191600_外机2_1796275372189272500_原始采样.jsonl",
+      "held": false,
+      "alarm_falls": 1,
+      "normal_status_samples": 0,
+      "normal_status_examples": [],
+      "counter_drops": [
+        {
+          "before": {
+            "at": "2026-12-03T13:23:33.900+08:00",
+            "t": 44027.062,
+            "where": "pre_injection",
+            "raw3": 0,
+            "status9": 1,
+            "count9": 50,
+            "err9": 1,
+            "alarm615": 1,
+            "reset1402": 0
+          },
+          "after": {
+            "at": "2026-12-03T13:23:33.931+08:00",
+            "t": 44027.093,
+            "where": "pre_injection",
+            "raw3": 0,
+            "status9": 1,
+            "count9": 0,
+            "err9": 0,
+            "alarm615": 0,
+            "reset1402": 0
+          }
+        }
+      ],
+      "all_reset_commands_zero": true,
+      "max_injection_gap_s": 0.07899999999790452,
+      "affected_GPIO_off_after8s": true,
+      "healthy_partner_GPIO_on": true,
+      "micro_trace": "板测_1796274243614191600_外机2_1796275372189272500_原始采样_高速保护链.jsonl"
+    }
+  ],
+  "sources_match_image_manifest": true,
+  "final_independent_readback_at": "2026-12-03T13:29:43.527+08:00",
+  "conclusions": {
+    "LP_RESET": "confirmed firmware defect: reset clears active LP, restarted DO while low input remains active; detection reasserts after startup mask",
+    "EXHAUST_PROBE": "alarm clearing reproduced with transient valid raw input/status and confirmation counter reset; ADC simulation continuity caused the observed discrepancy; no new firmware hold defect established",
+    "continuous_invalid_board_acceptance": false,
+    "note": "Both sampled input methods had interruptions. Dense capture is not counted as a continuous-invalid board acceptance pass. Current ARM continuously-invalid100s comparison is separate."
+  }
+}

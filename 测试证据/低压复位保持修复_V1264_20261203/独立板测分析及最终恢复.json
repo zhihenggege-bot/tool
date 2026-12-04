@@ -1,0 +1,331 @@
+{
+  "started": "2026-12-03T14:12:03.850+08:00",
+  "source": "板测_1796276850478635800.json",
+  "passed": true,
+  "checks": {
+    "sequence_complete": true,
+    "two_LP_system_cases_complete": true,
+    "continuous_probe_complete": true,
+    "four_board_system_LP_acceptances": true,
+    "independent_probe_trace_pass": true,
+    "production_mode_all_samples": true,
+    "three_board_final_restore": true,
+    "source_matches_manifest": true
+  },
+  "LP": [
+    {
+      "unit": 1,
+      "system": 1,
+      "alarm_address": 600,
+      "first_alarm": "2026-12-03T13:56:32.835+08:00",
+      "protected_until": "2026-12-03T13:59:03.320+08:00",
+      "active_hold_s": 150.485,
+      "resets": [
+        {
+          "at": "2026-12-03T13:56:33.085+08:00",
+          "address": 524,
+          "value": 1
+        },
+        {
+          "at": "2026-12-03T13:57:23.456+08:00",
+          "address": 524,
+          "value": 0
+        },
+        {
+          "at": "2026-12-03T13:58:13.499+08:00",
+          "address": 524,
+          "value": 1
+        }
+      ],
+      "alarm_never_cleared": true,
+      "low_input_remained_active": true,
+      "affected_comp_and_fourway_always_off": true,
+      "healthy_partner_always_on": true,
+      "EEV_software_closed": true,
+      "automatic_recovery_at": "2026-12-03T13:59:16.608+08:00",
+      "reloaded_at": "2026-12-03T14:00:59.308+08:00",
+      "passed": true
+    },
+    {
+      "unit": 2,
+      "system": 1,
+      "alarm_address": 600,
+      "first_alarm": "2026-12-03T13:56:32.918+08:00",
+      "protected_until": "2026-12-03T13:59:03.404+08:00",
+      "active_hold_s": 150.484,
+      "resets": [
+        {
+          "at": "2026-12-03T13:56:33.085+08:00",
+          "address": 524,
+          "value": 1
+        },
+        {
+          "at": "2026-12-03T13:57:23.456+08:00",
+          "address": 524,
+          "value": 0
+        },
+        {
+          "at": "2026-12-03T13:58:13.499+08:00",
+          "address": 524,
+          "value": 1
+        }
+      ],
+      "alarm_never_cleared": true,
+      "low_input_remained_active": true,
+      "affected_comp_and_fourway_always_off": true,
+      "healthy_partner_always_on": true,
+      "EEV_software_closed": true,
+      "automatic_recovery_at": "2026-12-03T13:59:16.692+08:00",
+      "reloaded_at": "2026-12-03T14:00:59.392+08:00",
+      "passed": true
+    },
+    {
+      "unit": 1,
+      "system": 2,
+      "alarm_address": 601,
+      "first_alarm": "2026-12-03T14:01:13.593+08:00",
+      "protected_until": "2026-12-03T14:03:43.846+08:00",
+      "active_hold_s": 150.266,
+      "resets": [
+        {
+          "at": "2026-12-03T14:01:13.843+08:00",
+          "address": 524,
+          "value": 1
+        },
+        {
+          "at": "2026-12-03T14:02:03.903+08:00",
+          "address": 524,
+          "value": 0
+        },
+        {
+          "at": "2026-12-03T14:02:53.934+08:00",
+          "address": 524,
+          "value": 1
+        }
+      ],
+      "alarm_never_cleared": true,
+      "low_input_remained_active": true,
+      "affected_comp_and_fourway_always_off": true,
+      "healthy_partner_always_on": true,
+      "EEV_software_closed": true,
+      "automatic_recovery_at": "2026-12-03T14:03:49.572+08:00",
+      "reloaded_at": "2026-12-03T14:05:40.479+08:00",
+      "passed": true
+    },
+    {
+      "unit": 2,
+      "system": 2,
+      "alarm_address": 601,
+      "first_alarm": "2026-12-03T14:01:13.677+08:00",
+      "protected_until": "2026-12-03T14:03:43.931+08:00",
+      "active_hold_s": 150.25,
+      "resets": [
+        {
+          "at": "2026-12-03T14:01:13.843+08:00",
+          "address": 524,
+          "value": 1
+        },
+        {
+          "at": "2026-12-03T14:02:03.903+08:00",
+          "address": 524,
+          "value": 0
+        },
+        {
+          "at": "2026-12-03T14:02:53.934+08:00",
+          "address": 524,
+          "value": 1
+        }
+      ],
+      "alarm_never_cleared": true,
+      "low_input_remained_active": true,
+      "affected_comp_and_fourway_always_off": true,
+      "healthy_partner_always_on": true,
+      "EEV_software_closed": true,
+      "automatic_recovery_at": "2026-12-03T14:03:49.658+08:00",
+      "reloaded_at": "2026-12-03T14:05:40.562+08:00",
+      "passed": true
+    }
+  ],
+  "probe": [
+    {
+      "trace": "板测_1796276850478635800_外机2_1796277944679241600_原始采样.jsonl",
+      "samples": 211,
+      "interval_s": 139.36,
+      "max_feed_gap_s": 0.0319999999992433,
+      "alarm_held": true,
+      "input_invalid": true,
+      "affected_GPIO_off": true,
+      "healthy_partner_GPIO_on": true,
+      "passed": true
+    }
+  ],
+  "boards": [
+    {
+      "name": "330",
+      "verified_bytes": 145236,
+      "image_sha256": "385291986c804cd84f823336eb0d38e72d6721ce0af0150700520e40282fd478",
+      "unexpected_configuration_differences": {},
+      "faults": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "state": {
+        "398": 0,
+        "709": 0,
+        "710": 0,
+        "861": 0,
+        "1298": 300,
+        "1299": 0,
+        "1300": 0
+      },
+      "restored_parameter_save_shadow_matches": true
+    },
+    {
+      "name": "外机1",
+      "verified_bytes": 84468,
+      "image_sha256": "a588db511bee1f34fea9b47db22b8bc19f4e2697f9fcd069d410abcb485034dd",
+      "unexpected_configuration_differences": {},
+      "faults": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "gpio": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ambient_offset": 0,
+      "runtime_seconds": {
+        "CompTotalRunSeconds": [
+          583441,
+          583679
+        ],
+        "OutdoorFanTotalRun": [
+          94616,
+          94081
+        ]
+      }
+    },
+    {
+      "name": "外机2",
+      "verified_bytes": 84468,
+      "image_sha256": "a588db511bee1f34fea9b47db22b8bc19f4e2697f9fcd069d410abcb485034dd",
+      "unexpected_configuration_differences": {},
+      "faults": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "gpio": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ambient_offset": 0,
+      "runtime_seconds": {
+        "CompTotalRunSeconds": [
+          617173,
+          618119
+        ],
+        "OutdoorFanTotalRun": [
+          99569,
+          100141
+        ]
+      }
+    }
+  ],
+  "finished": "2026-12-03T14:12:31.440+08:00"
+}

@@ -1,0 +1,2406 @@
+{
+  "source": "板测_1796258807135474700.json",
+  "started": "2026-12-03T08:46:47.135+08:00",
+  "finished": null,
+  "execution_completed": false,
+  "restored": false,
+  "errors": {},
+  "snapshots": 312,
+  "max_sample_gap_s": 1.4690000000009604,
+  "compressor_run": [],
+  "compressor_stop": [],
+  "fan_run": [],
+  "fan_stop": [],
+  "load_intervals": [
+    {
+      "from_system": [
+        1,
+        1
+      ],
+      "to_system": [
+        1,
+        2
+      ],
+      "phase": "cooling1 high ambient handover four compressor GPIO ON",
+      "observed_s": 32.922,
+      "lower_s": 32.391,
+      "upper_s": 33.453
+    }
+  ],
+  "unload_intervals": [],
+  "fourway_start": [],
+  "fourway_stop": [],
+  "runtime_checks": [
+    {
+      "unit": 1,
+      "kind": "CompTotalRunSeconds",
+      "channel": 1,
+      "before": 578323,
+      "after": 578389,
+      "added": 66,
+      "monotonic": true,
+      "on_windows": 6,
+      "off_windows": 9,
+      "windows": [
+        {
+          "state": 0,
+          "phase": "stopped cumulative baseline",
+          "seconds": 10.072,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "stopped cumulative baseline",
+          "seconds": 10.055,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 indoor start sequence",
+          "seconds": 10.098,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 indoor start sequence",
+          "seconds": 10.344,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.105,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.461,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.436,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.121,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.394,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 1,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.138,
+          "delta": 10,
+          "passed": true
+        },
+        {
+          "state": 1,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.084,
+          "delta": 11,
+          "passed": true
+        },
+        {
+          "state": 1,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.074,
+          "delta": 10,
+          "passed": true
+        },
+        {
+          "state": 1,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.005,
+          "delta": 10,
+          "passed": true
+        },
+        {
+          "state": 1,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.033,
+          "delta": 10,
+          "passed": true
+        },
+        {
+          "state": 1,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.07,
+          "delta": 10,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "unit": 1,
+      "kind": "CompTotalRunSeconds",
+      "channel": 2,
+      "before": 578347,
+      "after": 578380,
+      "added": 33,
+      "monotonic": true,
+      "on_windows": 3,
+      "off_windows": 13,
+      "windows": [
+        {
+          "state": 0,
+          "phase": "stopped cumulative baseline",
+          "seconds": 10.072,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "stopped cumulative baseline",
+          "seconds": 10.055,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 indoor start sequence",
+          "seconds": 10.098,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 indoor start sequence",
+          "seconds": 10.344,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.105,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.461,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.436,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.121,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.394,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.222,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.132,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.084,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.06,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 1,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.004,
+          "delta": 10,
+          "passed": true
+        },
+        {
+          "state": 1,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.047,
+          "delta": 10,
+          "passed": true
+        },
+        {
+          "state": 1,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.085,
+          "delta": 10,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "unit": 1,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 1,
+      "before": 88258,
+      "after": 88340,
+      "added": 82,
+      "monotonic": true,
+      "on_windows": 8,
+      "off_windows": 8,
+      "windows": [
+        {
+          "state": 0,
+          "phase": "stopped cumulative baseline",
+          "seconds": 10.072,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "stopped cumulative baseline",
+          "seconds": 10.055,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 indoor start sequence",
+          "seconds": 10.098,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 indoor start sequence",
+          "seconds": 10.344,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.105,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.461,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.436,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.121,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 1,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.526,
+          "delta": 11,
+          "passed": true
+        },
+        {
+          "state": 1,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.121,
+          "delta": 10,
+          "passed": true
+        },
+        {
+          "state": 1,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.111,
+          "delta": 10,
+          "passed": true
+        },
+        {
+          "state": 1,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.094,
+          "delta": 10,
+          "passed": true
+        },
+        {
+          "state": 1,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.028,
+          "delta": 10,
+          "passed": true
+        },
+        {
+          "state": 1,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.529,
+          "delta": 11,
+          "passed": true
+        },
+        {
+          "state": 1,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.052,
+          "delta": 10,
+          "passed": true
+        },
+        {
+          "state": 1,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.094,
+          "delta": 10,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "unit": 1,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 2,
+      "before": 91695,
+      "after": 91762,
+      "added": 67,
+      "monotonic": true,
+      "on_windows": 6,
+      "off_windows": 9,
+      "windows": [
+        {
+          "state": 0,
+          "phase": "stopped cumulative baseline",
+          "seconds": 10.072,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "stopped cumulative baseline",
+          "seconds": 10.055,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 indoor start sequence",
+          "seconds": 10.098,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 indoor start sequence",
+          "seconds": 10.344,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.105,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.461,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.436,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.121,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.394,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 1,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.138,
+          "delta": 10,
+          "passed": true
+        },
+        {
+          "state": 1,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.088,
+          "delta": 10,
+          "passed": true
+        },
+        {
+          "state": 1,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.081,
+          "delta": 11,
+          "passed": true
+        },
+        {
+          "state": 1,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.532,
+          "delta": 10,
+          "passed": true
+        },
+        {
+          "state": 1,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.03,
+          "delta": 10,
+          "passed": true
+        },
+        {
+          "state": 1,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.07,
+          "delta": 10,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "unit": 2,
+      "kind": "CompTotalRunSeconds",
+      "channel": 1,
+      "before": 613013,
+      "after": 613014,
+      "added": 1,
+      "monotonic": true,
+      "on_windows": 0,
+      "off_windows": 16,
+      "windows": [
+        {
+          "state": 0,
+          "phase": "stopped cumulative baseline",
+          "seconds": 10.072,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "stopped cumulative baseline",
+          "seconds": 10.056,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 indoor start sequence",
+          "seconds": 10.096,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 indoor start sequence",
+          "seconds": 10.344,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.106,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.46,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.437,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.12,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.396,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.221,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.132,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.084,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.059,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.003,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.044,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.083,
+          "delta": 0,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "unit": 2,
+      "kind": "CompTotalRunSeconds",
+      "channel": 2,
+      "before": 613027,
+      "after": 613027,
+      "added": 0,
+      "monotonic": true,
+      "on_windows": 0,
+      "off_windows": 16,
+      "windows": [
+        {
+          "state": 0,
+          "phase": "stopped cumulative baseline",
+          "seconds": 10.072,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "stopped cumulative baseline",
+          "seconds": 10.056,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 indoor start sequence",
+          "seconds": 10.096,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 indoor start sequence",
+          "seconds": 10.344,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.106,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.46,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.437,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.12,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.396,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.221,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.132,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.084,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.059,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.003,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.044,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.083,
+          "delta": 0,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "unit": 2,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 1,
+      "before": 97056,
+      "after": 97072,
+      "added": 16,
+      "monotonic": true,
+      "on_windows": 1,
+      "off_windows": 14,
+      "windows": [
+        {
+          "state": 0,
+          "phase": "stopped cumulative baseline",
+          "seconds": 10.072,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "stopped cumulative baseline",
+          "seconds": 10.056,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 indoor start sequence",
+          "seconds": 10.096,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 indoor start sequence",
+          "seconds": 10.344,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.106,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.46,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.437,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.12,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.396,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.221,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.132,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.084,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.059,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.003,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 1,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.071,
+          "delta": 11,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "unit": 2,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 2,
+      "before": 94142,
+      "after": 94173,
+      "added": 31,
+      "monotonic": true,
+      "on_windows": 3,
+      "off_windows": 13,
+      "windows": [
+        {
+          "state": 0,
+          "phase": "stopped cumulative baseline",
+          "seconds": 10.072,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "stopped cumulative baseline",
+          "seconds": 10.056,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 indoor start sequence",
+          "seconds": 10.096,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 indoor start sequence",
+          "seconds": 10.344,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.106,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.46,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.437,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.12,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.396,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.221,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.132,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.084,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 0,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.059,
+          "delta": 0,
+          "passed": true
+        },
+        {
+          "state": 1,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.0,
+          "delta": 10,
+          "passed": true
+        },
+        {
+          "state": 1,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.054,
+          "delta": 10,
+          "passed": true
+        },
+        {
+          "state": 1,
+          "phase": "cooling1 high ambient handover four compressor GPIO ON",
+          "seconds": 10.086,
+          "delta": 10,
+          "passed": true
+        }
+      ],
+      "passed": true
+    }
+  ],
+  "count119_mismatches": [
+    {
+      "at": "2026-12-03T08:50:02.176+08:00",
+      "phase": "cooling1 high ambient handover four compressor GPIO ON",
+      "gpio": 3,
+      "count119": 2
+    }
+  ],
+  "fan_handover_drops": [],
+  "monitor_mirror_checks": [
+    {
+      "at": "2026-12-03T08:47:14.409+08:00",
+      "unit": 1,
+      "kind": "CompTotalRunSeconds",
+      "channel": 1,
+      "shown": 578323,
+      "current": 578323,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:47:14.409+08:00",
+      "unit": 1,
+      "kind": "CompTotalRunSeconds",
+      "channel": 2,
+      "shown": 578347,
+      "current": 578347,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:47:14.409+08:00",
+      "unit": 1,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 1,
+      "shown": 88258,
+      "current": 88258,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:47:14.409+08:00",
+      "unit": 1,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 2,
+      "shown": 91695,
+      "current": 91695,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:47:14.409+08:00",
+      "unit": 2,
+      "kind": "CompTotalRunSeconds",
+      "channel": 1,
+      "shown": 613013,
+      "current": 613013,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:47:14.409+08:00",
+      "unit": 2,
+      "kind": "CompTotalRunSeconds",
+      "channel": 2,
+      "shown": 613027,
+      "current": 613027,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:47:14.409+08:00",
+      "unit": 2,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 1,
+      "shown": 97056,
+      "current": 97056,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:47:14.409+08:00",
+      "unit": 2,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 2,
+      "shown": 94142,
+      "current": 94142,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:47:24.654+08:00",
+      "unit": 1,
+      "kind": "CompTotalRunSeconds",
+      "channel": 1,
+      "shown": 578323,
+      "current": 578323,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:47:24.654+08:00",
+      "unit": 1,
+      "kind": "CompTotalRunSeconds",
+      "channel": 2,
+      "shown": 578347,
+      "current": 578347,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:47:24.654+08:00",
+      "unit": 1,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 1,
+      "shown": 88258,
+      "current": 88258,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:47:24.654+08:00",
+      "unit": 1,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 2,
+      "shown": 91695,
+      "current": 91695,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:47:24.654+08:00",
+      "unit": 2,
+      "kind": "CompTotalRunSeconds",
+      "channel": 1,
+      "shown": 613013,
+      "current": 613013,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:47:24.654+08:00",
+      "unit": 2,
+      "kind": "CompTotalRunSeconds",
+      "channel": 2,
+      "shown": 613027,
+      "current": 613027,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:47:24.654+08:00",
+      "unit": 2,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 1,
+      "shown": 97056,
+      "current": 97056,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:47:24.654+08:00",
+      "unit": 2,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 2,
+      "shown": 94142,
+      "current": 94142,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:47:34.706+08:00",
+      "unit": 1,
+      "kind": "CompTotalRunSeconds",
+      "channel": 1,
+      "shown": 578323,
+      "current": 578323,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:47:34.706+08:00",
+      "unit": 1,
+      "kind": "CompTotalRunSeconds",
+      "channel": 2,
+      "shown": 578347,
+      "current": 578347,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:47:34.706+08:00",
+      "unit": 1,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 1,
+      "shown": 88258,
+      "current": 88258,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:47:34.706+08:00",
+      "unit": 1,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 2,
+      "shown": 91695,
+      "current": 91695,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:47:34.706+08:00",
+      "unit": 2,
+      "kind": "CompTotalRunSeconds",
+      "channel": 1,
+      "shown": 613013,
+      "current": 613013,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:47:34.706+08:00",
+      "unit": 2,
+      "kind": "CompTotalRunSeconds",
+      "channel": 2,
+      "shown": 613027,
+      "current": 613027,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:47:34.706+08:00",
+      "unit": 2,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 1,
+      "shown": 97056,
+      "current": 97056,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:47:34.706+08:00",
+      "unit": 2,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 2,
+      "shown": 94142,
+      "current": 94142,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:47:44.850+08:00",
+      "unit": 1,
+      "kind": "CompTotalRunSeconds",
+      "channel": 1,
+      "shown": 578323,
+      "current": 578323,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:47:44.850+08:00",
+      "unit": 1,
+      "kind": "CompTotalRunSeconds",
+      "channel": 2,
+      "shown": 578347,
+      "current": 578347,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:47:44.850+08:00",
+      "unit": 1,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 1,
+      "shown": 88258,
+      "current": 88258,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:47:44.850+08:00",
+      "unit": 1,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 2,
+      "shown": 91695,
+      "current": 91695,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:47:44.850+08:00",
+      "unit": 2,
+      "kind": "CompTotalRunSeconds",
+      "channel": 1,
+      "shown": 613013,
+      "current": 613013,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:47:44.850+08:00",
+      "unit": 2,
+      "kind": "CompTotalRunSeconds",
+      "channel": 2,
+      "shown": 613027,
+      "current": 613027,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:47:44.850+08:00",
+      "unit": 2,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 1,
+      "shown": 97056,
+      "current": 97056,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:47:44.850+08:00",
+      "unit": 2,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 2,
+      "shown": 94142,
+      "current": 94142,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:47:55.091+08:00",
+      "unit": 1,
+      "kind": "CompTotalRunSeconds",
+      "channel": 1,
+      "shown": 578323,
+      "current": 578323,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:47:55.091+08:00",
+      "unit": 1,
+      "kind": "CompTotalRunSeconds",
+      "channel": 2,
+      "shown": 578347,
+      "current": 578347,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:47:55.091+08:00",
+      "unit": 1,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 1,
+      "shown": 88258,
+      "current": 88258,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:47:55.091+08:00",
+      "unit": 1,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 2,
+      "shown": 91695,
+      "current": 91695,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:47:55.091+08:00",
+      "unit": 2,
+      "kind": "CompTotalRunSeconds",
+      "channel": 1,
+      "shown": 613013,
+      "current": 613013,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:47:55.091+08:00",
+      "unit": 2,
+      "kind": "CompTotalRunSeconds",
+      "channel": 2,
+      "shown": 613027,
+      "current": 613027,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:47:55.091+08:00",
+      "unit": 2,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 1,
+      "shown": 97056,
+      "current": 97056,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:47:55.091+08:00",
+      "unit": 2,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 2,
+      "shown": 94142,
+      "current": 94142,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:48:05.138+08:00",
+      "unit": 1,
+      "kind": "CompTotalRunSeconds",
+      "channel": 1,
+      "shown": 578323,
+      "current": 578323,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:48:05.138+08:00",
+      "unit": 1,
+      "kind": "CompTotalRunSeconds",
+      "channel": 2,
+      "shown": 578347,
+      "current": 578347,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:48:05.138+08:00",
+      "unit": 1,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 1,
+      "shown": 88258,
+      "current": 88258,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:48:05.138+08:00",
+      "unit": 1,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 2,
+      "shown": 91695,
+      "current": 91695,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:48:05.138+08:00",
+      "unit": 2,
+      "kind": "CompTotalRunSeconds",
+      "channel": 1,
+      "shown": 613013,
+      "current": 613013,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:48:05.138+08:00",
+      "unit": 2,
+      "kind": "CompTotalRunSeconds",
+      "channel": 2,
+      "shown": 613027,
+      "current": 613027,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:48:05.138+08:00",
+      "unit": 2,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 1,
+      "shown": 97056,
+      "current": 97056,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:48:05.138+08:00",
+      "unit": 2,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 2,
+      "shown": 94142,
+      "current": 94142,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:48:15.219+08:00",
+      "unit": 1,
+      "kind": "CompTotalRunSeconds",
+      "channel": 1,
+      "shown": 578323,
+      "current": 578323,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:48:15.219+08:00",
+      "unit": 1,
+      "kind": "CompTotalRunSeconds",
+      "channel": 2,
+      "shown": 578347,
+      "current": 578347,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:48:15.219+08:00",
+      "unit": 1,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 1,
+      "shown": 88258,
+      "current": 88258,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:48:15.219+08:00",
+      "unit": 1,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 2,
+      "shown": 91695,
+      "current": 91695,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:48:15.219+08:00",
+      "unit": 2,
+      "kind": "CompTotalRunSeconds",
+      "channel": 1,
+      "shown": 613013,
+      "current": 613013,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:48:15.219+08:00",
+      "unit": 2,
+      "kind": "CompTotalRunSeconds",
+      "channel": 2,
+      "shown": 613027,
+      "current": 613027,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:48:15.219+08:00",
+      "unit": 2,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 1,
+      "shown": 97056,
+      "current": 97056,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:48:15.219+08:00",
+      "unit": 2,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 2,
+      "shown": 94142,
+      "current": 94142,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:48:25.483+08:00",
+      "unit": 1,
+      "kind": "CompTotalRunSeconds",
+      "channel": 1,
+      "shown": 578323,
+      "current": 578323,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:48:25.483+08:00",
+      "unit": 1,
+      "kind": "CompTotalRunSeconds",
+      "channel": 2,
+      "shown": 578347,
+      "current": 578347,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:48:25.483+08:00",
+      "unit": 1,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 1,
+      "shown": 88258,
+      "current": 88258,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:48:25.483+08:00",
+      "unit": 1,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 2,
+      "shown": 91695,
+      "current": 91695,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:48:25.483+08:00",
+      "unit": 2,
+      "kind": "CompTotalRunSeconds",
+      "channel": 1,
+      "shown": 613013,
+      "current": 613013,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:48:25.483+08:00",
+      "unit": 2,
+      "kind": "CompTotalRunSeconds",
+      "channel": 2,
+      "shown": 613027,
+      "current": 613027,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:48:25.483+08:00",
+      "unit": 2,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 1,
+      "shown": 97056,
+      "current": 97056,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:48:25.483+08:00",
+      "unit": 2,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 2,
+      "shown": 94142,
+      "current": 94142,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:48:36.180+08:00",
+      "unit": 1,
+      "kind": "CompTotalRunSeconds",
+      "channel": 1,
+      "shown": 578323,
+      "current": 578323,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:48:36.180+08:00",
+      "unit": 1,
+      "kind": "CompTotalRunSeconds",
+      "channel": 2,
+      "shown": 578347,
+      "current": 578347,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:48:36.180+08:00",
+      "unit": 1,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 1,
+      "shown": 88258,
+      "current": 88258,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:48:36.180+08:00",
+      "unit": 1,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 2,
+      "shown": 91695,
+      "current": 91695,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:48:36.180+08:00",
+      "unit": 2,
+      "kind": "CompTotalRunSeconds",
+      "channel": 1,
+      "shown": 613013,
+      "current": 613013,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:48:36.180+08:00",
+      "unit": 2,
+      "kind": "CompTotalRunSeconds",
+      "channel": 2,
+      "shown": 613027,
+      "current": 613027,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:48:36.180+08:00",
+      "unit": 2,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 1,
+      "shown": 97056,
+      "current": 97056,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:48:36.180+08:00",
+      "unit": 2,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 2,
+      "shown": 94142,
+      "current": 94142,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:48:46.544+08:00",
+      "unit": 1,
+      "kind": "CompTotalRunSeconds",
+      "channel": 1,
+      "shown": 578323,
+      "current": 578323,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:48:46.544+08:00",
+      "unit": 1,
+      "kind": "CompTotalRunSeconds",
+      "channel": 2,
+      "shown": 578347,
+      "current": 578347,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:48:46.544+08:00",
+      "unit": 1,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 1,
+      "shown": 88263,
+      "current": 88262,
+      "lag_seconds": -1,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:48:46.544+08:00",
+      "unit": 1,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 2,
+      "shown": 91695,
+      "current": 91695,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:48:46.544+08:00",
+      "unit": 2,
+      "kind": "CompTotalRunSeconds",
+      "channel": 1,
+      "shown": 613013,
+      "current": 613013,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:48:46.544+08:00",
+      "unit": 2,
+      "kind": "CompTotalRunSeconds",
+      "channel": 2,
+      "shown": 613027,
+      "current": 613027,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:48:46.544+08:00",
+      "unit": 2,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 1,
+      "shown": 97056,
+      "current": 97056,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:48:46.544+08:00",
+      "unit": 2,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 2,
+      "shown": 94142,
+      "current": 94142,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:48:56.773+08:00",
+      "unit": 1,
+      "kind": "CompTotalRunSeconds",
+      "channel": 1,
+      "shown": 578323,
+      "current": 578323,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:48:56.773+08:00",
+      "unit": 1,
+      "kind": "CompTotalRunSeconds",
+      "channel": 2,
+      "shown": 578347,
+      "current": 578347,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:48:56.773+08:00",
+      "unit": 1,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 1,
+      "shown": 88271,
+      "current": 88273,
+      "lag_seconds": 2,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:48:56.773+08:00",
+      "unit": 1,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 2,
+      "shown": 91695,
+      "current": 91695,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:48:56.773+08:00",
+      "unit": 2,
+      "kind": "CompTotalRunSeconds",
+      "channel": 1,
+      "shown": 613013,
+      "current": 613013,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:48:56.773+08:00",
+      "unit": 2,
+      "kind": "CompTotalRunSeconds",
+      "channel": 2,
+      "shown": 613027,
+      "current": 613027,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:48:56.773+08:00",
+      "unit": 2,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 1,
+      "shown": 97056,
+      "current": 97056,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:48:56.773+08:00",
+      "unit": 2,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 2,
+      "shown": 94142,
+      "current": 94142,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:49:06.906+08:00",
+      "unit": 1,
+      "kind": "CompTotalRunSeconds",
+      "channel": 1,
+      "shown": 578332,
+      "current": 578332,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:49:06.906+08:00",
+      "unit": 1,
+      "kind": "CompTotalRunSeconds",
+      "channel": 2,
+      "shown": 578347,
+      "current": 578347,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:49:06.906+08:00",
+      "unit": 1,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 1,
+      "shown": 88283,
+      "current": 88283,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:49:06.906+08:00",
+      "unit": 1,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 2,
+      "shown": 91705,
+      "current": 91705,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:49:06.906+08:00",
+      "unit": 2,
+      "kind": "CompTotalRunSeconds",
+      "channel": 1,
+      "shown": 613013,
+      "current": 613013,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:49:06.906+08:00",
+      "unit": 2,
+      "kind": "CompTotalRunSeconds",
+      "channel": 2,
+      "shown": 613027,
+      "current": 613027,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:49:06.906+08:00",
+      "unit": 2,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 1,
+      "shown": 97056,
+      "current": 97056,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:49:06.906+08:00",
+      "unit": 2,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 2,
+      "shown": 94142,
+      "current": 94142,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:49:16.994+08:00",
+      "unit": 1,
+      "kind": "CompTotalRunSeconds",
+      "channel": 1,
+      "shown": 578340,
+      "current": 578342,
+      "lag_seconds": 2,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:49:16.994+08:00",
+      "unit": 1,
+      "kind": "CompTotalRunSeconds",
+      "channel": 2,
+      "shown": 578347,
+      "current": 578347,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:49:16.994+08:00",
+      "unit": 1,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 1,
+      "shown": 88292,
+      "current": 88293,
+      "lag_seconds": 1,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:49:16.994+08:00",
+      "unit": 1,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 2,
+      "shown": 91714,
+      "current": 91715,
+      "lag_seconds": 1,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:49:16.994+08:00",
+      "unit": 2,
+      "kind": "CompTotalRunSeconds",
+      "channel": 1,
+      "shown": 613013,
+      "current": 613013,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:49:16.994+08:00",
+      "unit": 2,
+      "kind": "CompTotalRunSeconds",
+      "channel": 2,
+      "shown": 613027,
+      "current": 613027,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:49:16.994+08:00",
+      "unit": 2,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 1,
+      "shown": 97056,
+      "current": 97056,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:49:16.994+08:00",
+      "unit": 2,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 2,
+      "shown": 94142,
+      "current": 94142,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:49:27.080+08:00",
+      "unit": 1,
+      "kind": "CompTotalRunSeconds",
+      "channel": 1,
+      "shown": 578352,
+      "current": 578352,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:49:27.080+08:00",
+      "unit": 1,
+      "kind": "CompTotalRunSeconds",
+      "channel": 2,
+      "shown": 578347,
+      "current": 578347,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:49:27.080+08:00",
+      "unit": 1,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 1,
+      "shown": 88303,
+      "current": 88303,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:49:27.080+08:00",
+      "unit": 1,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 2,
+      "shown": 91725,
+      "current": 91725,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:49:27.080+08:00",
+      "unit": 2,
+      "kind": "CompTotalRunSeconds",
+      "channel": 1,
+      "shown": 613013,
+      "current": 613013,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:49:27.080+08:00",
+      "unit": 2,
+      "kind": "CompTotalRunSeconds",
+      "channel": 2,
+      "shown": 613027,
+      "current": 613027,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:49:27.080+08:00",
+      "unit": 2,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 1,
+      "shown": 97056,
+      "current": 97056,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:49:27.080+08:00",
+      "unit": 2,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 2,
+      "shown": 94142,
+      "current": 94142,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:49:37.612+08:00",
+      "unit": 1,
+      "kind": "CompTotalRunSeconds",
+      "channel": 1,
+      "shown": 578360,
+      "current": 578363,
+      "lag_seconds": 3,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:49:37.612+08:00",
+      "unit": 1,
+      "kind": "CompTotalRunSeconds",
+      "channel": 2,
+      "shown": 578351,
+      "current": 578354,
+      "lag_seconds": 3,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:49:37.612+08:00",
+      "unit": 1,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 1,
+      "shown": 88311,
+      "current": 88314,
+      "lag_seconds": 3,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:49:37.612+08:00",
+      "unit": 1,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 2,
+      "shown": 91733,
+      "current": 91736,
+      "lag_seconds": 3,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:49:37.612+08:00",
+      "unit": 2,
+      "kind": "CompTotalRunSeconds",
+      "channel": 1,
+      "shown": 613013,
+      "current": 613013,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:49:37.612+08:00",
+      "unit": 2,
+      "kind": "CompTotalRunSeconds",
+      "channel": 2,
+      "shown": 613027,
+      "current": 613027,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:49:37.612+08:00",
+      "unit": 2,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 1,
+      "shown": 97056,
+      "current": 97056,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:49:37.612+08:00",
+      "unit": 2,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 2,
+      "shown": 94146,
+      "current": 94147,
+      "lag_seconds": 1,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:49:47.637+08:00",
+      "unit": 1,
+      "kind": "CompTotalRunSeconds",
+      "channel": 1,
+      "shown": 578371,
+      "current": 578373,
+      "lag_seconds": 2,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:49:47.637+08:00",
+      "unit": 1,
+      "kind": "CompTotalRunSeconds",
+      "channel": 2,
+      "shown": 578362,
+      "current": 578364,
+      "lag_seconds": 2,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:49:47.637+08:00",
+      "unit": 1,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 1,
+      "shown": 88322,
+      "current": 88324,
+      "lag_seconds": 2,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:49:47.637+08:00",
+      "unit": 1,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 2,
+      "shown": 91744,
+      "current": 91746,
+      "lag_seconds": 2,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:49:47.637+08:00",
+      "unit": 2,
+      "kind": "CompTotalRunSeconds",
+      "channel": 1,
+      "shown": 613013,
+      "current": 613013,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:49:47.637+08:00",
+      "unit": 2,
+      "kind": "CompTotalRunSeconds",
+      "channel": 2,
+      "shown": 613027,
+      "current": 613027,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:49:47.637+08:00",
+      "unit": 2,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 1,
+      "shown": 97056,
+      "current": 97056,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:49:47.637+08:00",
+      "unit": 2,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 2,
+      "shown": 94155,
+      "current": 94157,
+      "lag_seconds": 2,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:49:57.695+08:00",
+      "unit": 1,
+      "kind": "CompTotalRunSeconds",
+      "channel": 1,
+      "shown": 578381,
+      "current": 578383,
+      "lag_seconds": 2,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:49:57.695+08:00",
+      "unit": 1,
+      "kind": "CompTotalRunSeconds",
+      "channel": 2,
+      "shown": 578372,
+      "current": 578374,
+      "lag_seconds": 2,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:49:57.695+08:00",
+      "unit": 1,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 1,
+      "shown": 88332,
+      "current": 88334,
+      "lag_seconds": 2,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:49:57.695+08:00",
+      "unit": 1,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 2,
+      "shown": 91754,
+      "current": 91756,
+      "lag_seconds": 2,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:49:57.695+08:00",
+      "unit": 2,
+      "kind": "CompTotalRunSeconds",
+      "channel": 1,
+      "shown": 613013,
+      "current": 613013,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:49:57.695+08:00",
+      "unit": 2,
+      "kind": "CompTotalRunSeconds",
+      "channel": 2,
+      "shown": 613027,
+      "current": 613027,
+      "lag_seconds": 0,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:49:57.695+08:00",
+      "unit": 2,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 1,
+      "shown": 97063,
+      "current": 97066,
+      "lag_seconds": 3,
+      "passed": true
+    },
+    {
+      "at": "2026-12-03T08:49:57.695+08:00",
+      "unit": 2,
+      "kind": "OutdoorFanTotalRun",
+      "channel": 2,
+      "shown": 94164,
+      "current": 94167,
+      "lag_seconds": 3,
+      "passed": true
+    }
+  ],
+  "checks": {
+    "completed_and_restored": false,
+    "normal_mode_and_production": true,
+    "no_confirmed_compressor_minimum_violation": true,
+    "no_confirmed_fan_minimum_violation": true,
+    "no_confirmed_action_gap_below30": true,
+    "no_high_ambient_fan_handover_drop": true,
+    "no_stable_count119_bounce": false,
+    "fourway_start_no_confirmed_early": true,
+    "all8_runtime_channels_count_correctly": false,
+    "monitor_mirrors_follow_live_totals": true
+  },
+  "passed": false
+}

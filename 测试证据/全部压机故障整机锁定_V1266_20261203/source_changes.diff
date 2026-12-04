@@ -1,0 +1,79 @@
+--- PSC316RK-V12-外机/WELLTHINKER/User/ErrorCheck.c before
++++ PSC316RK-V12-外机/WELLTHINKER/User/ErrorCheck.c after
+@@ -19,6 +19,10 @@
+ unsigned char CompLevelFault[2]={0};
+ unsigned char SysLevelFault[2]={0};
+ unsigned char UnitLevelFault=0;
++/* V12.66: independent of per-scan fault layers and individual auto-clear alarms.
++   A reset is consumed in the same protection scan; it is never queued. */
++static unsigned char OutdoorAllCompFaultLatched=0;
++static unsigned char OutdoorAllCompResetRequested=0;
+ 
+ static void UpdateInDefrostState(void)
+ {
+@@ -235,6 +239,27 @@
+     temperature = (SysNo == 0) ? CompExhaustAI12Disp : CompExhaustAI13Disp;
+     return ((temperature != 9999) && (temperature <= ExhaustReturnTempSet)) ? 1 : 0;
+ }
++/* V12.66: ErrorReset clears the generic probe history. Inspect the live
++   installed probes first, so a reset cannot hide an unrepaired sensor for its
++   confirmation interval. Single-EEV systems share pressure/suction group 0. */
++static unsigned char OutdoorAllCompProbesHealthy(void)
++{
++    unsigned char c, group;
++    if(SensorStatus[6])return 0;
++    for(c=0;c<2;c++)
++    {
++        if(c == 0 ? Comp1Enable : Comp2Enable)continue;
++        group = (EveNumSet == 0) ? 0 : c;
++        if(SensorStatus[7+c] || SensorStatus[9+c] || SensorStatus[11+group])return 0;
++        if((PressSensor == 1) &&
++           (!AiCfgEnable(group) || OutdoorAiChannelFault(group) ||
++            ((group == 0 ? HighPressDisp1 : HighPressDisp2) == 9999)))return 0;
++        if(((PressSensor == 1) || (PressSensor == 2)) &&
++           (!AiCfgEnable(2+group) || OutdoorAiChannelFault(2+group) ||
++            ((group == 0 ? LowPressDisp1 : LowPressDisp2) == 9999)))return 0;
++    }
++    return 1;
++}
+ void ErrorReset(void)
+ {
+ 
+@@ -246,8 +271,11 @@
+ 	unsigned char KeepExhaust1High=0;
+ 	unsigned char KeepExhaust2High=0;
+ 	//只进去一次
++	OutdoorAllCompResetRequested=0;
+ 	if(SysErrorReset)
+ 	{
++        OutdoorAllCompResetRequested = (OutdoorAllCompFaultLatched &&
++            (SysErrorReset != 99) && OutdoorAllCompProbesHealthy()) ? 1 : 0;
+ 		SysErrorReset = 0;
+ 		if(Comp1HightPressErr
+ 			&& ((Comp1HightOverX06!=0)
+@@ -788,7 +816,13 @@
+ 	/* Disabled compressors do not count toward the all-compressors-failed rule. */
+ 	if((Comp1Enable==0)&&(CompLevelFault[0]||SysLevelFault[0])) FaultedEnabledCount++;
+ 	if((Comp2Enable==0)&&(CompLevelFault[1]||SysLevelFault[1])) FaultedEnabledCount++;
+-	if((EnabledCount>0)&&(FaultedEnabledCount>=EnabledCount)) ApplyOutdoorUnitFault();
++	if((EnabledCount>0)&&(FaultedEnabledCount>=EnabledCount))
++        OutdoorAllCompFaultLatched=1;
++    else if(OutdoorAllCompResetRequested && (EnabledCount>0) &&
++            (FaultedEnabledCount==0) && !UnitFault && !UrgencyStop)
++        OutdoorAllCompFaultLatched=0;
++    OutdoorAllCompResetRequested=0;
++    if(OutdoorAllCompFaultLatched) ApplyOutdoorUnitFault();
+ 
+ 	/* Emergency stop is the only path that removes power from every output. */
+ 	if(UrgencyStop) EmergencyStopOutdoorAll();
+--- PSC316RK-V12-外机/WELLTHINKER/User/User.h before
++++ PSC316RK-V12-外机/WELLTHINKER/User/User.h after
+@@ -33,7 +33,7 @@
+ #define PSC316_VERSION_MODEL 316
+ #define PSC316_VERSION_MAJOR 12
+ #define PSC316_BUS_BAUD               19200
+-#define PSC316_VERSION_MINOR 65
++#define PSC316_VERSION_MINOR 66
+ #define PSC316_VERSION_YEAR 2026
+ #define PSC316_VERSION_MONTH 12
+ #define PSC316_VERSION_DAY 3

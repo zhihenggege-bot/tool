@@ -1,0 +1,94 @@
+{
+  "passed": true,
+  "hardware_scope": "isolated relay bench",
+  "files": {
+    "330_before_flash.bin": {
+      "bytes": 524288,
+      "sha256": "b67c2e1d51d021fca8c710454d6d403addf0044d439cf40351521eb3df9c832a"
+    },
+    "330_before_sram.bin": {
+      "bytes": 131072,
+      "sha256": "2f2d89a55613d9b8d034a258421b4d77d116466207435607abe1a8add08abd0e"
+    },
+    "三板烧录前只读.json": {
+      "bytes": 3105,
+      "sha256": "80142fe4807d163960c12c7510c8ddcffd00638d5cd35f8fc7dd270f2000df92"
+    },
+    "全部外机DO时序.csv": {
+      "bytes": 11604,
+      "sha256": "3d9b6ae7e13eac35e3095e9037d24d48c53bf4d6e053fd45cf1e524433d477f5"
+    },
+    "外机1_before_flash.bin": {
+      "bytes": 262144,
+      "sha256": "352a31a2d706cd874aaa36e7d5ed0155602542ed5d36b418550ac5c7c73950b0"
+    },
+    "外机1_before_sram.bin": {
+      "bytes": 49152,
+      "sha256": "3d0a68dced053c7dd929be879c4f9d2b113f4811cb637a7aa899ffabb7235e27"
+    },
+    "外机2_before_flash.bin": {
+      "bytes": 262144,
+      "sha256": "352a31a2d706cd874aaa36e7d5ed0155602542ed5d36b418550ac5c7c73950b0"
+    },
+    "外机2_before_sram.bin": {
+      "bytes": 49152,
+      "sha256": "4c4a343a220abfe51ec0fb46b927341cb6e3b7f1edb959837db91251419e96b9"
+    },
+    "开测只读检查.json": {
+      "bytes": 1512,
+      "sha256": "d7e9c691c12a15171c20e648e8f89c730685701b70f3f92ffe4a5f850eba7afc"
+    },
+    "板测_1796258807135474700.json": {
+      "bytes": 424181,
+      "sha256": "89aa212b426dc38c211806251b24e835110830d924f853222757ae95bf823301"
+    },
+    "板测_1796258807135474700.jsonl": {
+      "bytes": 19220702,
+      "sha256": "d733e5b46254ef5e439e57267a3964d14c00d48e6288c666ae8d9e43b6aac631"
+    },
+    "板测_1796258807135474700_累计及显示.jsonl": {
+      "bytes": 2300322,
+      "sha256": "3bf49ba7e79d404ee139c87d356d543698a1b111bc53e757e025c3f0d48b0efb"
+    },
+    "板测_1796259919799134700.json": {
+      "bytes": 514069,
+      "sha256": "70e3ba103c39732d4675a0e207ac5388df62244ec36242417812c0d8cb7369e9"
+    },
+    "板测_1796259919799134700.jsonl": {
+      "bytes": 20178263,
+      "sha256": "d673c32c162f12af9cc69456095045756814376b42c0f8d0fdf1cc811a798c5f"
+    },
+    "板测_1796259919799134700_累计及显示.jsonl": {
+      "bytes": 2448616,
+      "sha256": "ffcf40170e1566051426124255f52a9918d323b1ef58584d97f89f2e489bfa8c"
+    },
+    "活动流分析修正前_汇总落后于实时边沿.json": {
+      "bytes": 60149,
+      "sha256": "cf9aa041d30bcc3d58cc6e8047130663ef40af4d227a16e98a78f89b506a505b"
+    },
+    "烧录记录.json": {
+      "bytes": 49079,
+      "sha256": "20770f5e5fc722353bcb61dbb4c3d850a7e83bc516d745a373a0c2c36161a1fe"
+    },
+    "独立恢复及累计复位保持.json": {
+      "bytes": 2986,
+      "sha256": "97fba21a09326d5512f85fc5156fd5f630d0319d8801f9aa46aad49be49423dd"
+    },
+    "独立验证分析.json": {
+      "bytes": 726643,
+      "sha256": "a6e02c04d9c0cbb5f348a7c9516eb221645e3e4faef5c267bc402787d6154794"
+    },
+    "监控累计时长显示_1796258805860262600.json": {
+      "bytes": 1935,
+      "sha256": "59ccc7606782651dfd2d5f7188ee92417d06fd011072deff22ac956df33106b3"
+    },
+    "监控累计时长显示_1796261082354831200.json": {
+      "bytes": 1935,
+      "sha256": "92c879b71b880694c0c552a2db87b82dc1464e99e08d196bfdb3fcfdbb965d8f"
+    },
+    "详细测试报告.md": {
+      "bytes": 14302,
+      "sha256": "8a92e4380ec453cba44fa5e87103276c95ac4f3e56a34f9e46aa426ef90f896b"
+    }
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "scope": "Board trace plus exact current ARM replay; no hardware writes",
+  "checks": {
+    "only_during_fully_stopped_parameter_restore": true,
+    "all_four_normal_rounds_alarm_free": true,
+    "alarm_auto_cleared_after_mode_delivery": true,
+    "captured_lock_wait_reproduced_by_current_ARM": true,
+    "not_a300s_qualification_wait_alarm": true
+  },
+  "samples": [
+    {
+      "at": "2026-12-03T10:49:34.095+08:00",
+      "outdoor": {
+        "1": {
+          "captured_mode": 1,
+          "temperature": 187,
+          "configured_RWS": 180,
+          "captured_lock": 1,
+          "captured_wait": 0,
+          "replay_lock": 1,
+          "replay_wait": 0,
+          "replay_status": 32
+        },
+        "2": {
+          "captured_mode": 1,
+          "temperature": 190,
+          "configured_RWS": 180,
+          "captured_lock": 1,
+          "captured_wait": 0,
+          "replay_lock": 1,
+          "replay_wait": 0,
+          "replay_status": 32
+        }
+      },
+      "replayed_alarm_active": 1,
+      "replayed_alarm_after_cooling_status_clears": 0
+    },
+    {
+      "at": "2026-12-03T10:49:34.676+08:00",
+      "outdoor": {
+        "1": {
+          "captured_mode": 1,
+          "temperature": 187,
+          "configured_RWS": 180,
+          "captured_lock": 1,
+          "captured_wait": 0,
+          "replay_lock": 1,
+          "replay_wait": 0,
+          "replay_status": 32
+        },
+        "2": {
+          "captured_mode": 1,
+          "temperature": 190,
+          "configured_RWS": 180,
+          "captured_lock": 1,
+          "captured_wait": 0,
+          "replay_lock": 1,
+          "replay_wait": 0,
+          "replay_status": 32
+        }
+      },
+      "replayed_alarm_active": 1,
+      "replayed_alarm_after_cooling_status_clears": 0
+    },
+    {
+      "at": "2026-12-03T10:49:35.260+08:00",
+      "outdoor": {
+        "1": {
+          "captured_mode": 0,
+          "temperature": 187,
+          "configured_RWS": 180,
+          "captured_lock": 0,
+          "captured_wait": 0,
+          "replay_lock": 0,
+          "replay_wait": 0,
+          "replay_status": 0
+        },
+        "2": {
+          "captured_mode": 1,
+          "temperature": 190,
+          "configured_RWS": 180,
+          "captured_lock": 1,
+          "captured_wait": 0,
+          "replay_lock": 1,
+          "replay_wait": 0,
+          "replay_status": 32
+        }
+      },
+      "replayed_alarm_active": 1,
+      "replayed_alarm_after_cooling_status_clears": 0
+    },
+    {
+      "at": "2026-12-03T10:49:35.839+08:00",
+      "outdoor": {
+        "1": {
+          "captured_mode": 0,
+          "temperature": 187,
+          "configured_RWS": 180,
+          "captured_lock": 0,
+          "captured_wait": 0,
+          "replay_lock": 0,
+          "replay_wait": 0,
+          "replay_status": 0
+        },
+        "2": {
+          "captured_mode": 1,
+          "temperature": 190,
+          "configured_RWS": 180,
+          "captured_lock": 1,
+          "captured_wait": 0,
+          "replay_lock": 1,
+          "replay_wait": 0,
+          "replay_status": 32
+        }
+      },
+      "replayed_alarm_active": 1,
+      "replayed_alarm_after_cooling_status_clears": 0
+    }
+  ],
+  "passed": true,
+  "cause": "恢复脚本先将两台环温偏移复原为18.7/19.0℃，再切330至制冷；316收到模式广播前仍为制热，已停压机且温度不低于RWS18℃，产生真实环境禁止而非许可等待。330收到制冷许可反馈后Y05自行解除。",
+  "conclusion": "本次恢复操作制造的短时超出制热启动环温条件；四轮运行未报警。记录该脉冲，不修改固件，也不把原始全程零报警判据改成通过。"
+}

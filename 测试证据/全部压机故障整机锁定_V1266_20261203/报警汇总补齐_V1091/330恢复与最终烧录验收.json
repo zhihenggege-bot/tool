@@ -1,0 +1,240 @@
+{
+  "started": "2026-12-03T17:15:09.110+08:00",
+  "passed": true,
+  "initial_failed_deployment": "烧录记录.json",
+  "action": "Read-only full-image re-verification before reboot; no additional erase/program",
+  "boards": [
+    {
+      "name": "330",
+      "final_verified_bytes": 145292,
+      "image_sha256": "ffaf4ba459c7541bdb7fc7914cd4f6a8c5d4e49c600529be1b39de33ec864d9f",
+      "unexpected_settings_differences": {},
+      "runtime_after": [
+        8,
+        60410,
+        8,
+        60721,
+        9,
+        28543,
+        9,
+        29619,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        29521,
+        1,
+        29786,
+        1,
+        35309,
+        1,
+        34993
+      ],
+      "output": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "外机1",
+      "final_verified_bytes": 84872,
+      "image_sha256": "3edd36d487c3f8a0c716e7f816a3219b1f41b1e24db4b3227d99960e1a7a8933",
+      "unexpected_settings_differences": {},
+      "runtime_after": [
+        8,
+        60410,
+        8,
+        60721,
+        2,
+        14399,
+        1,
+        29521,
+        1,
+        29786
+      ],
+      "gpio": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "faults": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "外机2",
+      "final_verified_bytes": 84872,
+      "image_sha256": "3edd36d487c3f8a0c716e7f816a3219b1f41b1e24db4b3227d99960e1a7a8933",
+      "unexpected_settings_differences": {},
+      "runtime_after": [
+        9,
+        28543,
+        9,
+        29619,
+        2,
+        13361,
+        1,
+        35309,
+        1,
+        34993
+      ],
+      "gpio": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "faults": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "halted_state_before": "State.RUNNING",
+  "full_verify_byte_reads": [
+    145292,
+    145292
+  ],
+  "full_verify_aligned32": 145292,
+  "reset_after_verified_at": "2026-12-03T17:15:45.092+08:00",
+  "startup_communication_retries": [
+    {
+      "at": "2026-12-03T17:15:45.482+08:00",
+      "error": "应答长度不足（期望至少 7 字节，实际 0 字节，收到: 无应答）"
+    }
+  ],
+  "after330": {
+    "398": [
+      0
+    ],
+    "709": [
+      0,
+      0
+    ],
+    "1298": [
+      300,
+      0,
+      0
+    ],
+    "2622": [
+      330,
+      10,
+      91,
+      2026,
+      12,
+      3,
+      316,
+      12,
+      66,
+      2026,
+      12,
+      3,
+      316,
+      12,
+      66,
+      2026,
+      12,
+      3
+    ],
+    "861": [
+      0
+    ],
+    "2598": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "finished": "2026-12-03T17:16:18.296+08:00",
+  "note": "Initial mismatch was not reproduced in3 local reads,2 full byte reads or independent aligned32 full read. Original failure retained; transient read cause not established. Reboot occurred only after full agreement."
+}

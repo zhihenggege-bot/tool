@@ -1,0 +1,15 @@
+{
+  "ports": [],
+  "probes": [],
+  "record": "板测_1796290573649955300.json",
+  "finished": "2026-12-03T17:47:16.883+08:00",
+  "restored": false,
+  "last_phase": "diagnostics complete complete normal shutdown",
+  "remaining_original_parameters": {
+    "236": 0,
+    "495": 0,
+    "2534": 0,
+    "2550": 0,
+    "398": 0
+  }
+}

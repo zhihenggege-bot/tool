@@ -1,0 +1,688 @@
+{
+  "versions": {
+    "330": "10.91",
+    "316": "12.66"
+  },
+  "profile": "PRODUCTION",
+  "source_inventory": {
+    "PSC330RK-V10-内机/User/EEV/eev.c": "0da9ec212586375d8531ea85b6f3ce6e2527dbedf1af30c7b99513635e8587fe",
+    "PSC330RK-V10-内机/User/EEV/eev.h": "8357f27531ba94866cce3f7ff2201ffc674ff90066aede34a9c96ed5f760714c",
+    "PSC330RK-V10-内机/User/EEV/THB6128.c": "8363ac080c3ce501ce9e464b982a258babaf00e5dad65941da83a48f43b6876c",
+    "PSC330RK-V10-内机/User/EEV/THB6128.h": "641c64c243f174a72d061c01454b0b97c7c2a998044a0bbe6f3b9c2517cc2111",
+    "PSC330RK-V10-内机/User/flash/spi_flash.c": "e391d55154003ddc4e14d7dc9563ccaf05bec39d593f1d2bab36ec14eeff56e6",
+    "PSC330RK-V10-内机/User/flash/spi_flash.h": "f79176dad6390e7fa43f7c8ac4132a5372fefe7d7d8118e5844d34311ad06d16",
+    "PSC330RK-V10-内机/User/inc/stm32f4xx.h": "ed4a9a6aa53d69fb2325dc3fabb05b28d245c6918c0631ddd7bf3f2f6cb2c1e8",
+    "PSC330RK-V10-内机/User/inc/stm32f4xx_conf.h": "d7f7d5a04a68f4f53007c32630cc4de4b4768cdaaab4ed83ad2430b24eb18612",
+    "PSC330RK-V10-内机/User/inc/stm32f4xx_it.h": "192484b7491d9160426750710a50996a14a2b222c5288d15f2e94e728f68693f",
+    "PSC330RK-V10-内机/User/inc/system_stm32f4xx.h": "847e95f919effcf6c3cc4be6521ab2ed932b1ef4f0774ca3a6b35c6437b3ae20",
+    "PSC330RK-V10-内机/User/internal/internal.c": "70104e3b960ed7a71d47ed7944ca1f522c54a1b3120753bc0f2fdb53188b31b7",
+    "PSC330RK-V10-内机/User/internal/internal.h": "5b6018c6c649e291c58ad72a3e6b8119698dbdb2b5746310760c7f010a0c44e2",
+    "PSC330RK-V10-内机/User/modbus/crc16.c": "c9c3d4f06f015d6833820f1e16cf6eb65bf619ff59be598e43f2e8f2c19d4d2c",
+    "PSC330RK-V10-内机/User/modbus/crc16.h": "71c42d5187fe9f22adfff431b420c1dce4cfdcea58319234fb6fb16e5c3896a0",
+    "PSC330RK-V10-内机/User/modbus/modbus.c": "5b720556480652e8b155201ca62e3dcdfced8bc2304c1d8f926624dc5115cd44",
+    "PSC330RK-V10-内机/User/modbus/modbus.h": "9a7607d80f4597f1a1d750704c547638388eb9d6b9482bb9aee918999eec5f1a",
+    "PSC330RK-V10-内机/User/modbus/modbusport.c": "505cbb7eed4e32436ba68762c0e0f4a84a55d5f52f6052157f459138a9cf417a",
+    "PSC330RK-V10-内机/User/modbus/modbusport.h": "628a73c41bea4659144d3d18ca27623b1d14bce85e4fcccea4ca6330d8035e13",
+    "PSC330RK-V10-内机/User/NTC16bit/Adciic.c": "68f53c2246c28048db1ae304b1830de56d30bfa3a81da73eecd4e159dbcea0f9",
+    "PSC330RK-V10-内机/User/NTC16bit/Adciic.h": "f35d2ab5901e64f8f1cf4f79326bb5acaad631cdc5d8a6d768db45a06cef4439",
+    "PSC330RK-V10-内机/User/NTC16bit/NTC.h": "895af48d9c94c4762221f07fe5da0e57aeac44b673463263bd15cc3a635d6eec",
+    "PSC330RK-V10-内机/User/NTC16bit/NTC16bit.c": "0606906103678a2271eff4c2bf2231d36c70a875250eade687153ea1b9ca2e22",
+    "PSC330RK-V10-内机/User/NTC16bit/NTC16bit.h": "ffb814aeb552a8a4da205ec4d271a0b06ae13b037eb95c92b0d0c813e61c941e",
+    "PSC330RK-V10-内机/User/src/main.c": "44984519eeeac3484c0dd128a402b93724e5650caa7d1d4f4819663ab7e9d335",
+    "PSC330RK-V10-内机/User/src/stm32f4xx_conf.h": "d7f7d5a04a68f4f53007c32630cc4de4b4768cdaaab4ed83ad2430b24eb18612",
+    "PSC330RK-V10-内机/User/src/stm32f4xx_it.c": "a875fc8e9a72ef8c5afd77ce3dc3c586bdad8a78695134c238fce8f28211643c",
+    "PSC330RK-V10-内机/User/src/system_stm32f4xx.c": "a41b9d173eef11003341977c2439d5c0248ebfa46754a523d352575a8c0287c9",
+    "PSC330RK-V10-内机/User/STMFLASH/stmflash.c": "c6dad772466c4b415c8ea70d5a8033d5be80c31f5e9754b764331966572b268b",
+    "PSC330RK-V10-内机/User/STMFLASH/stmflash.h": "9ca5bfc3dd63c8168723d9112f3376214743530ed91bee11f40f5d00c37461a4",
+    "PSC330RK-V10-内机/User/UserHead/CompAction.h": "47286c0882896e387e3b619caae285b28691dd90c4c0bb4f9efb53d66758e89e",
+    "PSC330RK-V10-内机/User/UserHead/console.h": "63fd670d478507ca921a0528396d87a61c93e69217d6d37fe550016f35d2bba5",
+    "PSC330RK-V10-内机/User/UserHead/control_timing.h": "22e22c34d25c4b6eb6edd9a851770cd2b90ee64a04e052a0486b4978805f6700",
+    "PSC330RK-V10-内机/User/UserHead/def.h": "b29b4ebe39613e0ff617007600bd46822ee758f122bfacbbafe38c936ddd09ef",
+    "PSC330RK-V10-内机/User/UserHead/ErrCheck.h": "6d2b5595d8fde65208dedf9a5cb14e077b36789e395f88b95379f93872a06850",
+    "PSC330RK-V10-内机/User/UserHead/max.h": "fff7b247dbba2ee64d33e793459a4353dd4d94f28d5e828cacceb50b4f68afff",
+    "PSC330RK-V10-内机/User/UserHead/min.h": "150126f684e6ea592923071caac202f359a67589a44d2597897d214b4e87cfe6",
+    "PSC330RK-V10-内机/User/UserHead/pid.h": "907db5f610501a9f2ca87c53f91f6479e57f60a5696b4588e6183a1dc59ec53b",
+    "PSC330RK-V10-内机/User/UserHead/type.h": "3d1dcd0584b80b8613bdc3c75bedb745eb98411232e946313221ce0ad6784ae5",
+    "PSC330RK-V10-内机/User/UserHead/User.h": "4316726400525cd00c9e4c00e1cbb8a7272ac44d0d9baf8720d1fffe4e35a2ed",
+    "PSC330RK-V10-内机/User/UserHead/UserAction.h": "504ce692269a1daee94fa6f3d376ca2366cea1db45615ed426ebdbdebabb4f63",
+    "PSC330RK-V10-内机/User/UserSrc/CompAction.c": "136901db2d93998a784610b552cdc07e0bb8e787b1e7f3eef62ffed3809bb3ef",
+    "PSC330RK-V10-内机/User/UserSrc/DispAction.c": "147d61eceb63d327d0edf2d2bb933ac00b946a3c8c077db07d1aaf350198e826",
+    "PSC330RK-V10-内机/User/UserSrc/eevCTRL.c": "9fd27303dcd0d3975d21c2577782c34e51ee59aad43e57fb0c44fb67ba589135",
+    "PSC330RK-V10-内机/User/UserSrc/ErrCheck.c": "5114ac416369b6a7fcd46802d507fcd9abc80ba5f641ae9e66f98a1ce64b19ed",
+    "PSC330RK-V10-内机/User/UserSrc/ErrorCheck.c": "313431a3310013a20ece247b6fc48a390e627a9c6bde43a30d692540919997c0",
+    "PSC330RK-V10-内机/User/UserSrc/FanControl.c": "3059352f829a23253f347fce55117448a88c488b4888effc8c896bcd31c6a15f",
+    "PSC330RK-V10-内机/User/UserSrc/module.h": "60ee8c0ab0972a6f0cd35e480c3739d6ad5300db8ead512fc5b97e747ff2c5cc",
+    "PSC330RK-V10-内机/User/UserSrc/modulecontrol.c": "e225a96b012c3b073bf98d0faf5f68761e3f18a2225aa667691200d1e2b06516",
+    "PSC330RK-V10-内机/User/UserSrc/NergryAdjust.c": "5558813282fb33efd4eab4cc180746e6e056121b36b00e6257517abf5f7e183f",
+    "PSC330RK-V10-内机/User/UserSrc/pid.c": "28156f40f3235b0f5a9fb9f08598c7197ac535a930a1323dece6370d68b08863",
+    "PSC330RK-V10-内机/User/UserSrc/ProgameVersion.c": "bcd7aa5a1d211b5757b118ece504352feda0a7789238db4a346d0c22f76f650f",
+    "PSC330RK-V10-内机/User/UserSrc/Switch.c": "5fcf2857792cfc4a5d470fd28ea7cb6fac6d8d4e71bcc7ff21aa65507fbb40ab",
+    "PSC330RK-V10-内机/User/UserSrc/test.c": "e144a4a61592700d8d967098ebd87cf85179b70a3f4a17a945c1a2fd91cfa082",
+    "PSC330RK-V10-内机/User/UserSrc/user.c": "4c6b68defc73c63b68e76c664451955a9338e5900cbdc70241d93a31add6a2eb",
+    "PSC330RK-V10-内机/User/UserSrc/UserAction.c": "051bb95dd912955ebaca89d91a7fce3b7aeae6189e50797aa7bef18ff51f5552",
+    "PSC330RK-V10-内机/User/UserSrc/VVFAction.c": "9b4182e11b24002be73d953516ede6cee38e0b8db1892375ec4924c256bcc1fc",
+    "PSC330RK-V10-内机/User/wellthinker/inc/adc.h": "2bca99272b848c50bfa46bf4fdf393d5736dfdbf9bd6031b4f5269de2534b439",
+    "PSC330RK-V10-内机/User/wellthinker/inc/dac.h": "2220fde3db70e1f582021a8a5de950d03ff152c6b440a04aff6b64891dc7905d",
+    "PSC330RK-V10-内机/User/wellthinker/inc/i2c_driver.h": "f878d0c55bcf563d22e3c88063a1b24bdf8b2865362a42909c0d7ebd5d73aff4",
+    "PSC330RK-V10-内机/User/wellthinker/inc/io.h": "587b0b84d84ee8df5666469ca5e7206773f85f059e6f8189ec03d8e0c264335b",
+    "PSC330RK-V10-内机/User/wellthinker/inc/NormalFunction.h": "2b44820d5ede6a28d5c494dbdef028a72d72b3ea7e9c6c8fa1ef055c1a3c21dd",
+    "PSC330RK-V10-内机/User/wellthinker/inc/sys.h": "9757336e761888ffcbb4db5d91fbfb1f40b995b9d5460e52f6735355c38c6fe1",
+    "PSC330RK-V10-内机/User/wellthinker/inc/sysrun.h": "6d008462ca124f2172eecf7bcf92b57b3cf95d673a27e9256648f6b93d711066",
+    "PSC330RK-V10-内机/User/wellthinker/inc/usart.h": "c1d30fd8bbf7b7f90983b2d05771bcb2edb22f4b922d98954e9e9832f352ef0e",
+    "PSC330RK-V10-内机/User/wellthinker/src/sys.c": "8699c47f13e4cf6de38a6d4b84c89a52424d849fe4e4b180ff5814231c1cf406",
+    "PSC316RK-V12-外机/WELLTHINKER/User/CompAction.h": "883f000198aa818cc6c280e9d63ae0b1e82abf5352eff42217014d9b871b9c9c",
+    "PSC316RK-V12-外机/WELLTHINKER/User/control_timing.h": "22e22c34d25c4b6eb6edd9a851770cd2b90ee64a04e052a0486b4978805f6700",
+    "PSC316RK-V12-外机/WELLTHINKER/User/DefAction.c": "f2ed55f68126dbc2c92da2ce8ff6e5033e3c76d5ae649e0a359ad1e9ca34cb55",
+    "PSC316RK-V12-外机/WELLTHINKER/User/DispAction.c": "cb82496bad010c32f379b17d76a5f85594791dcada9ac178b582dd5ccc5848a8",
+    "PSC316RK-V12-外机/WELLTHINKER/User/eevCTRL.c": "8199c674a451368b54236771630e4311e19903075e02d837e74903570bb03377",
+    "PSC316RK-V12-外机/WELLTHINKER/User/ErrorCheck.c": "6e9832f0a0f682377ed23350cde2a88b817e3fa8dc531c75f1d992f858dd0e6f",
+    "PSC316RK-V12-外机/WELLTHINKER/User/FanControl.c": "fb2f228259ea1ca2a7b775ce41588378a6cefc18e1c197e60a70d3ac62977c57",
+    "PSC316RK-V12-外机/WELLTHINKER/User/module.h": "de299b60170b7a1f6ffe186e60f7a707fa616ad97d85ff602787120ca9e2a7be",
+    "PSC316RK-V12-外机/WELLTHINKER/User/moduleAction.c": "8449fc737cea69d006603908fadee254ed39fbc5c7fa714f4cecc59baf40901b",
+    "PSC316RK-V12-外机/WELLTHINKER/User/PortTest.c": "b806b73859cd7b21d03cf78817e8f6e7bd91ab68c889aa16257a328a7ed985b8",
+    "PSC316RK-V12-外机/WELLTHINKER/User/PortTest.h": "4d7e130bb4187c2e0d46388bec8570774aee02eb6ef2bff634632a585be5b502",
+    "PSC316RK-V12-外机/WELLTHINKER/User/TempFilter.c": "dfcf82b1dde97f24c14d5a3f38f77b7dd4519a8292575e0d2c81065b5d20ca36",
+    "PSC316RK-V12-外机/WELLTHINKER/User/user.c": "1958da94b226290925b4051ae53df94f45c5a05046c6453e23631a483557d3f6",
+    "PSC316RK-V12-外机/WELLTHINKER/User/User.h": "f52e451d66cbf860e537d50db48a1c31d67a69195b58b6dedd709450eaccec5f",
+    "PSC316RK-V12-外机/WELLTHINKER/User/UserAction.c": "1aff392de1f919a27036a05139c80b70df20c60bfe3e2e654fa4d3377b4a5ea4",
+    "PSC316RK-V12-外机/WELLTHINKER/User/UserAction.h": "8de6301be248ac38647b9090231563f998e7d0ab8125ca24cdd94ff0331c8619",
+    "PSC316RK-V12-外机/WELLTHINKER/User/VVFAction.c": "393372452c85af523e1c5865debfc8ded5846d6b242fa535ddbb99777c9bf82c",
+    "PSC316RK-V12-外机/WELLTHINKER/User/VVFControl.c": "0821584edf753ddf83eb65e6269d3c5cdfbb3ee17c1f73a61bfb5f2c1189d071",
+    "PSC316RK-V12-外机/WELLTHINKER/User/VVFControl_2.c": "8bf34766016521c8fdc947f44d538b610de59af71c928d55a85ce722f2c8c429",
+    "PSC316RK-V12-外机/WELLTHINKER/modbus/crc16.c": "2df8ca14554a40871ad538a2f0ccff98a5fa9ea9b6580d8a5b606f9c7fd9165d",
+    "PSC316RK-V12-外机/WELLTHINKER/modbus/crc16.h": "51ddc3ab783b036cd5bb8dc912a1303d4cb0436a89f15e0944416d69fb8f99f1",
+    "PSC316RK-V12-外机/WELLTHINKER/modbus/modbus.c": "a5582c8033f655bbaedece48401b52e9d3e30d2e98e3c991f4ade06b88cf623a",
+    "PSC316RK-V12-外机/WELLTHINKER/modbus/modbus.h": "87765151694741e62ea6f30b45a3f07a3fbfd096fb91c38f3ba855b0b2ca1be6",
+    "PSC316RK-V12-外机/WELLTHINKER/modbus/modbusport.c": "0f6637aac7a1429af094031524b476f26bd329bf0c6f18ca4e7415d4d6af1700",
+    "PSC316RK-V12-外机/WELLTHINKER/modbus/modbusport.h": "d8b02dc551e8901a6dc82e998b4c813bcd39468ba0fee07684004710ad7541a6",
+    "PSC316RK-V12-外机/WELLTHINKER/NTC16bit/Adciic.c": "e7153c8d7ac55252e5cf726f79066bbeb322886fbab529ac2afb4fd0df56b493",
+    "PSC316RK-V12-外机/WELLTHINKER/NTC16bit/Adciic.h": "8e8e54375991f8b7081c48557e13fc110456ddc6971ef02732512b9ce4afb033",
+    "PSC316RK-V12-外机/WELLTHINKER/NTC16bit/NTC.h": "ddcb771cda7533a207111fbffd8ef7489d595d5f3f8947792dd169c4fc8985ce",
+    "PSC316RK-V12-外机/WELLTHINKER/NTC16bit/NTC16bit.c": "97d12b153abeca9ea0c68694592ce0962401ea22d052f5c7e89c6d622f21a9e1",
+    "PSC316RK-V12-外机/WELLTHINKER/NTC16bit/NTC16bit.h": "447e600ee69ddcd5a8c3a26bbbe954d3b0758ac9c99ea48d04cbf9977d2f2ccb"
+  },
+  "artifacts": {
+    "PSC330_V10.91_PRODUCTION.axf": "6197bf3dabbe939069f5764f88bf38810b6b75864abc32c38326d931c0dacca3",
+    "PSC330_V10.91_PRODUCTION.hex": "ffaf4ba459c7541bdb7fc7914cd4f6a8c5d4e49c600529be1b39de33ec864d9f",
+    "PSC316_V12.66_PRODUCTION.axf": "389efe7bb7927ae4e20921d50fdb77b2b5bd4dabca5141caf942cd138d0a6097",
+    "PSC316_V12.66_PRODUCTION.hex": "3edd36d487c3f8a0c716e7f816a3219b1f41b1e24db4b3227d99960e1a7a8933"
+  },
+  "commits": {
+    "330": "729732723cca2acf8f99c153709a31eb4838757c",
+    "316": "ca22b24ebf7fe5949392167a4acd4c23fed4a88c"
+  },
+  "uploaded_binary_artifacts": false,
+  "local_raw_evidence": [
+    {
+      "file": "测试证据/S01修复后冷热各两轮及故障模拟_20261203/板测_1796264070331647400.jsonl",
+      "bytes": 38877290,
+      "sha256": "bc75287244a65c5a89a6a69748946429ab9b32c9daf691d2a4953338497d87b5",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/S01修复后冷热各两轮及故障模拟_20261203/板测_1796264070331647400_累计及显示.jsonl",
+      "bytes": 4682505,
+      "sha256": "5ff937490cbf92d2e87dad550e0a6924f5d65d930e58132c7237f52cca918008",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/S01修复后冷热各两轮及故障模拟_20261203/探头差异复核/板测_1796270067520634800.jsonl",
+      "bytes": 244709,
+      "sha256": "0754ca98459763570340e8ca7edc80d82c067caa70ccdf80391d465c35e36b27",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/S01修复后冷热各两轮及故障模拟_20261203/探头差异复核/板测_1796270067520634800_外机2_1796270095222281100_原始采样.jsonl",
+      "bytes": 302781,
+      "sha256": "e40d32ba8ff3ccad5c90f0dc33814097e3bf795fe9636d089fba1963e5ca545e",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/S01修复后冷热各两轮及故障模拟_20261203/探头差异复核/板测_1796270067520634800_累计及显示.jsonl",
+      "bytes": 30008,
+      "sha256": "b5bd730387779c4370ae618ef2a3b370bc262c066bf2197246b996d3fe29f4fd",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/S01修复后冷热各两轮及故障模拟_20261203/故障模拟/板测_1796266313258435100.jsonl",
+      "bytes": 19251148,
+      "sha256": "cedb263ddf0d8474a6048652dfa4410cb489b92db64a1fb0335c1bc627a06403",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/S01修复后冷热各两轮及故障模拟_20261203/故障模拟/板测_1796266313258435100_保护输入及DO.jsonl",
+      "bytes": 23081811,
+      "sha256": "3c3cbca05f7da2d9fbdac5639d79575b65bedfbbbf570f6be8cfb74429d38d73",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/S01修复后冷热各两轮及故障模拟_20261203/故障模拟/板测_1796266313258435100_累计及显示.jsonl",
+      "bytes": 2375241,
+      "sha256": "777ace28b6fb28405545848baae1b1a0cf3141dd1698815948bd4fdb57b02044",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/S01修复后冷热各两轮及故障模拟_20261203/故障模拟/板测_1796267493155805400.jsonl",
+      "bytes": 40503490,
+      "sha256": "2607d486a1806c535ed141cbe76ea2c215c983572b3ba46341f2c1a887d35be0",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/S01修复后冷热各两轮及故障模拟_20261203/故障模拟/板测_1796267493155805400_保护输入及DO.jsonl",
+      "bytes": 48580443,
+      "sha256": "5c4cb7646548319e1d2bdb42e4119c980c454f4fd98ebdef690c0594e085d0f9",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/S01修复后冷热各两轮及故障模拟_20261203/故障模拟/板测_1796267493155805400_外机1_1796269439961175800_原始采样.jsonl",
+      "bytes": 225955,
+      "sha256": "9ec3a0c25b1d77db14698ddeffd101ed60275e77484d665081413169146d55b7",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/S01修复后冷热各两轮及故障模拟_20261203/故障模拟/板测_1796267493155805400_外机1_1796269617887006800_原始采样.jsonl",
+      "bytes": 226309,
+      "sha256": "977459a5a162fd6d05ffd1571380aa8e34887e01fe9185cfad473b66bcb4dda4",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/S01修复后冷热各两轮及故障模拟_20261203/故障模拟/板测_1796267493155805400_外机2_1796269797074216900_原始采样.jsonl",
+      "bytes": 226591,
+      "sha256": "1b54be7c669bf88bdd96a2b02af8ad22aef351dc29902fd4ad31d39b97ebb4b6",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/S01修复后冷热各两轮及故障模拟_20261203/故障模拟/板测_1796267493155805400_累计及显示.jsonl",
+      "bytes": 5020609,
+      "sha256": "788ae9df472e611ac0b4a38b00da5ac004c22dc15fd39bf005ef109f0bc29c37",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/S01高温换算修复_V1090_V1263_20261203/330_before_flash.bin",
+      "bytes": 524288,
+      "sha256": "0e7d20bc47da8d2076f296acac83f43d943205d59718d3a030241ee39ba1e671",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/S01高温换算修复_V1090_V1263_20261203/330_before_sram.bin",
+      "bytes": 131072,
+      "sha256": "bd17bd6c7897c94f648d6c0c3949f83b84baf441624cc8fff65366a969e4b95a",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/S01高温换算修复_V1090_V1263_20261203/外机1_before_flash.bin",
+      "bytes": 262144,
+      "sha256": "42f91d23a71fa780e8e49f070d3db5e8fdef40a684ab6d59e45621cc70bb9bc6",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/S01高温换算修复_V1090_V1263_20261203/外机1_before_sram.bin",
+      "bytes": 49152,
+      "sha256": "10c8515f2953fda8a65b4f2fd26e29cee2b75f0273847c5d2fe50fa002c3a0c3",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/S01高温换算修复_V1090_V1263_20261203/外机2_before_flash.bin",
+      "bytes": 262144,
+      "sha256": "42f91d23a71fa780e8e49f070d3db5e8fdef40a684ab6d59e45621cc70bb9bc6",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/S01高温换算修复_V1090_V1263_20261203/外机2_before_sram.bin",
+      "bytes": 49152,
+      "sha256": "d542228dd1913b943b9eea93a349c4520680545ee1291955f4ce7852111cbded",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/S01高温换算修复_V1090_V1263_20261203/板测_1796262799575018100.jsonl",
+      "bytes": 329815,
+      "sha256": "408952da398ddf528f184f87a4adc7a8770ddca90f0804ec8a41b2ce68f4d330",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/S01高温换算修复_V1090_V1263_20261203/板测_1796262799575018100_330_1796262830299577100_原始采样.jsonl",
+      "bytes": 103558,
+      "sha256": "ce9ec120065952e74355ce9918bb2ed249bfd0b5f046cd996fb303a039fea15a",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/S01高温换算修复_V1090_V1263_20261203/板测_1796262799575018100_累计及显示.jsonl",
+      "bytes": 39645,
+      "sha256": "74fc1159ffbdd86ccc76dd3585f04827b6d94520496fdb6251f8ebd5126dec20",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/S01高温换算修复_V1090_V1263_20261203/板测_1796262989094188500.jsonl",
+      "bytes": 8355264,
+      "sha256": "d6c44d838bf55c2e7fbedfa4ce11d90439214d338a6dfe335d5284eea0bd2897",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/S01高温换算修复_V1090_V1263_20261203/板测_1796262989094188500_330_1796263019924903300_原始采样.jsonl",
+      "bytes": 136244,
+      "sha256": "18ab50a34465c7bb4085e1aae5ae23ef6c1077381c5fc4bf151ccd91496c827f",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/S01高温换算修复_V1090_V1263_20261203/板测_1796262989094188500_外机1_1796263273488634100_原始采样.jsonl",
+      "bytes": 302988,
+      "sha256": "e24eb4ca0f8d4ac8ee8faa4d63ec337b17ea5bc77f813a5776cf997764f7b564",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/S01高温换算修复_V1090_V1263_20261203/板测_1796262989094188500_外机1_1796263418696867500_原始采样.jsonl",
+      "bytes": 303725,
+      "sha256": "046ddbbc58631db74dc504254a0c3f17fc31becddd8b27b7251796f07c3d8218",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/S01高温换算修复_V1090_V1263_20261203/板测_1796262989094188500_外机2_1796263338735586600_原始采样.jsonl",
+      "bytes": 304100,
+      "sha256": "6915e556d65b2d163e95e79edce6398020abc60ab75eb9d3cd82b09634bb38ff",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/S01高温换算修复_V1090_V1263_20261203/板测_1796262989094188500_外机2_1796263484102976000_原始采样.jsonl",
+      "bytes": 304819,
+      "sha256": "44481988acf0c2495338c2ceb4d8f6a90b76b5638c4a150555b974e4c4766e90",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/S01高温换算修复_V1090_V1263_20261203/板测_1796262989094188500_累计及显示.jsonl",
+      "bytes": 1012521,
+      "sha256": "a43b2a204932b690e7ac63dbc1eea7cf6349d5cd7aab4dbce5ff7fcd3216c193",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/三项异常板测_V1089_V1262_20261203/330_before_flash.bin",
+      "bytes": 524288,
+      "sha256": "b67c2e1d51d021fca8c710454d6d403addf0044d439cf40351521eb3df9c832a",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/三项异常板测_V1089_V1262_20261203/330_before_sram.bin",
+      "bytes": 131072,
+      "sha256": "2f2d89a55613d9b8d034a258421b4d77d116466207435607abe1a8add08abd0e",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/三项异常板测_V1089_V1262_20261203/外机1_before_flash.bin",
+      "bytes": 262144,
+      "sha256": "352a31a2d706cd874aaa36e7d5ed0155602542ed5d36b418550ac5c7c73950b0",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/三项异常板测_V1089_V1262_20261203/外机1_before_sram.bin",
+      "bytes": 49152,
+      "sha256": "3d0a68dced053c7dd929be879c4f9d2b113f4811cb637a7aa899ffabb7235e27",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/三项异常板测_V1089_V1262_20261203/外机2_before_flash.bin",
+      "bytes": 262144,
+      "sha256": "352a31a2d706cd874aaa36e7d5ed0155602542ed5d36b418550ac5c7c73950b0",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/三项异常板测_V1089_V1262_20261203/外机2_before_sram.bin",
+      "bytes": 49152,
+      "sha256": "4c4a343a220abfe51ec0fb46b927341cb6e3b7f1edb959837db91251419e96b9",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/三项异常板测_V1089_V1262_20261203/板测_1796258807135474700.jsonl",
+      "bytes": 19220702,
+      "sha256": "d733e5b46254ef5e439e57267a3964d14c00d48e6288c666ae8d9e43b6aac631",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/三项异常板测_V1089_V1262_20261203/板测_1796258807135474700_累计及显示.jsonl",
+      "bytes": 2300322,
+      "sha256": "3bf49ba7e79d404ee139c87d356d543698a1b111bc53e757e025c3f0d48b0efb",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/三项异常板测_V1089_V1262_20261203/板测_1796259919799134700.jsonl",
+      "bytes": 20178263,
+      "sha256": "d673c32c162f12af9cc69456095045756814376b42c0f8d0fdf1cc811a798c5f",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/三项异常板测_V1089_V1262_20261203/板测_1796259919799134700_累计及显示.jsonl",
+      "bytes": 2448616,
+      "sha256": "ffcf40170e1566051426124255f52a9918d323b1ef58584d97f89f2e489bfa8c",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/低压复位保持修复_V1264_20261203/外机1_before_flash.bin",
+      "bytes": 262144,
+      "sha256": "b358c74b5e03b7ba1e864a4e02cdd5ee31c0e5e5927d3c52fac8da09e8b4fed4",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/低压复位保持修复_V1264_20261203/外机1_before_sram.bin",
+      "bytes": 49152,
+      "sha256": "027464043aa7edf29338e8833e21ed78c1cf59119cb99e324889edfa42764376",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/低压复位保持修复_V1264_20261203/外机2_before_flash.bin",
+      "bytes": 262144,
+      "sha256": "b358c74b5e03b7ba1e864a4e02cdd5ee31c0e5e5927d3c52fac8da09e8b4fed4",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/低压复位保持修复_V1264_20261203/外机2_before_sram.bin",
+      "bytes": 49152,
+      "sha256": "2c368108faa73640065f14b02416d91765588d1b1b7843dbd1799d3822756b56",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/低压复位保持修复_V1264_20261203/板测_1796276850478635800.jsonl",
+      "bytes": 21538659,
+      "sha256": "faabe2b7616c53c554129a421eea78de9190c3cc9298591e27d3a3e15ef81faf",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/低压复位保持修复_V1264_20261203/板测_1796276850478635800_保护输入及DO.jsonl",
+      "bytes": 25813035,
+      "sha256": "3556d8a5910549d1d21038c7ec7dd28070db55bc6aa7176aecd4b4d1ce89f49c",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/低压复位保持修复_V1264_20261203/板测_1796276850478635800_外机2_1796277944679241600_原始采样.jsonl",
+      "bytes": 344362,
+      "sha256": "ae2f79016d8117ca815490e24e057c9bb0ff7322310a685772342a883adec2e0",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/低压复位保持修复_V1264_20261203/板测_1796276850478635800_累计及显示.jsonl",
+      "bytes": 2639171,
+      "sha256": "15027d8fe6e2a215d60f9ad7729dddc64b78f9f5eef9452109e65ed40bcbe185",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/低压复位及排气探头两项复现_20261203/板测_1796274243614191600.jsonl",
+      "bytes": 20999587,
+      "sha256": "7cbf36b20ae9033e8e70c9cd92901b55add153a92dd7680cdd8bc2d0137bbb5a",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/低压复位及排气探头两项复现_20261203/板测_1796274243614191600_保护输入及DO.jsonl",
+      "bytes": 25174659,
+      "sha256": "d5409efffcad9244808ff4d661de4db761d517c79fbbfdc45b725287231871a1",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/低压复位及排气探头两项复现_20261203/板测_1796274243614191600_外机2_1796275194762535600_原始采样.jsonl",
+      "bytes": 510363,
+      "sha256": "46ecd0c92e47d69de0c8e6398f7824514cae967c471be72948058caa4179e0ba",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/低压复位及排气探头两项复现_20261203/板测_1796274243614191600_外机2_1796275194762535600_原始采样_高速保护链.jsonl",
+      "bytes": 466542,
+      "sha256": "70eeff6f1302573411226c13c22834f6bc901b27418df52db14146b10c5fd6a9",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/低压复位及排气探头两项复现_20261203/板测_1796274243614191600_外机2_1796275372189272500_原始采样.jsonl",
+      "bytes": 489791,
+      "sha256": "ebe4336b46ceadce1cc61f992f00a23dc79c871ce4a49b6340ee93c1587a51db",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/低压复位及排气探头两项复现_20261203/板测_1796274243614191600_外机2_1796275372189272500_原始采样_高速保护链.jsonl",
+      "bytes": 498017,
+      "sha256": "eaeb9cdf5932153f77eaf07efd5a2d6cceb0551c3e7b5812b91d490585e8f37b",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/低压复位及排气探头两项复现_20261203/板测_1796274243614191600_累计及显示.jsonl",
+      "bytes": 2589856,
+      "sha256": "79ebf52df38da9117380690dd51b80c93ef29cdb8530c3c2c2349be40cd807c0",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/全部压机故障整机锁定_V1266_20261203/外机1_before_flash.bin",
+      "bytes": 262144,
+      "sha256": "a459eaf14dc778d2741a7432b75f29b92bd4176303529b5bb088c7f9ec977d80",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/全部压机故障整机锁定_V1266_20261203/外机1_before_sram.bin",
+      "bytes": 49152,
+      "sha256": "09dad2c6a36893fdeac0d7acc68fbd7ece4cb36e54c8dbdb48fa1bf303805329",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/全部压机故障整机锁定_V1266_20261203/外机2_before_flash.bin",
+      "bytes": 262144,
+      "sha256": "a459eaf14dc778d2741a7432b75f29b92bd4176303529b5bb088c7f9ec977d80",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/全部压机故障整机锁定_V1266_20261203/外机2_before_sram.bin",
+      "bytes": 49152,
+      "sha256": "0a8fba747d0a37a9a2b0f1908eaf75434dd639f8ed0fdd3b455099e2bd03ead5",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/全部压机故障整机锁定_V1266_20261203/板测_1796287563163783900.jsonl",
+      "bytes": 17542163,
+      "sha256": "12a8ae34d93e259c69d162520e7beaa7baa6c9e47c7aad5c40f05eb3ad954a3f",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/全部压机故障整机锁定_V1266_20261203/板测_1796287563163783900_保护输入及DO.jsonl",
+      "bytes": 21022601,
+      "sha256": "527ab4cb87eb38cea7fa911a4ed6f820ca9c21fed440d85b75ae436332c04fc7",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/全部压机故障整机锁定_V1266_20261203/板测_1796287563163783900_整机锁定及DO.jsonl",
+      "bytes": 21302452,
+      "sha256": "69079d69d0b60ace1096dd4ab6e9f876b4896ab46a86f4a54f82bbebfff7707b",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/全部压机故障整机锁定_V1266_20261203/板测_1796287563163783900_累计及显示.jsonl",
+      "bytes": 2144058,
+      "sha256": "4754de39a1950c08382326cfc58f8893fb6b04e5fb7d3b8535b47a1927d73e18",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/全部压机故障整机锁定_V1266_20261203/报警汇总补齐_V1091/330_before_flash.bin",
+      "bytes": 524288,
+      "sha256": "a2db79dd98281be5cd2017f2748822d2e6885fba559cb1bb76e7ac73e4512000",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/全部压机故障整机锁定_V1266_20261203/报警汇总补齐_V1091/330_before_sram.bin",
+      "bytes": 131072,
+      "sha256": "39bd67d7ffd22ace50eefc131f9bed9368b9c7022b4cfbbb1e2695937f1b9c84",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/全部压机故障整机锁定_V1266_20261203/报警汇总补齐_V1091/330_校验差异只读_0.bin",
+      "bytes": 1932,
+      "sha256": "936031f72b1f971a6a7e7adea973158f327af28c0ba78875663f969d216853bc",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/全部压机故障整机锁定_V1266_20261203/报警汇总补齐_V1091/330_校验差异只读_1.bin",
+      "bytes": 1932,
+      "sha256": "936031f72b1f971a6a7e7adea973158f327af28c0ba78875663f969d216853bc",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/全部压机故障整机锁定_V1266_20261203/报警汇总补齐_V1091/330_校验差异只读_2.bin",
+      "bytes": 1932,
+      "sha256": "936031f72b1f971a6a7e7adea973158f327af28c0ba78875663f969d216853bc",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/全部压机故障整机锁定_V1266_20261203/报警汇总补齐_V1091/板测_1796289412421528800.jsonl",
+      "bytes": 16809094,
+      "sha256": "9aae63c99171270ab64644428243a1db937d8ccf30894c7779dad6fd57a379fd",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/全部压机故障整机锁定_V1266_20261203/报警汇总补齐_V1091/板测_1796289412421528800_保护输入及DO.jsonl",
+      "bytes": 20157227,
+      "sha256": "b74e41360443d5eec394df85c11782326df75bfea3b30d464a5f68130acb526c",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/全部压机故障整机锁定_V1266_20261203/报警汇总补齐_V1091/板测_1796289412421528800_外机1_1796290268129756600_原始采样.jsonl",
+      "bytes": 146209,
+      "sha256": "af86313df0f7e555aaf27bf33d7d19d727da7f2c19377e35ae875db0ef2eb4ce",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/全部压机故障整机锁定_V1266_20261203/报警汇总补齐_V1091/板测_1796289412421528800_整机锁定及DO.jsonl",
+      "bytes": 20504179,
+      "sha256": "054af67704f5e2e28f977ebd30ea1f01861d76636e89afe8e9098fce72ac3063",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/全部压机故障整机锁定_V1266_20261203/报警汇总补齐_V1091/板测_1796289412421528800_累计及显示.jsonl",
+      "bytes": 2070261,
+      "sha256": "d24a7755640ed5c5c251875ba6425714d170b47f230fc88255194a229d992cc1",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/全部压机故障整机锁定_V1266_20261203/报警汇总补齐_V1091/板测_1796290573649955300.jsonl",
+      "bytes": 9981187,
+      "sha256": "4907de1426f814dbcad7e7e3abbcc51f9c4a2199e5733ecb08383b940c904041",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/全部压机故障整机锁定_V1266_20261203/报警汇总补齐_V1091/板测_1796290573649955300_保护输入及DO.jsonl",
+      "bytes": 11966543,
+      "sha256": "cf312b52c7349788ac8a8de01302e8e90dec1bc0452fb4dd439a8af51276f883",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/全部压机故障整机锁定_V1266_20261203/报警汇总补齐_V1091/板测_1796290573649955300_外机1_1796291109563541000_EEV_GPIO.bin",
+      "bytes": 17480,
+      "sha256": "91b521c58006d81778a3cecef3147486c1a099539a315c2cb148d928213cff2c",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/全部压机故障整机锁定_V1266_20261203/报警汇总补齐_V1091/板测_1796290573649955300_外机1_1796291109645519600_原始采样.jsonl",
+      "bytes": 68835,
+      "sha256": "2a85b8c976b6c78460d6d821f18d7c7afbb1aeef1182f9107cfbd6afdaab536d",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/全部压机故障整机锁定_V1266_20261203/报警汇总补齐_V1091/板测_1796290573649955300_整机锁定及DO.jsonl",
+      "bytes": 12172727,
+      "sha256": "79b1a1c46ef91aac46dae9de70030a65f223bd7741c9a204c4ec955c7e6eeb0d",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/全部压机故障整机锁定_V1266_20261203/报警汇总补齐_V1091/板测_1796290573649955300_累计及显示.jsonl",
+      "bytes": 1226630,
+      "sha256": "e13742521c4c8c8a942a525e20871fc04353867fb3d1c908d00e3a58af4df70a",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/排气高温人工复位修复_V1265_20261203/外机1_before_flash.bin",
+      "bytes": 262144,
+      "sha256": "50c14399728d500a6cee1f22d8d7592f02821437e8136e99479147c6bb6fa6f9",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/排气高温人工复位修复_V1265_20261203/外机1_before_sram.bin",
+      "bytes": 49152,
+      "sha256": "f8f982fb6b7ed46ef82a5a5cf99b33b53f0929988c1777c313b1deb315821fb8",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/排气高温人工复位修复_V1265_20261203/外机2_before_flash.bin",
+      "bytes": 262144,
+      "sha256": "50c14399728d500a6cee1f22d8d7592f02821437e8136e99479147c6bb6fa6f9",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/排气高温人工复位修复_V1265_20261203/外机2_before_sram.bin",
+      "bytes": 49152,
+      "sha256": "509b485b98dbde1a018be398b4a59a67a1d6a226da5d99747fc59d3e13434958",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/排气高温人工复位修复_V1265_20261203/板测_1796280190072728600.jsonl",
+      "bytes": 15169171,
+      "sha256": "bbebfc4806d2847530895a93e5bee44a94a617833918ba68cfcd706ef66892c2",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/排气高温人工复位修复_V1265_20261203/板测_1796280190072728600_保护输入及DO.jsonl",
+      "bytes": 18178312,
+      "sha256": "c3c7558689b003a95e8208c36a3b6d6a8179a1decab0222eaca0f43188a10c94",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/排气高温人工复位修复_V1265_20261203/板测_1796280190072728600_外机1_1796280721781605800_原始采样.jsonl",
+      "bytes": 472032,
+      "sha256": "1722076256b5967928aa223780d851a0c8a9b808f2bdb6cffc4c8c072230bee6",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/排气高温人工复位修复_V1265_20261203/板测_1796280190072728600_外机1_1796281215835575200_原始采样.jsonl",
+      "bytes": 474217,
+      "sha256": "e0f74cd2f469a04ccec64bc0ea365228fed2bc5914eda781bb3cacb65829a198",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/排气高温人工复位修复_V1265_20261203/板测_1796280190072728600_外机2_1796280969743657200_原始采样.jsonl",
+      "bytes": 472789,
+      "sha256": "c199a2c0f9b3a0160ef585e12993e697bac6208a37e42f23556cb8c1b32ab313",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/排气高温人工复位修复_V1265_20261203/板测_1796280190072728600_外机2_1796281465728980900_原始采样.jsonl",
+      "bytes": 475067,
+      "sha256": "9b60b31dc5e359f909fa154405aac990e646fd8c5aa3e12509862e5206803688",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/排气高温人工复位修复_V1265_20261203/板测_1796280190072728600_累计及显示.jsonl",
+      "bytes": 1854329,
+      "sha256": "12b8e5f3ddbb6e21153af73687cc6f333ec17c5ddb397bbdf12fdc5abad3b5fe",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/正式冷热通风及锁定GPIO复测_20261204/板测_1796345050585201600.jsonl",
+      "bytes": 46983598,
+      "sha256": "daad564d76a8faeb95c5ce1631ca4a47144880a5612a2da694259b69bbbfc483",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/正式冷热通风及锁定GPIO复测_20261204/板测_1796345050585201600_外机1_1796345619968341800_raw.bin",
+      "bytes": 37820,
+      "sha256": "60055fe43c89baa851749f857daae29d8fe239f064a567b1d13c6a86d4a73e1d",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/正式冷热通风及锁定GPIO复测_20261204/板测_1796345050585201600_外机1_1796345713673650300_raw.bin",
+      "bytes": 87480,
+      "sha256": "73b548ad705f136f018a077764dc0f9b89aca8dcfe099c97a2261cb4c61f995c",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/正式冷热通风及锁定GPIO复测_20261204/板测_1796345050585201600_外机2_1796345998571508400_raw.bin",
+      "bytes": 37640,
+      "sha256": "6196d70ad5b1c0e13de32234512ff49b633ab856263a7cf29bd849b7955c530f",
+      "uploaded": false
+    },
+    {
+      "file": "测试证据/正式冷热通风及锁定GPIO复测_20261204/板测_1796345050585201600_外机2_1796346092396175900_raw.bin",
+      "bytes": 87220,
+      "sha256": "d8d0e567aa33398a7f890df0549fd23761c49a9970210259bf6a261b3be960d1",
+      "uploaded": false
+    }
+  ],
+  "notes": "Only selected source/scripts/reports and structured evidence; full raw streams, GPIO binaries and flash images remain local. Historical failures retained."
+}

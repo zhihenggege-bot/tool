@@ -1,0 +1,214 @@
+--- PSC316RK-V12-外机/WELLTHINKER/NTC16bit/NTC16bit.c before
++++ PSC316RK-V12-外机/WELLTHINKER/NTC16bit/NTC16bit.c after
+@@ -145,40 +145,53 @@
+ }
+ 
+ //16位ADC温度转换
++/* S01: preserve -50..150C and bound both interpolation table indices.
++   Invalid resistance (including NaN) remains the existing9999 sentinel.
++   Calibration is applied by the caller, in the original0.1C units. */
++static int16_t NtcResistanceToTenths(float resistance)
++{
++    uint16_t j;
++    int16_t degree;
++    float fraction;
++    float span;
++    if(!(resistance >= NTCtable[200] && resistance <= NTCtable[0]))
++        return 9999;
++    if(resistance == NTCtable[200])return 1500;
++    for(j=0;j<200U;j++)
++    {
++        if(resistance <= NTCtable[j] && resistance > NTCtable[j+1U])
++        {
++            span=NTCtable[j]-NTCtable[j+1U];
++            if(!(span > 0.0f))return 9999;
++            degree=(int16_t)j-50;
++            fraction=(NTCtable[j]-resistance)/span;
++            return (int16_t)round(((float)degree+fraction)*10);
++        }
++    }
++    return 9999;
++}
++
+ void Get_temp16(void)
+ {
+-	float vol,res,Tmantissa;
+-	float Tempbuf[NTCNum];
+-	uint8_t j;
+-	int8_t Indx;
+-	
+-	for(uint8_t i=0;i<8;i++)
+-	{
+-		vol = (float)NTC_AD[i] * 62.5 / 1000000.0;
+-	
+-		res = (5.1 * vol) / (2.048 - vol);
+-		
+-		if(res >= NTCtable[200] && res <= NTCtable[0])
+-		{
+-			for(j=0;j<200;j++)
+-			{
+-				if(res <= NTCtable[j] && res > NTCtable[j+1]) break;
+-			}
+-			Indx = j-50;
+-			Tmantissa = (NTCtable[j]-res) / (NTCtable[j]-NTCtable[j+1]);
+-			Tempbuf[i] = (float)Indx + Tmantissa;
+-			
+-			NTC[i] = round(Tempbuf[i]*10)+Parameter[ParameterSaveSize-7-i];
+-			SensorStatus[i+6]=0;
+-		}
+-		else
+-		{
+-			NTC[i] = 9999;
+-			SensorStatus[i+6]=1;
+-		}
+-	}
+-	
+-	
++    float vol,res;
++    int16_t temperature;
++    uint16_t raw;
++    for(uint8_t i=0;i<8;i++)
++    {
++        raw=NTC_AD[i];
++        if(raw == 0U || raw >= 32768U)
++        {NTC[i]=9999;SensorStatus[i+6]=1;continue;}
++        vol=(float)raw * 62.5 / 1000000.0;
++        res=(5.1 * vol) / (2.048 - vol);
++        temperature=NtcResistanceToTenths(res);
++        if(temperature != 9999)
++        {
++            NTC[i]=temperature+Parameter[ParameterSaveSize-7-i];
++            SensorStatus[i+6]=0;
++        }
++        else
++        {NTC[i]=9999;SensorStatus[i+6]=1;}
++    }
+ 	AI[6]=NTC[0];	
+ 	AI[7]=NTC[1];	
+ 	AI[8]=NTC[2];
+--- PSC330RK-V10-内机/User/NTC16bit/NTC16bit.c before
++++ PSC330RK-V10-内机/User/NTC16bit/NTC16bit.c after
+@@ -213,48 +213,55 @@
+ }
+ 
+ //16位ADC温度转换
++/* S01: preserve -50..150C and bound both interpolation table indices.
++   Invalid resistance (including NaN) remains the existing9999 sentinel.
++   Calibration is applied by the caller, in the original0.1C units. */
++static int16_t NtcResistanceToTenths(float resistance)
++{
++    uint16_t j;
++    int16_t degree;
++    float fraction;
++    float span;
++    if(!(resistance >= NTCtable[200] && resistance <= NTCtable[0]))
++        return 9999;
++    if(resistance == NTCtable[200])return 1500;
++    for(j=0;j<200U;j++)
++    {
++        if(resistance <= NTCtable[j] && resistance > NTCtable[j+1U])
++        {
++            span=NTCtable[j]-NTCtable[j+1U];
++            if(!(span > 0.0f))return 9999;
++            degree=(int16_t)j-50;
++            fraction=(NTCtable[j]-resistance)/span;
++            return (int16_t)round(((float)degree+fraction)*10);
++        }
++    }
++    return 9999;
++}
++
+ void Get_temp16(void)
+ {
+-	float vol,res,Tmantissa;
+-	float Tempbuf[NTCNum];
+-	uint8_t j;
+-	int8_t Indx;
+-	
+-	for(uint8_t i=0;i<NTCNum;i++)
+-	{
++    float vol,res;
++    int16_t temperature;
++    uint16_t raw;
++    for(uint8_t i=0;i<NTCNum;i++)
++    {
+         if(NtcMaskSet(i) && !IndoorNtcRequired(i))
+         {NTC[i]=250;SensorStatus[5+i]=0;continue;}
+-		if(IsNtcAdInvalid(NTC_AD[i]))
+-		{
+-			NTC[i] = 9999;
+-			SensorStatus[5+i]=1;
+-			continue;
+-		}
+-
+-		vol = (float)NTC_AD[i] * 62.5f / 1000000.0f;
+-	
+-		res = (5.1f * vol) / (2.048f - vol);
+-		
+-		if(res >= NTCtable[200] && res <= NTCtable[0])
+-		{
+-			for(j=0;j<200;j++)
+-			{
+-				if(res <= NTCtable[j] && res > NTCtable[j+1]) break;
+-			}
+-			Indx = j-50;
+-			Tmantissa = (NTCtable[j]-res) / (NTCtable[j]-NTCtable[j+1]);
+-			Tempbuf[i] = (float)Indx + Tmantissa;
+-			
+-			NTC[i] = round(Tempbuf[i]*10)+Parameter[ParameterSaveSize-5-i];//加温度校验
+-			SensorStatus[5+i]=0;
+-		}
+-		else
+-		{
+-			NTC[i] = 9999;
+-			SensorStatus[5+i]=1;
+-		}
+-	}
+-	
++        raw=NTC_AD[i];
++        if(IsNtcAdInvalid(raw))
++        {NTC[i]=9999;SensorStatus[i+5]=1;continue;}
++        vol=(float)raw * 62.5f / 1000000.0f;
++        res=(5.1f * vol) / (2.048f - vol);
++        temperature=NtcResistanceToTenths(res);
++        if(temperature != 9999)
++        {
++            NTC[i]=temperature+Parameter[ParameterSaveSize-5-i];
++            SensorStatus[i+5]=0;
++        }
++        else
++        {NTC[i]=9999;SensorStatus[i+5]=1;}
++    }
+ 	UpdateNtcRawDiag();
+ 
+ 	AI[5]=NTC[0];
+--- PSC316RK-V12-外机/WELLTHINKER/User/User.h before
++++ PSC316RK-V12-外机/WELLTHINKER/User/User.h after
+@@ -33,10 +33,10 @@
+ #define PSC316_VERSION_MODEL 316
+ #define PSC316_VERSION_MAJOR 12
+ #define PSC316_BUS_BAUD               19200
+-#define PSC316_VERSION_MINOR 62
++#define PSC316_VERSION_MINOR 63
+ #define PSC316_VERSION_YEAR 2026
+ #define PSC316_VERSION_MONTH 12
+-#define PSC316_VERSION_DAY 2
++#define PSC316_VERSION_DAY 3
+ #define  ParameterSaveSize	   500       //锟斤拷锟斤拷锟睫改ｏ拷锟斤拷锟斤拷删锟斤拷锟斤拷锟斤拷锟�500锟斤拷锟斤拷锟界保锟斤拷锟斤拷锟斤拷锟阶拷獠灰拷锟斤拷锟斤拷薷锟�
+ #define  ModuleNumMaxSet       8 		 //系统锟缴斤拷锟斤拷锟斤拷锟侥ｏ拷锟斤拷锟�		
+ 
+--- PSC330RK-V10-内机/User/UserHead/User.h before
++++ PSC330RK-V10-内机/User/UserHead/User.h after
+@@ -1674,10 +1674,10 @@
+ #define PSC330_VERSION_MODEL        330
+ #define PSC330_VERSION_MAJOR        10
+ #define PSC316_BUS_BAUD               19200
+-#define PSC330_VERSION_MINOR        89
++#define PSC330_VERSION_MINOR        90
+ #define PSC330_VERSION_YEAR         2026
+ #define PSC330_VERSION_MONTH        12
+-#define PSC330_VERSION_DAY          2
++#define PSC330_VERSION_DAY          3
+ #define PSC316_HMI_DIAG_OFFSET   42
+ #define PSC316_HMI_UNIT_NUM      4
+ 

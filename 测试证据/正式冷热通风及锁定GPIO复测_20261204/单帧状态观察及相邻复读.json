@@ -1,0 +1,317 @@
+[
+  {
+    "first": {
+      "at": "2026-12-04T08:52:41.796+08:00",
+      "phase": "heating1 startup and all DO timing continuous loaded observation",
+      "indoor": {
+        "620": 1
+      },
+      "outdoor": {
+        "1": {},
+        "2": {}
+      },
+      "alarm": 0
+    },
+    "neighbors": [
+      {
+        "at": "2026-12-04T08:52:41.315+08:00",
+        "faults": {
+          "620": 0
+        },
+        "alarm": 0,
+        "protective_stop": 0,
+        "indoor_Y05": 0
+      },
+      {
+        "at": "2026-12-04T08:52:41.796+08:00",
+        "faults": {
+          "620": 1
+        },
+        "alarm": 0,
+        "protective_stop": 0,
+        "indoor_Y05": 0
+      },
+      {
+        "at": "2026-12-04T08:52:42.291+08:00",
+        "faults": {
+          "620": 0
+        },
+        "alarm": 0,
+        "protective_stop": 0,
+        "indoor_Y05": 0
+      }
+    ],
+    "next_read_clear": true,
+    "no_alarm_or_protective_stop": true
+  },
+  {
+    "first": {
+      "at": "2026-12-04T09:05:25.908+08:00",
+      "phase": "外机2 dual exhaust probe lockout production restart gates all four compressors and fourways reloaded",
+      "indoor": {
+        "627": 1
+      },
+      "outdoor": {
+        "1": {},
+        "2": {}
+      },
+      "alarm": 0
+    },
+    "neighbors": [
+      {
+        "at": "2026-12-04T09:05:25.424+08:00",
+        "faults": {
+          "627": 0
+        },
+        "alarm": 0,
+        "protective_stop": 0,
+        "indoor_Y05": 0
+      },
+      {
+        "at": "2026-12-04T09:05:25.908+08:00",
+        "faults": {
+          "627": 1
+        },
+        "alarm": 0,
+        "protective_stop": 0,
+        "indoor_Y05": 0
+      },
+      {
+        "at": "2026-12-04T09:05:26.401+08:00",
+        "faults": {
+          "627": 0
+        },
+        "alarm": 0,
+        "protective_stop": 0,
+        "indoor_Y05": 0
+      }
+    ],
+    "next_read_clear": true,
+    "no_alarm_or_protective_stop": true
+  },
+  {
+    "first": {
+      "at": "2026-12-04T09:08:53.981+08:00",
+      "phase": "heating PID demand unloading no-demand no-restart observation",
+      "indoor": {
+        "619": 1
+      },
+      "outdoor": {
+        "1": {},
+        "2": {}
+      },
+      "alarm": 0
+    },
+    "neighbors": [
+      {
+        "at": "2026-12-04T09:08:53.503+08:00",
+        "faults": {
+          "619": 0
+        },
+        "alarm": 0,
+        "protective_stop": 0,
+        "indoor_Y05": 0
+      },
+      {
+        "at": "2026-12-04T09:08:53.981+08:00",
+        "faults": {
+          "619": 1
+        },
+        "alarm": 0,
+        "protective_stop": 0,
+        "indoor_Y05": 0
+      },
+      {
+        "at": "2026-12-04T09:08:54.474+08:00",
+        "faults": {
+          "619": 0
+        },
+        "alarm": 0,
+        "protective_stop": 0,
+        "indoor_Y05": 0
+      }
+    ],
+    "next_read_clear": true,
+    "no_alarm_or_protective_stop": true
+  },
+  {
+    "first": {
+      "at": "2026-12-04T09:12:09.506+08:00",
+      "phase": "heating2 normal minimumOFF restart four compressor GPIO ON",
+      "indoor": {
+        "627": 1
+      },
+      "outdoor": {
+        "1": {},
+        "2": {}
+      },
+      "alarm": 0
+    },
+    "neighbors": [
+      {
+        "at": "2026-12-04T09:12:09.022+08:00",
+        "faults": {
+          "627": 0
+        },
+        "alarm": 0,
+        "protective_stop": 0,
+        "indoor_Y05": 0
+      },
+      {
+        "at": "2026-12-04T09:12:09.506+08:00",
+        "faults": {
+          "627": 1
+        },
+        "alarm": 0,
+        "protective_stop": 0,
+        "indoor_Y05": 0
+      },
+      {
+        "at": "2026-12-04T09:12:10.009+08:00",
+        "faults": {
+          "627": 0
+        },
+        "alarm": 0,
+        "protective_stop": 0,
+        "indoor_Y05": 0
+      }
+    ],
+    "next_read_clear": true,
+    "no_alarm_or_protective_stop": true
+  },
+  {
+    "first": {
+      "at": "2026-12-04T09:21:17.577+08:00",
+      "phase": "cooling PID demand unloading all compressor GPIO OFF",
+      "indoor": {
+        "627": 1
+      },
+      "outdoor": {
+        "1": {},
+        "2": {}
+      },
+      "alarm": 0
+    },
+    "neighbors": [
+      {
+        "at": "2026-12-04T09:21:17.095+08:00",
+        "faults": {
+          "627": 0
+        },
+        "alarm": 0,
+        "protective_stop": 0,
+        "indoor_Y05": 0
+      },
+      {
+        "at": "2026-12-04T09:21:17.577+08:00",
+        "faults": {
+          "627": 1
+        },
+        "alarm": 0,
+        "protective_stop": 0,
+        "indoor_Y05": 0
+      },
+      {
+        "at": "2026-12-04T09:21:18.098+08:00",
+        "faults": {
+          "627": 0
+        },
+        "alarm": 0,
+        "protective_stop": 0,
+        "indoor_Y05": 0
+      }
+    ],
+    "next_read_clear": true,
+    "no_alarm_or_protective_stop": true
+  },
+  {
+    "first": {
+      "at": "2026-12-04T09:22:07.571+08:00",
+      "phase": "cooling PID demand unloading all compressor GPIO OFF",
+      "indoor": {
+        "620": 1
+      },
+      "outdoor": {
+        "1": {},
+        "2": {}
+      },
+      "alarm": 0
+    },
+    "neighbors": [
+      {
+        "at": "2026-12-04T09:22:07.092+08:00",
+        "faults": {
+          "620": 0
+        },
+        "alarm": 0,
+        "protective_stop": 0,
+        "indoor_Y05": 0
+      },
+      {
+        "at": "2026-12-04T09:22:07.571+08:00",
+        "faults": {
+          "620": 1
+        },
+        "alarm": 0,
+        "protective_stop": 0,
+        "indoor_Y05": 0
+      },
+      {
+        "at": "2026-12-04T09:22:08.083+08:00",
+        "faults": {
+          "620": 0
+        },
+        "alarm": 0,
+        "protective_stop": 0,
+        "indoor_Y05": 0
+      }
+    ],
+    "next_read_clear": true,
+    "no_alarm_or_protective_stop": true
+  },
+  {
+    "first": {
+      "at": "2026-12-04T09:23:53.177+08:00",
+      "phase": "cooling2 normal minimumOFF restart four compressor GPIO ON",
+      "indoor": {
+        "627": 1
+      },
+      "outdoor": {
+        "1": {},
+        "2": {}
+      },
+      "alarm": 0
+    },
+    "neighbors": [
+      {
+        "at": "2026-12-04T09:23:52.697+08:00",
+        "faults": {
+          "627": 0
+        },
+        "alarm": 0,
+        "protective_stop": 0,
+        "indoor_Y05": 0
+      },
+      {
+        "at": "2026-12-04T09:23:53.177+08:00",
+        "faults": {
+          "627": 1
+        },
+        "alarm": 0,
+        "protective_stop": 0,
+        "indoor_Y05": 0
+      },
+      {
+        "at": "2026-12-04T09:23:53.687+08:00",
+        "faults": {
+          "627": 0
+        },
+        "alarm": 0,
+        "protective_stop": 0,
+        "indoor_Y05": 0
+      }
+    ],
+    "next_read_clear": true,
+    "no_alarm_or_protective_stop": true
+  }
+]

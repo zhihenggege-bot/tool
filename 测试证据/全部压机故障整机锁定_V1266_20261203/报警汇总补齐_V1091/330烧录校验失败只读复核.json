@@ -1,0 +1,24 @@
+{
+  "at": "2026-12-03T17:12:10.845+08:00",
+  "read_only": true,
+  "state": "State.HALTED",
+  "pc": "0x2001feb0",
+  "reads": [
+    {
+      "index": 0,
+      "differing_bytes": 0,
+      "first": []
+    },
+    {
+      "index": 1,
+      "differing_bytes": 0,
+      "first": []
+    },
+    {
+      "index": 2,
+      "differing_bytes": 0,
+      "first": []
+    }
+  ],
+  "dbgfreeze": "0x6e019ff"
+}

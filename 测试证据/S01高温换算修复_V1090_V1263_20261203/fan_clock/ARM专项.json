@@ -1,0 +1,4135 @@
+{
+  "hardware_access": false,
+  "checks": [
+    {
+      "name": "OutdoorFanRunTick full64-bit storage",
+      "actual": 16,
+      "expected": 16,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopTick full64-bit storage",
+      "actual": 16,
+      "expected": 16,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanChangeTick full64-bit storage",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "name": "atomic64 snapshot",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "caller interrupt state preserved",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "atomic64 snapshot",
+      "actual": 4294967295,
+      "expected": 4294967295,
+      "passed": true
+    },
+    {
+      "name": "caller interrupt state preserved",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "atomic64 snapshot",
+      "actual": 4294967296,
+      "expected": 4294967296,
+      "passed": true
+    },
+    {
+      "name": "caller interrupt state preserved",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "atomic64 snapshot",
+      "actual": 4294979641,
+      "expected": 4294979641,
+      "passed": true
+    },
+    {
+      "name": "caller interrupt state preserved",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "atomic64 snapshot",
+      "actual": 281474976710727,
+      "expected": 281474976710727,
+      "passed": true
+    },
+    {
+      "name": "caller interrupt state preserved",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "atomic64 snapshot",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "caller interrupt state preserved",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "atomic64 snapshot",
+      "actual": 4294967295,
+      "expected": 4294967295,
+      "passed": true
+    },
+    {
+      "name": "caller interrupt state preserved",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "atomic64 snapshot",
+      "actual": 4294967296,
+      "expected": 4294967296,
+      "passed": true
+    },
+    {
+      "name": "caller interrupt state preserved",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "atomic64 snapshot",
+      "actual": 4294979641,
+      "expected": 4294979641,
+      "passed": true
+    },
+    {
+      "name": "caller interrupt state preserved",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "atomic64 snapshot",
+      "actual": 281474976710727,
+      "expected": 281474976710727,
+      "passed": true
+    },
+    {
+      "name": "caller interrupt state preserved",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/0s/start100000/elapsed0",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/0s/start100000/elapsed1",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/0s/start100000/elapsed4294967296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/0s/start100000/elapsed4294968296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/0s/start100000/elapsed8589935592",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/0s/start4294962296/elapsed0",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/0s/start4294962296/elapsed1",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/0s/start4294962296/elapsed4294967296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/0s/start4294962296/elapsed4294968296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/0s/start4294962296/elapsed8589935592",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/0s/start4295167296/elapsed0",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/0s/start4295167296/elapsed1",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/0s/start4295167296/elapsed4294967296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/0s/start4295167296/elapsed4294968296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/0s/start4295167296/elapsed8589935592",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/10s/start100000/elapsed0",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/10s/start100000/elapsed9999",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/10s/start100000/elapsed10000",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/10s/start100000/elapsed10001",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/10s/start100000/elapsed4294967296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/10s/start100000/elapsed4294968296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/10s/start100000/elapsed8589935592",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/10s/start4294962296/elapsed0",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/10s/start4294962296/elapsed9999",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/10s/start4294962296/elapsed10000",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/10s/start4294962296/elapsed10001",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/10s/start4294962296/elapsed4294967296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/10s/start4294962296/elapsed4294968296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/10s/start4294962296/elapsed8589935592",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/10s/start4295167296/elapsed0",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/10s/start4295167296/elapsed9999",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/10s/start4295167296/elapsed10000",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/10s/start4295167296/elapsed10001",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/10s/start4295167296/elapsed4294967296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/10s/start4295167296/elapsed4294968296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/10s/start4295167296/elapsed8589935592",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/30s/start100000/elapsed0",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/30s/start100000/elapsed29999",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/30s/start100000/elapsed30000",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/30s/start100000/elapsed30001",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/30s/start100000/elapsed4294967296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/30s/start100000/elapsed4294968296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/30s/start100000/elapsed8589935592",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/30s/start4294962296/elapsed0",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/30s/start4294962296/elapsed29999",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/30s/start4294962296/elapsed30000",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/30s/start4294962296/elapsed30001",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/30s/start4294962296/elapsed4294967296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/30s/start4294962296/elapsed4294968296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/30s/start4294962296/elapsed8589935592",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/30s/start4295167296/elapsed0",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/30s/start4295167296/elapsed29999",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/30s/start4295167296/elapsed30000",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/30s/start4295167296/elapsed30001",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/30s/start4295167296/elapsed4294967296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/30s/start4295167296/elapsed4294968296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/30s/start4295167296/elapsed8589935592",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/300s/start100000/elapsed0",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/300s/start100000/elapsed299999",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/300s/start100000/elapsed300000",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/300s/start100000/elapsed300001",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/300s/start100000/elapsed4294967296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/300s/start100000/elapsed4294968296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/300s/start100000/elapsed8589935592",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/300s/start4294962296/elapsed0",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/300s/start4294962296/elapsed299999",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/300s/start4294962296/elapsed300000",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/300s/start4294962296/elapsed300001",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/300s/start4294962296/elapsed4294967296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/300s/start4294962296/elapsed4294968296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/300s/start4294962296/elapsed8589935592",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/300s/start4295167296/elapsed0",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/300s/start4295167296/elapsed299999",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/300s/start4295167296/elapsed300000",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/300s/start4295167296/elapsed300001",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/300s/start4295167296/elapsed4294967296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/300s/start4295167296/elapsed4294968296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch0/300s/start4295167296/elapsed8589935592",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/0s/start100000/elapsed0",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/0s/start100000/elapsed1",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/0s/start100000/elapsed4294967296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/0s/start100000/elapsed4294968296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/0s/start100000/elapsed8589935592",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/0s/start4294962296/elapsed0",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/0s/start4294962296/elapsed1",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/0s/start4294962296/elapsed4294967296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/0s/start4294962296/elapsed4294968296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/0s/start4294962296/elapsed8589935592",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/0s/start4295167296/elapsed0",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/0s/start4295167296/elapsed1",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/0s/start4295167296/elapsed4294967296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/0s/start4295167296/elapsed4294968296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/0s/start4295167296/elapsed8589935592",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/10s/start100000/elapsed0",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/10s/start100000/elapsed9999",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/10s/start100000/elapsed10000",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/10s/start100000/elapsed10001",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/10s/start100000/elapsed4294967296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/10s/start100000/elapsed4294968296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/10s/start100000/elapsed8589935592",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/10s/start4294962296/elapsed0",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/10s/start4294962296/elapsed9999",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/10s/start4294962296/elapsed10000",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/10s/start4294962296/elapsed10001",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/10s/start4294962296/elapsed4294967296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/10s/start4294962296/elapsed4294968296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/10s/start4294962296/elapsed8589935592",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/10s/start4295167296/elapsed0",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/10s/start4295167296/elapsed9999",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/10s/start4295167296/elapsed10000",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/10s/start4295167296/elapsed10001",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/10s/start4295167296/elapsed4294967296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/10s/start4295167296/elapsed4294968296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/10s/start4295167296/elapsed8589935592",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/30s/start100000/elapsed0",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/30s/start100000/elapsed29999",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/30s/start100000/elapsed30000",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/30s/start100000/elapsed30001",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/30s/start100000/elapsed4294967296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/30s/start100000/elapsed4294968296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/30s/start100000/elapsed8589935592",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/30s/start4294962296/elapsed0",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/30s/start4294962296/elapsed29999",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/30s/start4294962296/elapsed30000",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/30s/start4294962296/elapsed30001",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/30s/start4294962296/elapsed4294967296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/30s/start4294962296/elapsed4294968296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/30s/start4294962296/elapsed8589935592",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/30s/start4295167296/elapsed0",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/30s/start4295167296/elapsed29999",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/30s/start4295167296/elapsed30000",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/30s/start4295167296/elapsed30001",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/30s/start4295167296/elapsed4294967296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/30s/start4295167296/elapsed4294968296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/30s/start4295167296/elapsed8589935592",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/300s/start100000/elapsed0",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/300s/start100000/elapsed299999",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/300s/start100000/elapsed300000",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/300s/start100000/elapsed300001",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/300s/start100000/elapsed4294967296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/300s/start100000/elapsed4294968296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/300s/start100000/elapsed8589935592",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/300s/start4294962296/elapsed0",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/300s/start4294962296/elapsed299999",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/300s/start4294962296/elapsed300000",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/300s/start4294962296/elapsed300001",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/300s/start4294962296/elapsed4294967296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/300s/start4294962296/elapsed4294968296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/300s/start4294962296/elapsed8589935592",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/300s/start4295167296/elapsed0",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/300s/start4295167296/elapsed299999",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/300s/start4295167296/elapsed300000",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/300s/start4295167296/elapsed300001",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/300s/start4295167296/elapsed4294967296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/300s/start4295167296/elapsed4294968296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk/ch1/300s/start4295167296/elapsed8589935592",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanRunOk old reproduces expired gate reopening",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/0s/start100000/elapsed0",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/0s/start100000/elapsed1",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/0s/start100000/elapsed4294967296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/0s/start100000/elapsed4294968296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/0s/start100000/elapsed8589935592",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/0s/start4294962296/elapsed0",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/0s/start4294962296/elapsed1",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/0s/start4294962296/elapsed4294967296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/0s/start4294962296/elapsed4294968296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/0s/start4294962296/elapsed8589935592",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/0s/start4295167296/elapsed0",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/0s/start4295167296/elapsed1",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/0s/start4295167296/elapsed4294967296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/0s/start4295167296/elapsed4294968296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/0s/start4295167296/elapsed8589935592",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/10s/start100000/elapsed0",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/10s/start100000/elapsed9999",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/10s/start100000/elapsed10000",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/10s/start100000/elapsed10001",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/10s/start100000/elapsed4294967296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/10s/start100000/elapsed4294968296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/10s/start100000/elapsed8589935592",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/10s/start4294962296/elapsed0",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/10s/start4294962296/elapsed9999",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/10s/start4294962296/elapsed10000",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/10s/start4294962296/elapsed10001",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/10s/start4294962296/elapsed4294967296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/10s/start4294962296/elapsed4294968296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/10s/start4294962296/elapsed8589935592",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/10s/start4295167296/elapsed0",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/10s/start4295167296/elapsed9999",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/10s/start4295167296/elapsed10000",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/10s/start4295167296/elapsed10001",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/10s/start4295167296/elapsed4294967296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/10s/start4295167296/elapsed4294968296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/10s/start4295167296/elapsed8589935592",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/30s/start100000/elapsed0",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/30s/start100000/elapsed29999",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/30s/start100000/elapsed30000",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/30s/start100000/elapsed30001",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/30s/start100000/elapsed4294967296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/30s/start100000/elapsed4294968296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/30s/start100000/elapsed8589935592",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/30s/start4294962296/elapsed0",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/30s/start4294962296/elapsed29999",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/30s/start4294962296/elapsed30000",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/30s/start4294962296/elapsed30001",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/30s/start4294962296/elapsed4294967296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/30s/start4294962296/elapsed4294968296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/30s/start4294962296/elapsed8589935592",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/30s/start4295167296/elapsed0",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/30s/start4295167296/elapsed29999",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/30s/start4295167296/elapsed30000",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/30s/start4295167296/elapsed30001",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/30s/start4295167296/elapsed4294967296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/30s/start4295167296/elapsed4294968296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/30s/start4295167296/elapsed8589935592",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/300s/start100000/elapsed0",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/300s/start100000/elapsed299999",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/300s/start100000/elapsed300000",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/300s/start100000/elapsed300001",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/300s/start100000/elapsed4294967296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/300s/start100000/elapsed4294968296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/300s/start100000/elapsed8589935592",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/300s/start4294962296/elapsed0",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/300s/start4294962296/elapsed299999",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/300s/start4294962296/elapsed300000",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/300s/start4294962296/elapsed300001",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/300s/start4294962296/elapsed4294967296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/300s/start4294962296/elapsed4294968296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/300s/start4294962296/elapsed8589935592",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/300s/start4295167296/elapsed0",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/300s/start4295167296/elapsed299999",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/300s/start4295167296/elapsed300000",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/300s/start4295167296/elapsed300001",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/300s/start4295167296/elapsed4294967296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/300s/start4295167296/elapsed4294968296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch0/300s/start4295167296/elapsed8589935592",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/0s/start100000/elapsed0",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/0s/start100000/elapsed1",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/0s/start100000/elapsed4294967296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/0s/start100000/elapsed4294968296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/0s/start100000/elapsed8589935592",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/0s/start4294962296/elapsed0",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/0s/start4294962296/elapsed1",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/0s/start4294962296/elapsed4294967296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/0s/start4294962296/elapsed4294968296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/0s/start4294962296/elapsed8589935592",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/0s/start4295167296/elapsed0",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/0s/start4295167296/elapsed1",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/0s/start4295167296/elapsed4294967296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/0s/start4295167296/elapsed4294968296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/0s/start4295167296/elapsed8589935592",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/10s/start100000/elapsed0",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/10s/start100000/elapsed9999",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/10s/start100000/elapsed10000",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/10s/start100000/elapsed10001",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/10s/start100000/elapsed4294967296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/10s/start100000/elapsed4294968296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/10s/start100000/elapsed8589935592",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/10s/start4294962296/elapsed0",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/10s/start4294962296/elapsed9999",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/10s/start4294962296/elapsed10000",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/10s/start4294962296/elapsed10001",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/10s/start4294962296/elapsed4294967296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/10s/start4294962296/elapsed4294968296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/10s/start4294962296/elapsed8589935592",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/10s/start4295167296/elapsed0",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/10s/start4295167296/elapsed9999",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/10s/start4295167296/elapsed10000",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/10s/start4295167296/elapsed10001",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/10s/start4295167296/elapsed4294967296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/10s/start4295167296/elapsed4294968296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/10s/start4295167296/elapsed8589935592",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/30s/start100000/elapsed0",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/30s/start100000/elapsed29999",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/30s/start100000/elapsed30000",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/30s/start100000/elapsed30001",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/30s/start100000/elapsed4294967296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/30s/start100000/elapsed4294968296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/30s/start100000/elapsed8589935592",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/30s/start4294962296/elapsed0",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/30s/start4294962296/elapsed29999",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/30s/start4294962296/elapsed30000",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/30s/start4294962296/elapsed30001",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/30s/start4294962296/elapsed4294967296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/30s/start4294962296/elapsed4294968296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/30s/start4294962296/elapsed8589935592",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/30s/start4295167296/elapsed0",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/30s/start4295167296/elapsed29999",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/30s/start4295167296/elapsed30000",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/30s/start4295167296/elapsed30001",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/30s/start4295167296/elapsed4294967296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/30s/start4295167296/elapsed4294968296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/30s/start4295167296/elapsed8589935592",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/300s/start100000/elapsed0",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/300s/start100000/elapsed299999",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/300s/start100000/elapsed300000",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/300s/start100000/elapsed300001",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/300s/start100000/elapsed4294967296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/300s/start100000/elapsed4294968296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/300s/start100000/elapsed8589935592",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/300s/start4294962296/elapsed0",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/300s/start4294962296/elapsed299999",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/300s/start4294962296/elapsed300000",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/300s/start4294962296/elapsed300001",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/300s/start4294962296/elapsed4294967296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/300s/start4294962296/elapsed4294968296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/300s/start4294962296/elapsed8589935592",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/300s/start4295167296/elapsed0",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/300s/start4295167296/elapsed299999",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/300s/start4295167296/elapsed300000",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/300s/start4295167296/elapsed300001",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/300s/start4295167296/elapsed4294967296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/300s/start4295167296/elapsed4294968296",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk/ch1/300s/start4295167296/elapsed8589935592",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "OutdoorFanStopOk old reproduces expired gate reopening",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((1, 0), (0, 0), 100000, 14999)",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((1, 0), (0, 0), 100000, 15000)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((1, 0), (0, 0), 100000, 15001)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((1, 0), (0, 0), 100000, 4294967296)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((1, 0), (0, 0), 100000, 4294968296)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((1, 0), (0, 0), 4294962296, 14999)",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((1, 0), (0, 0), 4294962296, 15000)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((1, 0), (0, 0), 4294962296, 15001)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((1, 0), (0, 0), 4294962296, 4294967296)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((1, 0), (0, 0), 4294962296, 4294968296)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((1, 0), (0, 0), 4295067296, 14999)",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((1, 0), (0, 0), 4295067296, 15000)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((1, 0), (0, 0), 4295067296, 15001)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((1, 0), (0, 0), 4295067296, 4294967296)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((1, 0), (0, 0), 4295067296, 4294968296)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((0, 0), (1, 0), 100000, 14999)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((0, 0), (1, 0), 100000, 15000)",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((0, 0), (1, 0), 100000, 15001)",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((0, 0), (1, 0), 100000, 4294967296)",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((0, 0), (1, 0), 100000, 4294968296)",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((0, 0), (1, 0), 4294962296, 14999)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((0, 0), (1, 0), 4294962296, 15000)",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((0, 0), (1, 0), 4294962296, 15001)",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((0, 0), (1, 0), 4294962296, 4294967296)",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((0, 0), (1, 0), 4294962296, 4294968296)",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((0, 0), (1, 0), 4295067296, 14999)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((0, 0), (1, 0), 4295067296, 15000)",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((0, 0), (1, 0), 4295067296, 15001)",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((0, 0), (1, 0), 4295067296, 4294967296)",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((0, 0), (1, 0), 4295067296, 4294968296)",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((1, 1), (1, 0), 100000, 14999)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((1, 1), (1, 0), 100000, 15000)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((1, 1), (1, 0), 100000, 15001)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((1, 1), (1, 0), 100000, 4294967296)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((1, 1), (1, 0), 100000, 4294968296)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((1, 1), (1, 0), 4294962296, 14999)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((1, 1), (1, 0), 4294962296, 15000)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((1, 1), (1, 0), 4294962296, 15001)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((1, 1), (1, 0), 4294962296, 4294967296)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((1, 1), (1, 0), 4294962296, 4294968296)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((1, 1), (1, 0), 4295067296, 14999)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((1, 1), (1, 0), 4295067296, 15000)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((1, 1), (1, 0), 4295067296, 15001)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((1, 1), (1, 0), 4295067296, 4294967296)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((1, 1), (1, 0), 4295067296, 4294968296)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((0, 0), (1, 1), 100000, 14999)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((0, 0), (1, 1), 100000, 15000)",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((0, 0), (1, 1), 100000, 15001)",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((0, 0), (1, 1), 100000, 4294967296)",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((0, 0), (1, 1), 100000, 4294968296)",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((0, 0), (1, 1), 4294962296, 14999)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((0, 0), (1, 1), 4294962296, 15000)",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((0, 0), (1, 1), 4294962296, 15001)",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((0, 0), (1, 1), 4294962296, 4294967296)",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((0, 0), (1, 1), 4294962296, 4294968296)",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((0, 0), (1, 1), 4295067296, 14999)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((0, 0), (1, 1), 4295067296, 15000)",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((0, 0), (1, 1), 4295067296, 15001)",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((0, 0), (1, 1), 4295067296, 4294967296)",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "sequential action full15s ((0, 0), (1, 1), 4295067296, 4294968296)",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "actual on-edge full stamp",
+      "actual": 4294967196,
+      "expected": 4294967196,
+      "passed": true
+    },
+    {
+      "name": "actual on-edge full stamp",
+      "actual": 4294967196,
+      "expected": 4294967196,
+      "passed": true
+    },
+    {
+      "name": "actual off-edge full stamp",
+      "actual": 4294968196,
+      "expected": 4294968196,
+      "passed": true
+    },
+    {
+      "name": "actual off-edge full stamp",
+      "actual": 4294968196,
+      "expected": 4294968196,
+      "passed": true
+    },
+    {
+      "name": "actual action full stamp",
+      "actual": 4294968196,
+      "expected": 4294968196,
+      "passed": true
+    },
+    {
+      "name": "actual on-edge full stamp",
+      "actual": 4294967396,
+      "expected": 4294967396,
+      "passed": true
+    },
+    {
+      "name": "actual on-edge full stamp",
+      "actual": 4294967396,
+      "expected": 4294967396,
+      "passed": true
+    },
+    {
+      "name": "actual off-edge full stamp",
+      "actual": 4294968396,
+      "expected": 4294968396,
+      "passed": true
+    },
+    {
+      "name": "actual off-edge full stamp",
+      "actual": 4294968396,
+      "expected": 4294968396,
+      "passed": true
+    },
+    {
+      "name": "actual action full stamp",
+      "actual": 4294968396,
+      "expected": 4294968396,
+      "passed": true
+    },
+    {
+      "name": "actual on-edge full stamp",
+      "actual": 281474976710756,
+      "expected": 281474976710756,
+      "passed": true
+    },
+    {
+      "name": "actual on-edge full stamp",
+      "actual": 281474976710756,
+      "expected": 281474976710756,
+      "passed": true
+    },
+    {
+      "name": "actual off-edge full stamp",
+      "actual": 281474976711756,
+      "expected": 281474976711756,
+      "passed": true
+    },
+    {
+      "name": "actual off-edge full stamp",
+      "actual": 281474976711756,
+      "expected": 281474976711756,
+      "passed": true
+    },
+    {
+      "name": "actual action full stamp",
+      "actual": 281474976711756,
+      "expected": 281474976711756,
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (0, 0, (0, 0), 0)",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (0, 0, (0, 0), 9999)",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (0, 0, (0, 0), 15000)",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (0, 0, (0, 0), 29999)",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (0, 0, (0, 0), 30000)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (0, 0, (0, 0), 300001)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (0, 0, (1, 0), 0)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (0, 0, (1, 0), 9999)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (0, 0, (1, 0), 15000)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (0, 0, (1, 0), 29999)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (0, 0, (1, 0), 30000)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (0, 0, (1, 0), 300001)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (0, 0, (1, 1), 0)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (0, 0, (1, 1), 9999)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (0, 0, (1, 1), 15000)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (0, 0, (1, 1), 29999)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (0, 0, (1, 1), 30000)",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (0, 0, (1, 1), 300001)",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (0, 1, (0, 0), 0)",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (0, 1, (0, 0), 9999)",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (0, 1, (0, 0), 15000)",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (0, 1, (0, 0), 29999)",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (0, 1, (0, 0), 30000)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (0, 1, (0, 0), 300001)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (0, 1, (1, 0), 0)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (0, 1, (1, 0), 9999)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (0, 1, (1, 0), 15000)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (0, 1, (1, 0), 29999)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (0, 1, (1, 0), 30000)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (0, 1, (1, 0), 300001)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (0, 1, (1, 1), 0)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (0, 1, (1, 1), 9999)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (0, 1, (1, 1), 15000)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (0, 1, (1, 1), 29999)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (0, 1, (1, 1), 30000)",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (0, 1, (1, 1), 300001)",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (1, 2, (0, 0), 0)",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (1, 2, (0, 0), 9999)",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (1, 2, (0, 0), 15000)",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (1, 2, (0, 0), 29999)",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (1, 2, (0, 0), 30000)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (1, 2, (0, 0), 300001)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (1, 2, (1, 0), 0)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (1, 2, (1, 0), 9999)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (1, 2, (1, 0), 15000)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (1, 2, (1, 0), 29999)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (1, 2, (1, 0), 30000)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (1, 2, (1, 0), 300001)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (1, 2, (1, 1), 0)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (1, 2, (1, 1), 9999)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (1, 2, (1, 1), 15000)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (1, 2, (1, 1), 29999)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (1, 2, (1, 1), 30000)",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (1, 2, (1, 1), 300001)",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (1, 3, (0, 0), 0)",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (1, 3, (0, 0), 9999)",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (1, 3, (0, 0), 15000)",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (1, 3, (0, 0), 29999)",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (1, 3, (0, 0), 30000)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (1, 3, (0, 0), 300001)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (1, 3, (1, 0), 0)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (1, 3, (1, 0), 9999)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (1, 3, (1, 0), 15000)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (1, 3, (1, 0), 29999)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (1, 3, (1, 0), 30000)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (1, 3, (1, 0), 300001)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (1, 3, (1, 1), 0)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (1, 3, (1, 1), 9999)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (1, 3, (1, 1), 15000)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (1, 3, (1, 1), 29999)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (1, 3, (1, 1), 30000)",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (1, 3, (1, 1), 300001)",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (2, 2, (0, 0), 0)",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (2, 2, (0, 0), 9999)",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (2, 2, (0, 0), 15000)",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (2, 2, (0, 0), 29999)",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (2, 2, (0, 0), 30000)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (2, 2, (0, 0), 300001)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (2, 2, (1, 0), 0)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (2, 2, (1, 0), 9999)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (2, 2, (1, 0), 15000)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (2, 2, (1, 0), 29999)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (2, 2, (1, 0), 30000)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (2, 2, (1, 0), 300001)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (2, 2, (1, 1), 0)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (2, 2, (1, 1), 9999)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (2, 2, (1, 1), 15000)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (2, 2, (1, 1), 29999)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (2, 2, (1, 1), 30000)",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (2, 2, (1, 1), 300001)",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (2, 4, (0, 0), 0)",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (2, 4, (0, 0), 9999)",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (2, 4, (0, 0), 15000)",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (2, 4, (0, 0), 29999)",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (2, 4, (0, 0), 30000)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (2, 4, (0, 0), 300001)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (2, 4, (1, 0), 0)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (2, 4, (1, 0), 9999)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (2, 4, (1, 0), 15000)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (2, 4, (1, 0), 29999)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (2, 4, (1, 0), 30000)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (2, 4, (1, 0), 300001)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (2, 4, (1, 1), 0)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (2, 4, (1, 1), 9999)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (2, 4, (1, 1), 15000)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (2, 4, (1, 1), 29999)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (2, 4, (1, 1), 30000)",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "six configurations unchanged (2, 4, (1, 1), 300001)",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "count": 520
+}

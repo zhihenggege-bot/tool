@@ -1,0 +1,16 @@
+{
+  "started": "2026-12-03T17:13:06.514+08:00",
+  "passed": false,
+  "initial_failed_deployment": "烧录记录.json",
+  "action": "Read-only full-image re-verification before reboot; no additional erase/program",
+  "boards": [],
+  "halted_state_before": "State.HALTED",
+  "full_verify_byte_reads": [
+    145292,
+    145292
+  ],
+  "full_verify_aligned32": 145292,
+  "reset_after_verified_at": "2026-12-03T17:13:42.401+08:00",
+  "error": "Traceback (most recent call last):\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\recover_all_comp_alarm_v1091_20261203.py\", line 49, in main\n    q['after330'] = {str(a): c.read_holding_registers(1, a, n) for a, n in\n                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Companty\\WEll thinker\\F\\code\\psc330_monitor_tool\\psc330_monitor\\app.py\", line 279, in read_holding_registers\n    response = self._exchange(request, expected)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Companty\\WEll thinker\\F\\code\\psc330_monitor_tool\\psc330_monitor\\app.py\", line 252, in _exchange\n    raise ModbusError(\napp.ModbusError: 应答长度不足（期望至少 7 字节，实际 0 字节，收到: 无应答）\n",
+  "finished": "2026-12-03T17:13:42.805+08:00"
+}

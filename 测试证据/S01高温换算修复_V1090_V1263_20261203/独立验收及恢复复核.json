@@ -1,0 +1,347 @@
+{
+  "started": "2026-12-03T10:09:54.955+08:00",
+  "source": "板测_1796262989094188500.json",
+  "passed": true,
+  "actual_power_cycle": false,
+  "scope": "当前构建ARM＋板上原始NTC输入模拟；动力负载断开，GPIO非继电器触点或真实高温测量",
+  "boards": [
+    {
+      "name": "外机1",
+      "verified_bytes": 84316,
+      "image_sha256": "5c40eb6e0eecdb8809ea6f0624c7df75667d5154bc2d31db0fcf528dc67a88e7",
+      "configuration_differences": {},
+      "unexpected_configuration_differences": {},
+      "gpio": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "faults": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ambient_offset": 0,
+      "runtime_seconds": {
+        "CompTotalRunSeconds": [
+          579491,
+          579448
+        ],
+        "OutdoorFanTotalRun": [
+          89891,
+          92671
+        ]
+      }
+    },
+    {
+      "name": "外机2",
+      "verified_bytes": 84316,
+      "image_sha256": "5c40eb6e0eecdb8809ea6f0624c7df75667d5154bc2d31db0fcf528dc67a88e7",
+      "configuration_differences": {},
+      "unexpected_configuration_differences": {},
+      "gpio": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "faults": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ambient_offset": 0,
+      "runtime_seconds": {
+        "CompTotalRunSeconds": [
+          614188,
+          614133
+        ],
+        "OutdoorFanTotalRun": [
+          98061,
+          95834
+        ]
+      }
+    },
+    {
+      "name": "330",
+      "verified_bytes": 145236,
+      "image_sha256": "385291986c804cd84f823336eb0d38e72d6721ce0af0150700520e40282fd478",
+      "configuration_differences": {},
+      "unexpected_configuration_differences": {},
+      "output": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "faults": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stopped_and_production": {
+        "119": 0,
+        "398": 0,
+        "709": 0,
+        "710": 0,
+        "861": 0,
+        "1298": 300,
+        "1299": 0,
+        "1300": 0,
+        "1345": 0
+      },
+      "restored_settings_shadow_matches": true
+    }
+  ],
+  "timing": [
+    {
+      "unit": 1,
+      "system": 1,
+      "first_120C": "2026-12-03T10:01:16.557+08:00",
+      "first_alarm": "2026-12-03T10:01:18.658+08:00",
+      "first_gpio_off": "2026-12-03T10:01:18.658+08:00",
+      "high_input_to_alarm_s": 2.11,
+      "high_input_to_gpio_off_s": 2.11,
+      "gpio_off_not_before_high_input": true,
+      "healthy_partner_stayed_on": true,
+      "configured_confirmation_s": 2
+    },
+    {
+      "unit": 1,
+      "system": 2,
+      "first_120C": "2026-12-03T10:03:41.782+08:00",
+      "first_alarm": "2026-12-03T10:03:43.885+08:00",
+      "first_gpio_off": "2026-12-03T10:03:43.885+08:00",
+      "high_input_to_alarm_s": 2.093,
+      "high_input_to_gpio_off_s": 2.093,
+      "gpio_off_not_before_high_input": true,
+      "healthy_partner_stayed_on": true,
+      "configured_confirmation_s": 2
+    },
+    {
+      "unit": 2,
+      "system": 1,
+      "first_120C": "2026-12-03T10:02:22.014+08:00",
+      "first_alarm": "2026-12-03T10:02:23.901+08:00",
+      "first_gpio_off": "2026-12-03T10:02:23.901+08:00",
+      "high_input_to_alarm_s": 1.875,
+      "high_input_to_gpio_off_s": 1.875,
+      "gpio_off_not_before_high_input": true,
+      "healthy_partner_stayed_on": true,
+      "configured_confirmation_s": 2
+    },
+    {
+      "unit": 2,
+      "system": 2,
+      "first_120C": "2026-12-03T10:04:47.218+08:00",
+      "first_alarm": "2026-12-03T10:04:49.320+08:00",
+      "first_gpio_off": "2026-12-03T10:04:49.320+08:00",
+      "high_input_to_alarm_s": 2.094,
+      "high_input_to_gpio_off_s": 2.094,
+      "gpio_off_not_before_high_input": true,
+      "healthy_partner_stayed_on": true,
+      "configured_confirmation_s": 2
+    }
+  ],
+  "checks": {
+    "source_inventory_matches_build": true,
+    "all_board_cases_passed": true,
+    "all_raw_stimuli_released": true,
+    "all_original_settings_restored": true,
+    "外机1 exhaust1 128C_not_masked_by_manual_latch": true,
+    "外机1 exhaust1 135C_not_masked_by_manual_latch": true,
+    "外机1 exhaust1 145C_not_masked_by_manual_latch": true,
+    "外机1 exhaust1 149C_not_masked_by_manual_latch": true,
+    "外机2 exhaust1 128C_not_masked_by_manual_latch": true,
+    "外机2 exhaust1 135C_not_masked_by_manual_latch": true,
+    "外机2 exhaust1 145C_not_masked_by_manual_latch": true,
+    "外机2 exhaust1 149C_not_masked_by_manual_latch": true,
+    "外机1 exhaust2 128C_not_masked_by_manual_latch": true,
+    "外机1 exhaust2 135C_not_masked_by_manual_latch": true,
+    "外机1 exhaust2 145C_not_masked_by_manual_latch": true,
+    "外机1 exhaust2 149C_not_masked_by_manual_latch": true,
+    "外机2 exhaust2 128C_not_masked_by_manual_latch": true,
+    "外机2 exhaust2 135C_not_masked_by_manual_latch": true,
+    "外机2 exhaust2 145C_not_masked_by_manual_latch": true,
+    "外机2 exhaust2 149C_not_masked_by_manual_latch": true,
+    "1_1_high_protection_timing_and_partner": true,
+    "1_2_high_protection_timing_and_partner": true,
+    "2_1_high_protection_timing_and_partner": true,
+    "2_2_high_protection_timing_and_partner": true
+  },
+  "gpio_edges": 20,
+  "final_modbus": {
+    "119": [
+      0
+    ],
+    "398": [
+      0
+    ],
+    "709": [
+      0,
+      0
+    ],
+    "861": [
+      0
+    ],
+    "1298": [
+      300,
+      0,
+      0
+    ],
+    "1345": [
+      0
+    ],
+    "2622": [
+      330,
+      10,
+      90,
+      2026,
+      12,
+      3,
+      316,
+      12,
+      63,
+      2026,
+      12,
+      3,
+      316,
+      12,
+      63,
+      2026,
+      12,
+      3
+    ],
+    "2602": [
+      8,
+      55203,
+      8,
+      55160,
+      9,
+      24364,
+      9,
+      24309
+    ],
+    "2876": [
+      1,
+      24355,
+      1,
+      27135,
+      1,
+      32525,
+      1,
+      30298
+    ]
+  },
+  "finished": "2026-12-03T10:10:22.447+08:00"
+}

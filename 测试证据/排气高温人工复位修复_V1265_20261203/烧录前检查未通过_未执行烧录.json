@@ -1,0 +1,47 @@
+{
+  "started": "2026-12-03T14:39:12.774+08:00",
+  "profile": "PRODUCTION",
+  "passed": false,
+  "boards": [],
+  "flashed_330": false,
+  "authorization": "用户要求认真查找原因并改代码、烧录测试；本日已确认动力负载断开，仅继电器／指示灯",
+  "before330": {
+    "398": [
+      0
+    ],
+    "709": [
+      0,
+      0
+    ],
+    "1298": [
+      300,
+      0,
+      0
+    ],
+    "2622": [
+      330,
+      10,
+      90,
+      2026,
+      12,
+      3,
+      316,
+      12,
+      64,
+      2026,
+      12,
+      3,
+      316,
+      12,
+      64,
+      2026,
+      12,
+      3
+    ],
+    "861": [
+      1
+    ]
+  },
+  "error": "Traceback (most recent call last):\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\deploy_lp_reset_v1264_20261203.py\", line 37, in main\n    assert q['before330']['1298']==[300,0,0] and q['before330']['861']==[0]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+  "finished": "2026-12-03T14:39:12.842+08:00"
+}

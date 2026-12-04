@@ -1,0 +1,8519 @@
+{
+  "hardware_access": false,
+  "passed": false,
+  "checks": [
+    {
+      "label": "no fault baseline",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "fixed": false
+    },
+    {
+      "label": "unit latch with no individual alarms drives Y05",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "fixed": false
+    },
+    {
+      "label": "Y05 output agrees with alarm flag",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "fixed": false
+    },
+    {
+      "label": "live unit alarm releases after latch reset",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "fixed": false
+    },
+    {
+      "label": "no fault baseline",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "fixed": true
+    },
+    {
+      "label": "unit latch with no individual alarms drives Y05",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "fixed": true
+    },
+    {
+      "label": "Y05 output agrees with alarm flag",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "fixed": true
+    },
+    {
+      "label": "live unit alarm releases after latch reset",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "fixed": true
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 0
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 1
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 2
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 3
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 4
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 5
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 6
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 7
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 8
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 9
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 10
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 11
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 12
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 13
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 14
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 15
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 16
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 17
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 18
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 19
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 20
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 21
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 22
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 23
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 24
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 25
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 26
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 27
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 28
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 29
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 30
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 31
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 32
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 33
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 34
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 35
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 36
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 37
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 38
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 39
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 40
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 41
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 42
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 43
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 44
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 45
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 46
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 47
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 48
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 49
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 50
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 51
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 52
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 53
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 54
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 55
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 56
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 57
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 58
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 59
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 60
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 61
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 62
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 63
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 64
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 65
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 66
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 67
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 68
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 69
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 70
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 71
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 72
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 73
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 74
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 75
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 76
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 77
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 78
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 79
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 80
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 81
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 82
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 83
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 84
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 85
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 86
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 87
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 88
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 89
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 90
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 91
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 92
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 93
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 94
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 95
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 96
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 97
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 98
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 99
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 100
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 101
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 102
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 103
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 104
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 105
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 106
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 107
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 108
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 109
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 110
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 111
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 112
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 113
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 114
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 115
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 116
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 117
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 118
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 119
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 120
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 121
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 122
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 123
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 124
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 125
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 126
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 127
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 128
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 129
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 130
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 131
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 132
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 133
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 134
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 135
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 136
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 137
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 138
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 139
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 140
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 141
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 142
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 143
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 144
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 145
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 146
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 147
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 148
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 149
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 150
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 151
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 152
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 153
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 154
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 155
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 156
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 157
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 158
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 159
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 160
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 161
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 162
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 163
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 164
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 165
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 166
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 167
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 168
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 169
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 170
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 171
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 172
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 173
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 174
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 175
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 176
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 177
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 178
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 179
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 180
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 181
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 182
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 183
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 184
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 185
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 186
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 187
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 188
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 189
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 190
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 191
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 192
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 193
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 194
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 195
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 196
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 197
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 198
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 199
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 200
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 201
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 202
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 203
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 204
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 205
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 206
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 207
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 208
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 209
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 210
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 211
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 212
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 213
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 214
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 215
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 216
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 217
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 218
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 219
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 220
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 221
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 222
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 223
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 224
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 225
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 226
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 227
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 228
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 229
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 230
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 231
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 232
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 233
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 234
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 235
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 236
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 237
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 238
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 1,
+      "word": 239
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 240
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 241
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 242
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 243
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 244
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 245
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 246
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 247
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 248
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 249
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 250
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 251
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 252
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 253
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 254
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 1,
+      "word": 255
+    },
+    {
+      "label": "no fault baseline",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "fixed": false
+    },
+    {
+      "label": "unit latch with no individual alarms drives Y05",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "fixed": false
+    },
+    {
+      "label": "Y05 output agrees with alarm flag",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "fixed": false
+    },
+    {
+      "label": "live unit alarm releases after latch reset",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "fixed": false
+    },
+    {
+      "label": "no fault baseline",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "fixed": true
+    },
+    {
+      "label": "unit latch with no individual alarms drives Y05",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "fixed": true
+    },
+    {
+      "label": "Y05 output agrees with alarm flag",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "fixed": true
+    },
+    {
+      "label": "live unit alarm releases after latch reset",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "fixed": true
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 0
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 1
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 2
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 3
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 4
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 5
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 6
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 7
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 8
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 9
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 10
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 11
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 12
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 13
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 14
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 15
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 16
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 17
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 18
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 19
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 20
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 21
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 22
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 23
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 24
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 25
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 26
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 27
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 28
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 29
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 30
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 31
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 32
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 33
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 34
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 35
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 36
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 37
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 38
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 39
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 40
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 41
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 42
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 43
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 44
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 45
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 46
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 47
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 48
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 49
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 50
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 51
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 52
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 53
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 54
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 55
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 56
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 57
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 58
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 59
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 60
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 61
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 62
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 63
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 64
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 65
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 66
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 67
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 68
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 69
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 70
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 71
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 72
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 73
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 74
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 75
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 76
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 77
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 78
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 79
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 80
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 81
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 82
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 83
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 84
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 85
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 86
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 87
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 88
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 89
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 90
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 91
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 92
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 93
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 94
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 95
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 96
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 97
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 98
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 99
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 100
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 101
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 102
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 103
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 104
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 105
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 106
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 107
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 108
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 109
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 110
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 111
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 112
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 113
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 114
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 115
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 116
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 117
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 118
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 119
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 120
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 121
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 122
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 123
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 124
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 125
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 126
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 127
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 128
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 129
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 130
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 131
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 132
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 133
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 134
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 135
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 136
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 137
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 138
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 139
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 140
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 141
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 142
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 143
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 144
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 145
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 146
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 147
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 148
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 149
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 150
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 151
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 152
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 153
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 154
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 155
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 156
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 157
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 158
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 159
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 160
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 161
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 162
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 163
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 164
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 165
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 166
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 167
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 168
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 169
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 170
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 171
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 172
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 173
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 174
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 175
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 176
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 177
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 178
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 179
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 180
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 181
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 182
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 183
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 184
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 185
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 186
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 187
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 188
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 189
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 190
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 191
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 192
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 193
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 194
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 195
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 196
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 197
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 198
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 199
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 200
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 201
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 202
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 203
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 204
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 205
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 206
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 207
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 208
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 209
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 210
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 211
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 212
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 213
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 214
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 215
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 216
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 217
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 218
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 219
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 220
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 221
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 222
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 223
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 224
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 225
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 226
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 227
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 228
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 229
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 230
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 231
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 232
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 233
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 234
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 235
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 236
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 237
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 238
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 2,
+      "word": 239
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 240
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 241
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 242
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 243
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 244
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 245
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 246
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 247
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 248
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 249
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 250
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 251
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 252
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 253
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 254
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 2,
+      "word": 255
+    },
+    {
+      "label": "no fault baseline",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "fixed": false
+    },
+    {
+      "label": "unit latch with no individual alarms drives Y05",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "fixed": false
+    },
+    {
+      "label": "Y05 output agrees with alarm flag",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "fixed": false
+    },
+    {
+      "label": "live unit alarm releases after latch reset",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "fixed": false
+    },
+    {
+      "label": "no fault baseline",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "fixed": true
+    },
+    {
+      "label": "unit latch with no individual alarms drives Y05",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "fixed": true
+    },
+    {
+      "label": "Y05 output agrees with alarm flag",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "fixed": true
+    },
+    {
+      "label": "live unit alarm releases after latch reset",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "fixed": true
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 0
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 1
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 2
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 3
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 4
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 5
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 6
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 7
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 8
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 9
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 10
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 11
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 12
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 13
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 14
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 15
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 16
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 17
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 18
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 19
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 20
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 21
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 22
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 23
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 24
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 25
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 26
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 27
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 28
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 29
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 30
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 31
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 32
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 33
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 34
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 35
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 36
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 37
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 38
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 39
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 40
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 41
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 42
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 43
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 44
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 45
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 46
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 47
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 48
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 49
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 50
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 51
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 52
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 53
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 54
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 55
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 56
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 57
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 58
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 59
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 60
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 61
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 62
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 63
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 64
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 65
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 66
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 67
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 68
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 69
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 70
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 71
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 72
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 73
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 74
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 75
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 76
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 77
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 78
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 79
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 80
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 81
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 82
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 83
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 84
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 85
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 86
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 87
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 88
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 89
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 90
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 91
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 92
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 93
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 94
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 95
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 96
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 97
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 98
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 99
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 100
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 101
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 102
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 103
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 104
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 105
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 106
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 107
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 108
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 109
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 110
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 111
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 112
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 113
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 114
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 115
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 116
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 117
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 118
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 119
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 120
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 121
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 122
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 123
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 124
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 125
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 126
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 127
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 128
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 129
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 130
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 131
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 132
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 133
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 134
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 135
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 136
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 137
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 138
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 139
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 140
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 141
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 142
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 143
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 144
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 145
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 146
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 147
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 148
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 149
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 150
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 151
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 152
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 153
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 154
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 155
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 156
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 157
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 158
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 159
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 160
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 161
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 162
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 163
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 164
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 165
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 166
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 167
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 168
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 169
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 170
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 171
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 172
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 173
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 174
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 175
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 176
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 177
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 178
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 179
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 180
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 181
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 182
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 183
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 184
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 185
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 186
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 187
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 188
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 189
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 190
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 191
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 192
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 193
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 194
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 195
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 196
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 197
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 198
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 199
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 200
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 201
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 202
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 203
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 204
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 205
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 206
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 207
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 208
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 209
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 210
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 211
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 212
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 213
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 214
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 215
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 216
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 217
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 218
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 219
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 220
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 221
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 222
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 223
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 224
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 225
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 226
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 227
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 228
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 229
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 230
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 231
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 232
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 233
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 234
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 235
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 236
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 237
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 238
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 3,
+      "word": 239
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 240
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 241
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 242
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 243
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 244
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 245
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 246
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 247
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 248
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 249
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 250
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 251
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 252
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 253
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 254
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 3,
+      "word": 255
+    },
+    {
+      "label": "no fault baseline",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "fixed": false
+    },
+    {
+      "label": "unit latch with no individual alarms drives Y05",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "fixed": false
+    },
+    {
+      "label": "Y05 output agrees with alarm flag",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "fixed": false
+    },
+    {
+      "label": "live unit alarm releases after latch reset",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "fixed": false
+    },
+    {
+      "label": "no fault baseline",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "fixed": true
+    },
+    {
+      "label": "unit latch with no individual alarms drives Y05",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "fixed": true
+    },
+    {
+      "label": "Y05 output agrees with alarm flag",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "fixed": true
+    },
+    {
+      "label": "live unit alarm releases after latch reset",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "fixed": true
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 0
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 1
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 2
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 3
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 4
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 5
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 6
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 7
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 8
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 9
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 10
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 11
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 12
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 13
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 14
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 15
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 16
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 17
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 18
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 19
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 20
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 21
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 22
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 23
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 24
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 25
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 26
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 27
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 28
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 29
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 30
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 31
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 32
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 33
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 34
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 35
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 36
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 37
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 38
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 39
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 40
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 41
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 42
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 43
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 44
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 45
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 46
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 47
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 48
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 49
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 50
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 51
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 52
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 53
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 54
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 55
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 56
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 57
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 58
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 59
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 60
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 61
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 62
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 63
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 64
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 65
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 66
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 67
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 68
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 69
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 70
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 71
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 72
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 73
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 74
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 75
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 76
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 77
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 78
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 79
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 80
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 81
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 82
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 83
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 84
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 85
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 86
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 87
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 88
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 89
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 90
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 91
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 92
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 93
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 94
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 95
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 96
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 97
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 98
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 99
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 100
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 101
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 102
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 103
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 104
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 105
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 106
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 107
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 108
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 109
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 110
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 111
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 112
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 113
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 114
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 115
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 116
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 117
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 118
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 119
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 120
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 121
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 122
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 123
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 124
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 125
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 126
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 127
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 128
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 129
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 130
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 131
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 132
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 133
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 134
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 135
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 136
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 137
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 138
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 139
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 140
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 141
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 142
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 143
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 144
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 145
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 146
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 147
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 148
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 149
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 150
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 151
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 152
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 153
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 154
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 155
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 156
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 157
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 158
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 159
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 160
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 161
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 162
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 163
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 164
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 165
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 166
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 167
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 168
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 169
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 170
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 171
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 172
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 173
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 174
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 175
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 176
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 177
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 178
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 179
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 180
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 181
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 182
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 183
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 184
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 185
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 186
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 187
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 188
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 189
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 190
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 191
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 192
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 193
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 194
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 195
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 196
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 197
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 198
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 199
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 200
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 201
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 202
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 203
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 204
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 205
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 206
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 207
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 208
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 209
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 210
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 211
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 212
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 213
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 214
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 215
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 216
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 217
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 218
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 219
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 220
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 221
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 222
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 223
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 224
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 225
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 226
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 227
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 228
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 229
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 230
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 231
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 232
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 233
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 234
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 235
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 236
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 237
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 238
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "unit": 4,
+      "word": 239
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 240
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 241
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 242
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 243
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 244
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 245
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 246
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 247
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 248
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 249
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 250
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 251
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 252
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 253
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 254
+    },
+    {
+      "label": "only bit4 added to alarm summary",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "unit": 4,
+      "word": 255
+    },
+    {
+      "label": "configured outdoor count bounds loop",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "count": 1
+    },
+    {
+      "label": "unconfigured unit words do not alarm",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "count": 1
+    },
+    {
+      "label": "configured outdoor count bounds loop",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "count": 2
+    },
+    {
+      "label": "unconfigured unit words do not alarm",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "count": 2
+    },
+    {
+      "label": "configured outdoor count bounds loop",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "count": 3
+    },
+    {
+      "label": "unconfigured unit words do not alarm",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "count": 3
+    },
+    {
+      "label": "configured outdoor count bounds loop",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "count": 4
+    },
+    {
+      "label": "unconfigured unit words do not alarm",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "count": 4
+    },
+    {
+      "label": "invalid offline status word not counted by new path",
+      "actual": 1,
+      "expected": 0,
+      "passed": false,
+      "unit": 1
+    }
+  ],
+  "error": "Traceback (most recent call last):\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\test_all_comp_alarm_v1091_20261203.py\", line 73, in main\n    tests()\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\test_all_comp_alarm_v1091_20261203.py\", line 59, in tests\n    ck('invalid offline status word not counted by new path', alarm(f), 0, unit=unit+1)\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\test_all_comp_alarm_v1091_20261203.py\", line 15, in ck\n    assert r['passed'], r\n           ~^^^^^^^^^^\nAssertionError: {'label': 'invalid offline status word not counted by new path', 'actual': 1, 'expected': 0, 'passed': False, 'unit': 1}\n",
+  "count": 1065
+}
