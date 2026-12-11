@@ -1,0 +1,59 @@
+{
+  "firmware": "PSC316 V12.70",
+  "test": "heating PID scan + normal close (+20 over-travel)",
+  "setup": {
+    "mode_heat": "330 [236]=1 (heat), 316 mode[1]=1",
+    "ambient_injection": "316 [493]=-60 -> NTC0 12.7/13.0 C",
+    "ambient_lockout_cleared_s": 288.2,
+    "compressor_start_s": 308.2,
+    "stop_cmd": "330 [398]=0"
+  },
+  "pid": {
+    "EEV1_reset_intervals_s": [
+      5.0,
+      5.0,
+      5.0,
+      5.0,
+      5.0,
+      5.0,
+      5.0
+    ],
+    "EEV2_reset_intervals_s": [
+      5.05,
+      5.0,
+      5.05,
+      5.05,
+      4.99,
+      5.0,
+      5.01,
+      5.0,
+      5.06,
+      5.0
+    ],
+    "TP_set_s": 5
+  },
+  "close": {
+    "EEV1": {
+      "start_t": 122.598,
+      "start_pos": 195,
+      "end_t": 133.012,
+      "duration_s": 10.41,
+      "steps": 195,
+      "rate": 18.72
+    },
+    "EEV2": {
+      "start_t": 91.621,
+      "start_pos": 194,
+      "end_t": 103.404,
+      "duration_s": 11.78,
+      "steps": 194,
+      "rate": 16.46
+    },
+    "note": "normal close starts with +20 over-travel; 316 priority closes the two valves sequentially"
+  },
+  "restore": {
+    "316_offset_493": 0,
+    "330_mode": "cooling [236]=0",
+    "330_step": 0
+  }
+}
