@@ -1,0 +1,40 @@
+{
+  "run": 2,
+  "firmware": "PSC316 V12.70",
+  "setup": {
+    "ambient_lockout_cleared_s": 297.9,
+    "compressor_start_s": 317.9,
+    "stop_cmd": "330 [398]=0"
+  },
+  "pid": {
+    "EEV1_intervals_s": [
+      5.0
+    ],
+    "EEV2_intervals_s": [
+      5.04,
+      5.04,
+      5.05,
+      4.99,
+      5.05,
+      5.0
+    ],
+    "TP_set_s": 5
+  },
+  "close": {
+    "EEV1": {
+      "start_t": 161.515,
+      "start_pos": 195,
+      "end_t": 171.95,
+      "duration_s": 10.44,
+      "rate": 18.69
+    },
+    "EEV2": {
+      "start_t": 139.36,
+      "start_pos": 194,
+      "end_t": 149.06,
+      "duration_s": 9.7,
+      "rate": 20.0
+    },
+    "note": "sequential close, EEV2 first then EEV1 ~22s later"
+  }
+}
