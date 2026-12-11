@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "unit": 3,
+      "state": 2,
+      "error": 0,
+      "peer": 1,
+      "mirror": 1
+    },
+    {
+      "unit": 4,
+      "state": 2,
+      "error": 0,
+      "peer": 1,
+      "mirror": 1
+    }
+  ]
+}

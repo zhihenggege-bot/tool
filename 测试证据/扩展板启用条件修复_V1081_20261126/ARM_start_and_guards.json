@@ -1,0 +1,903 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "610 is still genuine globalstop",
+      "actual": [
+        1,
+        2,
+        0
+      ],
+      "expected": [
+        1,
+        2,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "cleared unused610 accepts normal localstart",
+      "actual": [
+        0,
+        4,
+        1
+      ],
+      "expected": [
+        0,
+        4,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "normal mode actually enters startup",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "gate0/state0/port1/FC6/1302",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state0/port1/FC6/1310",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state0/port1/FC6/2892",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state0/port1/FC6/2900",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state0/port1/FC16/1302",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state0/port1/FC16/1310",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state0/port1/FC16/2892",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state0/port1/FC16/2900",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state0/port2/FC6/1302",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state0/port2/FC6/1310",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state0/port2/FC6/2892",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state0/port2/FC6/2900",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state0/port2/FC16/1302",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state0/port2/FC16/1310",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state0/port2/FC16/2892",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state0/port2/FC16/2900",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state0/port3/FC6/1302",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state0/port3/FC6/1310",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state0/port3/FC6/2892",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state0/port3/FC6/2900",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state0/port3/FC16/1302",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state0/port3/FC16/1310",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state0/port3/FC16/2892",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state0/port3/FC16/2900",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state0/port4/FC6/1302",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state0/port4/FC6/1310",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state0/port4/FC6/2892",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state0/port4/FC6/2900",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state0/port4/FC16/1302",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state0/port4/FC16/1310",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state0/port4/FC16/2892",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state0/port4/FC16/2900",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state0/port5/FC6/1302",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state0/port5/FC6/1310",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state0/port5/FC6/2892",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state0/port5/FC6/2900",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state0/port5/FC16/1302",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state0/port5/FC16/1310",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state0/port5/FC16/2892",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state0/port5/FC16/2900",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state0/port6/FC6/1302",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state0/port6/FC6/1310",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state0/port6/FC6/2892",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state0/port6/FC6/2900",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state0/port6/FC16/1302",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state0/port6/FC16/1310",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state0/port6/FC16/2892",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state0/port6/FC16/2900",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state2/port1/FC6/1302",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state2/port1/FC6/1310",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state2/port1/FC6/2892",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state2/port1/FC6/2900",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state2/port1/FC16/1302",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state2/port1/FC16/1310",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state2/port1/FC16/2892",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state2/port1/FC16/2900",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state2/port2/FC6/1302",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state2/port2/FC6/1310",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state2/port2/FC6/2892",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state2/port2/FC6/2900",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state2/port2/FC16/1302",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state2/port2/FC16/1310",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state2/port2/FC16/2892",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state2/port2/FC16/2900",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state2/port3/FC6/1302",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state2/port3/FC6/1310",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state2/port3/FC6/2892",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state2/port3/FC6/2900",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state2/port3/FC16/1302",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state2/port3/FC16/1310",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state2/port3/FC16/2892",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state2/port3/FC16/2900",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state2/port4/FC6/1302",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state2/port4/FC6/1310",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state2/port4/FC6/2892",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state2/port4/FC6/2900",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state2/port4/FC16/1302",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state2/port4/FC16/1310",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state2/port4/FC16/2892",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state2/port4/FC16/2900",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state2/port5/FC6/1302",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state2/port5/FC6/1310",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state2/port5/FC6/2892",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state2/port5/FC6/2900",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state2/port5/FC16/1302",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state2/port5/FC16/1310",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state2/port5/FC16/2892",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state2/port5/FC16/2900",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state2/port6/FC6/1302",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state2/port6/FC6/1310",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state2/port6/FC6/2892",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state2/port6/FC6/2900",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state2/port6/FC16/1302",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state2/port6/FC16/1310",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state2/port6/FC16/2892",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate0/state2/port6/FC16/2900",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate1/state2/port1/FC6/1302",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate1/state2/port1/FC6/1310",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate1/state2/port1/FC6/2892",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate1/state2/port1/FC6/2900",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate1/state2/port1/FC16/1302",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate1/state2/port1/FC16/1310",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate1/state2/port1/FC16/2892",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate1/state2/port1/FC16/2900",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate1/state2/port2/FC6/1302",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate1/state2/port2/FC6/1310",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate1/state2/port2/FC6/2892",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate1/state2/port2/FC6/2900",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate1/state2/port2/FC16/1302",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate1/state2/port2/FC16/1310",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate1/state2/port2/FC16/2892",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate1/state2/port2/FC16/2900",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate1/state2/port3/FC6/1302",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate1/state2/port3/FC6/1310",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate1/state2/port3/FC6/2892",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate1/state2/port3/FC6/2900",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate1/state2/port3/FC16/1302",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate1/state2/port3/FC16/1310",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate1/state2/port3/FC16/2892",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate1/state2/port3/FC16/2900",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate1/state2/port4/FC6/1302",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate1/state2/port4/FC6/1310",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate1/state2/port4/FC6/2892",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate1/state2/port4/FC6/2900",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate1/state2/port4/FC16/1302",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate1/state2/port4/FC16/1310",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate1/state2/port4/FC16/2892",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate1/state2/port4/FC16/2900",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate1/state2/port5/FC6/1302",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate1/state2/port5/FC6/1310",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate1/state2/port5/FC6/2892",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate1/state2/port5/FC6/2900",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate1/state2/port5/FC16/1302",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate1/state2/port5/FC16/1310",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate1/state2/port5/FC16/2892",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate1/state2/port5/FC16/2900",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate1/state2/port6/FC6/1302",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate1/state2/port6/FC6/1310",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate1/state2/port6/FC6/2892",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate1/state2/port6/FC6/2900",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate1/state2/port6/FC16/1302",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate1/state2/port6/FC16/1310",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate1/state2/port6/FC16/2892",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gate1/state2/port6/FC16/2900",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    }
+  ]
+}

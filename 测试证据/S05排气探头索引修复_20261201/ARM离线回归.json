@@ -1,0 +1,1397 @@
+{
+  "scope": "S05 only",
+  "hardware_access": false,
+  "method": "Execute actual ARM NTC conversion, UnitTempErr and independent protection paths",
+  "images": {
+    "before": {
+      "path": ".codex-tmp\\defrost_clock_v1259_20261130\\PRODUCTION\\PSC316_V12.59_PRODUCTION.axf",
+      "sha256": "8d9c90a5259cd213e98b5c7af2564d83540226b6d4cf9c319f48d0310e9003f4"
+    },
+    "after": {
+      "path": ".codex-tmp\\s05_exhaust_index_20261201\\PRODUCTION\\PSC316_V12.59_S05_PRODUCTION.axf",
+      "sha256": "3af94d64e13d0f1f16acc4529603dfd962002f68aece42f9aff1770acad74efc"
+    }
+  },
+  "checks": [
+    {
+      "name": "raw acquisition maps faults",
+      "actual": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "image": "before",
+      "comp": 1,
+      "condition": "healthy"
+    },
+    {
+      "name": "high temperature gate",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "image": "before",
+      "comp": 1,
+      "condition": "healthy",
+      "exhaust_raw_tenths": 1200
+    },
+    {
+      "name": "partner temperature gate",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "image": "before",
+      "comp": 1,
+      "condition": "healthy"
+    },
+    {
+      "name": "raw acquisition maps faults",
+      "actual": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "image": "before",
+      "comp": 1,
+      "condition": "matching_fin_failed"
+    },
+    {
+      "name": "high temperature gate",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "image": "before",
+      "comp": 1,
+      "condition": "matching_fin_failed",
+      "exhaust_raw_tenths": 1200
+    },
+    {
+      "name": "partner temperature gate",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "image": "before",
+      "comp": 1,
+      "condition": "matching_fin_failed"
+    },
+    {
+      "name": "raw acquisition maps faults",
+      "actual": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "image": "before",
+      "comp": 1,
+      "condition": "matching_exhaust_failed"
+    },
+    {
+      "name": "high temperature gate",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "image": "before",
+      "comp": 1,
+      "condition": "matching_exhaust_failed",
+      "exhaust_raw_tenths": 9999
+    },
+    {
+      "name": "partner temperature gate",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "image": "before",
+      "comp": 1,
+      "condition": "matching_exhaust_failed"
+    },
+    {
+      "name": "raw acquisition maps faults",
+      "actual": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "image": "before",
+      "comp": 1,
+      "condition": "both_matching_failed"
+    },
+    {
+      "name": "high temperature gate",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "image": "before",
+      "comp": 1,
+      "condition": "both_matching_failed",
+      "exhaust_raw_tenths": 9999
+    },
+    {
+      "name": "partner temperature gate",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "image": "before",
+      "comp": 1,
+      "condition": "both_matching_failed"
+    },
+    {
+      "name": "raw acquisition maps faults",
+      "actual": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "image": "before",
+      "comp": 1,
+      "condition": "other_fin_failed"
+    },
+    {
+      "name": "high temperature gate",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "image": "before",
+      "comp": 1,
+      "condition": "other_fin_failed",
+      "exhaust_raw_tenths": 1200
+    },
+    {
+      "name": "partner temperature gate",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "image": "before",
+      "comp": 1,
+      "condition": "other_fin_failed"
+    },
+    {
+      "name": "raw acquisition maps faults",
+      "actual": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "image": "before",
+      "comp": 1,
+      "condition": "other_exhaust_failed"
+    },
+    {
+      "name": "high temperature gate",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "image": "before",
+      "comp": 1,
+      "condition": "other_exhaust_failed",
+      "exhaust_raw_tenths": 1200
+    },
+    {
+      "name": "partner temperature gate",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "image": "before",
+      "comp": 1,
+      "condition": "other_exhaust_failed"
+    },
+    {
+      "name": "existing delay not shortened",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "image": "before",
+      "comp": 1
+    },
+    {
+      "name": "existing next-tick trip",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "image": "before",
+      "comp": 1
+    },
+    {
+      "name": "above recovery retains alarm",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "image": "before",
+      "comp": 1
+    },
+    {
+      "name": "latched alarm retained",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "image": "before",
+      "comp": 1
+    },
+    {
+      "name": "existing recovery allowed",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "image": "before",
+      "comp": 1
+    },
+    {
+      "name": "independent exhaust probe alarm",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "image": "before",
+      "comp": 1
+    },
+    {
+      "name": "probe fault stops matching system only",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true,
+      "image": "before",
+      "comp": 1
+    },
+    {
+      "name": "raw acquisition maps faults",
+      "actual": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "image": "before",
+      "comp": 2,
+      "condition": "healthy"
+    },
+    {
+      "name": "high temperature gate",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "image": "before",
+      "comp": 2,
+      "condition": "healthy",
+      "exhaust_raw_tenths": 1200
+    },
+    {
+      "name": "partner temperature gate",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "image": "before",
+      "comp": 2,
+      "condition": "healthy"
+    },
+    {
+      "name": "raw acquisition maps faults",
+      "actual": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "image": "before",
+      "comp": 2,
+      "condition": "matching_fin_failed"
+    },
+    {
+      "name": "high temperature gate",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "image": "before",
+      "comp": 2,
+      "condition": "matching_fin_failed",
+      "exhaust_raw_tenths": 1200
+    },
+    {
+      "name": "partner temperature gate",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "image": "before",
+      "comp": 2,
+      "condition": "matching_fin_failed"
+    },
+    {
+      "name": "raw acquisition maps faults",
+      "actual": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "image": "before",
+      "comp": 2,
+      "condition": "matching_exhaust_failed"
+    },
+    {
+      "name": "high temperature gate",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "image": "before",
+      "comp": 2,
+      "condition": "matching_exhaust_failed",
+      "exhaust_raw_tenths": 9999
+    },
+    {
+      "name": "partner temperature gate",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "image": "before",
+      "comp": 2,
+      "condition": "matching_exhaust_failed"
+    },
+    {
+      "name": "raw acquisition maps faults",
+      "actual": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "image": "before",
+      "comp": 2,
+      "condition": "both_matching_failed"
+    },
+    {
+      "name": "high temperature gate",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "image": "before",
+      "comp": 2,
+      "condition": "both_matching_failed",
+      "exhaust_raw_tenths": 9999
+    },
+    {
+      "name": "partner temperature gate",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "image": "before",
+      "comp": 2,
+      "condition": "both_matching_failed"
+    },
+    {
+      "name": "raw acquisition maps faults",
+      "actual": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "image": "before",
+      "comp": 2,
+      "condition": "other_fin_failed"
+    },
+    {
+      "name": "high temperature gate",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "image": "before",
+      "comp": 2,
+      "condition": "other_fin_failed",
+      "exhaust_raw_tenths": 1200
+    },
+    {
+      "name": "partner temperature gate",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "image": "before",
+      "comp": 2,
+      "condition": "other_fin_failed"
+    },
+    {
+      "name": "raw acquisition maps faults",
+      "actual": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "image": "before",
+      "comp": 2,
+      "condition": "other_exhaust_failed"
+    },
+    {
+      "name": "high temperature gate",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "image": "before",
+      "comp": 2,
+      "condition": "other_exhaust_failed",
+      "exhaust_raw_tenths": 1200
+    },
+    {
+      "name": "partner temperature gate",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "image": "before",
+      "comp": 2,
+      "condition": "other_exhaust_failed"
+    },
+    {
+      "name": "existing delay not shortened",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "image": "before",
+      "comp": 2
+    },
+    {
+      "name": "existing next-tick trip",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "image": "before",
+      "comp": 2
+    },
+    {
+      "name": "above recovery retains alarm",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "image": "before",
+      "comp": 2
+    },
+    {
+      "name": "latched alarm retained",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "image": "before",
+      "comp": 2
+    },
+    {
+      "name": "existing recovery allowed",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "image": "before",
+      "comp": 2
+    },
+    {
+      "name": "independent exhaust probe alarm",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "image": "before",
+      "comp": 2
+    },
+    {
+      "name": "probe fault stops matching system only",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true,
+      "image": "before",
+      "comp": 2
+    },
+    {
+      "name": "raw acquisition maps faults",
+      "actual": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "image": "after",
+      "comp": 1,
+      "condition": "healthy"
+    },
+    {
+      "name": "high temperature gate",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "image": "after",
+      "comp": 1,
+      "condition": "healthy",
+      "exhaust_raw_tenths": 1200
+    },
+    {
+      "name": "partner temperature gate",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "image": "after",
+      "comp": 1,
+      "condition": "healthy"
+    },
+    {
+      "name": "raw acquisition maps faults",
+      "actual": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "image": "after",
+      "comp": 1,
+      "condition": "matching_fin_failed"
+    },
+    {
+      "name": "high temperature gate",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "image": "after",
+      "comp": 1,
+      "condition": "matching_fin_failed",
+      "exhaust_raw_tenths": 1200
+    },
+    {
+      "name": "partner temperature gate",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "image": "after",
+      "comp": 1,
+      "condition": "matching_fin_failed"
+    },
+    {
+      "name": "raw acquisition maps faults",
+      "actual": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "image": "after",
+      "comp": 1,
+      "condition": "matching_exhaust_failed"
+    },
+    {
+      "name": "high temperature gate",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "image": "after",
+      "comp": 1,
+      "condition": "matching_exhaust_failed",
+      "exhaust_raw_tenths": 9999
+    },
+    {
+      "name": "partner temperature gate",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "image": "after",
+      "comp": 1,
+      "condition": "matching_exhaust_failed"
+    },
+    {
+      "name": "raw acquisition maps faults",
+      "actual": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "image": "after",
+      "comp": 1,
+      "condition": "both_matching_failed"
+    },
+    {
+      "name": "high temperature gate",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "image": "after",
+      "comp": 1,
+      "condition": "both_matching_failed",
+      "exhaust_raw_tenths": 9999
+    },
+    {
+      "name": "partner temperature gate",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "image": "after",
+      "comp": 1,
+      "condition": "both_matching_failed"
+    },
+    {
+      "name": "raw acquisition maps faults",
+      "actual": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "image": "after",
+      "comp": 1,
+      "condition": "other_fin_failed"
+    },
+    {
+      "name": "high temperature gate",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "image": "after",
+      "comp": 1,
+      "condition": "other_fin_failed",
+      "exhaust_raw_tenths": 1200
+    },
+    {
+      "name": "partner temperature gate",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "image": "after",
+      "comp": 1,
+      "condition": "other_fin_failed"
+    },
+    {
+      "name": "raw acquisition maps faults",
+      "actual": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "image": "after",
+      "comp": 1,
+      "condition": "other_exhaust_failed"
+    },
+    {
+      "name": "high temperature gate",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "image": "after",
+      "comp": 1,
+      "condition": "other_exhaust_failed",
+      "exhaust_raw_tenths": 1200
+    },
+    {
+      "name": "partner temperature gate",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "image": "after",
+      "comp": 1,
+      "condition": "other_exhaust_failed"
+    },
+    {
+      "name": "existing delay not shortened",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "image": "after",
+      "comp": 1
+    },
+    {
+      "name": "existing next-tick trip",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "image": "after",
+      "comp": 1
+    },
+    {
+      "name": "above recovery retains alarm",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "image": "after",
+      "comp": 1
+    },
+    {
+      "name": "latched alarm retained",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "image": "after",
+      "comp": 1
+    },
+    {
+      "name": "existing recovery allowed",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "image": "after",
+      "comp": 1
+    },
+    {
+      "name": "independent exhaust probe alarm",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "image": "after",
+      "comp": 1
+    },
+    {
+      "name": "probe fault stops matching system only",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true,
+      "image": "after",
+      "comp": 1
+    },
+    {
+      "name": "raw acquisition maps faults",
+      "actual": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "image": "after",
+      "comp": 2,
+      "condition": "healthy"
+    },
+    {
+      "name": "high temperature gate",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "image": "after",
+      "comp": 2,
+      "condition": "healthy",
+      "exhaust_raw_tenths": 1200
+    },
+    {
+      "name": "partner temperature gate",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "image": "after",
+      "comp": 2,
+      "condition": "healthy"
+    },
+    {
+      "name": "raw acquisition maps faults",
+      "actual": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "image": "after",
+      "comp": 2,
+      "condition": "matching_fin_failed"
+    },
+    {
+      "name": "high temperature gate",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "image": "after",
+      "comp": 2,
+      "condition": "matching_fin_failed",
+      "exhaust_raw_tenths": 1200
+    },
+    {
+      "name": "partner temperature gate",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "image": "after",
+      "comp": 2,
+      "condition": "matching_fin_failed"
+    },
+    {
+      "name": "raw acquisition maps faults",
+      "actual": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "image": "after",
+      "comp": 2,
+      "condition": "matching_exhaust_failed"
+    },
+    {
+      "name": "high temperature gate",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "image": "after",
+      "comp": 2,
+      "condition": "matching_exhaust_failed",
+      "exhaust_raw_tenths": 9999
+    },
+    {
+      "name": "partner temperature gate",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "image": "after",
+      "comp": 2,
+      "condition": "matching_exhaust_failed"
+    },
+    {
+      "name": "raw acquisition maps faults",
+      "actual": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "image": "after",
+      "comp": 2,
+      "condition": "both_matching_failed"
+    },
+    {
+      "name": "high temperature gate",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "image": "after",
+      "comp": 2,
+      "condition": "both_matching_failed",
+      "exhaust_raw_tenths": 9999
+    },
+    {
+      "name": "partner temperature gate",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "image": "after",
+      "comp": 2,
+      "condition": "both_matching_failed"
+    },
+    {
+      "name": "raw acquisition maps faults",
+      "actual": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "image": "after",
+      "comp": 2,
+      "condition": "other_fin_failed"
+    },
+    {
+      "name": "high temperature gate",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "image": "after",
+      "comp": 2,
+      "condition": "other_fin_failed",
+      "exhaust_raw_tenths": 1200
+    },
+    {
+      "name": "partner temperature gate",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "image": "after",
+      "comp": 2,
+      "condition": "other_fin_failed"
+    },
+    {
+      "name": "raw acquisition maps faults",
+      "actual": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "image": "after",
+      "comp": 2,
+      "condition": "other_exhaust_failed"
+    },
+    {
+      "name": "high temperature gate",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "image": "after",
+      "comp": 2,
+      "condition": "other_exhaust_failed",
+      "exhaust_raw_tenths": 1200
+    },
+    {
+      "name": "partner temperature gate",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "image": "after",
+      "comp": 2,
+      "condition": "other_exhaust_failed"
+    },
+    {
+      "name": "existing delay not shortened",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "image": "after",
+      "comp": 2
+    },
+    {
+      "name": "existing next-tick trip",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "image": "after",
+      "comp": 2
+    },
+    {
+      "name": "above recovery retains alarm",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "image": "after",
+      "comp": 2
+    },
+    {
+      "name": "latched alarm retained",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "image": "after",
+      "comp": 2
+    },
+    {
+      "name": "existing recovery allowed",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "image": "after",
+      "comp": 2
+    },
+    {
+      "name": "independent exhaust probe alarm",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "image": "after",
+      "comp": 2
+    },
+    {
+      "name": "probe fault stops matching system only",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true,
+      "image": "after",
+      "comp": 2
+    },
+    {
+      "name": "high temperature stops matching system only",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true,
+      "comp": 1
+    },
+    {
+      "name": "high temperature stops matching system only",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true,
+      "comp": 2
+    }
+  ],
+  "passed": true,
+  "check_count": 102
+}

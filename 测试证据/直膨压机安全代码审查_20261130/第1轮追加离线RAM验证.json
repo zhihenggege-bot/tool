@@ -1,0 +1,6972 @@
+{
+  "pass_number": 1,
+  "hardware_access": false,
+  "firmware_modified": false,
+  "images": {
+    "330": {
+      "path": ".codex-tmp\\defrost_clock_v1259_20261130\\PRODUCTION\\PSC330_V10.83_PRODUCTION.axf",
+      "sha256": "db5dd29308267bd77343e3aa1d4a987e154f080c63a0602bf6c78d617eb05357"
+    },
+    "316": {
+      "path": ".codex-tmp\\defrost_clock_v1259_20261130\\PRODUCTION\\PSC316_V12.59_PRODUCTION.axf",
+      "sha256": "8d9c90a5259cd213e98b5c7af2564d83540226b6d4cf9c319f48d0310e9003f4"
+    }
+  },
+  "results": {
+    "ambient_checks": [
+      {
+        "name": "1/type0/startup299999ms",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "1/type0/429/first-scan",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "1/type0/430/first-scan",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "1/type0/431/first-scan",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "1/type0/high-recovery59999ms",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "1/type0/interrupted-recovery59999ms",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "1/type0/interrupted-recovery60000ms",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "1/type1/startup299999ms",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "1/type1/429/first-scan",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "1/type1/430/first-scan",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "1/type1/431/first-scan",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "1/type1/high-recovery59999ms",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "1/type1/interrupted-recovery59999ms",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "1/type1/interrupted-recovery60000ms",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "1/type2/startup299999ms",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "1/type2/429/first-scan",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "1/type2/430/first-scan",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "1/type2/431/first-scan",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "1/type2/high-recovery59999ms",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "1/type2/interrupted-recovery59999ms",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "1/type2/interrupted-recovery60000ms",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "1/LWS150/running130305s",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "1/LWS150/12.9C299ticks",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "1/LWS150/12.9C300ticks",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "1/LWS150/running190305s",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "1/LWS150/12.9C299ticks",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "1/LWS150/12.9C300ticks",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "1/LWS220/running130305s",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "1/LWS220/12.9C299ticks",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "1/LWS220/12.9C300ticks",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "1/LWS220/running190305s",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "1/LWS220/12.9C299ticks",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "1/LWS220/12.9C300ticks",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "1/LWS250/running130305s",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "1/LWS250/12.9C299ticks",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "1/LWS250/12.9C300ticks",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "1/LWS250/running190305s",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "1/LWS250/12.9C299ticks",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "1/LWS250/12.9C300ticks",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "1/type1/low-equality305s",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "1/type1/low299ticks",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "1/type1/low300ticks",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "1/type2/low-equality305s",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "1/type2/low299ticks",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "1/type2/low300ticks",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "1/type0/startup-equality",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "1/type0/above-start299999ms",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "1/type0/above-start300000ms",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "1/type1/startup-equality",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "1/type1/above-start299999ms",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "1/type1/above-start300000ms",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "1/type2/startup-equality",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "1/type2/above-start299999ms",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "1/type2/above-start300000ms",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "2/type0/startup299999ms",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "2/type0/429/first-scan",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "2/type0/430/first-scan",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "2/type0/431/first-scan",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "2/type0/high-recovery59999ms",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "2/type0/interrupted-recovery59999ms",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "2/type0/interrupted-recovery60000ms",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "2/type1/startup299999ms",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "2/type1/429/first-scan",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "2/type1/430/first-scan",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "2/type1/431/first-scan",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "2/type1/high-recovery59999ms",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "2/type1/interrupted-recovery59999ms",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "2/type1/interrupted-recovery60000ms",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "2/type2/startup299999ms",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "2/type2/429/first-scan",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "2/type2/430/first-scan",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "2/type2/431/first-scan",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "2/type2/high-recovery59999ms",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "2/type2/interrupted-recovery59999ms",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "2/type2/interrupted-recovery60000ms",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "2/LWS150/running130305s",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "2/LWS150/12.9C299ticks",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "2/LWS150/12.9C300ticks",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "2/LWS150/running190305s",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "2/LWS150/12.9C299ticks",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "2/LWS150/12.9C300ticks",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "2/LWS220/running130305s",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "2/LWS220/12.9C299ticks",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "2/LWS220/12.9C300ticks",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "2/LWS220/running190305s",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "2/LWS220/12.9C299ticks",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "2/LWS220/12.9C300ticks",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "2/LWS250/running130305s",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "2/LWS250/12.9C299ticks",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "2/LWS250/12.9C300ticks",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "2/LWS250/running190305s",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "2/LWS250/12.9C299ticks",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "2/LWS250/12.9C300ticks",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "2/type1/low-equality305s",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "2/type1/low299ticks",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "2/type1/low300ticks",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "2/type2/low-equality305s",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "2/type2/low299ticks",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "2/type2/low300ticks",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "2/type0/startup-equality",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "2/type0/above-start299999ms",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "2/type0/above-start300000ms",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "2/type1/startup-equality",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "2/type1/above-start299999ms",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "2/type1/above-start300000ms",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "2/type2/startup-equality",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "2/type2/above-start299999ms",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "2/type2/above-start300000ms",
+        "actual": 0,
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "name": "heat/type0/preserved-series",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "heat/type1/preserved-series",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "heat/type2/preserved-series",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      }
+    ],
+    "pressure_and_sensor_checks": [
+      {
+        "name": "type0/retained107=0/first real scan",
+        "actual": 2,
+        "expected": 2,
+        "passed": true
+      },
+      {
+        "name": "type0/legacy repeated overwrite corrected",
+        "actual": 2,
+        "expected": 2,
+        "passed": true
+      },
+      {
+        "name": "type0/retained107=1/first real scan",
+        "actual": 2,
+        "expected": 2,
+        "passed": true
+      },
+      {
+        "name": "type0/legacy repeated overwrite corrected",
+        "actual": 2,
+        "expected": 2,
+        "passed": true
+      },
+      {
+        "name": "type0/retained107=2/first real scan",
+        "actual": 2,
+        "expected": 2,
+        "passed": true
+      },
+      {
+        "name": "type0/legacy repeated overwrite corrected",
+        "actual": 2,
+        "expected": 2,
+        "passed": true
+      },
+      {
+        "name": "type0/retained107=99/first real scan",
+        "actual": 2,
+        "expected": 2,
+        "passed": true
+      },
+      {
+        "name": "type0/legacy repeated overwrite corrected",
+        "actual": 2,
+        "expected": 2,
+        "passed": true
+      },
+      {
+        "name": "type0/mask0/before5s",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask0/confirmed probes",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask0/system fault scope",
+        "actual": [
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask0/healthy auto clear",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask1/before5s",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask1/confirmed probes",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask1/system fault scope",
+        "actual": [
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask1/healthy auto clear",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask2/before5s",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask2/confirmed probes",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask2/system fault scope",
+        "actual": [
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask2/healthy auto clear",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask3/before5s",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask3/confirmed probes",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask3/system fault scope",
+        "actual": [
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask3/healthy auto clear",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask4/before5s",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask4/confirmed probes",
+        "actual": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask4/system fault scope",
+        "actual": [
+          1,
+          0
+        ],
+        "expected": [
+          1,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask4/healthy auto clear",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask5/before5s",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask5/confirmed probes",
+        "actual": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask5/system fault scope",
+        "actual": [
+          1,
+          0
+        ],
+        "expected": [
+          1,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask5/healthy auto clear",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask6/before5s",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask6/confirmed probes",
+        "actual": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask6/system fault scope",
+        "actual": [
+          1,
+          0
+        ],
+        "expected": [
+          1,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask6/healthy auto clear",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask7/before5s",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask7/confirmed probes",
+        "actual": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask7/system fault scope",
+        "actual": [
+          1,
+          0
+        ],
+        "expected": [
+          1,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask7/healthy auto clear",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask8/before5s",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask8/confirmed probes",
+        "actual": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask8/system fault scope",
+        "actual": [
+          0,
+          1
+        ],
+        "expected": [
+          0,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask8/healthy auto clear",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask9/before5s",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask9/confirmed probes",
+        "actual": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask9/system fault scope",
+        "actual": [
+          0,
+          1
+        ],
+        "expected": [
+          0,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask9/healthy auto clear",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask10/before5s",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask10/confirmed probes",
+        "actual": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask10/system fault scope",
+        "actual": [
+          0,
+          1
+        ],
+        "expected": [
+          0,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask10/healthy auto clear",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask11/before5s",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask11/confirmed probes",
+        "actual": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask11/system fault scope",
+        "actual": [
+          0,
+          1
+        ],
+        "expected": [
+          0,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask11/healthy auto clear",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask12/before5s",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask12/confirmed probes",
+        "actual": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "expected": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask12/system fault scope",
+        "actual": [
+          1,
+          1
+        ],
+        "expected": [
+          1,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask12/healthy auto clear",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask13/before5s",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask13/confirmed probes",
+        "actual": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "expected": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask13/system fault scope",
+        "actual": [
+          1,
+          1
+        ],
+        "expected": [
+          1,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask13/healthy auto clear",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask14/before5s",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask14/confirmed probes",
+        "actual": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "expected": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask14/system fault scope",
+        "actual": [
+          1,
+          1
+        ],
+        "expected": [
+          1,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask14/healthy auto clear",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask15/before5s",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask15/confirmed probes",
+        "actual": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "expected": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask15/system fault scope",
+        "actual": [
+          1,
+          1
+        ],
+        "expected": [
+          1,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/mask15/healthy auto clear",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/retained107=0/first real scan",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "type1/legacy repeated overwrite corrected",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "type1/retained107=1/first real scan",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "type1/legacy repeated overwrite corrected",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "type1/retained107=2/first real scan",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "type1/legacy repeated overwrite corrected",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "type1/retained107=99/first real scan",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "type1/legacy repeated overwrite corrected",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "type1/mask0/before5s",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask0/confirmed probes",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask0/system fault scope",
+        "actual": [
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask0/healthy auto clear",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask1/before5s",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask1/confirmed probes",
+        "actual": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask1/system fault scope",
+        "actual": [
+          1,
+          0
+        ],
+        "expected": [
+          1,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask1/healthy auto clear",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask2/before5s",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask2/confirmed probes",
+        "actual": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask2/system fault scope",
+        "actual": [
+          0,
+          1
+        ],
+        "expected": [
+          0,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask2/healthy auto clear",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask3/before5s",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask3/confirmed probes",
+        "actual": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "expected": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask3/system fault scope",
+        "actual": [
+          1,
+          1
+        ],
+        "expected": [
+          1,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask3/healthy auto clear",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask4/before5s",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask4/confirmed probes",
+        "actual": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask4/system fault scope",
+        "actual": [
+          1,
+          0
+        ],
+        "expected": [
+          1,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask4/healthy auto clear",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask5/before5s",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask5/confirmed probes",
+        "actual": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "expected": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask5/system fault scope",
+        "actual": [
+          1,
+          0
+        ],
+        "expected": [
+          1,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask5/healthy auto clear",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask6/before5s",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask6/confirmed probes",
+        "actual": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "expected": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask6/system fault scope",
+        "actual": [
+          1,
+          1
+        ],
+        "expected": [
+          1,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask6/healthy auto clear",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask7/before5s",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask7/confirmed probes",
+        "actual": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "expected": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask7/system fault scope",
+        "actual": [
+          1,
+          1
+        ],
+        "expected": [
+          1,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask7/healthy auto clear",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask8/before5s",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask8/confirmed probes",
+        "actual": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask8/system fault scope",
+        "actual": [
+          0,
+          1
+        ],
+        "expected": [
+          0,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask8/healthy auto clear",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask9/before5s",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask9/confirmed probes",
+        "actual": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "expected": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask9/system fault scope",
+        "actual": [
+          1,
+          1
+        ],
+        "expected": [
+          1,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask9/healthy auto clear",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask10/before5s",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask10/confirmed probes",
+        "actual": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "expected": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask10/system fault scope",
+        "actual": [
+          0,
+          1
+        ],
+        "expected": [
+          0,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask10/healthy auto clear",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask11/before5s",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask11/confirmed probes",
+        "actual": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "expected": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask11/system fault scope",
+        "actual": [
+          1,
+          1
+        ],
+        "expected": [
+          1,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask11/healthy auto clear",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask12/before5s",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask12/confirmed probes",
+        "actual": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "expected": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask12/system fault scope",
+        "actual": [
+          1,
+          1
+        ],
+        "expected": [
+          1,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask12/healthy auto clear",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask13/before5s",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask13/confirmed probes",
+        "actual": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "expected": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask13/system fault scope",
+        "actual": [
+          1,
+          1
+        ],
+        "expected": [
+          1,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask13/healthy auto clear",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask14/before5s",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask14/confirmed probes",
+        "actual": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "expected": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask14/system fault scope",
+        "actual": [
+          1,
+          1
+        ],
+        "expected": [
+          1,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask14/healthy auto clear",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask15/before5s",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask15/confirmed probes",
+        "actual": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "expected": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask15/system fault scope",
+        "actual": [
+          1,
+          1
+        ],
+        "expected": [
+          1,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/mask15/healthy auto clear",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/retained107=0/first real scan",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "type2/legacy repeated overwrite corrected",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "type2/retained107=1/first real scan",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "type2/legacy repeated overwrite corrected",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "type2/retained107=2/first real scan",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "type2/legacy repeated overwrite corrected",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "type2/retained107=99/first real scan",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "type2/legacy repeated overwrite corrected",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "type2/mask0/before5s",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask0/confirmed probes",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask0/system fault scope",
+        "actual": [
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask0/healthy auto clear",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask1/before5s",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask1/confirmed probes",
+        "actual": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask1/system fault scope",
+        "actual": [
+          1,
+          0
+        ],
+        "expected": [
+          1,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask1/healthy auto clear",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask2/before5s",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask2/confirmed probes",
+        "actual": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask2/system fault scope",
+        "actual": [
+          0,
+          1
+        ],
+        "expected": [
+          0,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask2/healthy auto clear",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask3/before5s",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask3/confirmed probes",
+        "actual": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "expected": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask3/system fault scope",
+        "actual": [
+          1,
+          1
+        ],
+        "expected": [
+          1,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask3/healthy auto clear",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask4/before5s",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask4/confirmed probes",
+        "actual": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask4/system fault scope",
+        "actual": [
+          1,
+          0
+        ],
+        "expected": [
+          1,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask4/healthy auto clear",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask5/before5s",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask5/confirmed probes",
+        "actual": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "expected": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask5/system fault scope",
+        "actual": [
+          1,
+          0
+        ],
+        "expected": [
+          1,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask5/healthy auto clear",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask6/before5s",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask6/confirmed probes",
+        "actual": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "expected": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask6/system fault scope",
+        "actual": [
+          1,
+          1
+        ],
+        "expected": [
+          1,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask6/healthy auto clear",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask7/before5s",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask7/confirmed probes",
+        "actual": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "expected": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask7/system fault scope",
+        "actual": [
+          1,
+          1
+        ],
+        "expected": [
+          1,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask7/healthy auto clear",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask8/before5s",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask8/confirmed probes",
+        "actual": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask8/system fault scope",
+        "actual": [
+          0,
+          1
+        ],
+        "expected": [
+          0,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask8/healthy auto clear",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask9/before5s",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask9/confirmed probes",
+        "actual": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "expected": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask9/system fault scope",
+        "actual": [
+          1,
+          1
+        ],
+        "expected": [
+          1,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask9/healthy auto clear",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask10/before5s",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask10/confirmed probes",
+        "actual": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "expected": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask10/system fault scope",
+        "actual": [
+          0,
+          1
+        ],
+        "expected": [
+          0,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask10/healthy auto clear",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask11/before5s",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask11/confirmed probes",
+        "actual": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "expected": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask11/system fault scope",
+        "actual": [
+          1,
+          1
+        ],
+        "expected": [
+          1,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask11/healthy auto clear",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask12/before5s",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask12/confirmed probes",
+        "actual": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "expected": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask12/system fault scope",
+        "actual": [
+          1,
+          1
+        ],
+        "expected": [
+          1,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask12/healthy auto clear",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask13/before5s",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask13/confirmed probes",
+        "actual": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "expected": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask13/system fault scope",
+        "actual": [
+          1,
+          1
+        ],
+        "expected": [
+          1,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask13/healthy auto clear",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask14/before5s",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask14/confirmed probes",
+        "actual": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "expected": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask14/system fault scope",
+        "actual": [
+          1,
+          1
+        ],
+        "expected": [
+          1,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask14/healthy auto clear",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask15/before5s",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask15/confirmed probes",
+        "actual": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "expected": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask15/system fault scope",
+        "actual": [
+          1,
+          1
+        ],
+        "expected": [
+          1,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/mask15/healthy auto clear",
+        "actual": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/HP switch1/same-scan command drop",
+        "actual": [
+          0,
+          1
+        ],
+        "expected": [
+          0,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/HP switch1/fault scope",
+        "actual": [
+          1,
+          0
+        ],
+        "expected": [
+          1,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/HP switch2/same-scan command drop",
+        "actual": [
+          1,
+          0
+        ],
+        "expected": [
+          1,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/HP switch2/fault scope",
+        "actual": [
+          0,
+          1
+        ],
+        "expected": [
+          0,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/HP mechanical switches immediate",
+        "actual": [
+          1,
+          1
+        ],
+        "expected": [
+          1,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/HP analog before2s",
+        "actual": [
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/HP analog at2s",
+        "actual": [
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/LP before5s",
+        "actual": [
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/LP at5s",
+        "actual": [
+          1,
+          1
+        ],
+        "expected": [
+          1,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type0/condensation source",
+        "actual": [
+          123,
+          234
+        ],
+        "expected": [
+          123,
+          234
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/HP switch1/same-scan command drop",
+        "actual": [
+          0,
+          1
+        ],
+        "expected": [
+          0,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/HP switch1/fault scope",
+        "actual": [
+          1,
+          0
+        ],
+        "expected": [
+          1,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/HP switch2/same-scan command drop",
+        "actual": [
+          1,
+          0
+        ],
+        "expected": [
+          1,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/HP switch2/fault scope",
+        "actual": [
+          0,
+          1
+        ],
+        "expected": [
+          0,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/HP mechanical switches immediate",
+        "actual": [
+          1,
+          1
+        ],
+        "expected": [
+          1,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/HP analog before2s",
+        "actual": [
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/HP analog at2s",
+        "actual": [
+          1,
+          1
+        ],
+        "expected": [
+          1,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/LP before5s",
+        "actual": [
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/LP at5s",
+        "actual": [
+          1,
+          1
+        ],
+        "expected": [
+          1,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type1/condensation source",
+        "actual": [
+          238,
+          346
+        ],
+        "expected": [
+          238,
+          346
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/HP switch1/same-scan command drop",
+        "actual": [
+          0,
+          1
+        ],
+        "expected": [
+          0,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/HP switch1/fault scope",
+        "actual": [
+          1,
+          0
+        ],
+        "expected": [
+          1,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/HP switch2/same-scan command drop",
+        "actual": [
+          1,
+          0
+        ],
+        "expected": [
+          1,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/HP switch2/fault scope",
+        "actual": [
+          0,
+          1
+        ],
+        "expected": [
+          0,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/HP mechanical switches immediate",
+        "actual": [
+          1,
+          1
+        ],
+        "expected": [
+          1,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/HP analog before2s",
+        "actual": [
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/HP analog at2s",
+        "actual": [
+          1,
+          1
+        ],
+        "expected": [
+          1,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/LP before5s",
+        "actual": [
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/LP at5s",
+        "actual": [
+          1,
+          1
+        ],
+        "expected": [
+          1,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "type2/condensation source",
+        "actual": [
+          238,
+          346
+        ],
+        "expected": [
+          238,
+          346
+        ],
+        "passed": true
+      },
+      {
+        "name": "II/III alarms before change",
+        "actual": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "expected": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "change III toI clears only unfitted HP",
+        "actual": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "expected": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "passed": true
+      },
+      {
+        "name": "transition ->type1",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "transition ->type2",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "transition ->type0",
+        "actual": 2,
+        "expected": 2,
+        "passed": true
+      },
+      {
+        "name": "transition ->type2",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "transition ->type1",
+        "actual": 1,
+        "expected": 1,
+        "passed": true
+      },
+      {
+        "name": "transition ->type0",
+        "actual": 2,
+        "expected": 2,
+        "passed": true
+      }
+    ],
+    "indoor_DI_polarity": [
+      {
+        "channel": 1,
+        "polarity": 0,
+        "fault_address": 960,
+        "actual": 1,
+        "passed": true
+      },
+      {
+        "channel": 1,
+        "polarity": 1,
+        "fault_address": 960,
+        "actual": 1,
+        "passed": true
+      },
+      {
+        "channel": 4,
+        "polarity": 0,
+        "fault_address": 962,
+        "actual": 1,
+        "passed": true
+      },
+      {
+        "channel": 4,
+        "polarity": 1,
+        "fault_address": 962,
+        "actual": 1,
+        "passed": true
+      },
+      {
+        "channel": 11,
+        "polarity": 0,
+        "fault_address": 964,
+        "actual": 1,
+        "passed": true
+      },
+      {
+        "channel": 11,
+        "polarity": 1,
+        "fault_address": 964,
+        "actual": 1,
+        "passed": true
+      }
+    ],
+    "thermal_sweep": [
+      {
+        "board": "316",
+        "intended_celsius": -49,
+        "ADC": 31920,
+        "actual_celsius": -49.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": -48,
+        "ADC": 31867,
+        "actual_celsius": -48.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": -47,
+        "ADC": 31812,
+        "actual_celsius": -47.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": -46,
+        "ADC": 31753,
+        "actual_celsius": -46.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": -45,
+        "ADC": 31692,
+        "actual_celsius": -45.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": -44,
+        "ADC": 31628,
+        "actual_celsius": -44.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": -43,
+        "ADC": 31560,
+        "actual_celsius": -43.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": -42,
+        "ADC": 31489,
+        "actual_celsius": -42.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": -41,
+        "ADC": 31415,
+        "actual_celsius": -41.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": -40,
+        "ADC": 31336,
+        "actual_celsius": -40.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": -39,
+        "ADC": 31254,
+        "actual_celsius": -39.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": -38,
+        "ADC": 31168,
+        "actual_celsius": -38.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": -37,
+        "ADC": 31078,
+        "actual_celsius": -37.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": -36,
+        "ADC": 30984,
+        "actual_celsius": -36.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": -35,
+        "ADC": 30886,
+        "actual_celsius": -35.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": -34,
+        "ADC": 30783,
+        "actual_celsius": -34.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": -33,
+        "ADC": 30676,
+        "actual_celsius": -33.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": -32,
+        "ADC": 30564,
+        "actual_celsius": -32.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": -31,
+        "ADC": 30447,
+        "actual_celsius": -31.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": -30,
+        "ADC": 30325,
+        "actual_celsius": -30.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": -29,
+        "ADC": 30199,
+        "actual_celsius": -29.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": -28,
+        "ADC": 30067,
+        "actual_celsius": -28.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": -27,
+        "ADC": 29931,
+        "actual_celsius": -27.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": -26,
+        "ADC": 29789,
+        "actual_celsius": -26.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": -25,
+        "ADC": 29641,
+        "actual_celsius": -25.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": -24,
+        "ADC": 29488,
+        "actual_celsius": -24.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": -23,
+        "ADC": 29329,
+        "actual_celsius": -23.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": -22,
+        "ADC": 29166,
+        "actual_celsius": -22.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": -21,
+        "ADC": 28996,
+        "actual_celsius": -21.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": -20,
+        "ADC": 28820,
+        "actual_celsius": -20.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": -19,
+        "ADC": 28639,
+        "actual_celsius": -19.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": -18,
+        "ADC": 28451,
+        "actual_celsius": -18.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": -17,
+        "ADC": 28259,
+        "actual_celsius": -17.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": -16,
+        "ADC": 28059,
+        "actual_celsius": -16.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": -15,
+        "ADC": 27854,
+        "actual_celsius": -15.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": -14,
+        "ADC": 27643,
+        "actual_celsius": -14.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": -13,
+        "ADC": 27427,
+        "actual_celsius": -13.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": -12,
+        "ADC": 27205,
+        "actual_celsius": -12.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": -11,
+        "ADC": 26975,
+        "actual_celsius": -11.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": -10,
+        "ADC": 26741,
+        "actual_celsius": -10.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": -9,
+        "ADC": 26502,
+        "actual_celsius": -9.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": -8,
+        "ADC": 26258,
+        "actual_celsius": -8.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": -7,
+        "ADC": 26008,
+        "actual_celsius": -7.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": -6,
+        "ADC": 25752,
+        "actual_celsius": -6.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": -5,
+        "ADC": 25489,
+        "actual_celsius": -5.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": -4,
+        "ADC": 25223,
+        "actual_celsius": -4.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": -3,
+        "ADC": 24951,
+        "actual_celsius": -3.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": -2,
+        "ADC": 24675,
+        "actual_celsius": -2.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": -1,
+        "ADC": 24395,
+        "actual_celsius": -1.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 0,
+        "ADC": 24109,
+        "actual_celsius": 0.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 1,
+        "ADC": 23822,
+        "actual_celsius": 1.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 2,
+        "ADC": 23525,
+        "actual_celsius": 2.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 3,
+        "ADC": 23229,
+        "actual_celsius": 3.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 4,
+        "ADC": 22926,
+        "actual_celsius": 4.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 5,
+        "ADC": 22621,
+        "actual_celsius": 5.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 6,
+        "ADC": 22317,
+        "actual_celsius": 6.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 7,
+        "ADC": 22007,
+        "actual_celsius": 7.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 8,
+        "ADC": 21691,
+        "actual_celsius": 8.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 9,
+        "ADC": 21375,
+        "actual_celsius": 9.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 10,
+        "ADC": 21058,
+        "actual_celsius": 10.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 11,
+        "ADC": 20738,
+        "actual_celsius": 11.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 12,
+        "ADC": 20417,
+        "actual_celsius": 12.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 13,
+        "ADC": 20095,
+        "actual_celsius": 13.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 14,
+        "ADC": 19772,
+        "actual_celsius": 14.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 15,
+        "ADC": 19448,
+        "actual_celsius": 15.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 16,
+        "ADC": 19122,
+        "actual_celsius": 16.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 17,
+        "ADC": 18797,
+        "actual_celsius": 17.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 18,
+        "ADC": 18472,
+        "actual_celsius": 18.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 19,
+        "ADC": 18148,
+        "actual_celsius": 19.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 20,
+        "ADC": 17824,
+        "actual_celsius": 20.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 21,
+        "ADC": 17501,
+        "actual_celsius": 21.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 22,
+        "ADC": 17179,
+        "actual_celsius": 22.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 23,
+        "ADC": 16858,
+        "actual_celsius": 23.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 24,
+        "ADC": 16540,
+        "actual_celsius": 24.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 25,
+        "ADC": 16222,
+        "actual_celsius": 25.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 26,
+        "ADC": 15906,
+        "actual_celsius": 26.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 27,
+        "ADC": 15593,
+        "actual_celsius": 27.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 28,
+        "ADC": 15282,
+        "actual_celsius": 28.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 29,
+        "ADC": 14974,
+        "actual_celsius": 29.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 30,
+        "ADC": 14668,
+        "actual_celsius": 30.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 31,
+        "ADC": 14367,
+        "actual_celsius": 31.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 32,
+        "ADC": 14066,
+        "actual_celsius": 32.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 33,
+        "ADC": 13771,
+        "actual_celsius": 33.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 34,
+        "ADC": 13477,
+        "actual_celsius": 34.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 35,
+        "ADC": 13190,
+        "actual_celsius": 35.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 36,
+        "ADC": 12904,
+        "actual_celsius": 36.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 37,
+        "ADC": 12621,
+        "actual_celsius": 37.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 38,
+        "ADC": 12343,
+        "actual_celsius": 38.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 39,
+        "ADC": 12070,
+        "actual_celsius": 39.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 40,
+        "ADC": 11800,
+        "actual_celsius": 40.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 41,
+        "ADC": 11533,
+        "actual_celsius": 41.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 42,
+        "ADC": 11274,
+        "actual_celsius": 42.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 43,
+        "ADC": 11016,
+        "actual_celsius": 43.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 44,
+        "ADC": 10762,
+        "actual_celsius": 44.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 45,
+        "ADC": 10515,
+        "actual_celsius": 45.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 46,
+        "ADC": 10270,
+        "actual_celsius": 46.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 47,
+        "ADC": 10031,
+        "actual_celsius": 47.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 48,
+        "ADC": 9793,
+        "actual_celsius": 48.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 49,
+        "ADC": 9564,
+        "actual_celsius": 49.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 50,
+        "ADC": 9336,
+        "actual_celsius": 50.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 51,
+        "ADC": 9114,
+        "actual_celsius": 51.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 52,
+        "ADC": 8894,
+        "actual_celsius": 52.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 53,
+        "ADC": 8681,
+        "actual_celsius": 53.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 54,
+        "ADC": 8474,
+        "actual_celsius": 54.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 55,
+        "ADC": 8268,
+        "actual_celsius": 55.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 56,
+        "ADC": 8069,
+        "actual_celsius": 56.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 57,
+        "ADC": 7870,
+        "actual_celsius": 57.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 58,
+        "ADC": 7679,
+        "actual_celsius": 58.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 59,
+        "ADC": 7489,
+        "actual_celsius": 59.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 60,
+        "ADC": 7308,
+        "actual_celsius": 60.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 61,
+        "ADC": 7129,
+        "actual_celsius": 61.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 62,
+        "ADC": 6950,
+        "actual_celsius": 62.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 63,
+        "ADC": 6778,
+        "actual_celsius": 63.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 64,
+        "ADC": 6611,
+        "actual_celsius": 64.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 65,
+        "ADC": 6446,
+        "actual_celsius": 65.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 66,
+        "ADC": 6288,
+        "actual_celsius": 66.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 67,
+        "ADC": 6132,
+        "actual_celsius": 67.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 68,
+        "ADC": 5978,
+        "actual_celsius": 68.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 69,
+        "ADC": 5831,
+        "actual_celsius": 69.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 70,
+        "ADC": 5683,
+        "actual_celsius": 70.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 71,
+        "ADC": 5541,
+        "actual_celsius": 71.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 72,
+        "ADC": 5403,
+        "actual_celsius": 72.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 73,
+        "ADC": 5269,
+        "actual_celsius": 73.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 74,
+        "ADC": 5137,
+        "actual_celsius": 74.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 75,
+        "ADC": 5008,
+        "actual_celsius": 75.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 76,
+        "ADC": 4883,
+        "actual_celsius": 76.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 77,
+        "ADC": 4761,
+        "actual_celsius": 77.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 78,
+        "ADC": 4641,
+        "actual_celsius": 78.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 79,
+        "ADC": 4525,
+        "actual_celsius": 79.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 80,
+        "ADC": 4412,
+        "actual_celsius": 80.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 81,
+        "ADC": 4302,
+        "actual_celsius": 81.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 82,
+        "ADC": 4194,
+        "actual_celsius": 82.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 83,
+        "ADC": 4089,
+        "actual_celsius": 83.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 84,
+        "ADC": 3987,
+        "actual_celsius": 84.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 85,
+        "ADC": 3887,
+        "actual_celsius": 85.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 86,
+        "ADC": 3790,
+        "actual_celsius": 86.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 87,
+        "ADC": 3696,
+        "actual_celsius": 87.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 88,
+        "ADC": 3603,
+        "actual_celsius": 88.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 89,
+        "ADC": 3514,
+        "actual_celsius": 89.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 90,
+        "ADC": 3426,
+        "actual_celsius": 90.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 91,
+        "ADC": 3341,
+        "actual_celsius": 91.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 92,
+        "ADC": 3258,
+        "actual_celsius": 92.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 93,
+        "ADC": 3177,
+        "actual_celsius": 93.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 94,
+        "ADC": 3099,
+        "actual_celsius": 94.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 95,
+        "ADC": 3022,
+        "actual_celsius": 95.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 96,
+        "ADC": 2948,
+        "actual_celsius": 96.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 97,
+        "ADC": 2875,
+        "actual_celsius": 97.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 98,
+        "ADC": 2804,
+        "actual_celsius": 98.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 99,
+        "ADC": 2735,
+        "actual_celsius": 99.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 100,
+        "ADC": 2668,
+        "actual_celsius": 100.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 101,
+        "ADC": 2603,
+        "actual_celsius": 101.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 102,
+        "ADC": 2539,
+        "actual_celsius": 102.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 103,
+        "ADC": 2477,
+        "actual_celsius": 103.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 104,
+        "ADC": 2417,
+        "actual_celsius": 104.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 105,
+        "ADC": 2358,
+        "actual_celsius": 105.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 106,
+        "ADC": 2301,
+        "actual_celsius": 106.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 107,
+        "ADC": 2245,
+        "actual_celsius": 107.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 108,
+        "ADC": 2191,
+        "actual_celsius": 108.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 109,
+        "ADC": 2139,
+        "actual_celsius": 109.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 110,
+        "ADC": 2087,
+        "actual_celsius": 110.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 111,
+        "ADC": 2037,
+        "actual_celsius": 111.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 112,
+        "ADC": 1989,
+        "actual_celsius": 112.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 113,
+        "ADC": 1941,
+        "actual_celsius": 113.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 114,
+        "ADC": 1895,
+        "actual_celsius": 114.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 115,
+        "ADC": 1850,
+        "actual_celsius": 115.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 116,
+        "ADC": 1807,
+        "actual_celsius": 116.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 117,
+        "ADC": 1764,
+        "actual_celsius": 117.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 118,
+        "ADC": 1723,
+        "actual_celsius": 118.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 119,
+        "ADC": 1682,
+        "actual_celsius": 119.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 120,
+        "ADC": 1643,
+        "actual_celsius": 120.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 121,
+        "ADC": 1605,
+        "actual_celsius": 121.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 122,
+        "ADC": 1568,
+        "actual_celsius": 122.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 123,
+        "ADC": 1532,
+        "actual_celsius": 123.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 124,
+        "ADC": 1497,
+        "actual_celsius": 124.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 125,
+        "ADC": 1462,
+        "actual_celsius": 125.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 126,
+        "ADC": 1429,
+        "actual_celsius": 126.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 127,
+        "ADC": 1396,
+        "actual_celsius": 127.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 128,
+        "ADC": 1365,
+        "actual_celsius": -128.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 129,
+        "ADC": 1334,
+        "actual_celsius": -127.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 130,
+        "ADC": 1304,
+        "actual_celsius": -126.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 131,
+        "ADC": 1275,
+        "actual_celsius": -125.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 132,
+        "ADC": 1247,
+        "actual_celsius": -124.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 133,
+        "ADC": 1219,
+        "actual_celsius": -123.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 134,
+        "ADC": 1193,
+        "actual_celsius": -122.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 135,
+        "ADC": 1167,
+        "actual_celsius": -121.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 136,
+        "ADC": 1141,
+        "actual_celsius": -120.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 137,
+        "ADC": 1116,
+        "actual_celsius": -119.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 138,
+        "ADC": 1092,
+        "actual_celsius": -118.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 139,
+        "ADC": 1069,
+        "actual_celsius": -117.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 140,
+        "ADC": 1047,
+        "actual_celsius": -116.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 141,
+        "ADC": 1025,
+        "actual_celsius": -115.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 142,
+        "ADC": 1003,
+        "actual_celsius": -114.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 143,
+        "ADC": 982,
+        "actual_celsius": -113.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 144,
+        "ADC": 962,
+        "actual_celsius": -112.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 145,
+        "ADC": 942,
+        "actual_celsius": -111.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 146,
+        "ADC": 923,
+        "actual_celsius": -110.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 147,
+        "ADC": 904,
+        "actual_celsius": -109.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 148,
+        "ADC": 886,
+        "actual_celsius": -108.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "316",
+        "intended_celsius": 149,
+        "ADC": 868,
+        "actual_celsius": -107.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": -49,
+        "ADC": 31920,
+        "actual_celsius": -49.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": -48,
+        "ADC": 31867,
+        "actual_celsius": -48.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": -47,
+        "ADC": 31812,
+        "actual_celsius": -47.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": -46,
+        "ADC": 31753,
+        "actual_celsius": -46.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": -45,
+        "ADC": 31692,
+        "actual_celsius": -45.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": -44,
+        "ADC": 31628,
+        "actual_celsius": -44.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": -43,
+        "ADC": 31560,
+        "actual_celsius": -43.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": -42,
+        "ADC": 31489,
+        "actual_celsius": -42.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": -41,
+        "ADC": 31415,
+        "actual_celsius": -41.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": -40,
+        "ADC": 31336,
+        "actual_celsius": -40.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": -39,
+        "ADC": 31254,
+        "actual_celsius": -39.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": -38,
+        "ADC": 31168,
+        "actual_celsius": -38.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": -37,
+        "ADC": 31078,
+        "actual_celsius": -37.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": -36,
+        "ADC": 30984,
+        "actual_celsius": -36.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": -35,
+        "ADC": 30886,
+        "actual_celsius": -35.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": -34,
+        "ADC": 30783,
+        "actual_celsius": -34.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": -33,
+        "ADC": 30676,
+        "actual_celsius": -33.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": -32,
+        "ADC": 30564,
+        "actual_celsius": -32.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": -31,
+        "ADC": 30447,
+        "actual_celsius": -31.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": -30,
+        "ADC": 30325,
+        "actual_celsius": -30.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": -29,
+        "ADC": 30199,
+        "actual_celsius": -29.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": -28,
+        "ADC": 30067,
+        "actual_celsius": -28.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": -27,
+        "ADC": 29931,
+        "actual_celsius": -27.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": -26,
+        "ADC": 29789,
+        "actual_celsius": -26.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": -25,
+        "ADC": 29641,
+        "actual_celsius": -25.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": -24,
+        "ADC": 29488,
+        "actual_celsius": -24.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": -23,
+        "ADC": 29329,
+        "actual_celsius": -23.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": -22,
+        "ADC": 29166,
+        "actual_celsius": -22.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": -21,
+        "ADC": 28996,
+        "actual_celsius": -21.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": -20,
+        "ADC": 28820,
+        "actual_celsius": -20.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": -19,
+        "ADC": 28639,
+        "actual_celsius": -19.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": -18,
+        "ADC": 28451,
+        "actual_celsius": -18.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": -17,
+        "ADC": 28259,
+        "actual_celsius": -17.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": -16,
+        "ADC": 28059,
+        "actual_celsius": -16.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": -15,
+        "ADC": 27854,
+        "actual_celsius": -15.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": -14,
+        "ADC": 27643,
+        "actual_celsius": -14.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": -13,
+        "ADC": 27427,
+        "actual_celsius": -13.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": -12,
+        "ADC": 27205,
+        "actual_celsius": -12.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": -11,
+        "ADC": 26975,
+        "actual_celsius": -11.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": -10,
+        "ADC": 26741,
+        "actual_celsius": -10.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": -9,
+        "ADC": 26502,
+        "actual_celsius": -9.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": -8,
+        "ADC": 26258,
+        "actual_celsius": -8.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": -7,
+        "ADC": 26008,
+        "actual_celsius": -7.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": -6,
+        "ADC": 25752,
+        "actual_celsius": -6.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": -5,
+        "ADC": 25489,
+        "actual_celsius": -5.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": -4,
+        "ADC": 25223,
+        "actual_celsius": -4.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": -3,
+        "ADC": 24951,
+        "actual_celsius": -3.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": -2,
+        "ADC": 24675,
+        "actual_celsius": -2.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": -1,
+        "ADC": 24395,
+        "actual_celsius": -1.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 0,
+        "ADC": 24109,
+        "actual_celsius": 0.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 1,
+        "ADC": 23822,
+        "actual_celsius": 1.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 2,
+        "ADC": 23525,
+        "actual_celsius": 2.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 3,
+        "ADC": 23229,
+        "actual_celsius": 3.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 4,
+        "ADC": 22926,
+        "actual_celsius": 4.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 5,
+        "ADC": 22621,
+        "actual_celsius": 5.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 6,
+        "ADC": 22317,
+        "actual_celsius": 6.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 7,
+        "ADC": 22007,
+        "actual_celsius": 7.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 8,
+        "ADC": 21691,
+        "actual_celsius": 8.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 9,
+        "ADC": 21375,
+        "actual_celsius": 9.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 10,
+        "ADC": 21058,
+        "actual_celsius": 10.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 11,
+        "ADC": 20738,
+        "actual_celsius": 11.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 12,
+        "ADC": 20417,
+        "actual_celsius": 12.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 13,
+        "ADC": 20095,
+        "actual_celsius": 13.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 14,
+        "ADC": 19772,
+        "actual_celsius": 14.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 15,
+        "ADC": 19448,
+        "actual_celsius": 15.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 16,
+        "ADC": 19122,
+        "actual_celsius": 16.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 17,
+        "ADC": 18797,
+        "actual_celsius": 17.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 18,
+        "ADC": 18472,
+        "actual_celsius": 18.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 19,
+        "ADC": 18148,
+        "actual_celsius": 19.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 20,
+        "ADC": 17824,
+        "actual_celsius": 20.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 21,
+        "ADC": 17501,
+        "actual_celsius": 21.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 22,
+        "ADC": 17179,
+        "actual_celsius": 22.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 23,
+        "ADC": 16858,
+        "actual_celsius": 23.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 24,
+        "ADC": 16540,
+        "actual_celsius": 24.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 25,
+        "ADC": 16222,
+        "actual_celsius": 25.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 26,
+        "ADC": 15906,
+        "actual_celsius": 26.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 27,
+        "ADC": 15593,
+        "actual_celsius": 27.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 28,
+        "ADC": 15282,
+        "actual_celsius": 28.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 29,
+        "ADC": 14974,
+        "actual_celsius": 29.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 30,
+        "ADC": 14668,
+        "actual_celsius": 30.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 31,
+        "ADC": 14367,
+        "actual_celsius": 31.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 32,
+        "ADC": 14066,
+        "actual_celsius": 32.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 33,
+        "ADC": 13771,
+        "actual_celsius": 33.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 34,
+        "ADC": 13477,
+        "actual_celsius": 34.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 35,
+        "ADC": 13190,
+        "actual_celsius": 35.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 36,
+        "ADC": 12904,
+        "actual_celsius": 36.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 37,
+        "ADC": 12621,
+        "actual_celsius": 37.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 38,
+        "ADC": 12343,
+        "actual_celsius": 38.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 39,
+        "ADC": 12070,
+        "actual_celsius": 39.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 40,
+        "ADC": 11800,
+        "actual_celsius": 40.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 41,
+        "ADC": 11533,
+        "actual_celsius": 41.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 42,
+        "ADC": 11274,
+        "actual_celsius": 42.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 43,
+        "ADC": 11016,
+        "actual_celsius": 43.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 44,
+        "ADC": 10762,
+        "actual_celsius": 44.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 45,
+        "ADC": 10515,
+        "actual_celsius": 45.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 46,
+        "ADC": 10270,
+        "actual_celsius": 46.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 47,
+        "ADC": 10031,
+        "actual_celsius": 47.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 48,
+        "ADC": 9793,
+        "actual_celsius": 48.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 49,
+        "ADC": 9564,
+        "actual_celsius": 49.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 50,
+        "ADC": 9336,
+        "actual_celsius": 50.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 51,
+        "ADC": 9114,
+        "actual_celsius": 51.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 52,
+        "ADC": 8894,
+        "actual_celsius": 52.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 53,
+        "ADC": 8681,
+        "actual_celsius": 53.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 54,
+        "ADC": 8474,
+        "actual_celsius": 54.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 55,
+        "ADC": 8268,
+        "actual_celsius": 55.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 56,
+        "ADC": 8069,
+        "actual_celsius": 56.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 57,
+        "ADC": 7870,
+        "actual_celsius": 57.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 58,
+        "ADC": 7679,
+        "actual_celsius": 58.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 59,
+        "ADC": 7489,
+        "actual_celsius": 59.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 60,
+        "ADC": 7308,
+        "actual_celsius": 60.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 61,
+        "ADC": 7129,
+        "actual_celsius": 61.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 62,
+        "ADC": 6950,
+        "actual_celsius": 62.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 63,
+        "ADC": 6778,
+        "actual_celsius": 63.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 64,
+        "ADC": 6611,
+        "actual_celsius": 64.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 65,
+        "ADC": 6446,
+        "actual_celsius": 65.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 66,
+        "ADC": 6288,
+        "actual_celsius": 66.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 67,
+        "ADC": 6132,
+        "actual_celsius": 67.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 68,
+        "ADC": 5978,
+        "actual_celsius": 68.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 69,
+        "ADC": 5831,
+        "actual_celsius": 69.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 70,
+        "ADC": 5683,
+        "actual_celsius": 70.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 71,
+        "ADC": 5541,
+        "actual_celsius": 71.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 72,
+        "ADC": 5403,
+        "actual_celsius": 72.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 73,
+        "ADC": 5269,
+        "actual_celsius": 73.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 74,
+        "ADC": 5137,
+        "actual_celsius": 74.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 75,
+        "ADC": 5008,
+        "actual_celsius": 75.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 76,
+        "ADC": 4883,
+        "actual_celsius": 76.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 77,
+        "ADC": 4761,
+        "actual_celsius": 77.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 78,
+        "ADC": 4641,
+        "actual_celsius": 78.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 79,
+        "ADC": 4525,
+        "actual_celsius": 79.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 80,
+        "ADC": 4412,
+        "actual_celsius": 80.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 81,
+        "ADC": 4302,
+        "actual_celsius": 81.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 82,
+        "ADC": 4194,
+        "actual_celsius": 82.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 83,
+        "ADC": 4089,
+        "actual_celsius": 83.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 84,
+        "ADC": 3987,
+        "actual_celsius": 84.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 85,
+        "ADC": 3887,
+        "actual_celsius": 85.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 86,
+        "ADC": 3790,
+        "actual_celsius": 86.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 87,
+        "ADC": 3696,
+        "actual_celsius": 87.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 88,
+        "ADC": 3603,
+        "actual_celsius": 88.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 89,
+        "ADC": 3514,
+        "actual_celsius": 89.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 90,
+        "ADC": 3426,
+        "actual_celsius": 90.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 91,
+        "ADC": 3341,
+        "actual_celsius": 91.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 92,
+        "ADC": 3258,
+        "actual_celsius": 92.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 93,
+        "ADC": 3177,
+        "actual_celsius": 93.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 94,
+        "ADC": 3099,
+        "actual_celsius": 94.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 95,
+        "ADC": 3022,
+        "actual_celsius": 95.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 96,
+        "ADC": 2948,
+        "actual_celsius": 96.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 97,
+        "ADC": 2875,
+        "actual_celsius": 97.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 98,
+        "ADC": 2804,
+        "actual_celsius": 98.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 99,
+        "ADC": 2735,
+        "actual_celsius": 99.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 100,
+        "ADC": 2668,
+        "actual_celsius": 100.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 101,
+        "ADC": 2603,
+        "actual_celsius": 101.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 102,
+        "ADC": 2539,
+        "actual_celsius": 102.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 103,
+        "ADC": 2477,
+        "actual_celsius": 103.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 104,
+        "ADC": 2417,
+        "actual_celsius": 104.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 105,
+        "ADC": 2358,
+        "actual_celsius": 105.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 106,
+        "ADC": 2301,
+        "actual_celsius": 106.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 107,
+        "ADC": 2245,
+        "actual_celsius": 107.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 108,
+        "ADC": 2191,
+        "actual_celsius": 108.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 109,
+        "ADC": 2139,
+        "actual_celsius": 109.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 110,
+        "ADC": 2087,
+        "actual_celsius": 110.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 111,
+        "ADC": 2037,
+        "actual_celsius": 111.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 112,
+        "ADC": 1989,
+        "actual_celsius": 112.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 113,
+        "ADC": 1941,
+        "actual_celsius": 113.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 114,
+        "ADC": 1895,
+        "actual_celsius": 114.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 115,
+        "ADC": 1850,
+        "actual_celsius": 115.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 116,
+        "ADC": 1807,
+        "actual_celsius": 116.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 117,
+        "ADC": 1764,
+        "actual_celsius": 117.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 118,
+        "ADC": 1723,
+        "actual_celsius": 118.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 119,
+        "ADC": 1682,
+        "actual_celsius": 119.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 120,
+        "ADC": 1643,
+        "actual_celsius": 120.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 121,
+        "ADC": 1605,
+        "actual_celsius": 121.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 122,
+        "ADC": 1568,
+        "actual_celsius": 122.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 123,
+        "ADC": 1532,
+        "actual_celsius": 123.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 124,
+        "ADC": 1497,
+        "actual_celsius": 124.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 125,
+        "ADC": 1462,
+        "actual_celsius": 125.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 126,
+        "ADC": 1429,
+        "actual_celsius": 126.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 127,
+        "ADC": 1396,
+        "actual_celsius": 127.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 128,
+        "ADC": 1365,
+        "actual_celsius": -128.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 129,
+        "ADC": 1334,
+        "actual_celsius": -127.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 130,
+        "ADC": 1304,
+        "actual_celsius": -126.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 131,
+        "ADC": 1275,
+        "actual_celsius": -125.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 132,
+        "ADC": 1247,
+        "actual_celsius": -124.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 133,
+        "ADC": 1219,
+        "actual_celsius": -123.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 134,
+        "ADC": 1193,
+        "actual_celsius": -122.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 135,
+        "ADC": 1167,
+        "actual_celsius": -121.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 136,
+        "ADC": 1141,
+        "actual_celsius": -120.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 137,
+        "ADC": 1116,
+        "actual_celsius": -119.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 138,
+        "ADC": 1092,
+        "actual_celsius": -118.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 139,
+        "ADC": 1069,
+        "actual_celsius": -117.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 140,
+        "ADC": 1047,
+        "actual_celsius": -116.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 141,
+        "ADC": 1025,
+        "actual_celsius": -115.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 142,
+        "ADC": 1003,
+        "actual_celsius": -114.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 143,
+        "ADC": 982,
+        "actual_celsius": -113.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 144,
+        "ADC": 962,
+        "actual_celsius": -112.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 145,
+        "ADC": 942,
+        "actual_celsius": -111.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 146,
+        "ADC": 923,
+        "actual_celsius": -110.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 147,
+        "ADC": 904,
+        "actual_celsius": -109.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 148,
+        "ADC": 886,
+        "actual_celsius": -108.0,
+        "sensor_fault": 0
+      },
+      {
+        "board": "330",
+        "intended_celsius": 149,
+        "ADC": 868,
+        "actual_celsius": -107.0,
+        "sensor_fault": 0
+      }
+    ],
+    "note": "Temperature sweep deliberately retains the known high-temperature failures."
+  }
+}

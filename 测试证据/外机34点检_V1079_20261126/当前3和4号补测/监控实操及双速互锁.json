@@ -1,0 +1,2758 @@
+{
+  "started": "2026-11-26T11:13:03.688+08:00",
+  "passed": false,
+  "scope": "actualTkbuttons/normalCOM6/330/316 IOmirrors;stationconfigunchanged;notGPIOorcontactmeasurement",
+  "writes": [
+    {
+      "at": "2026-11-26T11:13:08.523+08:00",
+      "t": 681662.546,
+      "address": 1300,
+      "value": 0
+    },
+    {
+      "at": "2026-11-26T11:13:10.267+08:00",
+      "t": 681664.296,
+      "address": 1300,
+      "value": 1
+    },
+    {
+      "at": "2026-11-26T11:13:10.443+08:00",
+      "via": "actualmonitorbutton",
+      "unit": 3,
+      "bit": 0,
+      "on": 1,
+      "before": 0,
+      "after": 1
+    },
+    {
+      "at": "2026-11-26T11:13:16.719+08:00",
+      "via": "actualmonitorbutton",
+      "unit": 3,
+      "bit": 0,
+      "on": 0,
+      "before": 1,
+      "after": 0
+    },
+    {
+      "at": "2026-11-26T11:13:22.497+08:00",
+      "via": "actualmonitorbutton",
+      "unit": 3,
+      "bit": 1,
+      "on": 1,
+      "before": 0,
+      "after": 1
+    },
+    {
+      "at": "2026-11-26T11:13:28.453+08:00",
+      "via": "actualmonitorbutton",
+      "unit": 3,
+      "bit": 1,
+      "on": 0,
+      "before": 1,
+      "after": 0
+    },
+    {
+      "at": "2026-11-26T11:13:35.011+08:00",
+      "via": "actualmonitorbutton",
+      "unit": 3,
+      "bit": 2,
+      "on": 1,
+      "before": 0,
+      "after": 1
+    },
+    {
+      "at": "2026-11-26T11:13:41.968+08:00",
+      "via": "actualmonitorbutton",
+      "unit": 3,
+      "bit": 2,
+      "on": 0,
+      "before": 1,
+      "after": 0
+    },
+    {
+      "at": "2026-11-26T11:13:46.980+08:00",
+      "via": "actualmonitorbutton",
+      "unit": 3,
+      "bit": 3,
+      "on": 1,
+      "before": 0,
+      "after": 1
+    },
+    {
+      "at": "2026-11-26T11:13:53.602+08:00",
+      "via": "actualmonitorbutton",
+      "unit": 3,
+      "bit": 3,
+      "on": 0,
+      "before": 1,
+      "after": 0
+    },
+    {
+      "at": "2026-11-26T11:13:59.427+08:00",
+      "t": 681713.453,
+      "address": 1300,
+      "value": 0
+    },
+    {
+      "at": "2026-11-26T11:14:00.971+08:00",
+      "t": 681715.0,
+      "address": 1300,
+      "value": 1
+    },
+    {
+      "at": "2026-11-26T11:14:01.147+08:00",
+      "via": "actualmonitorbutton",
+      "unit": 3,
+      "bit": 4,
+      "on": 1,
+      "before": 0,
+      "after": 1
+    },
+    {
+      "at": "2026-11-26T11:14:06.176+08:00",
+      "via": "actualmonitorbutton",
+      "unit": 3,
+      "bit": 4,
+      "on": 0,
+      "before": 1,
+      "after": 0
+    },
+    {
+      "at": "2026-11-26T11:14:12.765+08:00",
+      "via": "actualmonitorbutton",
+      "unit": 3,
+      "bit": 5,
+      "on": 1,
+      "before": 0,
+      "after": 1
+    },
+    {
+      "at": "2026-11-26T11:14:18.926+08:00",
+      "via": "actualmonitorbutton",
+      "unit": 3,
+      "bit": 5,
+      "on": 0,
+      "before": 1,
+      "after": 0
+    },
+    {
+      "at": "2026-11-26T11:14:23.705+08:00",
+      "via": "actualmonitorbutton",
+      "unit": 3,
+      "bit": 6,
+      "on": 1,
+      "before": 0,
+      "after": 1
+    },
+    {
+      "at": "2026-11-26T11:14:30.552+08:00",
+      "via": "actualmonitorbutton",
+      "unit": 3,
+      "bit": 6,
+      "on": 0,
+      "before": 1,
+      "after": 0
+    },
+    {
+      "at": "2026-11-26T11:14:36.678+08:00",
+      "via": "actualmonitorbutton",
+      "unit": 3,
+      "bit": 7,
+      "on": 1,
+      "before": 0,
+      "after": 1
+    },
+    {
+      "at": "2026-11-26T11:14:41.295+08:00",
+      "via": "actualmonitorbutton",
+      "unit": 3,
+      "bit": 7,
+      "on": 0,
+      "before": 1,
+      "after": 0
+    },
+    {
+      "at": "2026-11-26T11:14:48.017+08:00",
+      "t": 681762.046,
+      "address": 1300,
+      "value": 0
+    },
+    {
+      "at": "2026-11-26T11:14:49.585+08:00",
+      "t": 681763.609,
+      "address": 1300,
+      "value": 1
+    },
+    {
+      "at": "2026-11-26T11:14:49.762+08:00",
+      "via": "actualmonitorbutton",
+      "unit": 4,
+      "bit": 0,
+      "on": 1,
+      "before": 0,
+      "after": 1
+    },
+    {
+      "at": "2026-11-26T11:15:19.864+08:00",
+      "t": 681793.89,
+      "address": 1300,
+      "value": 0
+    },
+    {
+      "at": "2026-11-26T11:15:21.437+08:00",
+      "t": 681795.468,
+      "address": 1319,
+      "value": 0
+    },
+    {
+      "at": "2026-11-26T11:15:21.522+08:00",
+      "t": 681795.546,
+      "address": 1926,
+      "values": [
+        0,
+        1
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "name": "gate0 allcommands andDOclear",
+      "passed": true,
+      "observed": {
+        "at": "2026-11-26T11:13:09.198+08:00",
+        "t": 681663.218,
+        "label": "gate0 allcommands andDOclear",
+        "gate": 0,
+        "commands": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "io": [
+          0,
+          0
+        ],
+        "online": [
+          1,
+          1
+        ],
+        "state": 0
+      }
+    },
+    {
+      "name": "monitorunit3 Y00 ON andotherunitOFF",
+      "passed": true,
+      "observed": {
+        "at": "2026-11-26T11:13:16.530+08:00",
+        "t": 681670.562,
+        "label": "monitorunit3 Y00 ON andotherunitOFF",
+        "gate": 1,
+        "commands": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "io": [
+          511,
+          255
+        ],
+        "online": [
+          1,
+          1
+        ],
+        "state": 0
+      }
+    },
+    {
+      "name": "actual UI unit3 Y00 feedback label",
+      "passed": true
+    },
+    {
+      "name": "monitorunit3 Y00 OFF",
+      "passed": true,
+      "observed": {
+        "at": "2026-11-26T11:13:22.331+08:00",
+        "t": 681676.359,
+        "label": "monitorunit3 Y00 OFF",
+        "gate": 1,
+        "commands": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "io": [
+          255,
+          255
+        ],
+        "online": [
+          1,
+          1
+        ],
+        "state": 0
+      }
+    },
+    {
+      "name": "monitorunit3 Y01 ON andotherunitOFF",
+      "passed": true,
+      "observed": {
+        "at": "2026-11-26T11:13:28.297+08:00",
+        "t": 681682.328,
+        "label": "monitorunit3 Y01 ON andotherunitOFF",
+        "gate": 1,
+        "commands": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "io": [
+          767,
+          255
+        ],
+        "online": [
+          1,
+          1
+        ],
+        "state": 0
+      }
+    },
+    {
+      "name": "actual UI unit3 Y01 feedback label",
+      "passed": true
+    },
+    {
+      "name": "monitorunit3 Y01 OFF",
+      "passed": true,
+      "observed": {
+        "at": "2026-11-26T11:13:34.847+08:00",
+        "t": 681688.875,
+        "label": "monitorunit3 Y01 OFF",
+        "gate": 1,
+        "commands": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "io": [
+          255,
+          255
+        ],
+        "online": [
+          1,
+          1
+        ],
+        "state": 0
+      }
+    },
+    {
+      "name": "monitorunit3 Y02 ON andotherunitOFF",
+      "passed": true,
+      "observed": {
+        "at": "2026-11-26T11:13:41.791+08:00",
+        "t": 681695.812,
+        "label": "monitorunit3 Y02 ON andotherunitOFF",
+        "gate": 1,
+        "commands": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "io": [
+          1279,
+          255
+        ],
+        "online": [
+          1,
+          1
+        ],
+        "state": 0
+      }
+    },
+    {
+      "name": "actual UI unit3 Y02 feedback label",
+      "passed": true
+    },
+    {
+      "name": "monitorunit3 Y02 OFF",
+      "passed": true,
+      "observed": {
+        "at": "2026-11-26T11:13:46.818+08:00",
+        "t": 681700.843,
+        "label": "monitorunit3 Y02 OFF",
+        "gate": 1,
+        "commands": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "io": [
+          255,
+          255
+        ],
+        "online": [
+          1,
+          1
+        ],
+        "state": 0
+      }
+    },
+    {
+      "name": "monitorunit3 Y03 ON andotherunitOFF",
+      "passed": true,
+      "observed": {
+        "at": "2026-11-26T11:13:53.433+08:00",
+        "t": 681707.453,
+        "label": "monitorunit3 Y03 ON andotherunitOFF",
+        "gate": 1,
+        "commands": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "io": [
+          2303,
+          255
+        ],
+        "online": [
+          1,
+          1
+        ],
+        "state": 0
+      }
+    },
+    {
+      "name": "actual UI unit3 Y03 feedback label",
+      "passed": true
+    },
+    {
+      "name": "monitorunit3 Y03 OFF",
+      "passed": true,
+      "observed": {
+        "at": "2026-11-26T11:13:59.362+08:00",
+        "t": 681713.39,
+        "label": "monitorunit3 Y03 OFF",
+        "gate": 1,
+        "commands": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "io": [
+          255,
+          255
+        ],
+        "online": [
+          1,
+          1
+        ],
+        "state": 0
+      }
+    },
+    {
+      "name": "gate0 allcommands andDOclear",
+      "passed": true,
+      "observed": {
+        "at": "2026-11-26T11:13:59.903+08:00",
+        "t": 681713.937,
+        "label": "gate0 allcommands andDOclear",
+        "gate": 0,
+        "commands": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "io": [
+          255,
+          255
+        ],
+        "online": [
+          1,
+          1
+        ],
+        "state": 0
+      }
+    },
+    {
+      "name": "monitorunit3 Y04 ON andotherunitOFF",
+      "passed": true,
+      "observed": {
+        "at": "2026-11-26T11:14:06.016+08:00",
+        "t": 681720.046,
+        "label": "monitorunit3 Y04 ON andotherunitOFF",
+        "gate": 1,
+        "commands": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "io": [
+          4351,
+          0
+        ],
+        "online": [
+          1,
+          1
+        ],
+        "state": 0
+      }
+    },
+    {
+      "name": "actual UI unit3 Y04 feedback label",
+      "passed": true
+    },
+    {
+      "name": "monitorunit3 Y04 OFF",
+      "passed": true,
+      "observed": {
+        "at": "2026-11-26T11:14:12.607+08:00",
+        "t": 681726.64,
+        "label": "monitorunit3 Y04 OFF",
+        "gate": 1,
+        "commands": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "io": [
+          255,
+          255
+        ],
+        "online": [
+          1,
+          1
+        ],
+        "state": 0
+      }
+    },
+    {
+      "name": "monitorunit3 Y05 ON andotherunitOFF",
+      "passed": true,
+      "observed": {
+        "at": "2026-11-26T11:14:18.764+08:00",
+        "t": 681732.796,
+        "label": "monitorunit3 Y05 ON andotherunitOFF",
+        "gate": 1,
+        "commands": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "io": [
+          8447,
+          255
+        ],
+        "online": [
+          1,
+          1
+        ],
+        "state": 0
+      }
+    },
+    {
+      "name": "actual UI unit3 Y05 feedback label",
+      "passed": true
+    },
+    {
+      "name": "monitorunit3 Y05 OFF",
+      "passed": true,
+      "observed": {
+        "at": "2026-11-26T11:14:23.547+08:00",
+        "t": 681737.578,
+        "label": "monitorunit3 Y05 OFF",
+        "gate": 1,
+        "commands": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "io": [
+          255,
+          255
+        ],
+        "online": [
+          1,
+          1
+        ],
+        "state": 0
+      }
+    },
+    {
+      "name": "monitorunit3 Y06 ON andotherunitOFF",
+      "passed": true,
+      "observed": {
+        "at": "2026-11-26T11:14:30.387+08:00",
+        "t": 681744.406,
+        "label": "monitorunit3 Y06 ON andotherunitOFF",
+        "gate": 1,
+        "commands": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "io": [
+          16639,
+          255
+        ],
+        "online": [
+          1,
+          1
+        ],
+        "state": 0
+      }
+    },
+    {
+      "name": "actual UI unit3 Y06 feedback label",
+      "passed": true
+    },
+    {
+      "name": "monitorunit3 Y06 OFF",
+      "passed": true,
+      "observed": {
+        "at": "2026-11-26T11:14:36.519+08:00",
+        "t": 681750.546,
+        "label": "monitorunit3 Y06 OFF",
+        "gate": 1,
+        "commands": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "io": [
+          255,
+          255
+        ],
+        "online": [
+          1,
+          1
+        ],
+        "state": 0
+      }
+    },
+    {
+      "name": "monitorunit3 Y07 ON andotherunitOFF",
+      "passed": true,
+      "observed": {
+        "at": "2026-11-26T11:14:41.136+08:00",
+        "t": 681755.156,
+        "label": "monitorunit3 Y07 ON andotherunitOFF",
+        "gate": 1,
+        "commands": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "io": [
+          33023,
+          255
+        ],
+        "online": [
+          1,
+          1
+        ],
+        "state": 0
+      }
+    },
+    {
+      "name": "actual UI unit3 Y07 feedback label",
+      "passed": true
+    },
+    {
+      "name": "monitorunit3 Y07 OFF",
+      "passed": true,
+      "observed": {
+        "at": "2026-11-26T11:14:47.940+08:00",
+        "t": 681761.968,
+        "label": "monitorunit3 Y07 OFF",
+        "gate": 1,
+        "commands": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "io": [
+          255,
+          255
+        ],
+        "online": [
+          1,
+          1
+        ],
+        "state": 0
+      }
+    },
+    {
+      "name": "gate0 allcommands andDOclear",
+      "passed": true,
+      "observed": {
+        "at": "2026-11-26T11:14:48.508+08:00",
+        "t": 681762.531,
+        "label": "gate0 allcommands andDOclear",
+        "gate": 0,
+        "commands": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "io": [
+          255,
+          255
+        ],
+        "online": [
+          1,
+          1
+        ],
+        "state": 0
+      }
+    },
+    {
+      "name": "gate0 allcommands andDOclear",
+      "passed": true,
+      "observed": {
+        "at": "2026-11-26T11:15:20.368+08:00",
+        "t": 681794.39,
+        "label": "gate0 allcommands andDOclear",
+        "gate": 0,
+        "commands": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "io": [
+          255,
+          255
+        ],
+        "online": [
+          1,
+          1
+        ],
+        "state": 0
+      }
+    }
+  ],
+  "events": [
+    {
+      "at": "2026-11-26T11:13:06.262+08:00",
+      "t": 681660.281,
+      "label": "baseline",
+      "gate": 0,
+      "commands": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "io": [
+        0,
+        0
+      ],
+      "online": [
+        1,
+        1
+      ],
+      "state": 0
+    },
+    {
+      "at": "2026-11-26T11:13:10.444+08:00",
+      "t": 681664.468,
+      "label": "monitorunit3 Y00 ON andotherunitOFF",
+      "gate": 1,
+      "commands": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "io": [
+        0,
+        0
+      ],
+      "online": [
+        1,
+        1
+      ],
+      "state": 0
+    },
+    {
+      "at": "2026-11-26T11:13:16.125+08:00",
+      "t": 681670.156,
+      "label": "monitorunit3 Y00 ON andotherunitOFF",
+      "gate": 1,
+      "commands": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "io": [
+        511,
+        255
+      ],
+      "online": [
+        1,
+        1
+      ],
+      "state": 0
+    },
+    {
+      "at": "2026-11-26T11:13:16.719+08:00",
+      "t": 681670.75,
+      "label": "monitorunit3 Y00 OFF",
+      "gate": 1,
+      "commands": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "io": [
+        511,
+        255
+      ],
+      "online": [
+        1,
+        1
+      ],
+      "state": 0
+    },
+    {
+      "at": "2026-11-26T11:13:21.923+08:00",
+      "t": 681675.953,
+      "label": "monitorunit3 Y00 OFF",
+      "gate": 1,
+      "commands": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "io": [
+        255,
+        255
+      ],
+      "online": [
+        1,
+        1
+      ],
+      "state": 0
+    },
+    {
+      "at": "2026-11-26T11:13:22.498+08:00",
+      "t": 681676.531,
+      "label": "monitorunit3 Y01 ON andotherunitOFF",
+      "gate": 1,
+      "commands": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "io": [
+        255,
+        255
+      ],
+      "online": [
+        1,
+        1
+      ],
+      "state": 0
+    },
+    {
+      "at": "2026-11-26T11:13:27.703+08:00",
+      "t": 681681.734,
+      "label": "monitorunit3 Y01 ON andotherunitOFF",
+      "gate": 1,
+      "commands": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "io": [
+        767,
+        255
+      ],
+      "online": [
+        1,
+        1
+      ],
+      "state": 0
+    },
+    {
+      "at": "2026-11-26T11:13:28.454+08:00",
+      "t": 681682.484,
+      "label": "monitorunit3 Y01 OFF",
+      "gate": 1,
+      "commands": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "io": [
+        767,
+        255
+      ],
+      "online": [
+        1,
+        1
+      ],
+      "state": 0
+    },
+    {
+      "at": "2026-11-26T11:13:34.422+08:00",
+      "t": 681688.453,
+      "label": "monitorunit3 Y01 OFF",
+      "gate": 1,
+      "commands": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "io": [
+        255,
+        0
+      ],
+      "online": [
+        1,
+        0
+      ],
+      "state": 0
+    },
+    {
+      "at": "2026-11-26T11:13:34.645+08:00",
+      "t": 681688.671,
+      "label": "monitorunit3 Y01 OFF",
+      "gate": 1,
+      "commands": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "io": [
+        255,
+        255
+      ],
+      "online": [
+        1,
+        1
+      ],
+      "state": 0
+    },
+    {
+      "at": "2026-11-26T11:13:35.012+08:00",
+      "t": 681689.031,
+      "label": "monitorunit3 Y02 ON andotherunitOFF",
+      "gate": 1,
+      "commands": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "io": [
+        255,
+        255
+      ],
+      "online": [
+        1,
+        1
+      ],
+      "state": 0
+    },
+    {
+      "at": "2026-11-26T11:13:41.381+08:00",
+      "t": 681695.406,
+      "label": "monitorunit3 Y02 ON andotherunitOFF",
+      "gate": 1,
+      "commands": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "io": [
+        1279,
+        255
+      ],
+      "online": [
+        1,
+        1
+      ],
+      "state": 0
+    },
+    {
+      "at": "2026-11-26T11:13:41.969+08:00",
+      "t": 681696.0,
+      "label": "monitorunit3 Y02 OFF",
+      "gate": 1,
+      "commands": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "io": [
+        1279,
+        255
+      ],
+      "online": [
+        1,
+        1
+      ],
+      "state": 0
+    },
+    {
+      "at": "2026-11-26T11:13:46.225+08:00",
+      "t": 681700.25,
+      "label": "monitorunit3 Y02 OFF",
+      "gate": 1,
+      "commands": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "io": [
+        255,
+        255
+      ],
+      "online": [
+        1,
+        1
+      ],
+      "state": 0
+    },
+    {
+      "at": "2026-11-26T11:13:46.981+08:00",
+      "t": 681701.0,
+      "label": "monitorunit3 Y03 ON andotherunitOFF",
+      "gate": 1,
+      "commands": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "io": [
+        255,
+        255
+      ],
+      "online": [
+        1,
+        1
+      ],
+      "state": 0
+    },
+    {
+      "at": "2026-11-26T11:13:52.839+08:00",
+      "t": 681706.859,
+      "label": "monitorunit3 Y03 ON andotherunitOFF",
+      "gate": 1,
+      "commands": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "io": [
+        2303,
+        0
+      ],
+      "online": [
+        1,
+        0
+      ],
+      "state": 0
+    },
+    {
+      "at": "2026-11-26T11:13:53.033+08:00",
+      "t": 681707.062,
+      "label": "monitorunit3 Y03 ON andotherunitOFF",
+      "gate": 1,
+      "commands": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "io": [
+        2303,
+        255
+      ],
+      "online": [
+        1,
+        1
+      ],
+      "state": 0
+    },
+    {
+      "at": "2026-11-26T11:13:53.604+08:00",
+      "t": 681707.625,
+      "label": "monitorunit3 Y03 OFF",
+      "gate": 1,
+      "commands": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "io": [
+        2303,
+        255
+      ],
+      "online": [
+        1,
+        1
+      ],
+      "state": 0
+    },
+    {
+      "at": "2026-11-26T11:13:58.764+08:00",
+      "t": 681712.796,
+      "label": "monitorunit3 Y03 OFF",
+      "gate": 1,
+      "commands": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "io": [
+        255,
+        255
+      ],
+      "online": [
+        1,
+        1
+      ],
+      "state": 0
+    },
+    {
+      "at": "2026-11-26T11:13:59.512+08:00",
+      "t": 681713.531,
+      "label": "gate0 allcommands andDOclear",
+      "gate": 0,
+      "commands": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "io": [
+        255,
+        255
+      ],
+      "online": [
+        1,
+        1
+      ],
+      "state": 0
+    },
+    {
+      "at": "2026-11-26T11:14:01.149+08:00",
+      "t": 681715.171,
+      "label": "monitorunit3 Y04 ON andotherunitOFF",
+      "gate": 1,
+      "commands": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "io": [
+        255,
+        255
+      ],
+      "online": [
+        1,
+        1
+      ],
+      "state": 0
+    },
+    {
+      "at": "2026-11-26T11:14:03.405+08:00",
+      "t": 681717.437,
+      "label": "monitorunit3 Y04 ON andotherunitOFF",
+      "gate": 1,
+      "commands": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "io": [
+        255,
+        0
+      ],
+      "online": [
+        1,
+        0
+      ],
+      "state": 0
+    },
+    {
+      "at": "2026-11-26T11:14:03.622+08:00",
+      "t": 681717.64,
+      "label": "monitorunit3 Y04 ON andotherunitOFF",
+      "gate": 1,
+      "commands": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "io": [
+        255,
+        0
+      ],
+      "online": [
+        1,
+        1
+      ],
+      "state": 0
+    },
+    {
+      "at": "2026-11-26T11:14:05.619+08:00",
+      "t": 681719.64,
+      "label": "monitorunit3 Y04 ON andotherunitOFF",
+      "gate": 1,
+      "commands": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "io": [
+        4351,
+        0
+      ],
+      "online": [
+        1,
+        1
+      ],
+      "state": 0
+    },
+    {
+      "at": "2026-11-26T11:14:06.178+08:00",
+      "t": 681720.203,
+      "label": "monitorunit3 Y04 OFF",
+      "gate": 1,
+      "commands": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "io": [
+        4351,
+        0
+      ],
+      "online": [
+        1,
+        1
+      ],
+      "state": 0
+    },
+    {
+      "at": "2026-11-26T11:14:06.589+08:00",
+      "t": 681720.609,
+      "label": "monitorunit3 Y04 OFF",
+      "gate": 1,
+      "commands": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "io": [
+        4351,
+        255
+      ],
+      "online": [
+        1,
+        1
+      ],
+      "state": 0
+    },
+    {
+      "at": "2026-11-26T11:14:12.210+08:00",
+      "t": 681726.234,
+      "label": "monitorunit3 Y04 OFF",
+      "gate": 1,
+      "commands": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "io": [
+        0,
+        255
+      ],
+      "online": [
+        1,
+        1
+      ],
+      "state": 0
+    },
+    {
+      "at": "2026-11-26T11:14:12.409+08:00",
+      "t": 681726.437,
+      "label": "monitorunit3 Y04 OFF",
+      "gate": 1,
+      "commands": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "io": [
+        255,
+        255
+      ],
+      "online": [
+        1,
+        1
+      ],
+      "state": 0
+    },
+    {
+      "at": "2026-11-26T11:14:12.766+08:00",
+      "t": 681726.796,
+      "label": "monitorunit3 Y05 ON andotherunitOFF",
+      "gate": 1,
+      "commands": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "io": [
+        255,
+        255
+      ],
+      "online": [
+        1,
+        1
+      ],
+      "state": 0
+    },
+    {
+      "at": "2026-11-26T11:14:18.172+08:00",
+      "t": 681732.203,
+      "label": "monitorunit3 Y05 ON andotherunitOFF",
+      "gate": 1,
+      "commands": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "io": [
+        8447,
+        255
+      ],
+      "online": [
+        1,
+        1
+      ],
+      "state": 0
+    },
+    {
+      "at": "2026-11-26T11:14:18.928+08:00",
+      "t": 681732.953,
+      "label": "monitorunit3 Y05 OFF",
+      "gate": 1,
+      "commands": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "io": [
+        8447,
+        255
+      ],
+      "online": [
+        1,
+        1
+      ],
+      "state": 0
+    },
+    {
+      "at": "2026-11-26T11:14:23.148+08:00",
+      "t": 681737.171,
+      "label": "monitorunit3 Y05 OFF",
+      "gate": 1,
+      "commands": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "io": [
+        255,
+        255
+      ],
+      "online": [
+        1,
+        1
+      ],
+      "state": 0
+    },
+    {
+      "at": "2026-11-26T11:14:23.707+08:00",
+      "t": 681737.734,
+      "label": "monitorunit3 Y06 ON andotherunitOFF",
+      "gate": 1,
+      "commands": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "io": [
+        255,
+        255
+      ],
+      "online": [
+        1,
+        1
+      ],
+      "state": 0
+    },
+    {
+      "at": "2026-11-26T11:14:29.761+08:00",
+      "t": 681743.781,
+      "label": "monitorunit3 Y06 ON andotherunitOFF",
+      "gate": 1,
+      "commands": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "io": [
+        0,
+        255
+      ],
+      "online": [
+        1,
+        1
+      ],
+      "state": 0
+    },
+    {
+      "at": "2026-11-26T11:14:29.957+08:00",
+      "t": 681743.984,
+      "label": "monitorunit3 Y06 ON andotherunitOFF",
+      "gate": 1,
+      "commands": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "io": [
+        16639,
+        0
+      ],
+      "online": [
+        1,
+        1
+      ],
+      "state": 0
+    },
+    {
+      "at": "2026-11-26T11:14:30.165+08:00",
+      "t": 681744.187,
+      "label": "monitorunit3 Y06 ON andotherunitOFF",
+      "gate": 1,
+      "commands": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "io": [
+        16639,
+        255
+      ],
+      "online": [
+        1,
+        1
+      ],
+      "state": 0
+    },
+    {
+      "at": "2026-11-26T11:14:30.554+08:00",
+      "t": 681744.578,
+      "label": "monitorunit3 Y06 OFF",
+      "gate": 1,
+      "commands": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "io": [
+        16639,
+        255
+      ],
+      "online": [
+        1,
+        1
+      ],
+      "state": 0
+    },
+    {
+      "at": "2026-11-26T11:14:35.922+08:00",
+      "t": 681749.953,
+      "label": "monitorunit3 Y06 OFF",
+      "gate": 1,
+      "commands": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "io": [
+        255,
+        255
+      ],
+      "online": [
+        1,
+        1
+      ],
+      "state": 0
+    },
+    {
+      "at": "2026-11-26T11:14:36.680+08:00",
+      "t": 681750.703,
+      "label": "monitorunit3 Y07 ON andotherunitOFF",
+      "gate": 1,
+      "commands": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "io": [
+        255,
+        255
+      ],
+      "online": [
+        1,
+        1
+      ],
+      "state": 0
+    },
+    {
+      "at": "2026-11-26T11:14:40.727+08:00",
+      "t": 681754.75,
+      "label": "monitorunit3 Y07 ON andotherunitOFF",
+      "gate": 1,
+      "commands": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "io": [
+        33023,
+        255
+      ],
+      "online": [
+        1,
+        1
+      ],
+      "state": 0
+    },
+    {
+      "at": "2026-11-26T11:14:41.297+08:00",
+      "t": 681755.328,
+      "label": "monitorunit3 Y07 OFF",
+      "gate": 1,
+      "commands": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "io": [
+        33023,
+        255
+      ],
+      "online": [
+        1,
+        1
+      ],
+      "state": 0
+    },
+    {
+      "at": "2026-11-26T11:14:47.462+08:00",
+      "t": 681761.484,
+      "label": "monitorunit3 Y07 OFF",
+      "gate": 1,
+      "commands": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "io": [
+        255,
+        0
+      ],
+      "online": [
+        1,
+        0
+      ],
+      "state": 0
+    },
+    {
+      "at": "2026-11-26T11:14:47.687+08:00",
+      "t": 681761.718,
+      "label": "monitorunit3 Y07 OFF",
+      "gate": 1,
+      "commands": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "io": [
+        255,
+        255
+      ],
+      "online": [
+        1,
+        1
+      ],
+      "state": 0
+    },
+    {
+      "at": "2026-11-26T11:14:48.103+08:00",
+      "t": 681762.125,
+      "label": "gate0 allcommands andDOclear",
+      "gate": 0,
+      "commands": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "io": [
+        255,
+        255
+      ],
+      "online": [
+        1,
+        1
+      ],
+      "state": 0
+    },
+    {
+      "at": "2026-11-26T11:14:49.764+08:00",
+      "t": 681763.796,
+      "label": "monitorunit4 Y00 ON andotherunitOFF",
+      "gate": 1,
+      "commands": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "io": [
+        255,
+        255
+      ],
+      "online": [
+        1,
+        1
+      ],
+      "state": 0
+    },
+    {
+      "at": "2026-11-26T11:15:04.890+08:00",
+      "t": 681778.921,
+      "label": "monitorunit4 Y00 ON andotherunitOFF",
+      "gate": 1,
+      "commands": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "io": [
+        0,
+        255
+      ],
+      "online": [
+        1,
+        1
+      ],
+      "state": 0
+    },
+    {
+      "at": "2026-11-26T11:15:06.891+08:00",
+      "t": 681780.921,
+      "label": "monitorunit4 Y00 ON andotherunitOFF",
+      "gate": 1,
+      "commands": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "io": [
+        255,
+        0
+      ],
+      "online": [
+        1,
+        1
+      ],
+      "state": 0
+    },
+    {
+      "at": "2026-11-26T11:15:07.090+08:00",
+      "t": 681781.109,
+      "label": "monitorunit4 Y00 ON andotherunitOFF",
+      "gate": 1,
+      "commands": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "io": [
+        255,
+        255
+      ],
+      "online": [
+        1,
+        1
+      ],
+      "state": 0
+    },
+    {
+      "at": "2026-11-26T11:15:19.951+08:00",
+      "t": 681793.984,
+      "label": "gate0 allcommands andDOclear",
+      "gate": 0,
+      "commands": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "io": [
+        255,
+        255
+      ],
+      "online": [
+        1,
+        1
+      ],
+      "state": 0
+    }
+  ],
+  "before": {
+    "388": [
+      4
+    ],
+    "398": [
+      0
+    ],
+    "1300": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "2892": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "1319": [
+      1
+    ],
+    "1343": [
+      0,
+      0
+    ],
+    "1926": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      150,
+      180,
+      300,
+      150,
+      70,
+      50,
+      50,
+      30,
+      10,
+      30,
+      30,
+      60,
+      150,
+      20,
+      4,
+      5,
+      65516,
+      100,
+      30,
+      35,
+      300,
+      2,
+      2,
+      30,
+      1,
+      1,
+      0,
+      3,
+      50,
+      5,
+      1,
+      200,
+      20,
+      5,
+      100,
+      0,
+      20
+    ],
+    "1974": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      150,
+      180,
+      300,
+      150,
+      70,
+      50,
+      50,
+      30,
+      10,
+      30,
+      30,
+      60,
+      150,
+      20,
+      4,
+      5,
+      65516,
+      100,
+      30,
+      35,
+      300,
+      2,
+      2,
+      30,
+      2,
+      1,
+      0,
+      4,
+      50,
+      5,
+      1,
+      200,
+      20,
+      5,
+      100,
+      0,
+      20
+    ],
+    "819": [
+      1
+    ]
+  },
+  "error": "Traceback (most recent call last):\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\board_factory_io34_ui_interlocks_20261126.py\", line 72, in main\n    wait(f'monitorunit{unit} Y{bit:02} ON andotherunitOFF',lambda z,w=want:masks(z)==w)\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\board_factory_io34_ui_interlocks_20261126.py\", line 41, in wait\n    assert time.monotonic()<deadline,('timeout',label,z);time.sleep(.13)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('timeout', 'monitorunit4 Y00 ON andotherunitOFF', {'at': '2026-11-26T11:15:19.796+08:00', 't': 681793.828, 'label': 'monitorunit4 Y00 ON andotherunitOFF', 'gate': 1, 'commands': [0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0], 'io': [255, 255], 'online': [1, 1], 'state': 0})\n",
+  "cleanup_error": "Traceback (most recent call last):\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\board_factory_io34_ui_interlocks_20261126.py\", line 72, in main\n    wait(f'monitorunit{unit} Y{bit:02} ON andotherunitOFF',lambda z,w=want:masks(z)==w)\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\board_factory_io34_ui_interlocks_20261126.py\", line 41, in wait\n    assert time.monotonic()<deadline,('timeout',label,z);time.sleep(.13)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('timeout', 'monitorunit4 Y00 ON andotherunitOFF', {'at': '2026-11-26T11:15:19.796+08:00', 't': 681793.828, 'label': 'monitorunit4 Y00 ON andotherunitOFF', 'gate': 1, 'commands': [0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0], 'io': [255, 255], 'online': [1, 1], 'state': 0})\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\board_factory_io34_ui_interlocks_20261126.py\", line 102, in main\n    wr(1319,0);settings(3,original['1926'][:2]);settings(4,original['1974'][:2]);wr(1319,original['1319'][0])\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\board_factory_io34_ui_interlocks_20261126.py\", line 60, in settings\n    assert time.monotonic()<deadline,('settings timeout',unit,values,actual,diag);time.sleep(.3)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('settings timeout', 3, [0, 1], [0, 1], [1, 3, 10])\n",
+  "finished": "2026-11-26T11:16:22.540+08:00"
+}

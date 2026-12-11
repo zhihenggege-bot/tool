@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-30",
+  "hardware_access": false,
+  "firmware_modified": false,
+  "baseline_records": 115,
+  "baseline_unique_files": 91,
+  "baseline_mismatches": [],
+  "first_pass_assertions_passed": 371,
+  "temperature_samples": 398,
+  "high_temperature_wrap_samples": 44,
+  "second_pass_defrost_fault_cases_passed": 36,
+  "second_pass_evap_mapping_cases_passed": 11,
+  "report_links_checked": true,
+  "script_syntax_checked": true,
+  "note": "Known-unsafe reproduction assertions are not counted as acceptance passes. Hardware, EEPROM power cycle and physical communication timing were not tested.",
+  "artifacts": {
+    "tools\\audit_dx_safety_two_passes_20261130.py": "11f4f08d4261c8713e3dec52d72ca48a28039e857c3e134cde3a8a9a29a45b0f",
+    "测试证据\\直膨压机安全代码审查_20261130\\两轮追加审查与规格符合性结论.md": "aa35f9380418a97e90ca98fb7b88d716068d6e596efa89f6816ac3840f81d498",
+    "测试证据\\直膨压机安全代码审查_20261130\\第1轮追加离线RAM验证.json": "d954385e6364e1df2f64d8ff5f6f46b7cf83434abf485b13d9e504b6524a6956",
+    "测试证据\\直膨压机安全代码审查_20261130\\第2轮追加离线RAM验证.json": "a9152f1e4406fcbba8fec311c6801d7fed827aaf92ca7887a24864e0e0a76712"
+  },
+  "user_disposition_updated": "S01 retained without fix; S03 disposition pending; S04 added to online validation, fix pending; S02/S04/S05/S06/S07 planned 2026-12-01; no hardware action executed"
+}

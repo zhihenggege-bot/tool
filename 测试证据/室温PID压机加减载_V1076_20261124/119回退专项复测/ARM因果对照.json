@@ -1,0 +1,627 @@
+{
+  "hardware_access": false,
+  "firmware_modified": false,
+  "passed": true,
+  "image_sha256": "5b099a2e2d4796a9287dbc30ba1426c0893610e90ad496526cddb9880bb19089",
+  "scope": "Original production ARM code;counterfactual max8 only changes emulator RAM;EEPROM calls stubbed.",
+  "cases": [
+    {
+      "actual_count": 0,
+      "production_max": 2,
+      "test_max": 2,
+      "before": 0,
+      "after_validation": 0,
+      "after_refresh": 0,
+      "memory_writes": [
+        {
+          "pc": "0x8011f4c",
+          "value": 0,
+          "size": 2
+        },
+        {
+          "pc": "0x8011f4c",
+          "value": 0,
+          "size": 2
+        }
+      ],
+      "EEPROM_calls": [
+        {
+          "op": "write",
+          "address": 254,
+          "value": 0
+        },
+        {
+          "op": "write",
+          "address": 255,
+          "value": 0
+        },
+        {
+          "op": "read",
+          "address": 254,
+          "n": 2
+        }
+      ],
+      "passed": true
+    },
+    {
+      "actual_count": 1,
+      "production_max": 2,
+      "test_max": 2,
+      "before": 1,
+      "after_validation": 1,
+      "after_refresh": 1,
+      "memory_writes": [
+        {
+          "pc": "0x8011f4c",
+          "value": 1,
+          "size": 2
+        },
+        {
+          "pc": "0x8011f4c",
+          "value": 1,
+          "size": 2
+        }
+      ],
+      "EEPROM_calls": [
+        {
+          "op": "write",
+          "address": 254,
+          "value": 0
+        },
+        {
+          "op": "write",
+          "address": 255,
+          "value": 1
+        },
+        {
+          "op": "read",
+          "address": 254,
+          "n": 2
+        }
+      ],
+      "passed": true
+    },
+    {
+      "actual_count": 2,
+      "production_max": 2,
+      "test_max": 2,
+      "before": 2,
+      "after_validation": 2,
+      "after_refresh": 2,
+      "memory_writes": [
+        {
+          "pc": "0x8011f4c",
+          "value": 2,
+          "size": 2
+        },
+        {
+          "pc": "0x8011f4c",
+          "value": 2,
+          "size": 2
+        }
+      ],
+      "EEPROM_calls": [
+        {
+          "op": "write",
+          "address": 254,
+          "value": 0
+        },
+        {
+          "op": "write",
+          "address": 255,
+          "value": 2
+        },
+        {
+          "op": "read",
+          "address": 254,
+          "n": 2
+        }
+      ],
+      "passed": true
+    },
+    {
+      "actual_count": 3,
+      "production_max": 2,
+      "test_max": 2,
+      "before": 3,
+      "after_validation": 2,
+      "after_refresh": 3,
+      "memory_writes": [
+        {
+          "pc": "0x8011f4c",
+          "value": 3,
+          "size": 2
+        },
+        {
+          "pc": "0x8002b9a",
+          "value": 2,
+          "size": 2
+        },
+        {
+          "pc": "0x8011f4c",
+          "value": 3,
+          "size": 2
+        }
+      ],
+      "EEPROM_calls": [],
+      "passed": true
+    },
+    {
+      "actual_count": 4,
+      "production_max": 2,
+      "test_max": 2,
+      "before": 4,
+      "after_validation": 2,
+      "after_refresh": 4,
+      "memory_writes": [
+        {
+          "pc": "0x8011f4c",
+          "value": 4,
+          "size": 2
+        },
+        {
+          "pc": "0x8002b9a",
+          "value": 2,
+          "size": 2
+        },
+        {
+          "pc": "0x8011f4c",
+          "value": 4,
+          "size": 2
+        }
+      ],
+      "EEPROM_calls": [],
+      "passed": true
+    },
+    {
+      "actual_count": 5,
+      "production_max": 2,
+      "test_max": 2,
+      "before": 5,
+      "after_validation": 2,
+      "after_refresh": 5,
+      "memory_writes": [
+        {
+          "pc": "0x8011f4c",
+          "value": 5,
+          "size": 2
+        },
+        {
+          "pc": "0x8002b9a",
+          "value": 2,
+          "size": 2
+        },
+        {
+          "pc": "0x8011f4c",
+          "value": 5,
+          "size": 2
+        }
+      ],
+      "EEPROM_calls": [],
+      "passed": true
+    },
+    {
+      "actual_count": 6,
+      "production_max": 2,
+      "test_max": 2,
+      "before": 6,
+      "after_validation": 2,
+      "after_refresh": 6,
+      "memory_writes": [
+        {
+          "pc": "0x8011f4c",
+          "value": 6,
+          "size": 2
+        },
+        {
+          "pc": "0x8002b9a",
+          "value": 2,
+          "size": 2
+        },
+        {
+          "pc": "0x8011f4c",
+          "value": 6,
+          "size": 2
+        }
+      ],
+      "EEPROM_calls": [],
+      "passed": true
+    },
+    {
+      "actual_count": 7,
+      "production_max": 2,
+      "test_max": 2,
+      "before": 7,
+      "after_validation": 2,
+      "after_refresh": 7,
+      "memory_writes": [
+        {
+          "pc": "0x8011f4c",
+          "value": 7,
+          "size": 2
+        },
+        {
+          "pc": "0x8002b9a",
+          "value": 2,
+          "size": 2
+        },
+        {
+          "pc": "0x8011f4c",
+          "value": 7,
+          "size": 2
+        }
+      ],
+      "EEPROM_calls": [],
+      "passed": true
+    },
+    {
+      "actual_count": 8,
+      "production_max": 2,
+      "test_max": 2,
+      "before": 8,
+      "after_validation": 2,
+      "after_refresh": 8,
+      "memory_writes": [
+        {
+          "pc": "0x8011f4c",
+          "value": 8,
+          "size": 2
+        },
+        {
+          "pc": "0x8002b9a",
+          "value": 2,
+          "size": 2
+        },
+        {
+          "pc": "0x8011f4c",
+          "value": 8,
+          "size": 2
+        }
+      ],
+      "EEPROM_calls": [],
+      "passed": true
+    },
+    {
+      "actual_count": 0,
+      "production_max": 2,
+      "test_max": 8,
+      "before": 0,
+      "after_validation": 0,
+      "after_refresh": 0,
+      "memory_writes": [
+        {
+          "pc": "0x8011f4c",
+          "value": 0,
+          "size": 2
+        },
+        {
+          "pc": "0x8011f4c",
+          "value": 0,
+          "size": 2
+        }
+      ],
+      "EEPROM_calls": [
+        {
+          "op": "write",
+          "address": 254,
+          "value": 0
+        },
+        {
+          "op": "write",
+          "address": 255,
+          "value": 0
+        },
+        {
+          "op": "read",
+          "address": 254,
+          "n": 2
+        }
+      ],
+      "passed": true
+    },
+    {
+      "actual_count": 1,
+      "production_max": 2,
+      "test_max": 8,
+      "before": 1,
+      "after_validation": 1,
+      "after_refresh": 1,
+      "memory_writes": [
+        {
+          "pc": "0x8011f4c",
+          "value": 1,
+          "size": 2
+        },
+        {
+          "pc": "0x8011f4c",
+          "value": 1,
+          "size": 2
+        }
+      ],
+      "EEPROM_calls": [
+        {
+          "op": "write",
+          "address": 254,
+          "value": 0
+        },
+        {
+          "op": "write",
+          "address": 255,
+          "value": 1
+        },
+        {
+          "op": "read",
+          "address": 254,
+          "n": 2
+        }
+      ],
+      "passed": true
+    },
+    {
+      "actual_count": 2,
+      "production_max": 2,
+      "test_max": 8,
+      "before": 2,
+      "after_validation": 2,
+      "after_refresh": 2,
+      "memory_writes": [
+        {
+          "pc": "0x8011f4c",
+          "value": 2,
+          "size": 2
+        },
+        {
+          "pc": "0x8011f4c",
+          "value": 2,
+          "size": 2
+        }
+      ],
+      "EEPROM_calls": [
+        {
+          "op": "write",
+          "address": 254,
+          "value": 0
+        },
+        {
+          "op": "write",
+          "address": 255,
+          "value": 2
+        },
+        {
+          "op": "read",
+          "address": 254,
+          "n": 2
+        }
+      ],
+      "passed": true
+    },
+    {
+      "actual_count": 3,
+      "production_max": 2,
+      "test_max": 8,
+      "before": 3,
+      "after_validation": 3,
+      "after_refresh": 3,
+      "memory_writes": [
+        {
+          "pc": "0x8011f4c",
+          "value": 3,
+          "size": 2
+        },
+        {
+          "pc": "0x8011f4c",
+          "value": 3,
+          "size": 2
+        }
+      ],
+      "EEPROM_calls": [
+        {
+          "op": "write",
+          "address": 254,
+          "value": 0
+        },
+        {
+          "op": "write",
+          "address": 255,
+          "value": 3
+        },
+        {
+          "op": "read",
+          "address": 254,
+          "n": 2
+        }
+      ],
+      "passed": true
+    },
+    {
+      "actual_count": 4,
+      "production_max": 2,
+      "test_max": 8,
+      "before": 4,
+      "after_validation": 4,
+      "after_refresh": 4,
+      "memory_writes": [
+        {
+          "pc": "0x8011f4c",
+          "value": 4,
+          "size": 2
+        },
+        {
+          "pc": "0x8011f4c",
+          "value": 4,
+          "size": 2
+        }
+      ],
+      "EEPROM_calls": [
+        {
+          "op": "write",
+          "address": 254,
+          "value": 0
+        },
+        {
+          "op": "write",
+          "address": 255,
+          "value": 4
+        },
+        {
+          "op": "read",
+          "address": 254,
+          "n": 2
+        }
+      ],
+      "passed": true
+    },
+    {
+      "actual_count": 5,
+      "production_max": 2,
+      "test_max": 8,
+      "before": 5,
+      "after_validation": 5,
+      "after_refresh": 5,
+      "memory_writes": [
+        {
+          "pc": "0x8011f4c",
+          "value": 5,
+          "size": 2
+        },
+        {
+          "pc": "0x8011f4c",
+          "value": 5,
+          "size": 2
+        }
+      ],
+      "EEPROM_calls": [
+        {
+          "op": "write",
+          "address": 254,
+          "value": 0
+        },
+        {
+          "op": "write",
+          "address": 255,
+          "value": 5
+        },
+        {
+          "op": "read",
+          "address": 254,
+          "n": 2
+        }
+      ],
+      "passed": true
+    },
+    {
+      "actual_count": 6,
+      "production_max": 2,
+      "test_max": 8,
+      "before": 6,
+      "after_validation": 6,
+      "after_refresh": 6,
+      "memory_writes": [
+        {
+          "pc": "0x8011f4c",
+          "value": 6,
+          "size": 2
+        },
+        {
+          "pc": "0x8011f4c",
+          "value": 6,
+          "size": 2
+        }
+      ],
+      "EEPROM_calls": [
+        {
+          "op": "write",
+          "address": 254,
+          "value": 0
+        },
+        {
+          "op": "write",
+          "address": 255,
+          "value": 6
+        },
+        {
+          "op": "read",
+          "address": 254,
+          "n": 2
+        }
+      ],
+      "passed": true
+    },
+    {
+      "actual_count": 7,
+      "production_max": 2,
+      "test_max": 8,
+      "before": 7,
+      "after_validation": 7,
+      "after_refresh": 7,
+      "memory_writes": [
+        {
+          "pc": "0x8011f4c",
+          "value": 7,
+          "size": 2
+        },
+        {
+          "pc": "0x8011f4c",
+          "value": 7,
+          "size": 2
+        }
+      ],
+      "EEPROM_calls": [
+        {
+          "op": "write",
+          "address": 254,
+          "value": 0
+        },
+        {
+          "op": "write",
+          "address": 255,
+          "value": 7
+        },
+        {
+          "op": "read",
+          "address": 254,
+          "n": 2
+        }
+      ],
+      "passed": true
+    },
+    {
+      "actual_count": 8,
+      "production_max": 2,
+      "test_max": 8,
+      "before": 8,
+      "after_validation": 8,
+      "after_refresh": 8,
+      "memory_writes": [
+        {
+          "pc": "0x8011f4c",
+          "value": 8,
+          "size": 2
+        },
+        {
+          "pc": "0x8011f4c",
+          "value": 8,
+          "size": 2
+        }
+      ],
+      "EEPROM_calls": [
+        {
+          "op": "write",
+          "address": 254,
+          "value": 0
+        },
+        {
+          "op": "write",
+          "address": 255,
+          "value": 8
+        },
+        {
+          "op": "read",
+          "address": 254,
+          "n": 2
+        }
+      ],
+      "passed": true
+    }
+  ]
+}

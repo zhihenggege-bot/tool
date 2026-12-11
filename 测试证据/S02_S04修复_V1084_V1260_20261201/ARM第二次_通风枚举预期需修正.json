@@ -1,0 +1,1419 @@
+{
+  "scope": "S02 and S04 only; actual ARM execution; no hardware",
+  "checks": [
+    {
+      "name": "configured AI fault predicate",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 0,
+      "cause": "below_custom"
+    },
+    {
+      "name": "AI probe fault detection",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 0,
+      "cause": "below_custom"
+    },
+    {
+      "name": "affected system stops; healthy partner remains",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true,
+      "channel": 0,
+      "cause": "below_custom"
+    },
+    {
+      "name": "outdoor probe fault clears on recovery",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 0,
+      "cause": "below_custom"
+    },
+    {
+      "name": "configured AI fault predicate",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 0,
+      "cause": "raw_fault"
+    },
+    {
+      "name": "AI probe fault detection",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 0,
+      "cause": "raw_fault"
+    },
+    {
+      "name": "affected system stops; healthy partner remains",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true,
+      "channel": 0,
+      "cause": "raw_fault"
+    },
+    {
+      "name": "outdoor probe fault clears on recovery",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 0,
+      "cause": "raw_fault"
+    },
+    {
+      "name": "configured AI fault predicate",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 0,
+      "cause": "equal_threshold"
+    },
+    {
+      "name": "AI probe fault detection",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 0,
+      "cause": "equal_threshold"
+    },
+    {
+      "name": "affected system stops; healthy partner remains",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true,
+      "channel": 0,
+      "cause": "equal_threshold"
+    },
+    {
+      "name": "configured AI fault predicate",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 0,
+      "cause": "zero_threshold"
+    },
+    {
+      "name": "AI probe fault detection",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 0,
+      "cause": "zero_threshold"
+    },
+    {
+      "name": "affected system stops; healthy partner remains",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true,
+      "channel": 0,
+      "cause": "zero_threshold"
+    },
+    {
+      "name": "configured AI fault predicate",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 0,
+      "cause": "zero_span"
+    },
+    {
+      "name": "AI probe fault detection",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 0,
+      "cause": "zero_span"
+    },
+    {
+      "name": "affected system stops; healthy partner remains",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true,
+      "channel": 0,
+      "cause": "zero_span"
+    },
+    {
+      "name": "outdoor probe fault clears on recovery",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 0,
+      "cause": "zero_span"
+    },
+    {
+      "name": "configured AI fault predicate",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 0,
+      "cause": "disabled"
+    },
+    {
+      "name": "AI probe fault detection",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 0,
+      "cause": "disabled"
+    },
+    {
+      "name": "configured AI fault predicate",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 1,
+      "cause": "below_custom"
+    },
+    {
+      "name": "AI probe fault detection",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 1,
+      "cause": "below_custom"
+    },
+    {
+      "name": "affected system stops; healthy partner remains",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true,
+      "channel": 1,
+      "cause": "below_custom"
+    },
+    {
+      "name": "outdoor probe fault clears on recovery",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 1,
+      "cause": "below_custom"
+    },
+    {
+      "name": "configured AI fault predicate",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 1,
+      "cause": "raw_fault"
+    },
+    {
+      "name": "AI probe fault detection",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 1,
+      "cause": "raw_fault"
+    },
+    {
+      "name": "affected system stops; healthy partner remains",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true,
+      "channel": 1,
+      "cause": "raw_fault"
+    },
+    {
+      "name": "outdoor probe fault clears on recovery",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 1,
+      "cause": "raw_fault"
+    },
+    {
+      "name": "configured AI fault predicate",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 1,
+      "cause": "equal_threshold"
+    },
+    {
+      "name": "AI probe fault detection",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 1,
+      "cause": "equal_threshold"
+    },
+    {
+      "name": "affected system stops; healthy partner remains",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true,
+      "channel": 1,
+      "cause": "equal_threshold"
+    },
+    {
+      "name": "configured AI fault predicate",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 1,
+      "cause": "zero_threshold"
+    },
+    {
+      "name": "AI probe fault detection",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 1,
+      "cause": "zero_threshold"
+    },
+    {
+      "name": "affected system stops; healthy partner remains",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true,
+      "channel": 1,
+      "cause": "zero_threshold"
+    },
+    {
+      "name": "configured AI fault predicate",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 1,
+      "cause": "zero_span"
+    },
+    {
+      "name": "AI probe fault detection",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 1,
+      "cause": "zero_span"
+    },
+    {
+      "name": "affected system stops; healthy partner remains",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true,
+      "channel": 1,
+      "cause": "zero_span"
+    },
+    {
+      "name": "outdoor probe fault clears on recovery",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 1,
+      "cause": "zero_span"
+    },
+    {
+      "name": "configured AI fault predicate",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 1,
+      "cause": "disabled"
+    },
+    {
+      "name": "AI probe fault detection",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 1,
+      "cause": "disabled"
+    },
+    {
+      "name": "configured AI fault predicate",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 2,
+      "cause": "below_custom"
+    },
+    {
+      "name": "AI probe fault detection",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 2,
+      "cause": "below_custom"
+    },
+    {
+      "name": "EEV input guard",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 2,
+      "cause": "below_custom"
+    },
+    {
+      "name": "evaporating display invalid sentinel",
+      "actual": true,
+      "expected": true,
+      "passed": true,
+      "channel": 2,
+      "cause": "below_custom"
+    },
+    {
+      "name": "affected system stops; healthy partner remains",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true,
+      "channel": 2,
+      "cause": "below_custom"
+    },
+    {
+      "name": "outdoor probe fault clears on recovery",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 2,
+      "cause": "below_custom"
+    },
+    {
+      "name": "configured AI fault predicate",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 2,
+      "cause": "raw_fault"
+    },
+    {
+      "name": "AI probe fault detection",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 2,
+      "cause": "raw_fault"
+    },
+    {
+      "name": "EEV input guard",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 2,
+      "cause": "raw_fault"
+    },
+    {
+      "name": "evaporating display invalid sentinel",
+      "actual": true,
+      "expected": true,
+      "passed": true,
+      "channel": 2,
+      "cause": "raw_fault"
+    },
+    {
+      "name": "affected system stops; healthy partner remains",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true,
+      "channel": 2,
+      "cause": "raw_fault"
+    },
+    {
+      "name": "outdoor probe fault clears on recovery",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 2,
+      "cause": "raw_fault"
+    },
+    {
+      "name": "configured AI fault predicate",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 2,
+      "cause": "equal_threshold"
+    },
+    {
+      "name": "AI probe fault detection",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 2,
+      "cause": "equal_threshold"
+    },
+    {
+      "name": "EEV input guard",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 2,
+      "cause": "equal_threshold"
+    },
+    {
+      "name": "evaporating display invalid sentinel",
+      "actual": false,
+      "expected": false,
+      "passed": true,
+      "channel": 2,
+      "cause": "equal_threshold"
+    },
+    {
+      "name": "affected system stops; healthy partner remains",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true,
+      "channel": 2,
+      "cause": "equal_threshold"
+    },
+    {
+      "name": "configured AI fault predicate",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 2,
+      "cause": "zero_threshold"
+    },
+    {
+      "name": "AI probe fault detection",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 2,
+      "cause": "zero_threshold"
+    },
+    {
+      "name": "EEV input guard",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 2,
+      "cause": "zero_threshold"
+    },
+    {
+      "name": "evaporating display invalid sentinel",
+      "actual": false,
+      "expected": false,
+      "passed": true,
+      "channel": 2,
+      "cause": "zero_threshold"
+    },
+    {
+      "name": "affected system stops; healthy partner remains",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true,
+      "channel": 2,
+      "cause": "zero_threshold"
+    },
+    {
+      "name": "configured AI fault predicate",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 2,
+      "cause": "zero_span"
+    },
+    {
+      "name": "AI probe fault detection",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 2,
+      "cause": "zero_span"
+    },
+    {
+      "name": "EEV input guard",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 2,
+      "cause": "zero_span"
+    },
+    {
+      "name": "evaporating display invalid sentinel",
+      "actual": true,
+      "expected": true,
+      "passed": true,
+      "channel": 2,
+      "cause": "zero_span"
+    },
+    {
+      "name": "affected system stops; healthy partner remains",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true,
+      "channel": 2,
+      "cause": "zero_span"
+    },
+    {
+      "name": "outdoor probe fault clears on recovery",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 2,
+      "cause": "zero_span"
+    },
+    {
+      "name": "configured AI fault predicate",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 2,
+      "cause": "disabled"
+    },
+    {
+      "name": "AI probe fault detection",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 2,
+      "cause": "disabled"
+    },
+    {
+      "name": "EEV input guard",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 2,
+      "cause": "disabled"
+    },
+    {
+      "name": "evaporating display invalid sentinel",
+      "actual": true,
+      "expected": true,
+      "passed": true,
+      "channel": 2,
+      "cause": "disabled"
+    },
+    {
+      "name": "configured AI fault predicate",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 3,
+      "cause": "below_custom"
+    },
+    {
+      "name": "AI probe fault detection",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 3,
+      "cause": "below_custom"
+    },
+    {
+      "name": "EEV input guard",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 3,
+      "cause": "below_custom"
+    },
+    {
+      "name": "evaporating display invalid sentinel",
+      "actual": true,
+      "expected": true,
+      "passed": true,
+      "channel": 3,
+      "cause": "below_custom"
+    },
+    {
+      "name": "affected system stops; healthy partner remains",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true,
+      "channel": 3,
+      "cause": "below_custom"
+    },
+    {
+      "name": "outdoor probe fault clears on recovery",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 3,
+      "cause": "below_custom"
+    },
+    {
+      "name": "configured AI fault predicate",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 3,
+      "cause": "raw_fault"
+    },
+    {
+      "name": "AI probe fault detection",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 3,
+      "cause": "raw_fault"
+    },
+    {
+      "name": "EEV input guard",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 3,
+      "cause": "raw_fault"
+    },
+    {
+      "name": "evaporating display invalid sentinel",
+      "actual": true,
+      "expected": true,
+      "passed": true,
+      "channel": 3,
+      "cause": "raw_fault"
+    },
+    {
+      "name": "affected system stops; healthy partner remains",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true,
+      "channel": 3,
+      "cause": "raw_fault"
+    },
+    {
+      "name": "outdoor probe fault clears on recovery",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 3,
+      "cause": "raw_fault"
+    },
+    {
+      "name": "configured AI fault predicate",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 3,
+      "cause": "equal_threshold"
+    },
+    {
+      "name": "AI probe fault detection",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 3,
+      "cause": "equal_threshold"
+    },
+    {
+      "name": "EEV input guard",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 3,
+      "cause": "equal_threshold"
+    },
+    {
+      "name": "evaporating display invalid sentinel",
+      "actual": false,
+      "expected": false,
+      "passed": true,
+      "channel": 3,
+      "cause": "equal_threshold"
+    },
+    {
+      "name": "affected system stops; healthy partner remains",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true,
+      "channel": 3,
+      "cause": "equal_threshold"
+    },
+    {
+      "name": "configured AI fault predicate",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 3,
+      "cause": "zero_threshold"
+    },
+    {
+      "name": "AI probe fault detection",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 3,
+      "cause": "zero_threshold"
+    },
+    {
+      "name": "EEV input guard",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 3,
+      "cause": "zero_threshold"
+    },
+    {
+      "name": "evaporating display invalid sentinel",
+      "actual": false,
+      "expected": false,
+      "passed": true,
+      "channel": 3,
+      "cause": "zero_threshold"
+    },
+    {
+      "name": "affected system stops; healthy partner remains",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true,
+      "channel": 3,
+      "cause": "zero_threshold"
+    },
+    {
+      "name": "configured AI fault predicate",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 3,
+      "cause": "zero_span"
+    },
+    {
+      "name": "AI probe fault detection",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 3,
+      "cause": "zero_span"
+    },
+    {
+      "name": "EEV input guard",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 3,
+      "cause": "zero_span"
+    },
+    {
+      "name": "evaporating display invalid sentinel",
+      "actual": true,
+      "expected": true,
+      "passed": true,
+      "channel": 3,
+      "cause": "zero_span"
+    },
+    {
+      "name": "affected system stops; healthy partner remains",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true,
+      "channel": 3,
+      "cause": "zero_span"
+    },
+    {
+      "name": "outdoor probe fault clears on recovery",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 3,
+      "cause": "zero_span"
+    },
+    {
+      "name": "configured AI fault predicate",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 3,
+      "cause": "disabled"
+    },
+    {
+      "name": "AI probe fault detection",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 3,
+      "cause": "disabled"
+    },
+    {
+      "name": "EEV input guard",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 3,
+      "cause": "disabled"
+    },
+    {
+      "name": "evaporating display invalid sentinel",
+      "actual": true,
+      "expected": true,
+      "passed": true,
+      "channel": 3,
+      "cause": "disabled"
+    },
+    {
+      "name": "indoor configured AI fault predicate",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 1,
+      "mode": 0,
+      "cause": "below_custom"
+    },
+    {
+      "name": "indoor fault register",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 1,
+      "mode": 0,
+      "cause": "below_custom"
+    },
+    {
+      "name": "indoor partial stop except ventilation",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 1,
+      "mode": 0,
+      "cause": "below_custom"
+    },
+    {
+      "name": "indoor existing latch held pending reset",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 1,
+      "mode": 0,
+      "cause": "below_custom"
+    },
+    {
+      "name": "indoor normal reset recovery",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 1,
+      "mode": 0,
+      "cause": "below_custom"
+    },
+    {
+      "name": "indoor configured AI fault predicate",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 1,
+      "mode": 0,
+      "cause": "raw_fault"
+    },
+    {
+      "name": "indoor fault register",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 1,
+      "mode": 0,
+      "cause": "raw_fault"
+    },
+    {
+      "name": "indoor partial stop except ventilation",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 1,
+      "mode": 0,
+      "cause": "raw_fault"
+    },
+    {
+      "name": "indoor existing latch held pending reset",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 1,
+      "mode": 0,
+      "cause": "raw_fault"
+    },
+    {
+      "name": "indoor normal reset recovery",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 1,
+      "mode": 0,
+      "cause": "raw_fault"
+    },
+    {
+      "name": "indoor configured AI fault predicate",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 1,
+      "mode": 0,
+      "cause": "equal_threshold"
+    },
+    {
+      "name": "indoor fault register",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 1,
+      "mode": 0,
+      "cause": "equal_threshold"
+    },
+    {
+      "name": "indoor partial stop except ventilation",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 1,
+      "mode": 0,
+      "cause": "equal_threshold"
+    },
+    {
+      "name": "indoor configured AI fault predicate",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 1,
+      "mode": 0,
+      "cause": "zero_threshold"
+    },
+    {
+      "name": "indoor fault register",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 1,
+      "mode": 0,
+      "cause": "zero_threshold"
+    },
+    {
+      "name": "indoor partial stop except ventilation",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 1,
+      "mode": 0,
+      "cause": "zero_threshold"
+    },
+    {
+      "name": "indoor configured AI fault predicate",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 1,
+      "mode": 0,
+      "cause": "zero_span"
+    },
+    {
+      "name": "indoor fault register",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 1,
+      "mode": 0,
+      "cause": "zero_span"
+    },
+    {
+      "name": "indoor partial stop except ventilation",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 1,
+      "mode": 0,
+      "cause": "zero_span"
+    },
+    {
+      "name": "indoor existing latch held pending reset",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 1,
+      "mode": 0,
+      "cause": "zero_span"
+    },
+    {
+      "name": "indoor normal reset recovery",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 1,
+      "mode": 0,
+      "cause": "zero_span"
+    },
+    {
+      "name": "indoor configured AI fault predicate",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 1,
+      "mode": 0,
+      "cause": "disabled"
+    },
+    {
+      "name": "indoor fault register",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 1,
+      "mode": 0,
+      "cause": "disabled"
+    },
+    {
+      "name": "indoor partial stop except ventilation",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 1,
+      "mode": 0,
+      "cause": "disabled"
+    },
+    {
+      "name": "indoor configured AI fault predicate",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 1,
+      "mode": 1,
+      "cause": "below_custom"
+    },
+    {
+      "name": "indoor fault register",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 1,
+      "mode": 1,
+      "cause": "below_custom"
+    },
+    {
+      "name": "indoor partial stop except ventilation",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 1,
+      "mode": 1,
+      "cause": "below_custom"
+    },
+    {
+      "name": "indoor existing latch held pending reset",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 1,
+      "mode": 1,
+      "cause": "below_custom"
+    },
+    {
+      "name": "indoor normal reset recovery",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 1,
+      "mode": 1,
+      "cause": "below_custom"
+    },
+    {
+      "name": "indoor configured AI fault predicate",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 1,
+      "mode": 1,
+      "cause": "raw_fault"
+    },
+    {
+      "name": "indoor fault register",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 1,
+      "mode": 1,
+      "cause": "raw_fault"
+    },
+    {
+      "name": "indoor partial stop except ventilation",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 1,
+      "mode": 1,
+      "cause": "raw_fault"
+    },
+    {
+      "name": "indoor existing latch held pending reset",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 1,
+      "mode": 1,
+      "cause": "raw_fault"
+    },
+    {
+      "name": "indoor normal reset recovery",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 1,
+      "mode": 1,
+      "cause": "raw_fault"
+    },
+    {
+      "name": "indoor configured AI fault predicate",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 1,
+      "mode": 1,
+      "cause": "equal_threshold"
+    },
+    {
+      "name": "indoor fault register",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 1,
+      "mode": 1,
+      "cause": "equal_threshold"
+    },
+    {
+      "name": "indoor partial stop except ventilation",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 1,
+      "mode": 1,
+      "cause": "equal_threshold"
+    },
+    {
+      "name": "indoor configured AI fault predicate",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 1,
+      "mode": 1,
+      "cause": "zero_threshold"
+    },
+    {
+      "name": "indoor fault register",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 1,
+      "mode": 1,
+      "cause": "zero_threshold"
+    },
+    {
+      "name": "indoor partial stop except ventilation",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 1,
+      "mode": 1,
+      "cause": "zero_threshold"
+    },
+    {
+      "name": "indoor configured AI fault predicate",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 1,
+      "mode": 1,
+      "cause": "zero_span"
+    },
+    {
+      "name": "indoor fault register",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 1,
+      "mode": 1,
+      "cause": "zero_span"
+    },
+    {
+      "name": "indoor partial stop except ventilation",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 1,
+      "mode": 1,
+      "cause": "zero_span"
+    },
+    {
+      "name": "indoor existing latch held pending reset",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 1,
+      "mode": 1,
+      "cause": "zero_span"
+    },
+    {
+      "name": "indoor normal reset recovery",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 1,
+      "mode": 1,
+      "cause": "zero_span"
+    },
+    {
+      "name": "indoor configured AI fault predicate",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 1,
+      "mode": 1,
+      "cause": "disabled"
+    },
+    {
+      "name": "indoor fault register",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 1,
+      "mode": 1,
+      "cause": "disabled"
+    },
+    {
+      "name": "indoor partial stop except ventilation",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 1,
+      "mode": 1,
+      "cause": "disabled"
+    },
+    {
+      "name": "indoor configured AI fault predicate",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 1,
+      "mode": 4,
+      "cause": "below_custom"
+    },
+    {
+      "name": "indoor fault register",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 1,
+      "mode": 4,
+      "cause": "below_custom"
+    },
+    {
+      "name": "indoor partial stop except ventilation",
+      "actual": 1,
+      "expected": 0,
+      "passed": false,
+      "channel": 1,
+      "mode": 4,
+      "cause": "below_custom"
+    }
+  ],
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\test_s02_s04_arm_20261201.py\", line 208, in main\n    indoor()\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\test_s02_s04_arm_20261201.py\", line 134, in indoor\n    check('indoor partial stop except ventilation', f.var('IndoorSensorPartialStopFlag'), int(fault and mode != 4), channel=ch, mode=mode, cause=cause)\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\test_s02_s04_arm_20261201.py\", line 20, in check\n    assert row['passed'], row\n           ~~~^^^^^^^^^^\nAssertionError: {'name': 'indoor partial stop except ventilation', 'actual': 1, 'expected': 0, 'passed': False, 'channel': 1, 'mode': 4, 'cause': 'below_custom'}\n",
+  "check_count": 155
+}

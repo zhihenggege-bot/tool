@@ -1,0 +1,148 @@
+{
+  "matrix_completed": true,
+  "channels_completed": 13,
+  "checks": 147,
+  "passed_checks": 143,
+  "failed_checks": [
+    {
+      "name": "unit1/AI0 disable must not fabricate HP alarm",
+      "passed": false,
+      "unit": 1,
+      "channel": 0,
+      "before": 0,
+      "after": 1,
+      "raw_sensor_status": 0,
+      "engineering": 9999
+    },
+    {
+      "name": "unit1/AI1 disable must not fabricate HP alarm",
+      "passed": false,
+      "unit": 1,
+      "channel": 1,
+      "before": 0,
+      "after": 1,
+      "raw_sensor_status": 0,
+      "engineering": 9999
+    },
+    {
+      "name": "unit2/AI0 disable must not fabricate HP alarm",
+      "passed": false,
+      "unit": 2,
+      "channel": 0,
+      "before": 0,
+      "after": 1,
+      "raw_sensor_status": 0,
+      "engineering": 9999
+    },
+    {
+      "name": "unit2/AI1 disable must not fabricate HP alarm",
+      "passed": false,
+      "unit": 2,
+      "channel": 1,
+      "before": 0,
+      "after": 1,
+      "raw_sensor_status": 0,
+      "engineering": 9999
+    }
+  ],
+  "findings": [
+    {
+      "name": "unit1/AI0 disable must not fabricate HP alarm",
+      "passed": false,
+      "unit": 1,
+      "channel": 0,
+      "before": 0,
+      "after": 1,
+      "raw_sensor_status": 0,
+      "engineering": 9999
+    },
+    {
+      "name": "unit1/AI1 disable must not fabricate HP alarm",
+      "passed": false,
+      "unit": 1,
+      "channel": 1,
+      "before": 0,
+      "after": 1,
+      "raw_sensor_status": 0,
+      "engineering": 9999
+    },
+    {
+      "name": "unit2/AI0 disable must not fabricate HP alarm",
+      "passed": false,
+      "unit": 2,
+      "channel": 0,
+      "before": 0,
+      "after": 1,
+      "raw_sensor_status": 0,
+      "engineering": 9999
+    },
+    {
+      "name": "unit2/AI1 disable must not fabricate HP alarm",
+      "passed": false,
+      "unit": 2,
+      "channel": 1,
+      "before": 0,
+      "after": 1,
+      "raw_sensor_status": 0,
+      "engineering": 9999
+    }
+  ],
+  "real_power_checked": true,
+  "configuration_words_checked": 156,
+  "original_restored": true,
+  "firmware_changed": false,
+  "source_unchanged": true,
+  "limits": "Real boards, normalCOM6 writes, raw ADC input retained, read-only SWD. Mapping/range/offset logic verification; not physical0/10V,4/20mA accuracy or loaded control acceptance. No all-parameter/all-combination claim.",
+  "independent_raw_findings": [
+    {
+      "unit": 1,
+      "channel": 0,
+      "at": "2026-11-30T15:34:03.795+08:00",
+      "before": "2026-11-30T15:33:49.929+08:00",
+      "raw": 1001,
+      "sensor_status": 0,
+      "invalid_engineering": 9999,
+      "fault606or607": 1
+    },
+    {
+      "unit": 1,
+      "channel": 1,
+      "at": "2026-11-30T15:40:45.765+08:00",
+      "before": "2026-11-30T15:40:30.846+08:00",
+      "raw": 1001,
+      "sensor_status": 0,
+      "invalid_engineering": 9999,
+      "fault606or607": 1
+    },
+    {
+      "unit": 2,
+      "channel": 0,
+      "at": "2026-11-30T15:46:24.287+08:00",
+      "before": "2026-11-30T15:46:10.097+08:00",
+      "raw": 1005,
+      "sensor_status": 0,
+      "invalid_engineering": 9999,
+      "fault606or607": 1
+    },
+    {
+      "unit": 2,
+      "channel": 1,
+      "at": "2026-11-30T15:48:26.687+08:00",
+      "before": "2026-11-30T15:48:12.296+08:00",
+      "raw": 1006,
+      "sensor_status": 0,
+      "invalid_engineering": 9999,
+      "fault606or607": 1
+    }
+  ],
+  "user_disposition": {
+    "date": "2026-11-30",
+    "user_instruction": "这个不用管 2型必须要装高压传感器",
+    "scope": "Ⅱ型",
+    "requirement": "必须安装高压传感器，对应高压AI保持启用",
+    "disposition": "按用户要求保留，不改固件；不列为Ⅱ型待修复缺陷",
+    "original_evidence_preserved": true,
+    "not_reclassified_as_pass": true
+  },
+  "intentionally_changed_words": 80
+}

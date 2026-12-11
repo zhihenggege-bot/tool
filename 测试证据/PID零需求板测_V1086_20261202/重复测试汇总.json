@@ -1,0 +1,258 @@
+{
+  "fraction_cases": [
+    {
+      "label": "positive fractional delta N0 target0 repetition1",
+      "passed": true,
+      "private": {
+        "nCool1000": 0,
+        "lastZCool": 1,
+        "coolResidualMilli": 50
+      },
+      "source": "板上复测_1796172567658607200.json"
+    },
+    {
+      "label": "positive fractional delta N0 target0 repetition2",
+      "passed": true,
+      "private": {
+        "nCool1000": 0,
+        "lastZCool": 1,
+        "coolResidualMilli": 50
+      },
+      "source": "板上复测_1796172567658607200.json"
+    },
+    {
+      "label": "positive fractional N0 target0 repetition3",
+      "passed": true,
+      "private": {
+        "nCool1000": 0,
+        "lastZCool": 1,
+        "coolResidualMilli": 50
+      },
+      "source": "板上复测_1796172755599983000.json"
+    },
+    {
+      "label": "positive fractional N0 target0 repetition4",
+      "passed": true,
+      "private": {
+        "nCool1000": 0,
+        "lastZCool": 1,
+        "coolResidualMilli": 50
+      },
+      "source": "板上复测_1796172755599983000.json"
+    },
+    {
+      "label": "positive fractional N0 target0 repetition5",
+      "passed": true,
+      "private": {
+        "nCool1000": 0,
+        "lastZCool": 1,
+        "coolResidualMilli": 50
+      },
+      "source": "板上复测_1796172755599983000.json"
+    }
+  ],
+  "pending_cancellations": [
+    {
+      "label": "repetition1 pending cancellation",
+      "passed": true,
+      "source": "板上复测_1796171918604226900.json"
+    },
+    {
+      "label": "repetition2 pending cancellation",
+      "passed": true,
+      "source": "板上复测_1796171918604226900.json"
+    },
+    {
+      "label": "pending cancellation repetition3",
+      "passed": true,
+      "source": "板上复测_1796172755599983000.json"
+    },
+    {
+      "label": "pending cancellation repetition4",
+      "passed": true,
+      "source": "板上复测_1796172755599983000.json"
+    },
+    {
+      "label": "pending cancellation repetition5",
+      "passed": true,
+      "source": "板上复测_1796172755599983000.json"
+    }
+  ],
+  "actual_cycles": [
+    {
+      "label": "positive load plus minimum-run unload",
+      "passed": true,
+      "unit": "1",
+      "compressor": 1,
+      "observed_seconds": 180.93700000015087,
+      "start": "2026-12-02T08:43:18.886+08:00",
+      "stop": "2026-12-02T08:46:19.822+08:00",
+      "source": "板上复测_1796171918604226900.json",
+      "GPIO_start": "2026-12-02T08:43:18.772+08:00",
+      "GPIO_stop": "2026-12-02T08:46:19.627+08:00",
+      "GPIO_run_seconds": 180.85999999986961,
+      "GPIO_duration_uncertainty_seconds": 0.4529999999795109,
+      "fan_on": "2026-12-02T08:43:01.943+08:00",
+      "fan_off": "2026-12-02T08:46:34.005+08:00",
+      "fan_lead_seconds": 16.82799999997951,
+      "fan_after_stop_seconds": 14.375
+    },
+    {
+      "label": "real cycle2 unit1 compressor2",
+      "passed": true,
+      "unit": 1,
+      "compressor": 2,
+      "observed_seconds": 181.125,
+      "start": "2026-12-02T08:56:31.486+08:00",
+      "stop": "2026-12-02T08:59:32.548+08:00",
+      "source": "板上复测_1796172755599983000.json",
+      "GPIO_start": "2026-12-02T08:56:31.326+08:00",
+      "GPIO_stop": "2026-12-02T08:59:32.455+08:00",
+      "GPIO_run_seconds": 181.125,
+      "GPIO_duration_uncertainty_seconds": 0.4380000000819564,
+      "fan_on": "2026-12-02T08:56:13.988+08:00",
+      "fan_off": "2026-12-02T08:59:47.545+08:00",
+      "fan_lead_seconds": 17.344000000040978,
+      "fan_after_stop_seconds": 15.094000000040978
+    },
+    {
+      "label": "real cycle3 unit2 compressor1",
+      "passed": true,
+      "unit": 2,
+      "compressor": 1,
+      "observed_seconds": 181.34399999980815,
+      "start": "2026-12-02T09:00:25.803+08:00",
+      "stop": "2026-12-02T09:03:27.093+08:00",
+      "source": "板上复测_1796172755599983000.json",
+      "GPIO_start": "2026-12-02T09:00:25.645+08:00",
+      "GPIO_stop": "2026-12-02T09:03:26.986+08:00",
+      "GPIO_run_seconds": 181.34399999980815,
+      "GPIO_duration_uncertainty_seconds": 0.4369999999180436,
+      "fan_on": "2026-12-02T09:00:09.091+08:00",
+      "fan_off": "2026-12-02T09:03:41.420+08:00",
+      "fan_lead_seconds": 16.546000000089407,
+      "fan_after_stop_seconds": 14.438000000081956
+    },
+    {
+      "label": "real cycle4 unit2 compressor2",
+      "passed": true,
+      "unit": 2,
+      "compressor": 2,
+      "observed_seconds": 181.3279999999795,
+      "start": "2026-12-02T09:04:27.636+08:00",
+      "stop": "2026-12-02T09:07:28.993+08:00",
+      "source": "板上复测_1796172755599983000.json",
+      "GPIO_start": "2026-12-02T09:04:27.553+08:00",
+      "GPIO_stop": "2026-12-02T09:07:28.877+08:00",
+      "GPIO_run_seconds": 181.3279999999795,
+      "GPIO_duration_uncertainty_seconds": 0.4220000000204891,
+      "fan_on": "2026-12-02T09:04:11.469+08:00",
+      "fan_off": "2026-12-02T09:07:43.516+08:00",
+      "fan_lead_seconds": 16.07799999997951,
+      "fan_after_stop_seconds": 14.640000000130385
+    },
+    {
+      "label": "real cycle5 unit1 compressor1",
+      "passed": true,
+      "unit": 1,
+      "compressor": 1,
+      "observed_seconds": 181.0319999998901,
+      "start": "2026-12-02T09:08:22.560+08:00",
+      "stop": "2026-12-02T09:11:23.595+08:00",
+      "source": "板上复测_1796172755599983000.json",
+      "GPIO_start": "2026-12-02T09:08:22.437+08:00",
+      "GPIO_stop": "2026-12-02T09:11:23.480+08:00",
+      "GPIO_run_seconds": 181.0319999998901,
+      "GPIO_duration_uncertainty_seconds": 0.4220000000204891,
+      "fan_on": "2026-12-02T09:08:06.018+08:00",
+      "fan_off": "2026-12-02T09:11:37.895+08:00",
+      "fan_lead_seconds": 16.42200000002049,
+      "fan_after_stop_seconds": 14.421000000089407
+    }
+  ],
+  "defect_investigations": [
+    {
+      "file": "板上复测_1796174001014759200.json",
+      "defect_reproduced": true,
+      "acceptance_passed": false,
+      "test_execution_passed": true
+    }
+  ],
+  "traces": [
+    {
+      "file": "板上复测_1796171918604226900_330.jsonl",
+      "samples": 1519,
+      "start": "2026-12-02T08:38:44.529+08:00",
+      "end": "2026-12-02T08:49:01.421+08:00"
+    },
+    {
+      "file": "板上复测_1796171918604226900_316_WJ1.jsonl",
+      "samples": 2960,
+      "start": "2026-12-02T08:38:48.020+08:00",
+      "end": "2026-12-02T08:49:00.339+08:00"
+    },
+    {
+      "file": "板上复测_1796171918604226900_316_WJ2.jsonl",
+      "samples": 2937,
+      "start": "2026-12-02T08:38:51.612+08:00",
+      "end": "2026-12-02T08:48:58.971+08:00"
+    },
+    {
+      "file": "板上复测_1796172567658607200_330.jsonl",
+      "samples": 382,
+      "start": "2026-12-02T08:49:34.163+08:00",
+      "end": "2026-12-02T08:52:09.020+08:00"
+    },
+    {
+      "file": "板上复测_1796172567658607200_316_WJ1.jsonl",
+      "samples": 727,
+      "start": "2026-12-02T08:49:37.754+08:00",
+      "end": "2026-12-02T08:52:07.981+08:00"
+    },
+    {
+      "file": "板上复测_1796172567658607200_316_WJ2.jsonl",
+      "samples": 703,
+      "start": "2026-12-02T08:49:41.623+08:00",
+      "end": "2026-12-02T08:52:06.805+08:00"
+    },
+    {
+      "file": "板上复测_1796172755599983000_330.jsonl",
+      "samples": 2993,
+      "start": "2026-12-02T08:52:41.425+08:00",
+      "end": "2026-12-02T09:12:57.328+08:00"
+    },
+    {
+      "file": "板上复测_1796172755599983000_316_WJ1.jsonl",
+      "samples": 5861,
+      "start": "2026-12-02T08:52:44.893+08:00",
+      "end": "2026-12-02T09:12:56.002+08:00"
+    },
+    {
+      "file": "板上复测_1796172755599983000_316_WJ2.jsonl",
+      "samples": 5834,
+      "start": "2026-12-02T08:52:48.478+08:00",
+      "end": "2026-12-02T09:12:54.892+08:00"
+    },
+    {
+      "file": "板上复测_1796174001014759200_330.jsonl",
+      "samples": 938,
+      "start": "2026-12-02T09:13:27.086+08:00",
+      "end": "2026-12-02T09:19:48.642+08:00"
+    },
+    {
+      "file": "板上复测_1796174001014759200_316_WJ1.jsonl",
+      "samples": 1819,
+      "start": "2026-12-02T09:13:30.711+08:00",
+      "end": "2026-12-02T09:19:47.458+08:00"
+    },
+    {
+      "file": "板上复测_1796174001014759200_316_WJ2.jsonl",
+      "samples": 1793,
+      "start": "2026-12-02T09:13:34.287+08:00",
+      "end": "2026-12-02T09:19:46.257+08:00"
+    }
+  ],
+  "original_fix_cases_passed": true,
+  "overall_acceptance_passed": false,
+  "physical_contacts_or_voltage_verified": false
+}

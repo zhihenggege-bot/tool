@@ -1,0 +1,979 @@
+#include "User.h"
+#include "module.h"
+
+
+#define ErrmsCountSize 40
+unsigned char 	SensorErr[30];
+unsigned int 	SensorErrCount[30];//20170117A
+unsigned char   Old_Err[30]={0};	 //压缩机故障旧值（用于计算压缩机故障次数）
+unsigned char   ErrStep[30]={0};
+unsigned char   ErrCount1[30]={0};	 //压缩机第二次故障的计时
+unsigned char   ErrCount2[30]={0};	 //压缩机第一次次故障的计时
+unsigned char	ErrFlag[30]={0};	 //对应的故障已经够次数 必须手动复位
+//extern unsigned char Phase_Status;//0为正常，1为错相，
+
+
+unsigned int  ErrmsCount[ErrmsCountSize]={0}; 
+unsigned int  LowPressDelayTimeSet=0;//低压检测延迟   （分为制冷和制热）
+static unsigned char InDefrost = 0;
+unsigned char CompLevelFault[2]={0};
+unsigned char SysLevelFault[2]={0};
+unsigned char UnitLevelFault=0;
+
+static void UpdateInDefrostState(void)
+{
+	InDefrost = 0;
+	if(UnitWriteStatus[BoardAddressSet].DefrostSignal[0]) InDefrost = 1;
+	if(UnitWriteStatus[BoardAddressSet].DefrostSignal[1]) InDefrost = 1;
+	if(SysHaveDef[0]) InDefrost = 1;
+	if(SysHaveDef[1]) InDefrost = 1;
+}
+
+static unsigned char InOutdoorDefrost(void)
+{
+	UpdateInDefrostState();
+	return InDefrost;
+}
+
+static unsigned char OutdoorLowPressureMaskedByDefrost(void)
+{
+	return InOutdoorDefrost();
+}
+
+/* [V12.21] Spec 4.6.4 puts the high-pressure trip at 38.0 bar and 4.6.5 puts the
+   low-pressure confirmation at 5 s. Both are now tunable so a service engineer can
+   match a site, but the factory values stay exactly at spec.
+   [56] and [60] arrive in the master's chunk-3 broadcast (330[41..60] -> 316[41..60]),
+   so the 330's [56]/[60] drive every outdoor board. Out-of-range values fall back to
+   the spec defaults instead of silently disabling the protection. */
+static unsigned int OutdoorHighPressTrip(void)
+{
+	unsigned int trip = (unsigned int)HighPressTripSet;
+	if((HighPressTripSet < 2500) || (HighPressTripSet > 4500)) trip = 3800;   /* 25.0 ~ 45.0 bar */
+	return trip;
+}
+static unsigned int OutdoorLowPressConfirmTicks(void)
+{
+	if((LowPressConfirmSet < 1) || (LowPressConfirmSet > 30)) return 50u;     /* invalid -> spec 5 s */
+	return (unsigned int)LowPressConfirmSet * 10u;                           /* seconds -> 100 ms ticks */
+}
+static void OutdoorLowPressCheck(unsigned char SysNo,unsigned char InErrFlag,unsigned char RecoverFlag,unsigned int *LowPressCount,unsigned int ConfirmTicks)
+{
+	if(ConfirmTicks < 10)ConfirmTicks = 10;
+	if(InErrFlag)
+	{
+		LowPressCount[SysNo]+=uc100ms;
+		if(LowPressCount[SysNo]>=ConfirmTicks)
+		{
+			LowPressCount[SysNo]=ConfirmTicks;
+			if(SysNo == 0) CompLowPress1Err=1;
+			else CompLowPress2Err=1;
+		}
+	}
+	else
+	{
+		LowPressCount[SysNo]=0;
+		if(RecoverFlag)
+		{
+			if(SysNo == 0) CompLowPress1Err=0;
+			else CompLowPress2Err=0;
+		}
+	}
+}
+static void StopOutdoorSystem(unsigned char SysNo)
+{
+	Comp[SysNo] = 0;
+	Four[SysNo] = 0;
+	Fan[SysNo] = 0;
+	if(SysNo == 0)
+	{
+		Comp1FreControl = 0;
+		Comp1CommFreSet = 0;
+	}
+	else
+	{
+		Comp2FreControl = 0;
+		Comp2CommFreSet = 0;
+	}
+}
+
+static void StopOutdoorAll(void)
+{
+	StopOutdoorSystem(0);
+	StopOutdoorSystem(1);
+	OutdoorFanAllOff();
+	Y00 = 0; Y01 = 0; Y02 = 0; Y03 = 0;
+	Y04 = 0; Y05 = 0; Y07 = 0;
+}
+
+static void EmergencyStopOutdoorAll(void)
+{
+	StopOutdoorAll();
+	Y06 = 0;
+}
+
+static unsigned char OutdoorConfiguredFanFault(void)
+{
+	switch(OutdoorFanTypeSet)
+	{
+		case 0: /* one two-speed fan */
+			return Fan1OverErr ? 1 : 0;
+		case 1: /* two fixed-speed fans */
+			return (Fan1OverErr||Fan2OverErr) ? 1 : 0;
+		case 2: /* one VFD fan */
+			return (Fan1OverErr||FanCommErr||VVFFanError1) ? 1 : 0;
+		case 3: /* one fixed fan plus one two-speed fan */
+			return (Fan1OverErr||Fan2OverErr) ? 1 : 0;
+		case 4: /* one VFD fan plus one fixed-speed fan */
+			return (Fan1OverErr||Fan2OverErr||FanCommErr||VVFFanError1) ? 1 : 0;
+		default:
+			return 1;
+	}
+}
+
+static void ClearOutdoorFaultLayer(void)
+{
+	CompLevelFault[0] = 0;
+	CompLevelFault[1] = 0;
+	SysLevelFault[0] = 0;
+	SysLevelFault[1] = 0;
+	UnitLevelFault = 0;
+}
+
+static void ApplyOutdoorCompressorFault(unsigned char SysNo)
+{
+	CompLevelFault[SysNo] = 1;
+	if(SysNo == 0) Comp1Err = 1;
+	else Comp2Err = 1;
+	StopOutdoorSystem(SysNo);
+}
+
+static void ApplyOutdoorSystemFault(unsigned char SysNo)
+{
+	SysLevelFault[SysNo] = 1;
+	if(SysNo == 0) Comp1Err = 1;
+	else Comp2Err = 1;
+	StopOutdoorSystem(SysNo);
+}
+
+static void ApplyOutdoorUnitFault(void)
+{
+	UnitLevelFault = 1;
+	if(Comp1Enable == 0) Comp1Err = 1;
+	if(Comp2Enable == 0) Comp2Err = 1;
+	StopOutdoorAll();
+}
+
+static void PublishOutdoorFaultStatus(void)
+{
+	unsigned int Status=0;
+	if(CompLevelFault[0]) Status|=0x0001;
+	if(CompLevelFault[1]) Status|=0x0002;
+	if(SysLevelFault[0]) Status|=0x0004;
+	if(SysLevelFault[1]) Status|=0x0008;
+	if(UnitLevelFault) Status|=0x0010;
+	if(AmbientLockout) Status|=0x0020;
+	if(AmbientLockout && AmbientWaitActive) Status|=0x0080; /* qualification waiting */
+	if(OutdoorConfigurationInvalid()) Status|=0x0040;
+	OutdoorFaultStatusDisp=(int16_t)Status;
+}
+
+/*************************************************************************************/
+//函数名：	 SingleErrCheck
+//作用说明： 故障检测时间判断
+//输入：	 CountNum判断延时序列	 CheckTimeS判断时间	  InErrFlag故障标志
+//返回：	 判断结果
+/*************************************************************************************/
+void SingleErrCheck(unsigned char CountNum,unsigned int CheckTimeS,unsigned char InErrFlag,volatile int16_t *ErrDisp)
+{
+   if(CountNum < ErrmsCountSize)
+   {
+   	  if(InErrFlag)
+	   	{
+	   		 ErrmsCount[CountNum] += uc100ms;
+	   		 if(ErrmsCount[CountNum] >= 30000)ErrmsCount[CountNum] = 30000;
+				 if(ErrmsCount[CountNum] > CheckTimeS*10)	*ErrDisp = 1;
+			}
+			else   ErrmsCount[CountNum] = 0;   
+   }
+   else *ErrDisp = 1;
+}
+/*************************************************************************************/
+
+
+/*************************************************************************************/
+//函数名：	 ErrorReset
+//作用说明： 故障手动复位
+//输入：	 SysErrorReset 复位信号
+//返回：
+/*************************************************************************************/
+void ErrorReset(void)
+{
+
+	unsigned int i=0;
+	unsigned char KeepComp1High=0;
+	unsigned char KeepComp2High=0;
+	//只进去一次
+	if(SysErrorReset)
+	{
+		SysErrorReset = 0;
+		if(Comp1HightPressErr
+			&& ((Comp1HightOverX06!=0)
+			|| ((PressSensor==1)
+			&& ((SensorStatus[0]!=0)||(HighPressDisp1>(int)OutdoorHighPressTrip())))))
+		{
+			KeepComp1High=1;
+		}
+		if(Comp2HightPressErr
+			&& ((Comp2HightOverX10!=0)
+			|| ((PressSensor==1)
+			&& ((SensorStatus[1]!=0)||(HighPressDisp2>(int)OutdoorHighPressTrip())))))
+		{
+			KeepComp2High=1;
+		}
+		for(i=0;i<30;i++)	//一小时发生3次
+		{
+			//压缩机高低压过载 一小时故障处理需要的变量
+		    Old_Err[i]=0;	 	//压缩机故障旧值（用于计算压缩机故障次数）
+		    ErrStep[i]=0;
+		    ErrCount1[i]=0;	 	//压缩机第二次故障的计时
+		    ErrCount2[i]=0;	 	//压缩机第一次次故障的计时
+			ErrFlag[i]=0;	    //对应的故障已经够次数 必须手动复位
+			if(i<13)
+			{
+				SensorErr[i]=0;
+				SensorErrCount[i]=0;//传感器故障延迟
+			}
+			
+		}
+		for(i=0;i<128;i++) Parameter[LIMIT+i]= 0;	
+		if(KeepComp1High) Comp1HightPressErr=1;
+		if(KeepComp2High) Comp2HightPressErr=1;
+		
+		VVFErrorReset=1;//增加变频器故障复位20200408A
+		VVFErrorReset2=1;//增加变频器故障复位20200424C
+		FanErrorReset=1;	//冷凝风机故障复位
+		FanErrorReset2=1;	//冷凝风机故障复位
+		
+		FanError=0;		//冷凝风机1复位
+		FanError2=0;	//冷凝风机2复位
+		
+		//故障代码清0
+		VVF1Torque=0;
+		VVF2Torque=0;
+		
+		//转速异常复位
+		VVFSpeedErr1=0;
+		VVFSpeedErr2=0;
+		
+		ModuleVVF1CommErr=0;
+		ModuleVVF2CommErr=0;
+		FanCommErr=0;
+
+	}
+
+}
+/*************************************************************************************/
+//变频器故障处理
+//tianjia tyb 20210401
+void VVFErrCtrl(void)
+{
+	int i=0;
+	static unsigned int count1=0,count2=0;
+
+	
+	//变频通讯故障
+	if(ModuleVVF1CommErr == 1) 
+	{
+//		Comp1VVFStatus = 0;
+//		Comp1VVFErr = 0;
+//		Comp1VVFErrRead = 0;
+//		Comp1VVFErrType = 0;
+		Comp1VVFErrInfo = 0;
+		
+		for(i=0;i<10;i++)
+		{
+			//变频数据
+			Parameter[VVF1RegReadAddr+i] = 0;
+			//控制数据
+			if(i < 5) Parameter[VVFCtrlAddr+3+i] = 0;
+		}
+	}	
+	if(ModuleVVF2CommErr == 1)
+	{
+//		Comp2VVFStatus = 0;
+//		Comp2VVFErr = 0;
+//		Comp2VVFErrRead = 0;
+//		Comp2VVFErrType = 0;
+		Comp2VVFErrInfo = 0;	
+		
+		for(i=0;i<10;i++)
+		{
+			//变频数据
+			Parameter[VVF2RegReadAddr+i] = 0;
+			//控制数据
+			if(i < 5) Parameter[VVFCtrlAddr+13+i] = 0;
+		}
+	}	
+
+	if(CompChoice == 0)	{ Comp1VVFErrInfo=0;	Comp2VVFErrInfo=0; }		//20240412A	定频时不检测变频故障
+	
+	//20220108A 冷凝风机通讯故障参数清零
+	if(FanCommErr==1)
+	{
+		FanSpeedDisp=0;
+	}
+	if(FanCommErr2==1)
+	{
+		FanSpeedDisp2=0;
+	}
+	
+	
+	//转速差故障保护
+	if(CompChoice!=0)		//非定频
+	{
+		if(Comp1RunStatus!=4)
+		{
+			if(CompRunTime[0]>60)	//初始转速延时
+			{
+				if( (Comp1CommFreSet-VVF1OPFre) > CompVVFMinFreSet)
+				{
+					count1 += uc1s;
+					if(count1 >= 60){count1=0;VVFSpeedErr1=1;}//变频速度异常
+				}
+				else	count1=0;
+			}
+			else	count1=0;
+		}
+		if(Comp2RunStatus!=4)
+		{
+			if(CompRunTime[1]>60)	//初始转速延时
+			{
+				if( (Comp2CommFreSet-VVF2OPFre) > CompVVFMinFreSet)
+				{
+					count2 += uc1s;
+					if(count2 >= 60){count2=0;VVFSpeedErr2=1;}//变频速度异常
+				}
+			  else	count2=0;
+			}
+			else	count2=0;
+		}
+		
+	}
+	else	//定频时不检测转速异常故障 20240412A
+	{
+		VVFSpeedErr1 = 0;
+		VVFSpeedErr2 = 0;
+	}
+	
+	
+}
+
+
+/*************************************************************************************/
+//函数名：	 SensorErrAction
+//作用说明： 探头故障处理
+//输入：	 SensorStatus 底层给出的探头故障位
+//返回：
+/*************************************************************************************/
+void SensorErrAction(void)
+{	
+	unsigned int i=0;
+//	static unsigned int Oldfla[4]={0},Oldfla2[4]={0};	
+	if(Systick_1ms<13000)  //20160217A
+	{
+
+		for(i=0;i<30;i++)	//一小时发生3次
+		{
+			//压缩机高低压过载 一小时故障处理需要的变量
+		    Old_Err[i]=0;	 	//压缩机故障旧值（用于计算压缩机故障次数）
+		    ErrStep[i]=0;
+		    ErrCount1[i]=0;	 	//压缩机第二次故障的计时
+		    ErrCount2[i]=0;	 	//压缩机第一次次故障的计时
+				ErrFlag[i]=0;	    //对应的故障已经够次数 必须手动复位
+		}	
+		for(i=0;i<13;i++)
+		{		
+			SensorErrCount[i]=0;//传感器故障延迟
+			SensorErr[i]=0;
+		}
+		for(i=0;i<ErrmsCountSize;i++)ErrmsCount[i]=0;
+		for(i=130;i<300;i++) Pcoil[i]=0;		
+		return;	 
+	}
+
+	if(PressSensor == 1)
+	{
+		for(i=0;i<4;i++)
+		{
+			if(SensorStatus[i]==1) SensorErrCount[i] +=uc100ms;
+			else
+			{
+				SensorErrCount[i]=0;
+				SensorErr[i]=0;
+			}
+			if(SensorErrCount[i]>=((GErrCheckSet+3)*10))
+			{
+				SensorErrCount[i]=((GErrCheckSet+3)*10);
+				SensorErr[i]=1;
+			}
+		}
+		Parameter[COMPERR+3]=SensorErr[0];
+		Parameter[COMPERR+4]=SensorErr[1];
+		Parameter[COMPERR+5]=SensorErr[2];
+		Parameter[COMPERR+6]=SensorErr[3];
+	}
+	else if(PressSensor == 2)
+	{
+		for(i=0;i<2;i++)
+		{
+			SensorErrCount[i]=0;
+			SensorErr[i]=0;
+			Parameter[COMPERR+3+i]=0;
+		}
+		for(i=2;i<4;i++)
+		{
+			if(SensorStatus[i]==1) SensorErrCount[i] +=uc100ms;
+			else
+			{
+				SensorErrCount[i]=0;
+				SensorErr[i]=0;
+			}
+			if(SensorErrCount[i]>=((GErrCheckSet+3)*10))
+			{
+				SensorErrCount[i]=((GErrCheckSet+3)*10);
+				SensorErr[i]=1;
+			}
+		}
+		Parameter[COMPERR+5]=SensorErr[2];
+		Parameter[COMPERR+6]=SensorErr[3];
+	}
+	else
+	{
+		for(i=0;i<4;i++)
+		{
+			SensorErrCount[i]=0;
+			SensorErr[i]=0;
+			Parameter[COMPERR+3+i]=0;
+		}
+	}
+
+
+	for(i=6;i<13;i++)
+	{
+		if(SensorStatus[i]==1) SensorErrCount[i] +=uc100ms;
+		else
+		{
+			SensorErrCount[i]=0;
+			SensorErr[i]=0;
+		}
+		if(SensorErrCount[i]>=((GErrCheckSet+3)*10))
+		{
+			SensorErrCount[i]=((GErrCheckSet+3)*10);
+			SensorErr[i]=1;
+		}
+		Parameter[COMPERR+1+i]=SensorErr[i];
+	}
+}
+void CompErrAction(void)
+{		
+  static unsigned int HighPressCount[2]={0};
+  static unsigned int LowPressCount[2]={0};
+	unsigned char LowPressMasked;
+	unsigned int LowPressConfirmTicks;
+	
+	LowPressConfirmTicks = OutdoorLowPressConfirmTicks();
+	if(ucUart5ReceError){SystemComunicateErr=1;}	//通讯故障A2B2
+	else SystemComunicateErr=0;	
+	LowPressMasked = OutdoorLowPressureMaskedByDefrost();
+	UpdateInDefrostState();
+	if(InDefrost)
+	{
+		HighPressCount[0]=0; HighPressCount[1]=0;
+		LowPressCount[0]=0; LowPressCount[1]=0;
+	}
+	else
+	{
+		/* [V12.13] Mechanical high-pressure switch: the raw terminal (polarity
+		   already applied, X_00/X_02) latches the fault and drops the compressor
+		   command in the SAME scan -- no 3 s DI debounce, no 2 s confirm. A
+		   mechanical switch opening is a hard trip. The analog >38.0bar path keeps
+		   its 2 s confirmation because that signal is noisy. */
+		if(X_00!=0)
+		{
+			HighPressCount[0]=20;
+			Comp1HightPressErr=1;
+			Comp[0]=0;
+		}
+		else if((PressSensor==1)&&(SensorStatus[0]==0)&&(HighPressDisp1>(int)OutdoorHighPressTrip()))
+		{
+			HighPressCount[0]+=uc100ms;
+			if(HighPressCount[0]>=20)
+			{
+				HighPressCount[0]=20;
+				Comp1HightPressErr=1;
+				Comp[0]=0;
+			}
+		}
+		else HighPressCount[0]=0;
+
+		if(X_02!=0)
+		{
+			HighPressCount[1]=20;
+			Comp2HightPressErr=1;
+			Comp[1]=0;
+		}
+		else if((PressSensor==1)&&(SensorStatus[1]==0)&&(HighPressDisp2>(int)OutdoorHighPressTrip()))
+		{
+			HighPressCount[1]+=uc100ms;
+			if(HighPressCount[1]>=20)
+			{
+				HighPressCount[1]=20;
+				Comp2HightPressErr=1;
+				Comp[1]=0;
+			}
+		}
+		else HighPressCount[1]=0;
+
+
+		if(LowPressMasked)
+		{
+			LowPressCount[0]=0; LowPressCount[1]=0;
+		}
+		else
+		{
+		if(UserWorkModeSet==0)LowPressDelayTimeSet=CoolLowCheckSet;
+		else LowPressDelayTimeSet=HeatLowCheckSet;
+
+		OutdoorLowPressCheck(0,
+			((CompRunTime[0] > LowPressDelayTimeSet)
+			&&(((LowPressDisp1 < LowPressWarn)&&(SensorErr[2]==0)&&((PressSensor==1)||(PressSensor==2))) || (Comp1LowX01))
+			&& EnableCheckLow[0]),
+			((Comp1LowX01==0)&&(SensorErr[2]==0)&&(LowPressDisp1>=LowPressWarn)),
+			LowPressCount, LowPressConfirmTicks);
+
+		OutdoorLowPressCheck(1,
+			((CompRunTime[1] > LowPressDelayTimeSet)
+			&&(((LowPressDisp2 < LowPressWarn)&&(SensorErr[3]==0)&&((PressSensor==1)||(PressSensor==2))) || (Comp2LowX03))
+			&& EnableCheckLow[1]),
+			((Comp2LowX03==0)&&(SensorErr[3]==0)&&(LowPressDisp2>=LowPressWarn)),
+			LowPressCount, LowPressConfirmTicks);
+	}
+		}
+	//风机过载	
+	if(Fan1OverX12==1)Fan1OverErr=1;
+	//风机过载	
+	if(Fan2OverX17==1)Fan2OverErr=1;
+	//压机过载	
+	if((Comp1OverX06==1)||((Current1AI0Disp>CurrentHighSet)&&(CurrentHighSet>0)))Comp1OverErr=1;
+	//压机过载	
+	if((Comp2OverX07==1)||((Current2AI1Disp>CurrentHighSet)&&(CurrentHighSet>0)))Comp2OverErr=1;
+		
+	if(FanTypeSet==0)//单风机
+	{
+		Fan2OverErr=0;
+	}
+	
+	//20220108A 变频冷凝风机故障代码
+	if((OutdoorFanTypeSet==2)||(OutdoorFanTypeSet==4))
+	{
+		VVFFanError1=FanError;
+		VVFFanError2=0;
+	}
+	else
+	{
+		VVFFanError1=0;
+		VVFFanError2=0;
+	}
+//*************************************/	
+
+
+	
+//*******************************************/
+	//油位故障
+//	
+//	if(OilX05==0)	OilProtectErr=1;
+//	else if(OilX05==1 && ErrFlag[4]==0)	OilProtectErr=0;
+	
+}
+/*************************************************************************************/
+
+
+/*************************************************************************************/
+//函数名：	 UnitTempErr
+//作用说明： 温度过高过低故障	 翅片温度过高
+//输入：	 
+//返回：
+/*************************************************************************************/	
+void UnitTempErr(void)
+{	
+	//20150611A 排气温度改为手动复位
+	// 排气1温度过高保护
+	if(SensorStatus[7]==0)
+	{			
+		SingleErrCheck(19,GErrCheckSet,(CompExhaustAI12Disp >= ExhaustHightTempSet),&Unit1HTempErr);
+		if((CompExhaustAI12Disp <= ExhaustReturnTempSet)&&(ErrFlag[2]==0))Unit1HTempErr=0;
+	}
+	if(SensorStatus[8]==0)
+	{			
+		SingleErrCheck(29,GErrCheckSet,(CompExhaustAI13Disp >= ExhaustHightTempSet),&Unit2HTempErr);
+		if((CompExhaustAI13Disp <= ExhaustReturnTempSet)&&(ErrFlag[3]==0))Unit2HTempErr=0;
+	}		
+}
+/*************************************************************************************/
+
+
+/*************************************************************************************/
+//函数名：	 ErrLimitAction
+//作用说明： 有限制的自动复位   一小时三次处理
+//输入：	 
+//返回：
+/*************************************************************************************/
+void ErrLimitAction(void)
+{
+	unsigned int i=0;
+
+	/******这里要修改，有显示自动复位的个数 看头问题件 本程序应该是14********/
+	for(i=0;i<19;i++)						 //20130504C
+	{
+		if(Old_Err[i]!=Parameter[LIMIT+i])
+		{
+			Old_Err[i]=Parameter[LIMIT+i];
+			if(Old_Err[i]==1) //有故障产生了
+			{
+				if(ErrStep[i]==0)ErrStep[i]=1;			 //故障次数计数
+				else  if(ErrStep[i]==1)ErrStep[i]=2;
+				else  ErrStep[i]=3;				 				 	
+			}		
+		}										  
+		if(ErrStep[i]==1)ErrCount1[i] += uc1m;		
+		if(ErrCount1[i]>=60){ErrStep[i]=0;ErrCount1[i]=0;ErrFlag[i]=0;}		
+		if(ErrStep[i]==2)ErrCount2[i] += uc1m;		
+		if((ErrCount1[i]+ErrCount2[i])>=60){ErrStep[i]=1;ErrCount1[i]=ErrCount2[i];ErrCount2[i]=0;ErrFlag[i]=0;}		
+		if(ErrStep[i]==3)
+		{
+			if((ErrCount1[i]+ErrCount2[i])<=60){ErrFlag[i]=1;ErrCount1[i] =0;ErrCount2[i] =0;ErrStep[i] =0;}
+		}						
+	}
+}
+/*************************************************************************************/
+
+
+/*************************************************************************************/
+//函数名：	 ErrorProcess
+//作用说明： 模块故障处理 关压缩机
+//输入：	 
+//返回：
+/*************************************************************************************/
+void ErrorProcess(void)
+{
+	unsigned int i=0,t=0;
+	unsigned char EnabledCount=0;
+	unsigned char FaultedEnabledCount=0;
+	unsigned char CompFault[2]={0,0};
+	unsigned char SystemFault[2]={0,0};
+	unsigned char UnitFault=0;
+
+	Comp1Err=0;
+	Comp2Err=0;
+	ClearOutdoorFaultLayer();
+	/* Valve-outlet temperature is monitoring-only in the current specification. */
+	Valve1TempErr=0;
+	Valve2TempErr=0;
+
+	/* A single EEV installation has no second pressure/suction sensor group. */
+	if(EveNumSet==0)
+	{
+		CompLowPress2Err=0;
+		Comp2HightPressErr=0;
+		AI1TempErr=0;
+		AI3TempErr=0;
+		XiQi2TempErr=0;
+		Valve2TempErr=0;
+	}
+
+	if(Comp1Enable==0)
+	{
+		EnabledCount++;
+		CompFault[0]=(CompLowPress1Err||Comp1HightPressErr
+			||Comp1OverErr||Unit1HTempErr||OilProtectErr
+			||ModuleVVF1CommErr||Comp1VVFErrInfo
+			||VVFSpeedErr1||VVFMotorSelect1) ? 1 : 0;
+		SystemFault[0]=(((PressSensor==1)&&AI0TempErr)
+			||(((PressSensor==1)||(PressSensor==2))&&AI2TempErr)
+			||Exhaust1TempErr||XiQi1TempErr
+			||Fin1TempErr) ? 1 : 0;
+	}
+	else
+	{
+		StopOutdoorSystem(0);
+	}
+
+	if(Comp2Enable==0)
+	{
+		EnabledCount++;
+		CompFault[1]=(CompLowPress2Err||Comp2HightPressErr
+			||Comp2OverErr||Unit2HTempErr||OilProtectErr
+			||ModuleVVF2CommErr||Comp2VVFErrInfo
+			||VVFSpeedErr2||VVFMotorSelect2) ? 1 : 0;
+		SystemFault[1]=(((PressSensor==1)&&AI1TempErr)
+			||(((PressSensor==1)||(PressSensor==2))&&AI3TempErr)
+			||Exhaust2TempErr||XiQi2TempErr
+			||Fin2TempErr) ? 1 : 0;
+
+		/* With one EEV, compressor 2 shares system 1 pressure and suction safety. */
+		if(EveNumSet==0)
+		{
+			if(CompLowPress1Err||Comp1HightPressErr) CompFault[1]=1;
+			if(((PressSensor==1)&&AI0TempErr)
+				||(((PressSensor==1)||(PressSensor==2))&&AI2TempErr)
+				||XiQi1TempErr) SystemFault[1]=1;
+		}
+	}
+	else
+	{
+		StopOutdoorSystem(1);
+	}
+
+	for(i=0;i<2;i++)
+	{
+		if(CompFault[i]) ApplyOutdoorCompressorFault(i);
+		if(SystemFault[i]) ApplyOutdoorSystemFault(i);
+	}
+
+	UnitFault=(EnviTempErr||OutdoorConfiguredFanFault()
+		||SystemComunicateErr||ModulePowerErr) ? 1 : 0;
+	if(UnitFault) ApplyOutdoorUnitFault();
+
+	/* Disabled compressors do not count toward the all-compressors-failed rule. */
+	if((Comp1Enable==0)&&(CompLevelFault[0]||SysLevelFault[0])) FaultedEnabledCount++;
+	if((Comp2Enable==0)&&(CompLevelFault[1]||SysLevelFault[1])) FaultedEnabledCount++;
+	if((EnabledCount>0)&&(FaultedEnabledCount>=EnabledCount)) ApplyOutdoorUnitFault();
+
+	/* Emergency stop is the only path that removes power from every output. */
+	if(UrgencyStop) EmergencyStopOutdoorAll();
+
+	PublishOutdoorFaultStatus();
+
+	/* Preserve the existing packed alarm words used by the monitor. */
+	t=0;
+	for(i=0;i<16;i++){if(Parameter[LIMIT+0+i]) t=t|(1<<i);}
+	ERR1Disp=t;
+	t=0;
+	for(i=0;i<16;i++){if(Parameter[LIMIT+16+i]) t=t|(1<<i);}
+	ERR2Disp=t;
+	t=0;
+	for(i=0;i<16;i++){if(Parameter[LIMIT+32+i]) t=t|(1<<i);}
+	ERR3Disp=t;
+	t=0;
+	for(i=0;i<16;i++){if(Parameter[LIMIT+48+i]) t=t|(1<<i);}
+	ERR4Disp=t;
+	t=0;
+	for(i=0;i<16;i++){if(Parameter[LIMIT+64+i]) t=t|(1<<i);}
+	ERR5Disp=t;
+	t=0;
+	for(i=0;i<16;i++){if(Parameter[LIMIT+80+i]) t=t|(1<<i);}
+	ERR6Disp=t;
+	t=0;
+	for(i=0;i<16;i++){if(Parameter[LIMIT+96+i]) t=t|(1<<i);}
+	ERR7Disp=t;
+	t=0;
+	for(i=0;i<16;i++){if(Parameter[LIMIT+112+i]) t=t|(1<<i);}
+	ERR8Disp=t;
+
+	ErrorOutFlag=0;
+	for(i=0;i<128;i++)
+	{
+		if(Parameter[LIMIT+i])
+		{
+			ErrorOutFlag=1;
+			break;
+		}
+	}
+	if(Comp1Err||Comp2Err||UnitLevelFault||UrgencyStop
+		||OutdoorConfigurationInvalid()) ErrorOutFlag=1;
+}
+/*************************************************************************************/
+//函数名：	 ErrorCheck
+//作用说明： 故障总函数
+//输入：	 
+//返回：
+/*************************************************************************************/
+void ErrorCheck(void) 
+{
+
+	ErrorReset();			//故障复位
+	SensorErrAction();		//传感器故障
+	CompErrAction();		//压缩机高低压过载
+	UnitTempErr();			//单元温度过高过低保护
+	ErrLimitAction();		//一小时三次处理
+	VVFErrCtrl();	//变频器故障处理
+	ErrorProcess();			//故障处理
+
+} 
+/*************************************************************************************/
+
+
+/*************************************************************************************/
+//函数名：	 IoOutAction
+//作用说明： 输出控制
+//输入：	 
+//返回：
+/*************************************************************************************/
+void IoOutAction(void)
+{
+  unsigned int i=0;
+	for(i=0;i<500;i++)
+	{
+		if((Parameter_max[i]<Parameter_def[i])||(Parameter_def[i]<Parameter_min[i]))
+		{
+		 	REEParameterFlag=i;
+		 	break;
+		}
+	}
+
+
+	if(Comp[0]==1)//压缩机1
+	{
+		Comp1Y05=1;	
+		Comp1FreControl=1;
+	}		
+	else 
+	{
+		Comp1Y05=0; 
+		Comp1FreControl=0;
+	}
+
+	
+	if(Comp[1]==1)//压缩机2
+	{
+		Comp2Y06=1;
+		Comp2FreControl=1;
+	}		
+  else 
+	{
+		Comp2Y06=0;
+		Comp2FreControl=0;	
+	}
+		
+
+		//四通阀 
+		if(FourValveSet==0)//单系统
+		{
+				if((Four[0]==1)||(Four[1]==1))Four1Y02=1;		else Four1Y02=0; 		//四通阀1
+		}
+		else 
+		{
+				if(Four[0]==1)Four1Y02=1;		else Four1Y02=0; 		//四通阀1
+				if(Four[1]==1)Four2Y03=1;		else Four2Y03=0; 		//四通阀2		
+		}
+
+		//20260615 PSC316 outdoor fan type mapping
+		Fan1Y03 = 0;
+		Fan3Y07 = 0;
+		Fan2HighY04 = 0;
+		if(FanOpenSet || FanOpenSet2)
+		{
+			switch(OutdoorFanTypeSet)
+			{
+				case 0: /* one two-speed fan: Y03 low, Y04 high */
+					if(FanOpenSet2) { Fan1Y03 = 0; Fan2HighY04 = 1; }
+					else { Fan1Y03 = FanOpenSet; Fan2HighY04 = 0; }
+					break;
+				case 1: /* two fixed-speed fans */
+					Fan1Y03 = FanOpenSet;
+					Fan3Y07 = FanOpenSet2;
+					break;
+				case 2: /* one VFD fan */
+					Fan1Y03 = FanOpenSet;
+					Fan3Y07 = 0;
+					FanOpenSet2 = 0;
+					break;
+				case 3: /* one fixed fan + one two-speed fan */
+					Fan1Y03 = FanOpenSet;
+					if(FanOpenSet2) Fan3Y07 = 1;
+					if(FanOpenSet2 && (OutdoorFanStage >= 4)) { Fan3Y07 = 0; Fan2HighY04 = 1; }
+					break;
+				case 4: /* one VFD fan + one fixed fan */
+					Fan1Y03 = FanOpenSet;
+					Fan3Y07 = FanOpenSet2;
+					break;
+				default:
+					Fan1Y03 = FanOpenSet;
+					Fan3Y07 = FanOpenSet2;
+					break;
+			}
+		}
+		OutdoorProtectOutputLimit();
+//		if(FanTypeSet==0)//单系统
+//		{
+//			if(Fan1OverErr==1) {Fan[0]=0;Fan[1]=0;}
+//			if((Fan[0]==1)||(Fan[1]==1))
+//			{		
+//				//高压控制冷凝风机启停 20220301
+//				if(SendtoModule==3 && FanType==0)	//单冷型恒温恒湿，冷凝风机定频
+//				{
+//					if(HighPressDisp1 < FanClosePressure-100)	{Fan1Y03=0;FanOpenSet=0;}
+//					else if(HighPressDisp1 > FanOpenPressure)	{Fan1Y03=1;FanOpenSet=1;}
+//				}
+//				else
+//				{
+//					Fan1Y03  =1;
+//					FanOpenSet=1;					
+//				}
+//				
+//			}
+//			else 
+//			{
+//				Fan1Y03  =0; //A冷凝风机1
+//				FanOpenSet=0;
+//			}
+//			Fan3Y07  =0;
+//		}
+//		else
+//		{
+//			if(Fan1OverErr==1) {Fan[0]=0;}
+//			if(Fan2OverErr==1) {Fan[1]=0;}
+//			if(Fan[0]==1)
+//			{			
+//				//高压控制冷凝风机启停 20220301
+//				if(SendtoModule==3 && FanType==0)	//单冷型恒温恒湿，定频
+//				{
+//					if(HighPressDisp1 < FanClosePressure-100)	{Fan1Y03=0;FanOpenSet=0;}
+//					else if(HighPressDisp1 > FanOpenPressure)	{Fan1Y03=1;FanOpenSet=1;}
+//				}
+//				else
+//				{
+//					Fan1Y03  =1;
+//					FanOpenSet=1;					
+//				}
+//				
+//			}
+//			else
+//			{
+//				Fan1Y03  =0; //A冷凝风机1	
+//				FanOpenSet=0;
+//			}
+//			if(Fan[1]==1)
+//			{				
+//				//高压控制冷凝风机启停 20220301
+//				if(SendtoModule==3 && FanType==0)	//单冷型恒温恒湿，定频
+//				{
+//					if(HighPressDisp2 < FanClosePressure-100)	{Fan3Y07=0;FanOpenSet2=0;}
+//					else if(HighPressDisp2 > FanOpenPressure)	{Fan3Y07=1;FanOpenSet2=1;}
+//				}
+//				else
+//				{
+//					Fan3Y07  =1;
+//					FanOpenSet2=1;					
+//				}
+//			}
+//			else
+//			{
+//				Fan3Y07  =0; //B冷凝风机1
+//				FanOpenSet2=0;
+//			}
+//		}		
+	
+}
+

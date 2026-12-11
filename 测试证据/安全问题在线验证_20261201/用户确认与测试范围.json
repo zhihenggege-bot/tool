@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-01",
+  "authorization": "开始测试吧",
+  "load_isolation_confirmation": "动力负载全部断开，只测继电器／指示灯",
+  "scope": [
+    "S02化霜补开最低停机",
+    "S04含316两路低压及330湿度/风速风压",
+    "S05排气保护探头索引",
+    "S06跨外机化霜互斥",
+    "S07保存重启"
+  ],
+  "preserved": [
+    "S01仅保留暂不处理",
+    "S03仅记录待定"
+  ],
+  "firmware_changes_authorized_in_this_round": true,
+  "firmware_changes_scope": "在线取证后授权S05两处索引修复及烧录，随后单独授权S02/S04修复及烧录在线测试；S06保留暂不修改",
+  "flash_executed": true,
+  "flash_scope": "先S05两台316，随后S02/S04三块板更新为330 V10.84、两台316 V12.60",
+  "subsequent_user_decisions": [
+    {
+      "date": "2026-12-01",
+      "item": "S06",
+      "instruction": "S06 记录问题 暂不修改！",
+      "status": "已在线复现，保留问题，暂不修改",
+      "retain_evidence": true,
+      "firmware_fix_authorized": false
+    },
+    {
+      "date": "2026-12-01",
+      "item": "S05",
+      "instruction": "确定吗？ 确定的话只针对S05修改源码",
+      "status": "仅两处源码索引已修复，全量编译及102项ARM断言通过；尚未烧录及板上复测",
+      "firmware_fix_authorized": true,
+      "flash_authorized_in_this_change": false
+    },
+    {
+      "date": "2026-12-01",
+      "item": "S05",
+      "instruction": "烧录在线验证！",
+      "status": "两台316烧录读回通过，四路12项在线输入模拟完成；首次602短时清零保留复核",
+      "flash_authorized_in_this_change": true,
+      "flashed_330": false,
+      "physical_inputs_restored": true
+    },
+    {
+      "date": "2026-12-01",
+      "item": "S02/S04",
+      "instruction": "认真查找原因并修复代码+板上在线测试！",
+      "firmware_fix_authorized": true,
+      "flash_authorized_in_this_change": true,
+      "versions": {
+        "330": "10.84",
+        "316": "12.60"
+      },
+      "S06_preserved_without_fix": true,
+      "evidence_directory": "../S02_S04修复_V1084_V1260_20261201",
+      "status": "修复及三板烧录完成，本轮S02两路、S04六项330/四路316/一项运行停机链通过；正常停机、参数恢复与保存完成"
+    }
+  ],
+  "factory_IO_mode_used": false,
+  "methods": [
+    "330正常Modbus参数与手动化霜命令",
+    "部分用例由SWD模拟原始ADC/NTC采样",
+    "后续加载用例保留现有物理输入并降低探针流量",
+    "S06计划通过UART5接收器屏蔽模拟通讯异常，恢复原寄存器",
+    "ST-Link复位与用户实际断电分别标记"
+  ]
+}

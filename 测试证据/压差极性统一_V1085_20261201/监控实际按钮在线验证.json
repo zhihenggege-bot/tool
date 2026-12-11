@@ -1,0 +1,93 @@
+{
+  "started": 1796113256.8658822,
+  "scope": "Live Tk polarity buttons on stopped330: normal Modbus only, restore settings.",
+  "writes": [
+    {
+      "at": 1796113262.7541628,
+      "slave": 1,
+      "address": 397,
+      "value": 0
+    },
+    {
+      "at": 1796113263.5216784,
+      "slave": 1,
+      "address": 397,
+      "value": 1
+    },
+    {
+      "at": 1796113267.331198,
+      "slave": 1,
+      "address": 396,
+      "value": 0
+    },
+    {
+      "at": 1796113268.5562005,
+      "slave": 1,
+      "address": 396,
+      "value": 1
+    }
+  ],
+  "cases": [
+    {
+      "address": 397,
+      "repeat": 1,
+      "before": 1,
+      "after": 0,
+      "input_address": 1363,
+      "input_value": 0,
+      "displayed_polarity": "0 · 反相/常闭断开报警",
+      "confirmed_faults": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "address": 397,
+      "repeat": 2,
+      "before": 0,
+      "after": 1,
+      "input_address": 1363,
+      "input_value": 1,
+      "displayed_polarity": "1 · 正相/常开闭合报警",
+      "confirmed_faults": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "address": 396,
+      "repeat": 1,
+      "before": 1,
+      "after": 0,
+      "input_address": 1362,
+      "input_value": 0,
+      "displayed_polarity": "0 · 反相/常闭断开报警",
+      "confirmed_faults": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "address": 396,
+      "repeat": 2,
+      "before": 0,
+      "after": 1,
+      "input_address": 1362,
+      "input_value": 1,
+      "displayed_polarity": "1 · 正相/常开闭合报警",
+      "confirmed_faults": [
+        0,
+        0
+      ],
+      "passed": true
+    }
+  ],
+  "dialogs": [],
+  "passed": true,
+  "restored": true,
+  "finished": 1796113272.361856,
+  "tk_errors": []
+}

@@ -1,0 +1,86 @@
+--- PSC330RK-V10-内机/User/UserHead/User.h before
++++ PSC330RK-V10-内机/User/UserHead/User.h after
+@@ -84,6 +84,7 @@
+ void CompAction(void);
+ void CompTimingAction(void);
+ void CompCancelPendingStarts(void);
++void CompCancelExcessPendingStarts(unsigned int target);
+ unsigned char IndoorCompPrepareRequested(unsigned int module,unsigned int comp);
+ void CompNormalStopAction(void);
+ void System_Real(void);
+@@ -1673,7 +1674,7 @@
+ #define PSC330_VERSION_MODEL        330
+ #define PSC330_VERSION_MAJOR        10
+ #define PSC316_BUS_BAUD               19200
+-#define PSC330_VERSION_MINOR        85
++#define PSC330_VERSION_MINOR        86
+ #define PSC330_VERSION_YEAR         2026
+ #define PSC330_VERSION_MONTH        12
+ #define PSC330_VERSION_DAY          1
+--- PSC330RK-V10-内机/User/UserSrc/CompAction.c before
++++ PSC330RK-V10-内机/User/UserSrc/CompAction.c after
+@@ -352,6 +352,43 @@
+     else UnitWriteStatus[m].CompControl[c]=1;
+ }
+ 
++/* V10.86: reconcile only not-yet-running normal PID starts. Running
++   and defrost circuits retain their requests and original minimum-run logic.
++   Keep the existing candidate order when only part of the pending capacity
++   is still needed. Do not turn Z=0 into a withdrawal (caller filters it). */
++void CompCancelExcessPendingStarts(unsigned int target)
++{
++    unsigned int module, comp, running = 0, remaining;
++    if(SysStep != 2)return;
++    for(module=1;(module<ModuleNumSet)&&(module<=4);module++)
++    {
++        if(UnitCommErr[module])continue;
++        for(comp=0;comp<2;comp++)
++        {
++            if(CompIsRunningStatus(module,comp) ||
++               UnitReadStatus[module].CompStatus[comp]==4)running++;
++        }
++    }
++    remaining = (target > running) ? target - running : 0;
++    for(module=1;(module<ModuleNumSet)&&(module<=4);module++)
++    {
++        /* A missing peer is not evidence that its compressor is stopped. */
++        if(UnitCommErr[module] || OutdoorIsDefrosting(module))continue;
++        for(comp=0;comp<2;comp++)
++        {
++            if(CompIsRunningStatus(module,comp) ||
++               UnitReadStatus[module].CompStatus[comp]==4)continue;
++            if(!UnitWriteStatus[module].CompControl[comp])continue;
++            if(remaining){remaining--;continue;}
++            UnitWriteStatus[module].CompControl[comp]=0;
++            UnitWriteStatus[module].CompVVFfre[comp]=0;
++            CompPrepareMask[module] &= (unsigned char)~(1U<<comp);
++            CompStartTracked[module][comp]=0;
++            CompStartConfirmed[module][comp]=0;
++        }
++    }
++}
++
+ static unsigned char CompCanUnload(unsigned int module, unsigned int comp)
+ {
+ 	unsigned int minRunSeconds = (MinRunTimeSet > SPEC_COMP_MIN_RUN_SECONDS) ?
+--- PSC330RK-V10-内机/User/UserSrc/NergryAdjust.c before
++++ PSC330RK-V10-内机/User/UserSrc/NergryAdjust.c after
+@@ -830,11 +830,16 @@
+ 	keepOne = (mode == MODE_COOL) && ReheatEnableSet && (ReheatModeSet != OUTPUT_NONE);
+ 	if(zsign > 0)
+ 	{
+-		if((n1000 <= 0) && (maxComp > 0))target = 1;
+-		else target = IndoorCompTargetFromN(n1000, maxComp, keepOne);
++		/* V10.86: a positive fractional delta must not manufacture one
++		   compressor at N=0. Only configured reheat retains its minimum. */
++		target = IndoorCompTargetFromN(n1000, maxComp, keepOne);
+ 	}
+ 	else if(zsign < 0) target = IndoorCompTargetDn   (n1000, maxComp, keepOne);
+ 	else target = IndoorRunningCompNum(); /* Z=0 holds actual count, including N=0 with reheat. */
++	/* A new PID decision can withdraw unused startup capacity before
++	   CompRequestPending() blocks normal load/unload scheduling.
++	   Z=0 keeps an existing preparation; it is not a new unload order. */
++	if(zsign != 0)CompCancelExcessPendingStarts(target);
+ 	CompNumSet = target;
+ 	CompNumCur = IndoorRunningCompNum();
+ 	if(zsign == 0)SystemNengry = 0;

@@ -1,0 +1,11 @@
+{
+  "started": 1796113178.1109607,
+  "scope": "Live Tk polarity buttons on stopped330: normal Modbus only, restore settings.",
+  "writes": [],
+  "cases": [],
+  "dialogs": [],
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\monitor_pressure_buttons_v1085_20261201.py\", line 43, in main\n    wait('real GUI connected and version read',lambda:ui.values.get(2624)==85 and\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\monitor_pressure_buttons_v1085_20261201.py\", line 39, in wait\n    assert time.monotonic()<end,(label,'timeout',ui.status_var.get())\n           ^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('real GUI connected and version read', 'timeout', '首次全量同步失败，将自动重试: main thread is not in main loop')\n",
+  "finished": 1796113206.360074,
+  "tk_errors": []
+}

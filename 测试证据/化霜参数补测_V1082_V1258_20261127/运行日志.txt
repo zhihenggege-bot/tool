@@ -1,0 +1,39 @@
+DEFROST baseline 2026-11-27T09:43:47.940+08:00 owner 0 step 0 [(4, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 155], [0, 0]), (1, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 158], [0, 0])]
+MARK heat settings propagated
+DEFROST unit1 first heat compressor 2026-11-27T09:44:12.963+08:00 owner 0 step 1 [(4, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 80], [0, 0]), (1, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 80], [0, 0])]
+DEFROST unit1 first heat compressor 2026-11-27T09:44:37.983+08:00 owner 0 step 1 [(4, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 80], [0, 0]), (1, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 80], [0, 0])]
+DEFROST unit1 first heat compressor 2026-11-27T09:45:03.089+08:00 owner 0 step 1 [(4, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 80], [0, 0]), (1, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 80], [0, 0])]
+DEFROST unit1 first heat compressor 2026-11-27T09:45:28.193+08:00 owner 0 step 1 [(4, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 80], [0, 0]), (1, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 80], [0, 0])]
+DEFROST unit1 first heat compressor 2026-11-27T09:45:53.263+08:00 owner 0 step 1 [(4, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 80], [0, 0]), (1, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 80], [0, 0])]
+DEFROST unit1 first heat compressor 2026-11-27T09:46:18.295+08:00 owner 0 step 1 [(4, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 80], [0, 0]), (1, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 80], [0, 0])]
+DEFROST unit1 first heat compressor 2026-11-27T09:46:43.391+08:00 owner 0 step 2 [(4, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 80], [0, 0]), (1, [0, 0, 1, 1, 0, 0, 0, 0], [0, 0, 80], [0, 0])]
+MARK unit1 first heat compressor
+MARK manual partner initial outputs
+MARK manual command consumed
+DEFROST manual unit1 active 2026-11-27T09:47:08.422+08:00 owner 0 step 2 [(4, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 80], [0, 0]), (1, [1, 0, 1, 1, 0, 0, 0, 0], [0, 0, 80], [24, 0])]
+DEFROST cleanup normalstop all outputs off 2026-11-27T09:47:33.520+08:00 owner 0 step 3 [(4, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 80], [0, 0]), (1, [1, 0, 1, 1, 1, 0, 0, 0], [0, 0, 80], [49, 0])]
+DEFROST cleanup normalstop all outputs off 2026-11-27T09:47:58.564+08:00 owner 0 step 3 [(4, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 80], [0, 0]), (1, [1, 0, 1, 1, 1, 0, 0, 0], [0, 0, 80], [74, 0])]
+DEFROST cleanup normalstop all outputs off 2026-11-27T09:48:23.584+08:00 owner 0 step 3 [(4, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 80], [0, 0]), (1, [1, 0, 1, 1, 1, 0, 0, 0], [0, 0, 80], [99, 0])]
+DEFROST cleanup normalstop all outputs off 2026-11-27T09:48:48.671+08:00 owner 0 step 3 [(4, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 80], [0, 0]), (1, [1, 0, 1, 1, 1, 0, 0, 0], [0, 0, 80], [124, 0])]
+DEFROST cleanup normalstop all outputs off 2026-11-27T09:49:13.784+08:00 owner 0 step 3 [(4, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 80], [0, 0]), (1, [1, 0, 1, 1, 1, 0, 0, 0], [0, 0, 80], [149, 0])]
+DEFROST cleanup normalstop all outputs off 2026-11-27T09:49:38.852+08:00 owner 0 step 3 [(4, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 80], [0, 0]), (1, [1, 0, 1, 1, 1, 0, 0, 0], [0, 0, 80], [174, 0])]
+DEFROST cleanup normalstop all outputs off 2026-11-27T09:50:03.903+08:00 owner 0 step 3 [(4, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 80], [0, 0]), (1, [0, 0, 0, 1, 0, 0, 0, 0], [0, 0, 80], [180, 0])]
+DEFROST cleanup normalstop all outputs off 2026-11-27T09:50:28.984+08:00 owner 0 step 3 [(4, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 80], [0, 0]), (1, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 80], [180, 0])]
+DEFROST cleanup normalstop all outputs off 2026-11-27T09:50:54.072+08:00 owner 0 step 3 [(4, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 80], [0, 0]), (1, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 80], [180, 0])]
+DEFROST cleanup normalstop all outputs off 2026-11-27T09:51:19.154+08:00 owner 0 step 3 [(4, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 80], [0, 0]), (1, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 80], [180, 0])]
+DEFROST cleanup normalstop all outputs off 2026-11-27T09:51:44.246+08:00 owner 0 step 4 [(4, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 80], [0, 0]), (1, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 80], [180, 0])]
+MARK cleanup normalstop all outputs off
+MARK real inputs restored stopped
+Traceback (most recent call last):
+  File "D:\Companty\WEll thinker\F\code\tools\board_defrost_supplement_20261127.py", line 320, in <module>
+    b=Bench()
+              
+  File "D:\Companty\WEll thinker\F\code\tools\board_defrost_supplement_20261127.py", line 314, in main
+    
+  File "D:\Companty\WEll thinker\F\code\tools\board_defrost_supplement_20261127.py", line 220, in run
+    # Manual: start while only one circuit is loaded, capture partner30s.
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Companty\WEll thinker\F\code\tools\board_defrost_supplement_20261127.py", line 176, in wait
+    z=self.sample(label)
+           ^^^^^^^^^^^^^^
+AssertionError: ('timeout', 'manual unit1 active')

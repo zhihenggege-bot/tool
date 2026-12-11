@@ -1,0 +1,670 @@
+{
+  "passed": true,
+  "serial_opened": false,
+  "checks": [
+    {
+      "name": "four unit output sections reachable",
+      "passed": true
+    },
+    {
+      "name": "unit1/Y00 buttons write exactaddress",
+      "passed": true
+    },
+    {
+      "name": "unit1/Y00 feedback uses actualmirror",
+      "passed": true
+    },
+    {
+      "name": "unit1/Y00 stale zero never shows OFF",
+      "passed": true
+    },
+    {
+      "name": "unit1/Y00 older firmware no falsevalidity",
+      "passed": true
+    },
+    {
+      "name": "unit1/Y00 offline feedback invalid",
+      "passed": true
+    },
+    {
+      "name": "unit1/Y01 buttons write exactaddress",
+      "passed": true
+    },
+    {
+      "name": "unit1/Y01 feedback uses actualmirror",
+      "passed": true
+    },
+    {
+      "name": "unit1/Y01 stale zero never shows OFF",
+      "passed": true
+    },
+    {
+      "name": "unit1/Y01 older firmware no falsevalidity",
+      "passed": true
+    },
+    {
+      "name": "unit1/Y01 offline feedback invalid",
+      "passed": true
+    },
+    {
+      "name": "unit1/Y02 buttons write exactaddress",
+      "passed": true
+    },
+    {
+      "name": "unit1/Y02 feedback uses actualmirror",
+      "passed": true
+    },
+    {
+      "name": "unit1/Y02 stale zero never shows OFF",
+      "passed": true
+    },
+    {
+      "name": "unit1/Y02 older firmware no falsevalidity",
+      "passed": true
+    },
+    {
+      "name": "unit1/Y02 offline feedback invalid",
+      "passed": true
+    },
+    {
+      "name": "unit1/Y03 buttons write exactaddress",
+      "passed": true
+    },
+    {
+      "name": "unit1/Y03 feedback uses actualmirror",
+      "passed": true
+    },
+    {
+      "name": "unit1/Y03 stale zero never shows OFF",
+      "passed": true
+    },
+    {
+      "name": "unit1/Y03 older firmware no falsevalidity",
+      "passed": true
+    },
+    {
+      "name": "unit1/Y03 offline feedback invalid",
+      "passed": true
+    },
+    {
+      "name": "unit1/Y04 buttons write exactaddress",
+      "passed": true
+    },
+    {
+      "name": "unit1/Y04 feedback uses actualmirror",
+      "passed": true
+    },
+    {
+      "name": "unit1/Y04 stale zero never shows OFF",
+      "passed": true
+    },
+    {
+      "name": "unit1/Y04 older firmware no falsevalidity",
+      "passed": true
+    },
+    {
+      "name": "unit1/Y04 offline feedback invalid",
+      "passed": true
+    },
+    {
+      "name": "unit1/Y05 buttons write exactaddress",
+      "passed": true
+    },
+    {
+      "name": "unit1/Y05 feedback uses actualmirror",
+      "passed": true
+    },
+    {
+      "name": "unit1/Y05 stale zero never shows OFF",
+      "passed": true
+    },
+    {
+      "name": "unit1/Y05 older firmware no falsevalidity",
+      "passed": true
+    },
+    {
+      "name": "unit1/Y05 offline feedback invalid",
+      "passed": true
+    },
+    {
+      "name": "unit1/Y06 buttons write exactaddress",
+      "passed": true
+    },
+    {
+      "name": "unit1/Y06 feedback uses actualmirror",
+      "passed": true
+    },
+    {
+      "name": "unit1/Y06 stale zero never shows OFF",
+      "passed": true
+    },
+    {
+      "name": "unit1/Y06 older firmware no falsevalidity",
+      "passed": true
+    },
+    {
+      "name": "unit1/Y06 offline feedback invalid",
+      "passed": true
+    },
+    {
+      "name": "unit1/Y07 buttons write exactaddress",
+      "passed": true
+    },
+    {
+      "name": "unit1/Y07 feedback uses actualmirror",
+      "passed": true
+    },
+    {
+      "name": "unit1/Y07 stale zero never shows OFF",
+      "passed": true
+    },
+    {
+      "name": "unit1/Y07 older firmware no falsevalidity",
+      "passed": true
+    },
+    {
+      "name": "unit1/Y07 offline feedback invalid",
+      "passed": true
+    },
+    {
+      "name": "unit2/Y00 buttons write exactaddress",
+      "passed": true
+    },
+    {
+      "name": "unit2/Y00 feedback uses actualmirror",
+      "passed": true
+    },
+    {
+      "name": "unit2/Y00 stale zero never shows OFF",
+      "passed": true
+    },
+    {
+      "name": "unit2/Y00 older firmware no falsevalidity",
+      "passed": true
+    },
+    {
+      "name": "unit2/Y00 offline feedback invalid",
+      "passed": true
+    },
+    {
+      "name": "unit2/Y01 buttons write exactaddress",
+      "passed": true
+    },
+    {
+      "name": "unit2/Y01 feedback uses actualmirror",
+      "passed": true
+    },
+    {
+      "name": "unit2/Y01 stale zero never shows OFF",
+      "passed": true
+    },
+    {
+      "name": "unit2/Y01 older firmware no falsevalidity",
+      "passed": true
+    },
+    {
+      "name": "unit2/Y01 offline feedback invalid",
+      "passed": true
+    },
+    {
+      "name": "unit2/Y02 buttons write exactaddress",
+      "passed": true
+    },
+    {
+      "name": "unit2/Y02 feedback uses actualmirror",
+      "passed": true
+    },
+    {
+      "name": "unit2/Y02 stale zero never shows OFF",
+      "passed": true
+    },
+    {
+      "name": "unit2/Y02 older firmware no falsevalidity",
+      "passed": true
+    },
+    {
+      "name": "unit2/Y02 offline feedback invalid",
+      "passed": true
+    },
+    {
+      "name": "unit2/Y03 buttons write exactaddress",
+      "passed": true
+    },
+    {
+      "name": "unit2/Y03 feedback uses actualmirror",
+      "passed": true
+    },
+    {
+      "name": "unit2/Y03 stale zero never shows OFF",
+      "passed": true
+    },
+    {
+      "name": "unit2/Y03 older firmware no falsevalidity",
+      "passed": true
+    },
+    {
+      "name": "unit2/Y03 offline feedback invalid",
+      "passed": true
+    },
+    {
+      "name": "unit2/Y04 buttons write exactaddress",
+      "passed": true
+    },
+    {
+      "name": "unit2/Y04 feedback uses actualmirror",
+      "passed": true
+    },
+    {
+      "name": "unit2/Y04 stale zero never shows OFF",
+      "passed": true
+    },
+    {
+      "name": "unit2/Y04 older firmware no falsevalidity",
+      "passed": true
+    },
+    {
+      "name": "unit2/Y04 offline feedback invalid",
+      "passed": true
+    },
+    {
+      "name": "unit2/Y05 buttons write exactaddress",
+      "passed": true
+    },
+    {
+      "name": "unit2/Y05 feedback uses actualmirror",
+      "passed": true
+    },
+    {
+      "name": "unit2/Y05 stale zero never shows OFF",
+      "passed": true
+    },
+    {
+      "name": "unit2/Y05 older firmware no falsevalidity",
+      "passed": true
+    },
+    {
+      "name": "unit2/Y05 offline feedback invalid",
+      "passed": true
+    },
+    {
+      "name": "unit2/Y06 buttons write exactaddress",
+      "passed": true
+    },
+    {
+      "name": "unit2/Y06 feedback uses actualmirror",
+      "passed": true
+    },
+    {
+      "name": "unit2/Y06 stale zero never shows OFF",
+      "passed": true
+    },
+    {
+      "name": "unit2/Y06 older firmware no falsevalidity",
+      "passed": true
+    },
+    {
+      "name": "unit2/Y06 offline feedback invalid",
+      "passed": true
+    },
+    {
+      "name": "unit2/Y07 buttons write exactaddress",
+      "passed": true
+    },
+    {
+      "name": "unit2/Y07 feedback uses actualmirror",
+      "passed": true
+    },
+    {
+      "name": "unit2/Y07 stale zero never shows OFF",
+      "passed": true
+    },
+    {
+      "name": "unit2/Y07 older firmware no falsevalidity",
+      "passed": true
+    },
+    {
+      "name": "unit2/Y07 offline feedback invalid",
+      "passed": true
+    },
+    {
+      "name": "unit3/Y00 buttons write exactaddress",
+      "passed": true
+    },
+    {
+      "name": "unit3/Y00 feedback uses actualmirror",
+      "passed": true
+    },
+    {
+      "name": "unit3/Y00 stale zero never shows OFF",
+      "passed": true
+    },
+    {
+      "name": "unit3/Y00 older firmware no falsevalidity",
+      "passed": true
+    },
+    {
+      "name": "unit3/Y00 offline feedback invalid",
+      "passed": true
+    },
+    {
+      "name": "unit3/Y01 buttons write exactaddress",
+      "passed": true
+    },
+    {
+      "name": "unit3/Y01 feedback uses actualmirror",
+      "passed": true
+    },
+    {
+      "name": "unit3/Y01 stale zero never shows OFF",
+      "passed": true
+    },
+    {
+      "name": "unit3/Y01 older firmware no falsevalidity",
+      "passed": true
+    },
+    {
+      "name": "unit3/Y01 offline feedback invalid",
+      "passed": true
+    },
+    {
+      "name": "unit3/Y02 buttons write exactaddress",
+      "passed": true
+    },
+    {
+      "name": "unit3/Y02 feedback uses actualmirror",
+      "passed": true
+    },
+    {
+      "name": "unit3/Y02 stale zero never shows OFF",
+      "passed": true
+    },
+    {
+      "name": "unit3/Y02 older firmware no falsevalidity",
+      "passed": true
+    },
+    {
+      "name": "unit3/Y02 offline feedback invalid",
+      "passed": true
+    },
+    {
+      "name": "unit3/Y03 buttons write exactaddress",
+      "passed": true
+    },
+    {
+      "name": "unit3/Y03 feedback uses actualmirror",
+      "passed": true
+    },
+    {
+      "name": "unit3/Y03 stale zero never shows OFF",
+      "passed": true
+    },
+    {
+      "name": "unit3/Y03 older firmware no falsevalidity",
+      "passed": true
+    },
+    {
+      "name": "unit3/Y03 offline feedback invalid",
+      "passed": true
+    },
+    {
+      "name": "unit3/Y04 buttons write exactaddress",
+      "passed": true
+    },
+    {
+      "name": "unit3/Y04 feedback uses actualmirror",
+      "passed": true
+    },
+    {
+      "name": "unit3/Y04 stale zero never shows OFF",
+      "passed": true
+    },
+    {
+      "name": "unit3/Y04 older firmware no falsevalidity",
+      "passed": true
+    },
+    {
+      "name": "unit3/Y04 offline feedback invalid",
+      "passed": true
+    },
+    {
+      "name": "unit3/Y05 buttons write exactaddress",
+      "passed": true
+    },
+    {
+      "name": "unit3/Y05 feedback uses actualmirror",
+      "passed": true
+    },
+    {
+      "name": "unit3/Y05 stale zero never shows OFF",
+      "passed": true
+    },
+    {
+      "name": "unit3/Y05 older firmware no falsevalidity",
+      "passed": true
+    },
+    {
+      "name": "unit3/Y05 offline feedback invalid",
+      "passed": true
+    },
+    {
+      "name": "unit3/Y06 buttons write exactaddress",
+      "passed": true
+    },
+    {
+      "name": "unit3/Y06 feedback uses actualmirror",
+      "passed": true
+    },
+    {
+      "name": "unit3/Y06 stale zero never shows OFF",
+      "passed": true
+    },
+    {
+      "name": "unit3/Y06 older firmware no falsevalidity",
+      "passed": true
+    },
+    {
+      "name": "unit3/Y06 offline feedback invalid",
+      "passed": true
+    },
+    {
+      "name": "unit3/Y07 buttons write exactaddress",
+      "passed": true
+    },
+    {
+      "name": "unit3/Y07 feedback uses actualmirror",
+      "passed": true
+    },
+    {
+      "name": "unit3/Y07 stale zero never shows OFF",
+      "passed": true
+    },
+    {
+      "name": "unit3/Y07 older firmware no falsevalidity",
+      "passed": true
+    },
+    {
+      "name": "unit3/Y07 offline feedback invalid",
+      "passed": true
+    },
+    {
+      "name": "unit4/Y00 buttons write exactaddress",
+      "passed": true
+    },
+    {
+      "name": "unit4/Y00 feedback uses actualmirror",
+      "passed": true
+    },
+    {
+      "name": "unit4/Y00 stale zero never shows OFF",
+      "passed": true
+    },
+    {
+      "name": "unit4/Y00 older firmware no falsevalidity",
+      "passed": true
+    },
+    {
+      "name": "unit4/Y00 offline feedback invalid",
+      "passed": true
+    },
+    {
+      "name": "unit4/Y01 buttons write exactaddress",
+      "passed": true
+    },
+    {
+      "name": "unit4/Y01 feedback uses actualmirror",
+      "passed": true
+    },
+    {
+      "name": "unit4/Y01 stale zero never shows OFF",
+      "passed": true
+    },
+    {
+      "name": "unit4/Y01 older firmware no falsevalidity",
+      "passed": true
+    },
+    {
+      "name": "unit4/Y01 offline feedback invalid",
+      "passed": true
+    },
+    {
+      "name": "unit4/Y02 buttons write exactaddress",
+      "passed": true
+    },
+    {
+      "name": "unit4/Y02 feedback uses actualmirror",
+      "passed": true
+    },
+    {
+      "name": "unit4/Y02 stale zero never shows OFF",
+      "passed": true
+    },
+    {
+      "name": "unit4/Y02 older firmware no falsevalidity",
+      "passed": true
+    },
+    {
+      "name": "unit4/Y02 offline feedback invalid",
+      "passed": true
+    },
+    {
+      "name": "unit4/Y03 buttons write exactaddress",
+      "passed": true
+    },
+    {
+      "name": "unit4/Y03 feedback uses actualmirror",
+      "passed": true
+    },
+    {
+      "name": "unit4/Y03 stale zero never shows OFF",
+      "passed": true
+    },
+    {
+      "name": "unit4/Y03 older firmware no falsevalidity",
+      "passed": true
+    },
+    {
+      "name": "unit4/Y03 offline feedback invalid",
+      "passed": true
+    },
+    {
+      "name": "unit4/Y04 buttons write exactaddress",
+      "passed": true
+    },
+    {
+      "name": "unit4/Y04 feedback uses actualmirror",
+      "passed": true
+    },
+    {
+      "name": "unit4/Y04 stale zero never shows OFF",
+      "passed": true
+    },
+    {
+      "name": "unit4/Y04 older firmware no falsevalidity",
+      "passed": true
+    },
+    {
+      "name": "unit4/Y04 offline feedback invalid",
+      "passed": true
+    },
+    {
+      "name": "unit4/Y05 buttons write exactaddress",
+      "passed": true
+    },
+    {
+      "name": "unit4/Y05 feedback uses actualmirror",
+      "passed": true
+    },
+    {
+      "name": "unit4/Y05 stale zero never shows OFF",
+      "passed": true
+    },
+    {
+      "name": "unit4/Y05 older firmware no falsevalidity",
+      "passed": true
+    },
+    {
+      "name": "unit4/Y05 offline feedback invalid",
+      "passed": true
+    },
+    {
+      "name": "unit4/Y06 buttons write exactaddress",
+      "passed": true
+    },
+    {
+      "name": "unit4/Y06 feedback uses actualmirror",
+      "passed": true
+    },
+    {
+      "name": "unit4/Y06 stale zero never shows OFF",
+      "passed": true
+    },
+    {
+      "name": "unit4/Y06 older firmware no falsevalidity",
+      "passed": true
+    },
+    {
+      "name": "unit4/Y06 offline feedback invalid",
+      "passed": true
+    },
+    {
+      "name": "unit4/Y07 buttons write exactaddress",
+      "passed": true
+    },
+    {
+      "name": "unit4/Y07 feedback uses actualmirror",
+      "passed": true
+    },
+    {
+      "name": "unit4/Y07 stale zero never shows OFF",
+      "passed": true
+    },
+    {
+      "name": "unit4/Y07 older firmware no falsevalidity",
+      "passed": true
+    },
+    {
+      "name": "unit4/Y07 offline feedback invalid",
+      "passed": true
+    },
+    {
+      "name": "poll all16 commands and4 validity",
+      "passed": true
+    },
+    {
+      "name": "register catalog all16 0/1 writable",
+      "passed": true
+    },
+    {
+      "name": "current poll validity excludes cached failed IO {1740}",
+      "passed": true
+    },
+    {
+      "name": "current poll validity excludes cached failed IO {2908}",
+      "passed": true
+    },
+    {
+      "name": "current poll validity excludes cached failed IO set()",
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "source_changed": [
+    "PSC316RK-V12-外机/WELLTHINKER/User/User.h",
+    "PSC316RK-V12-外机/WELLTHINKER/User/UserAction.c"
+  ],
+  "316_remaining_truncated_fan_clock_reads": 0,
+  "330_unchanged": true,
+  "fixed_RAM_growth_bytes": 20,
+  "built_production": true,
+  "flashed": false,
+  "scope": "Fan minimum run/stop/action time stamps; parameters/algorithms unchanged"
+}

@@ -1,0 +1,34 @@
+{
+  "unchanged_source": true,
+  "fourway_start_request": [
+    {
+      "elapsed_ms": 29001,
+      "setting_s": 30,
+      "request": [
+        1,
+        1
+      ],
+      "scope": "isolated ModuleCompAction request, downstream final GPIO gating not executed"
+    }
+  ],
+  "minimum_stop_counter": {
+    "elapsed_ms": 119001,
+    "counter_s": 120,
+    "scope": "counter only; does not establish actual early startup through330/EEV/fan gates"
+  },
+  "source_review": {
+    "already_millisecond_clocks": [
+      "EEV到位后等待",
+      "四通阀正常停机保持",
+      "风机最低开停时间",
+      "330压机动作30秒",
+      "化霜退出60秒恢复"
+    ],
+    "not_fully_audited": [
+      "风机各温度条件保持",
+      "自动化霜分钟间隔/压机运行分钟门槛",
+      "保护检测秒计数"
+    ],
+    "limitation": "No broad claim of all timing correct or all uc1s counters defective"
+  }
+}

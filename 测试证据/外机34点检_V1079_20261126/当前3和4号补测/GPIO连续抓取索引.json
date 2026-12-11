@@ -1,0 +1,21 @@
+{
+  "started": "2026-11-26T11:16:27.204+08:00",
+  "read_only": true,
+  "boards": [
+    {
+      "board": "330",
+      "verified_bytes": 140792
+    },
+    {
+      "board": "316_WJ1",
+      "verified_bytes": 83160
+    },
+    {
+      "board": "316_WJ2",
+      "verified_bytes": 83160
+    }
+  ],
+  "samples": 0,
+  "events": [],
+  "finished": null
+}

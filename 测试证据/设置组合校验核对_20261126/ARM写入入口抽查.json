@@ -1,0 +1,97 @@
+{
+  "version": "V10.81",
+  "hardware_access": false,
+  "scope": "single parameter write-eligibility only, not new board tests or implementation changes",
+  "cases": [
+    {
+      "name": "DA7",
+      "context": {
+        "329": 3
+      },
+      "address": 336,
+      "value": 2,
+      "write_entry_allows": 1
+    },
+    {
+      "name": "DA4",
+      "context": {
+        "330": 2
+      },
+      "address": 337,
+      "value": 2,
+      "write_entry_allows": 1
+    },
+    {
+      "name": "分段主热及独立再热",
+      "context": {
+        "127": 1,
+        "128": 3,
+        "129": 0
+      },
+      "address": 332,
+      "value": 2,
+      "write_entry_allows": 1
+    },
+    {
+      "name": "热泵辅热未共用",
+      "context": {
+        "128": 1,
+        "129": 0,
+        "332": 1
+      },
+      "address": 127,
+      "value": 1,
+      "write_entry_allows": 1
+    },
+    {
+      "name": "混风前提未满足",
+      "context": {
+        "335": 0,
+        "377": 0
+      },
+      "address": 381,
+      "value": 1,
+      "write_entry_allows": 1
+    },
+    {
+      "name": "排风AO前提未满足",
+      "context": {
+        "335": 0,
+        "377": 0
+      },
+      "address": 338,
+      "value": 2,
+      "write_entry_allows": 1
+    },
+    {
+      "name": "预热PID选择分段预热",
+      "context": {
+        "333": 2
+      },
+      "address": 374,
+      "value": 1,
+      "write_entry_allows": 1
+    },
+    {
+      "name": "环境控制未全新风",
+      "context": {
+        "327": 0,
+        "38": 0
+      },
+      "address": 315,
+      "value": 1,
+      "write_entry_allows": 1
+    },
+    {
+      "name": "环境控制自动冷热切换",
+      "context": {
+        "315": 1,
+        "327": 1,
+        "38": 0
+      },
+      "address": 320,
+      "value": 1,
+      "write_entry_allows": 1
+    }
+  ]
+}

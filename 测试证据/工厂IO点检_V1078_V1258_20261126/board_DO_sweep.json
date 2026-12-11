@@ -1,0 +1,140 @@
+{
+  "started": "2026-11-26T09:45:49.810+08:00",
+  "passed": false,
+  "authorization": "动力负载全部断开，仅测继电器/指示灯",
+  "scope": "normal Modbus factory commands;read-onlySWD/GPIO;nofault stimulus/nooutput forcing",
+  "checks": [],
+  "writes": [
+    {
+      "at": "2026-11-26T09:45:55.930+08:00",
+      "address": 1300,
+      "value": 0
+    }
+  ],
+  "events": [],
+  "before": {
+    "398": [
+      0
+    ],
+    "709": [
+      0,
+      0
+    ],
+    "1300": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "819": [
+      0
+    ],
+    "2022": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "2150": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "error": "Traceback (most recent call last):\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\board_factory_io_20261126.py\", line 59, in main\n    sample('baseline');wr(1300,1);began=time.monotonic();q['gate_requested_at']=d.now();save()\n    ^^^^^^^^^^^^^^^^^^\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\board_factory_io_20261126.py\", line 41, in sample\n    assert row['faults'][10:12]==[1,1],('Sensor fault changed;retain evidence',row)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('Sensor fault changed;retain evidence', {'board': '316_WJ1', 'manual': [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], 'GPIO': [0, 0, 0, 0, 0, 0, 0, 0], 'faults': [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], 'unit_fault': 0, 'ambient_lockout': 1, 'active': 0, 'blocked': 0})\n",
+  "after": {
+    "398": [
+      0
+    ],
+    "709": [
+      0,
+      0
+    ],
+    "1300": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "819": [
+      0
+    ],
+    "2022": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "2150": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "manual_cleared": true,
+  "finished": "2026-11-26T09:46:00.976+08:00"
+}

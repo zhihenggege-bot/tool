@@ -1,0 +1,136 @@
+--- PSC330RK-V10-内机\User\modbus\modbus.c before
++++ PSC330RK-V10-内机\User\modbus\modbus.c final
+@@ -317,6 +317,8 @@
+ 	if((addr >= 450) && (addr < ParameterSaveSize))return 0;
+ 
+ 	if((addr >= HandD) && (addr <= (HandD + 18)))return HMIWriteEngineeringAreaOK(addr, value);
++    if(addr>=PSC316_DEBUG_UNIT3_BASE && addr<PSC316_DEBUG_EXT_END)
++        return SysStep==0 && HandDebug==1 && (value==0 || value==1);
+ 	/* [25-0427R-DX] outdoor EEV manual bridge block */
+ 	if((addr >= OutdoorEEVManual) && (addr < (OutdoorEEVManual + 16)))
+ 	{
+--- PSC330RK-V10-内机\User\UserHead\User.h before
++++ PSC330RK-V10-内机\User\UserHead\User.h final
+@@ -28,7 +28,7 @@
+ #include "dac.h"
+ #include "usart.h"
+ 
+-#define  ParameterSize         2892      // runtime Parameter[] size; 2000~2653 used for PSC316 diagnostics
++#define  ParameterSize         2908      // runtime Parameter[] size; 2000~2653 used for PSC316 diagnostics
+ #define  ParameterSaveSize	   500       //锟斤拷锟斤拷锟睫改ｏ拷锟斤拷锟斤拷删锟斤拷锟斤拷锟斤拷锟?00锟斤拷锟斤拷锟界保锟斤拷锟斤拷锟斤拷锟阶拷獠灰拷锟斤拷锟斤拷薷锟?
+ #define  ModuleNumMaxSet       8 		 //系统锟缴斤拷锟斤拷锟斤拷锟侥ｏ拷锟斤拷锟?
+ 
+@@ -1442,6 +1442,10 @@
+ #define HandDebugU2Y06			Parameter[1316]
+ #define HandDebugU2Y07			Parameter[1317]
+ #define PSC316_DEBUG_UNIT2_END	1317
++/* Four-unit factory DO commands; volatile RAM, never saved. */
++#define PSC316_DEBUG_UNIT3_BASE 2892
++#define PSC316_DEBUG_UNIT4_BASE 2900
++#define PSC316_DEBUG_EXT_END    2908 /* exclusive */
+ #define HandDebugAlarmMan		Parameter[HandD+18] /* [1318] */
+ #define HandDebugAlarmManAddr	1318
+ /* [25-0427R-DX] shared outdoor parameters (DX V11.05): [1319] switch,
+@@ -1660,7 +1664,7 @@
+ #define PSC330_VERSION_MODEL        330
+ #define PSC330_VERSION_MAJOR        10
+ #define PSC316_BUS_BAUD               19200
+-#define PSC330_VERSION_MINOR        78
++#define PSC330_VERSION_MINOR        79
+ #define PSC330_VERSION_YEAR         2026
+ #define PSC330_VERSION_MONTH        11
+ #define PSC330_VERSION_DAY          26
+--- PSC330RK-V10-内机\User\UserSrc\modulecontrol.c before
++++ PSC330RK-V10-内机\User\UserSrc\modulecontrol.c final
+@@ -1149,6 +1149,46 @@
+ }
+ /****************ModuleSendData*************************************************************************************/
+ //系统板发送数据（地址为0的板为系统板，一个系统只能有一个）
++/* Cabinet-only round: write command, read actual IO, then one normal
++   scheduler turn. Normal operation never enters this path. The316 10s
++   link lease and300s session stay unchanged. Readback is not command echo. */
++static unsigned char PSC316FactoryIOSend(void)
++{
++    static uint8_t wasEnabled=0, unit=1, phase=0, releaseLeft=0;
++    uint8_t enabled=(HandDebug==1 && SysStep==0), count, i;
++    uint16_t base;
++    int16_t values[10]={0};
++    count=(ModuleNumSet>1) ? ModuleNumSet-1 : 0;
++    if(count>PSC316_HMI_UNIT_NUM)count=PSC316_HMI_UNIT_NUM;
++    if(enabled && !wasEnabled){unit=1;phase=0;releaseLeft=0;}
++    if(!enabled && wasEnabled){unit=1;phase=0;releaseLeft=PSC316_HMI_UNIT_NUM;}
++    wasEnabled=enabled;
++    if(!enabled && !releaseLeft)return 0;
++    if(enabled && !count)return 0;
++    if(enabled && unit>count)unit=1;
++    if(phase==2)
++    {
++        phase=0;unit++;
++        if(enabled){if(unit>count)unit=1;}
++        else releaseLeft--;
++        return 0;
++    }
++    UART5Init(PSC316_BUS_BAUD);
++    ucUart5ReceLen=0; ucUart5ReceTimeOut=0;
++    if(phase==1)
++    {
++        PSC316Gateway_BuildReadFrame(unit,1470,1);
++        phase=2;return 1;
++    }
++    base=(unit==1) ? HandD+2 : (unit==2) ? 1310 :
++        (unit==3) ? PSC316_DEBUG_UNIT3_BASE : PSC316_DEBUG_UNIT4_BASE;
++    values[0]=enabled;
++    for(i=0;i<8;i++)values[2+i]=enabled ? Parameter[base+i] : 0;
++    PSC316Gateway_BuildWriteBlockFrame(unit,HandD,10,values);
++    phase=enabled ? 1 : 2;
++    return 1;
++}
++
+ void ModuleSendData(void)
+ {
+ 	static unsigned char ModuleNum=1,SendParaAddr1=0,SendParaAddr3[16]={0};
+@@ -1163,6 +1203,7 @@
+ 	unsigned char SyncEEVParameters=0;
+ 	if(BoardAddressSet>0)return;
+     if(!PSC316BusMaySend())return;
++    if(PSC316FactoryIOSend())return;
+ 	PSC316SharedMirrorFromUnit1();   						 //只有系统板才能发送数据
+ 	if(Parameter[PSC316_VERSION_COMMAND_ADDR] == PSC316_VERSION_COMMAND_READ)
+ 	{
+@@ -1235,7 +1276,7 @@
+ 		}
+ 		else if(SendParaAddr1==7)
+ 		{
+-			/* Per-unit manual block: [1302..1309] -> unit1, [1310..1317] -> unit2. */
++			/* Per-unit cabinet DO: units1/2 legacy, units3/4 extended RAM. */
+ 			Addr = 1300;
+ 			Num  = 10;
+ 			DebugTarget = DebugUnit;
+@@ -1314,6 +1355,8 @@
+ 				else if(j == 1)BroadcastValue = 0;
+ 				else if(DebugTarget == 1)BroadcastValue = Parameter[HandD+2+(j-2)];
+ 				else if(DebugTarget == 2)BroadcastValue = Parameter[1310+(j-2)];
++				else if(DebugTarget == 3)BroadcastValue = Parameter[PSC316_DEBUG_UNIT3_BASE+(j-2)];
++				else if(DebugTarget == 4)BroadcastValue = Parameter[PSC316_DEBUG_UNIT4_BASE+(j-2)];
+ 				else BroadcastValue = 0;
+ 			}
+ 			else if(Addr==1297)BroadcastValue=(uint16_t)FourWayStopHoldSet;
+@@ -2055,6 +2098,8 @@
+ 	{
+ 		PSC316Gateway_NoteResponse(ucUart5Buff[0]);//模块通信故障清0
+ 		PSC316Gateway_StoreBlock(ucUart5Buff[0], PSC316LastReadAddr[ucUart5Buff[0]-1], 1);
++        if(PSC316LastReadAddr[ucUart5Buff[0]-1]==1470)
++            UnitReadStatus[ucUart5Buff[0]].InStatus1=(ucUart5Buff[3]<<8)|ucUart5Buff[4];
+ 		PSC316Gateway_HandleWriteReadback(ucUart5Buff[0]);
+ 	}
+ 	else if((ucUart5Buff[0]>=1)&&(ucUart5Buff[0]<=4)
+--- PSC330RK-V10-内机\User\UserSrc\UserAction.c before
++++ PSC330RK-V10-内机\User\UserSrc\UserAction.c final
+@@ -2650,6 +2650,7 @@
+ 	HandDebugY00 = 0; HandDebugY01 = 0; HandDebugY02 = 0; HandDebugY03 = 0;
+ 	HandDebugY04 = 0; HandDebugY05 = 0; HandDebugY06 = 0; HandDebugY07 = 0;
+ 	for(i=0;i<8;i++)Parameter[1310+i] = 0;
++	for(i=PSC316_DEBUG_UNIT3_BASE;i<PSC316_DEBUG_EXT_END;i++)Parameter[i] = 0;
+ 	Parameter[HandDebugAlarmManAddr] = 0;
+ }
+ void HandDebugY02Ctrl(void)

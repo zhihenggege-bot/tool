@@ -1,0 +1,38 @@
+--- PSC330RK-V10-内机/User/UserHead/User.h V10.80
++++ PSC330RK-V10-内机/User/UserHead/User.h V10.81
+@@ -1667,7 +1667,7 @@
+ #define PSC330_VERSION_MODEL        330
+ #define PSC330_VERSION_MAJOR        10
+ #define PSC316_BUS_BAUD               19200
+-#define PSC330_VERSION_MINOR        80
++#define PSC330_VERSION_MINOR        81
+ #define PSC330_VERSION_YEAR         2026
+ #define PSC330_VERSION_MONTH        11
+ #define PSC330_VERSION_DAY          26
+--- PSC330RK-V10-内机/User/UserSrc/modulecontrol.c V10.80
++++ PSC330RK-V10-内机/User/UserSrc/modulecontrol.c V10.81
+@@ -1307,9 +1307,10 @@
+ 		Parameter[PSC316_VERSION_COMMAND_ADDR] = PSC316_VERSION_COMMAND_IDLE;
+ 	}
+ 	PSC316UpdateDefrostOwner();
+-    /* No valve controller is installed in this configuration. Do not create
+-       transactions to absent address 21: their timeout/drain starves 316 polls. */
+-    if(ModuleNum==ModuleNumSet+1 && !CondReheat && ModuleNumSet<=3)
++    /* V10.81: all eight indoor EEVs use local MT1..MT8 outputs.
++       Address21 is needed only for configured condenser-reheat valves;
++       outdoor station count alone must not require an expansion board. */
++    if(ModuleNum==ModuleNumSet+1 && !CondReheat)
+     {
+         ValveCtrlBoardErr=0;
+         Valvecount[0]=0;
+@@ -1542,8 +1543,8 @@
+ 			outboardcount=0;
+ 		}		
+     Valvecount[0]++;
+-    if((Valvecount[0]>=10)&&(CondReheat||(ModuleNumSet>=4)))		ValveCtrlBoardErr = 1;
+-		if((CondReheat==0)&&(ModuleNumSet<=3)){ValveCtrlBoardErr = 0;Valvecount[0]=0;}//膨胀阀选择为2机1阀时室内机4个阀够用，不需要阀控板，屏蔽阀控板通讯故障
++    if((Valvecount[0]>=10)&&CondReheat)		ValveCtrlBoardErr = 1;
++		if(CondReheat==0){ValveCtrlBoardErr = 0;Valvecount[0]=0;}//膨胀阀选择为2机1阀时室内机4个阀够用，不需要阀控板，屏蔽阀控板通讯故障
+ 
+ 	}
+ //	//温湿度传感器通讯

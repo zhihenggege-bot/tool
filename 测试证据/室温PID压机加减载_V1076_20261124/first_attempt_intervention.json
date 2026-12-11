@@ -1,0 +1,146 @@
+{
+  "at": "2026-11-24T17:12:53.934+08:00",
+  "reason": "Physical4 compressor GPIO on but119 repeatedly clamped2;original runner required119=4 for hold. Retain failed assumption and raw evidence. Stopped only this runner, all scoped parameters restored through normal Modbus, raw acquisition writer stopped. Continue in separate attempt using per-circuit GPIO.",
+  "restored_settings": [
+    127,
+    160,
+    333
+  ],
+  "snapshot": {
+    "2622": [
+      330,
+      10,
+      76,
+      2026,
+      11,
+      24,
+      316,
+      12,
+      56,
+      2026,
+      11,
+      23,
+      316,
+      12,
+      56,
+      2026,
+      11,
+      23
+    ],
+    "1298": [
+      300,
+      0
+    ],
+    "700": [
+      4,
+      0,
+      100,
+      0,
+      4,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      160,
+      115,
+      0,
+      0
+    ],
+    "163": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "398": [
+      1
+    ],
+    "1352": [
+      0
+    ],
+    "1388": [
+      0
+    ],
+    "814": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "1366": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "914": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      600,
+      500,
+      0
+    ],
+    "594": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "1555": [
+      2,
+      2
+    ],
+    "1625": [
+      2,
+      2
+    ],
+    "1300": [
+      0
+    ]
+  },
+  "passed": false
+}

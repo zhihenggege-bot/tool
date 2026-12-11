@@ -1,0 +1,2466 @@
+{
+  "passed": true,
+  "scope": "Actual compiled ARM execution; no hardware/serial claims",
+  "checks": [
+    {
+      "name": "old phase reproduction (120, 1)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "old phase reproduction (120, 100)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "old phase reproduction (120, 500)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "old phase reproduction (120, 999)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "old phase reproduction (180, 1)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "old phase reproduction (180, 100)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "old phase reproduction (180, 500)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "old phase reproduction (180, 999)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "old phase reproduction (240, 1)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "old phase reproduction (240, 100)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "old phase reproduction (240, 500)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "old phase reproduction (240, 999)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "no early exit ('normal', 50, 2, 1)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "last millisecond ('normal', 50, 2, 1)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "full deadline ('normal', 50, 2, 1)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "published runtime ('normal', 50, 2, 1)",
+      "actual": [
+        120,
+        120
+      ],
+      "expected": [
+        120,
+        120
+      ],
+      "passed": true
+    },
+    {
+      "name": "no early exit ('normal', 50, 2, 100)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "last millisecond ('normal', 50, 2, 100)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "full deadline ('normal', 50, 2, 100)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "published runtime ('normal', 50, 2, 100)",
+      "actual": [
+        120,
+        120
+      ],
+      "expected": [
+        120,
+        120
+      ],
+      "passed": true
+    },
+    {
+      "name": "no early exit ('normal', 50, 2, 500)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "last millisecond ('normal', 50, 2, 500)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "full deadline ('normal', 50, 2, 500)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "published runtime ('normal', 50, 2, 500)",
+      "actual": [
+        120,
+        120
+      ],
+      "expected": [
+        120,
+        120
+      ],
+      "passed": true
+    },
+    {
+      "name": "no early exit ('normal', 50, 2, 999)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "last millisecond ('normal', 50, 2, 999)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "full deadline ('normal', 50, 2, 999)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "published runtime ('normal', 50, 2, 999)",
+      "actual": [
+        120,
+        120
+      ],
+      "expected": [
+        120,
+        120
+      ],
+      "passed": true
+    },
+    {
+      "name": "no early exit ('normal', -10, 3, 1)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "last millisecond ('normal', -10, 3, 1)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "full deadline ('normal', -10, 3, 1)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "published runtime ('normal', -10, 3, 1)",
+      "actual": [
+        180,
+        180
+      ],
+      "expected": [
+        180,
+        180
+      ],
+      "passed": true
+    },
+    {
+      "name": "no early exit ('normal', -10, 3, 100)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "last millisecond ('normal', -10, 3, 100)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "full deadline ('normal', -10, 3, 100)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "published runtime ('normal', -10, 3, 100)",
+      "actual": [
+        180,
+        180
+      ],
+      "expected": [
+        180,
+        180
+      ],
+      "passed": true
+    },
+    {
+      "name": "no early exit ('normal', -10, 3, 500)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "last millisecond ('normal', -10, 3, 500)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "full deadline ('normal', -10, 3, 500)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "published runtime ('normal', -10, 3, 500)",
+      "actual": [
+        180,
+        180
+      ],
+      "expected": [
+        180,
+        180
+      ],
+      "passed": true
+    },
+    {
+      "name": "no early exit ('normal', -10, 3, 999)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "last millisecond ('normal', -10, 3, 999)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "full deadline ('normal', -10, 3, 999)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "published runtime ('normal', -10, 3, 999)",
+      "actual": [
+        180,
+        180
+      ],
+      "expected": [
+        180,
+        180
+      ],
+      "passed": true
+    },
+    {
+      "name": "no early exit ('normal', 50, 4, 1)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "last millisecond ('normal', 50, 4, 1)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "full deadline ('normal', 50, 4, 1)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "published runtime ('normal', 50, 4, 1)",
+      "actual": [
+        240,
+        240
+      ],
+      "expected": [
+        240,
+        240
+      ],
+      "passed": true
+    },
+    {
+      "name": "no early exit ('normal', 50, 4, 100)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "last millisecond ('normal', 50, 4, 100)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "full deadline ('normal', 50, 4, 100)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "published runtime ('normal', 50, 4, 100)",
+      "actual": [
+        240,
+        240
+      ],
+      "expected": [
+        240,
+        240
+      ],
+      "passed": true
+    },
+    {
+      "name": "no early exit ('normal', 50, 4, 500)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "last millisecond ('normal', 50, 4, 500)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "full deadline ('normal', 50, 4, 500)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "published runtime ('normal', 50, 4, 500)",
+      "actual": [
+        240,
+        240
+      ],
+      "expected": [
+        240,
+        240
+      ],
+      "passed": true
+    },
+    {
+      "name": "no early exit ('normal', 50, 4, 999)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "last millisecond ('normal', 50, 4, 999)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "full deadline ('normal', 50, 4, 999)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "published runtime ('normal', 50, 4, 999)",
+      "actual": [
+        240,
+        240
+      ],
+      "expected": [
+        240,
+        240
+      ],
+      "passed": true
+    },
+    {
+      "name": "no early exit ('normal', 50, 8, 1)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "last millisecond ('normal', 50, 8, 1)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "full deadline ('normal', 50, 8, 1)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "published runtime ('normal', 50, 8, 1)",
+      "actual": [
+        480,
+        480
+      ],
+      "expected": [
+        480,
+        480
+      ],
+      "passed": true
+    },
+    {
+      "name": "no early exit ('normal', 50, 8, 100)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "last millisecond ('normal', 50, 8, 100)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "full deadline ('normal', 50, 8, 100)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "published runtime ('normal', 50, 8, 100)",
+      "actual": [
+        480,
+        480
+      ],
+      "expected": [
+        480,
+        480
+      ],
+      "passed": true
+    },
+    {
+      "name": "no early exit ('normal', 50, 8, 500)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "last millisecond ('normal', 50, 8, 500)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "full deadline ('normal', 50, 8, 500)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "published runtime ('normal', 50, 8, 500)",
+      "actual": [
+        480,
+        480
+      ],
+      "expected": [
+        480,
+        480
+      ],
+      "passed": true
+    },
+    {
+      "name": "no early exit ('normal', 50, 8, 999)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "last millisecond ('normal', 50, 8, 999)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "full deadline ('normal', 50, 8, 999)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "published runtime ('normal', 50, 8, 999)",
+      "actual": [
+        480,
+        480
+      ],
+      "expected": [
+        480,
+        480
+      ],
+      "passed": true
+    },
+    {
+      "name": "no early exit ('manual', 50, 2, 1)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "last millisecond ('manual', 50, 2, 1)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "full deadline ('manual', 50, 2, 1)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "published runtime ('manual', 50, 2, 1)",
+      "actual": [
+        120,
+        120
+      ],
+      "expected": [
+        120,
+        120
+      ],
+      "passed": true
+    },
+    {
+      "name": "no early exit ('manual', 50, 2, 100)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "last millisecond ('manual', 50, 2, 100)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "full deadline ('manual', 50, 2, 100)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "published runtime ('manual', 50, 2, 100)",
+      "actual": [
+        120,
+        120
+      ],
+      "expected": [
+        120,
+        120
+      ],
+      "passed": true
+    },
+    {
+      "name": "no early exit ('manual', 50, 2, 500)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "last millisecond ('manual', 50, 2, 500)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "full deadline ('manual', 50, 2, 500)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "published runtime ('manual', 50, 2, 500)",
+      "actual": [
+        120,
+        120
+      ],
+      "expected": [
+        120,
+        120
+      ],
+      "passed": true
+    },
+    {
+      "name": "no early exit ('manual', 50, 2, 999)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "last millisecond ('manual', 50, 2, 999)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "full deadline ('manual', 50, 2, 999)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "published runtime ('manual', 50, 2, 999)",
+      "actual": [
+        120,
+        120
+      ],
+      "expected": [
+        120,
+        120
+      ],
+      "passed": true
+    },
+    {
+      "name": "no early exit ('manual', -10, 3, 1)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "last millisecond ('manual', -10, 3, 1)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "full deadline ('manual', -10, 3, 1)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "published runtime ('manual', -10, 3, 1)",
+      "actual": [
+        180,
+        180
+      ],
+      "expected": [
+        180,
+        180
+      ],
+      "passed": true
+    },
+    {
+      "name": "no early exit ('manual', -10, 3, 100)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "last millisecond ('manual', -10, 3, 100)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "full deadline ('manual', -10, 3, 100)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "published runtime ('manual', -10, 3, 100)",
+      "actual": [
+        180,
+        180
+      ],
+      "expected": [
+        180,
+        180
+      ],
+      "passed": true
+    },
+    {
+      "name": "no early exit ('manual', -10, 3, 500)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "last millisecond ('manual', -10, 3, 500)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "full deadline ('manual', -10, 3, 500)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "published runtime ('manual', -10, 3, 500)",
+      "actual": [
+        180,
+        180
+      ],
+      "expected": [
+        180,
+        180
+      ],
+      "passed": true
+    },
+    {
+      "name": "no early exit ('manual', -10, 3, 999)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "last millisecond ('manual', -10, 3, 999)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "full deadline ('manual', -10, 3, 999)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "published runtime ('manual', -10, 3, 999)",
+      "actual": [
+        180,
+        180
+      ],
+      "expected": [
+        180,
+        180
+      ],
+      "passed": true
+    },
+    {
+      "name": "no early exit ('manual', 50, 4, 1)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "last millisecond ('manual', 50, 4, 1)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "full deadline ('manual', 50, 4, 1)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "published runtime ('manual', 50, 4, 1)",
+      "actual": [
+        240,
+        240
+      ],
+      "expected": [
+        240,
+        240
+      ],
+      "passed": true
+    },
+    {
+      "name": "no early exit ('manual', 50, 4, 100)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "last millisecond ('manual', 50, 4, 100)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "full deadline ('manual', 50, 4, 100)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "published runtime ('manual', 50, 4, 100)",
+      "actual": [
+        240,
+        240
+      ],
+      "expected": [
+        240,
+        240
+      ],
+      "passed": true
+    },
+    {
+      "name": "no early exit ('manual', 50, 4, 500)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "last millisecond ('manual', 50, 4, 500)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "full deadline ('manual', 50, 4, 500)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "published runtime ('manual', 50, 4, 500)",
+      "actual": [
+        240,
+        240
+      ],
+      "expected": [
+        240,
+        240
+      ],
+      "passed": true
+    },
+    {
+      "name": "no early exit ('manual', 50, 4, 999)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "last millisecond ('manual', 50, 4, 999)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "full deadline ('manual', 50, 4, 999)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "published runtime ('manual', 50, 4, 999)",
+      "actual": [
+        240,
+        240
+      ],
+      "expected": [
+        240,
+        240
+      ],
+      "passed": true
+    },
+    {
+      "name": "no early exit ('manual', 50, 8, 1)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "last millisecond ('manual', 50, 8, 1)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "full deadline ('manual', 50, 8, 1)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "published runtime ('manual', 50, 8, 1)",
+      "actual": [
+        480,
+        480
+      ],
+      "expected": [
+        480,
+        480
+      ],
+      "passed": true
+    },
+    {
+      "name": "no early exit ('manual', 50, 8, 100)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "last millisecond ('manual', 50, 8, 100)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "full deadline ('manual', 50, 8, 100)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "published runtime ('manual', 50, 8, 100)",
+      "actual": [
+        480,
+        480
+      ],
+      "expected": [
+        480,
+        480
+      ],
+      "passed": true
+    },
+    {
+      "name": "no early exit ('manual', 50, 8, 500)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "last millisecond ('manual', 50, 8, 500)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "full deadline ('manual', 50, 8, 500)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "published runtime ('manual', 50, 8, 500)",
+      "actual": [
+        480,
+        480
+      ],
+      "expected": [
+        480,
+        480
+      ],
+      "passed": true
+    },
+    {
+      "name": "no early exit ('manual', 50, 8, 999)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "last millisecond ('manual', 50, 8, 999)",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "full deadline ('manual', 50, 8, 999)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "published runtime ('manual', 50, 8, 999)",
+      "actual": [
+        480,
+        480
+      ],
+      "expected": [
+        480,
+        480
+      ],
+      "passed": true
+    },
+    {
+      "name": "no early exit ('timed', 50, 2, 1)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "last millisecond ('timed', 50, 2, 1)",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "full deadline ('timed', 50, 2, 1)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "published runtime ('timed', 50, 2, 1)",
+      "actual": [
+        0,
+        120
+      ],
+      "expected": [
+        0,
+        120
+      ],
+      "passed": true
+    },
+    {
+      "name": "no early exit ('timed', 50, 2, 100)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "last millisecond ('timed', 50, 2, 100)",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "full deadline ('timed', 50, 2, 100)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "published runtime ('timed', 50, 2, 100)",
+      "actual": [
+        0,
+        120
+      ],
+      "expected": [
+        0,
+        120
+      ],
+      "passed": true
+    },
+    {
+      "name": "no early exit ('timed', 50, 2, 500)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "last millisecond ('timed', 50, 2, 500)",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "full deadline ('timed', 50, 2, 500)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "published runtime ('timed', 50, 2, 500)",
+      "actual": [
+        0,
+        120
+      ],
+      "expected": [
+        0,
+        120
+      ],
+      "passed": true
+    },
+    {
+      "name": "no early exit ('timed', 50, 2, 999)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "last millisecond ('timed', 50, 2, 999)",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "full deadline ('timed', 50, 2, 999)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "published runtime ('timed', 50, 2, 999)",
+      "actual": [
+        0,
+        120
+      ],
+      "expected": [
+        0,
+        120
+      ],
+      "passed": true
+    },
+    {
+      "name": "no early exit ('timed', -10, 3, 1)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "last millisecond ('timed', -10, 3, 1)",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "full deadline ('timed', -10, 3, 1)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "published runtime ('timed', -10, 3, 1)",
+      "actual": [
+        0,
+        180
+      ],
+      "expected": [
+        0,
+        180
+      ],
+      "passed": true
+    },
+    {
+      "name": "no early exit ('timed', -10, 3, 100)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "last millisecond ('timed', -10, 3, 100)",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "full deadline ('timed', -10, 3, 100)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "published runtime ('timed', -10, 3, 100)",
+      "actual": [
+        0,
+        180
+      ],
+      "expected": [
+        0,
+        180
+      ],
+      "passed": true
+    },
+    {
+      "name": "no early exit ('timed', -10, 3, 500)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "last millisecond ('timed', -10, 3, 500)",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "full deadline ('timed', -10, 3, 500)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "published runtime ('timed', -10, 3, 500)",
+      "actual": [
+        0,
+        180
+      ],
+      "expected": [
+        0,
+        180
+      ],
+      "passed": true
+    },
+    {
+      "name": "no early exit ('timed', -10, 3, 999)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "last millisecond ('timed', -10, 3, 999)",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "full deadline ('timed', -10, 3, 999)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "published runtime ('timed', -10, 3, 999)",
+      "actual": [
+        0,
+        180
+      ],
+      "expected": [
+        0,
+        180
+      ],
+      "passed": true
+    },
+    {
+      "name": "no early exit ('timed', 50, 4, 1)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "last millisecond ('timed', 50, 4, 1)",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "full deadline ('timed', 50, 4, 1)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "published runtime ('timed', 50, 4, 1)",
+      "actual": [
+        0,
+        240
+      ],
+      "expected": [
+        0,
+        240
+      ],
+      "passed": true
+    },
+    {
+      "name": "no early exit ('timed', 50, 4, 100)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "last millisecond ('timed', 50, 4, 100)",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "full deadline ('timed', 50, 4, 100)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "published runtime ('timed', 50, 4, 100)",
+      "actual": [
+        0,
+        240
+      ],
+      "expected": [
+        0,
+        240
+      ],
+      "passed": true
+    },
+    {
+      "name": "no early exit ('timed', 50, 4, 500)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "last millisecond ('timed', 50, 4, 500)",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "full deadline ('timed', 50, 4, 500)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "published runtime ('timed', 50, 4, 500)",
+      "actual": [
+        0,
+        240
+      ],
+      "expected": [
+        0,
+        240
+      ],
+      "passed": true
+    },
+    {
+      "name": "no early exit ('timed', 50, 4, 999)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "last millisecond ('timed', 50, 4, 999)",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "full deadline ('timed', 50, 4, 999)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "published runtime ('timed', 50, 4, 999)",
+      "actual": [
+        0,
+        240
+      ],
+      "expected": [
+        0,
+        240
+      ],
+      "passed": true
+    },
+    {
+      "name": "no early exit ('timed', 50, 8, 1)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "last millisecond ('timed', 50, 8, 1)",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "full deadline ('timed', 50, 8, 1)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "published runtime ('timed', 50, 8, 1)",
+      "actual": [
+        0,
+        480
+      ],
+      "expected": [
+        0,
+        480
+      ],
+      "passed": true
+    },
+    {
+      "name": "no early exit ('timed', 50, 8, 100)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "last millisecond ('timed', 50, 8, 100)",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "full deadline ('timed', 50, 8, 100)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "published runtime ('timed', 50, 8, 100)",
+      "actual": [
+        0,
+        480
+      ],
+      "expected": [
+        0,
+        480
+      ],
+      "passed": true
+    },
+    {
+      "name": "no early exit ('timed', 50, 8, 500)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "last millisecond ('timed', 50, 8, 500)",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "full deadline ('timed', 50, 8, 500)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "published runtime ('timed', 50, 8, 500)",
+      "actual": [
+        0,
+        480
+      ],
+      "expected": [
+        0,
+        480
+      ],
+      "passed": true
+    },
+    {
+      "name": "no early exit ('timed', 50, 8, 999)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "last millisecond ('timed', 50, 8, 999)",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "full deadline ('timed', 50, 8, 999)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "published runtime ('timed', 50, 8, 999)",
+      "actual": [
+        0,
+        480
+      ],
+      "expected": [
+        0,
+        480
+      ],
+      "passed": true
+    },
+    {
+      "name": "no early exit ('timed', 70, 2, 1)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "last millisecond ('timed', 70, 2, 1)",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "full deadline ('timed', 70, 2, 1)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "published runtime ('timed', 70, 2, 1)",
+      "actual": [
+        0,
+        60
+      ],
+      "expected": [
+        0,
+        60
+      ],
+      "passed": true
+    },
+    {
+      "name": "no early exit ('timed', 70, 2, 100)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "last millisecond ('timed', 70, 2, 100)",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "full deadline ('timed', 70, 2, 100)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "published runtime ('timed', 70, 2, 100)",
+      "actual": [
+        0,
+        60
+      ],
+      "expected": [
+        0,
+        60
+      ],
+      "passed": true
+    },
+    {
+      "name": "no early exit ('timed', 70, 2, 500)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "last millisecond ('timed', 70, 2, 500)",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "full deadline ('timed', 70, 2, 500)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "published runtime ('timed', 70, 2, 500)",
+      "actual": [
+        0,
+        60
+      ],
+      "expected": [
+        0,
+        60
+      ],
+      "passed": true
+    },
+    {
+      "name": "no early exit ('timed', 70, 2, 999)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "last millisecond ('timed', 70, 2, 999)",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "full deadline ('timed', 70, 2, 999)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "published runtime ('timed', 70, 2, 999)",
+      "actual": [
+        0,
+        60
+      ],
+      "expected": [
+        0,
+        60
+      ],
+      "passed": true
+    },
+    {
+      "name": "partner phase ((1, 0), 1)",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "partner29999 (1, 0)",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "partner30000 (1, 0)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "independent first timeout (1, 0)",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "partner own last millisecond (1, 0)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "partner own full deadline (1, 0)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "partner phase ((1, 0), 500)",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "partner29999 (1, 0)",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "partner30000 (1, 0)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "independent first timeout (1, 0)",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "partner own last millisecond (1, 0)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "partner own full deadline (1, 0)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "partner phase ((1, 0), 999)",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "partner29999 (1, 0)",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "partner30000 (1, 0)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "independent first timeout (1, 0)",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "partner own last millisecond (1, 0)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "partner own full deadline (1, 0)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "partner phase ((0, 1), 1)",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "partner29999 (0, 1)",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "partner30000 (0, 1)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "independent first timeout (0, 1)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "partner own last millisecond (0, 1)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "partner own full deadline (0, 1)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "partner phase ((0, 1), 500)",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "partner29999 (0, 1)",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "partner30000 (0, 1)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "independent first timeout (0, 1)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "partner own last millisecond (0, 1)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "partner own full deadline (0, 1)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "partner phase ((0, 1), 999)",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "partner29999 (0, 1)",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "partner30000 (0, 1)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "independent first timeout (0, 1)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "partner own last millisecond (0, 1)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "partner own full deadline (0, 1)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "paused output not timed out",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "paused output consumes only full ON duration",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "early exit ('temperature', 0)",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "early exit ('temperature', 1)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "early exit ('manual', 0)",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "early exit ('manual', 1)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "early exit ('HP', 0)",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "early exit ('HP', 1)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "early exit ('fault', 0)",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "early exit ('fault', 1)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "early exit ('disable', 0)",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "early exit ('disable', 1)",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "recovery blocked while DO ON",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "recovery59999",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "recovery60000",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "clock cleanup",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "fresh entry no stale time",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "fresh entry deadline",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    }
+  ],
+  "old_image_reproductions": [
+    {
+      "seconds": 120,
+      "phase_ms": 1,
+      "exit_ms": 119001,
+      "state": 2
+    },
+    {
+      "seconds": 120,
+      "phase_ms": 100,
+      "exit_ms": 119100,
+      "state": 2
+    },
+    {
+      "seconds": 120,
+      "phase_ms": 500,
+      "exit_ms": 119500,
+      "state": 2
+    },
+    {
+      "seconds": 120,
+      "phase_ms": 999,
+      "exit_ms": 119999,
+      "state": 2
+    },
+    {
+      "seconds": 180,
+      "phase_ms": 1,
+      "exit_ms": 179001,
+      "state": 2
+    },
+    {
+      "seconds": 180,
+      "phase_ms": 100,
+      "exit_ms": 179100,
+      "state": 2
+    },
+    {
+      "seconds": 180,
+      "phase_ms": 500,
+      "exit_ms": 179500,
+      "state": 2
+    },
+    {
+      "seconds": 180,
+      "phase_ms": 999,
+      "exit_ms": 179999,
+      "state": 2
+    },
+    {
+      "seconds": 240,
+      "phase_ms": 1,
+      "exit_ms": 239001,
+      "state": 2
+    },
+    {
+      "seconds": 240,
+      "phase_ms": 100,
+      "exit_ms": 239100,
+      "state": 2
+    },
+    {
+      "seconds": 240,
+      "phase_ms": 500,
+      "exit_ms": 239500,
+      "state": 2
+    },
+    {
+      "seconds": 240,
+      "phase_ms": 999,
+      "exit_ms": 239999,
+      "state": 2
+    }
+  ],
+  "additional_condition_hold_audit": [
+    {
+      "condition": "ambient",
+      "required_ms": 60000,
+      "request_at_ms": 59001,
+      "requested": 1,
+      "scope": "isolated real ARM, other gates pre-established; not board edge measurement"
+    },
+    {
+      "condition": "fin",
+      "required_ms": 30000,
+      "request_at_ms": 29001,
+      "requested": 1,
+      "scope": "isolated real ARM, other gates pre-established; not board edge measurement"
+    }
+  ]
+}

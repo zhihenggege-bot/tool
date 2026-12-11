@@ -1,0 +1,59 @@
+{
+  "passed": true,
+  "scope": "separate unchanged existingconfiguration; no settings changed",
+  "old_new_arm": [
+    {
+      "version": "10.80",
+      "AO7": 0,
+      "DOY03": 0
+    },
+    {
+      "version": "10.81",
+      "AO7": 0,
+      "DOY03": 0
+    }
+  ],
+  "current_live": {
+    "128": [
+      3
+    ],
+    "329": [
+      3,
+      0,
+      1,
+      0,
+      0,
+      0,
+      2,
+      2,
+      2,
+      2
+    ],
+    "398": [
+      0
+    ],
+    "610": [
+      0
+    ],
+    "700": [
+      0,
+      0,
+      0,
+      2,
+      8,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "940": [
+      36,
+      0
+    ],
+    "1300": [
+      0
+    ]
+  }
+}

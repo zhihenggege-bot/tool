@@ -1,0 +1,145 @@
+{
+  "started": "2026-12-01T11:28:35.469+08:00",
+  "authorization": "认真查找原因并修复代码+板上在线测试！",
+  "scope": "Deploy S02/S04 production fixes to three stopped boards, with backups/readback.",
+  "boards": [],
+  "passed": false,
+  "before330": {
+    "2622": [
+      330,
+      10,
+      83,
+      2026,
+      11,
+      27,
+      316,
+      12,
+      59,
+      2026,
+      11,
+      30,
+      316,
+      12,
+      59,
+      2026,
+      11,
+      30
+    ],
+    "1298": [
+      300,
+      0
+    ],
+    "700": [
+      0,
+      0,
+      0,
+      0,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      160,
+      188,
+      0,
+      0
+    ],
+    "163": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "398": [
+      0
+    ],
+    "1352": [
+      0
+    ],
+    "1388": [
+      0
+    ],
+    "814": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "1366": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "914": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "594": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "1555": [
+      0,
+      0
+    ],
+    "1625": [
+      0,
+      0
+    ],
+    "1300": [
+      0
+    ]
+  },
+  "error": "Traceback (most recent call last):\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\deploy_s02_s04_20261201.py\", line 64, in main\n    settings_before=cfg(t, sy, kind))\n                    ^^^^^^^^^^^^^^^^\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\deploy_s02_s04_20261201.py\", line 24, in cfg\n    for i, v in enumerate(t.read_memory_block16(sy['Parameter'] + 2 * a, n))}\n                          ^^^^^^^^^^^^^^^^^^^^^\nAttributeError: 'Stm32f407ze' object has no attribute 'read_memory_block16'. Did you mean: 'read_memory_block32'?\n",
+  "finished": "2026-12-01T11:28:48.117+08:00"
+}

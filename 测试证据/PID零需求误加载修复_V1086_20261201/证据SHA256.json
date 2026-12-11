@@ -1,0 +1,10 @@
+{
+  "ARM第二轮夹具差异.json": "3e2e075d569ce491de5f1ec98eed38fa370a796206986280a0c3e7cb05ab5e53",
+  "ARM首轮判据差异.json": "ba4d0c2aa3128be0fc41aa6ec4438a94f0d9ae37416924c8c65f0a9cfceb4f18",
+  "ARM验证.json": "0e2b5fbbf9e2325567c1df9951423fd6ec2d19cf871f81dc694af3380eeb48be",
+  "source_changes.diff": "67e22f79e96775bf09204150bd8c9f2e0eee3d41c07529a5fe09ebdf6796001e",
+  "修改与待板测说明.md": "8d9f90392420290c87b5fb071685acc9590a483a99168cb336a18897ffa8f67b",
+  "烧录前正常停机.json": "beb4cfe913f54b1a25f416bf814eea8b1f103830914c4b8e4e653a75b8872108",
+  "烧录记录.json": "0ea83ed218b2dd743e102820bca1c7f26fff12b31272fbd6b26105db33dc1806",
+  "压差回归/ARM验证.json": "d7c54928b2509f4193f5333140e19e552a0cfb4cbacd0953533a3cd242bc075e"
+}

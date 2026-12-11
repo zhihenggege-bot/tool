@@ -1,0 +1,158 @@
+{
+  "started": "2026-11-26T10:10:53.877+08:00",
+  "passed": false,
+  "scope": "two existing316 temporarily station3/4; actual normal HMI commands through330; read-only GPIO/output observation; no fault/output/timer forcing",
+  "checks": [],
+  "writes": [
+    {
+      "at": "2026-11-26T10:11:00.127+08:00",
+      "address": 1300,
+      "value": 0
+    }
+  ],
+  "events": [],
+  "before": {
+    "2622": [
+      330,
+      10,
+      79,
+      2026,
+      11,
+      26,
+      316,
+      12,
+      58,
+      2026,
+      11,
+      26,
+      316,
+      12,
+      58,
+      2026,
+      11,
+      26
+    ],
+    "1298": [
+      300,
+      0
+    ],
+    "700": [
+      0,
+      0,
+      0,
+      0,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      310,
+      197,
+      0,
+      0
+    ],
+    "163": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "398": [
+      0
+    ],
+    "1352": [
+      0
+    ],
+    "1388": [
+      0
+    ],
+    "814": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "1366": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "914": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "594": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "1555": [
+      0,
+      0
+    ],
+    "1625": [
+      0,
+      0
+    ],
+    "1300": [
+      0
+    ]
+  },
+  "count_before": 2,
+  "station_before": {
+    "316_WJ1": 1,
+    "316_WJ2": 2
+  },
+  "error": "Traceback (most recent call last):\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\board_factory_io34_20261126.py\", line 56, in main\n    wait('baseline all outputs off',alloff)\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\board_factory_io34_20261126.py\", line 38, in wait\n    z=sample(label)\n      ^^^^^^^^^^^^^\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\board_factory_io34_20261126.py\", line 29, in sample\n    active=t.read8(sy['FactoryIOActive']),blocked=t.read8(sy['FactoryIOBlocked']),frame_at=t.read64(sy['FactoryIOFrameAt']),tick=t.read64(sy['Systick_1ms']))\n                                                                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pyocd\\core\\memory_interface.py\", line 96, in read64\n    return self.read_memory(addr, 64, now)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pyocd\\core\\soc_target.py\", line 232, in read_memory\n    return self.selected_core_or_raise.read_memory(addr, transfer_size, now)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pyocd\\coresight\\cortex_m.py\", line 620, in read_memory\n    result = self.ap.read_memory(addr, transfer_size, now)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pyocd\\utility\\concurrency.py\", line 29, in _locking\n    return func(self, *args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pyocd\\coresight\\ap.py\", line 1319, in _accelerated_read_memory\n    return self._accelerated_memory_interface.read_memory(addr, transfer_size, now,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pyocd\\probe\\stlink_probe.py\", line 304, in read_memory\n    assert transfer_size in (8, 16, 32)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+  "cleanup_error": "Traceback (most recent call last):\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\board_factory_io34_20261126.py\", line 56, in main\n    wait('baseline all outputs off',alloff)\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\board_factory_io34_20261126.py\", line 38, in wait\n    z=sample(label)\n      ^^^^^^^^^^^^^\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\board_factory_io34_20261126.py\", line 29, in sample\n    active=t.read8(sy['FactoryIOActive']),blocked=t.read8(sy['FactoryIOBlocked']),frame_at=t.read64(sy['FactoryIOFrameAt']),tick=t.read64(sy['Systick_1ms']))\n                                                                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pyocd\\core\\memory_interface.py\", line 96, in read64\n    return self.read_memory(addr, 64, now)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pyocd\\core\\soc_target.py\", line 232, in read_memory\n    return self.selected_core_or_raise.read_memory(addr, transfer_size, now)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pyocd\\coresight\\cortex_m.py\", line 620, in read_memory\n    result = self.ap.read_memory(addr, transfer_size, now)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pyocd\\utility\\concurrency.py\", line 29, in _locking\n    return func(self, *args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pyocd\\coresight\\ap.py\", line 1319, in _accelerated_read_memory\n    return self._accelerated_memory_interface.read_memory(addr, transfer_size, now,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pyocd\\probe\\stlink_probe.py\", line 304, in read_memory\n    assert transfer_size in (8, 16, 32)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\board_factory_io34_20261126.py\", line 88, in main\n    wait('cleanup outputs off before station restore',alloff,timeout=25)\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\board_factory_io34_20261126.py\", line 38, in wait\n    z=sample(label)\n      ^^^^^^^^^^^^^\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\board_factory_io34_20261126.py\", line 29, in sample\n    active=t.read8(sy['FactoryIOActive']),blocked=t.read8(sy['FactoryIOBlocked']),frame_at=t.read64(sy['FactoryIOFrameAt']),tick=t.read64(sy['Systick_1ms']))\n                                                                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pyocd\\core\\memory_interface.py\", line 96, in read64\n    return self.read_memory(addr, 64, now)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pyocd\\core\\soc_target.py\", line 232, in read_memory\n    return self.selected_core_or_raise.read_memory(addr, transfer_size, now)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pyocd\\coresight\\cortex_m.py\", line 620, in read_memory\n    result = self.ap.read_memory(addr, transfer_size, now)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pyocd\\utility\\concurrency.py\", line 29, in _locking\n    return func(self, *args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pyocd\\coresight\\ap.py\", line 1319, in _accelerated_read_memory\n    return self._accelerated_memory_interface.read_memory(addr, transfer_size, now,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pyocd\\probe\\stlink_probe.py\", line 304, in read_memory\n    assert transfer_size in (8, 16, 32)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+  "finished": "2026-11-26T10:11:00.164+08:00"
+}

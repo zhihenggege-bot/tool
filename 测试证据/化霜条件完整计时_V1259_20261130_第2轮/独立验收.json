@@ -1,0 +1,115 @@
+{
+  "passed": true,
+  "scope": "Stopped-board condition counters and rawNTC; does not claim complete automatic15/20minute-entry board retest",
+  "cases": [
+    {
+      "unit": 2,
+      "condition": "ambient",
+      "circuit": null,
+      "seconds": 60,
+      "origin_tick": 1373689,
+      "first_full_at": "2026-11-30T15:12:47.072+08:00",
+      "elapsed_ms": 60077
+    },
+    {
+      "unit": 2,
+      "condition": "ambient",
+      "circuit": null,
+      "seconds": 60,
+      "origin_tick": 1436179,
+      "first_full_at": "2026-11-30T15:13:49.564+08:00",
+      "elapsed_ms": 60082
+    },
+    {
+      "unit": 2,
+      "condition": "fin",
+      "circuit": 1,
+      "seconds": 30,
+      "origin_tick": 1373689,
+      "first_full_at": "2026-11-30T15:12:17.032+08:00",
+      "elapsed_ms": 30033
+    },
+    {
+      "unit": 2,
+      "condition": "fin",
+      "circuit": 1,
+      "seconds": 30,
+      "origin_tick": 1436179,
+      "first_full_at": "2026-11-30T15:13:19.542+08:00",
+      "elapsed_ms": 30056
+    },
+    {
+      "unit": 2,
+      "condition": "fin",
+      "circuit": 2,
+      "seconds": 30,
+      "origin_tick": 1373691,
+      "first_full_at": "2026-11-30T15:12:17.032+08:00",
+      "elapsed_ms": 30031
+    },
+    {
+      "unit": 2,
+      "condition": "fin",
+      "circuit": 2,
+      "seconds": 30,
+      "origin_tick": 1436181,
+      "first_full_at": "2026-11-30T15:13:19.542+08:00",
+      "elapsed_ms": 30054
+    },
+    {
+      "unit": 1,
+      "condition": "ambient",
+      "circuit": null,
+      "seconds": 60,
+      "origin_tick": 1362746,
+      "first_full_at": "2026-11-30T15:12:47.072+08:00",
+      "elapsed_ms": 60063
+    },
+    {
+      "unit": 1,
+      "condition": "ambient",
+      "circuit": null,
+      "seconds": 60,
+      "origin_tick": 1425238,
+      "first_full_at": "2026-11-30T15:13:49.611+08:00",
+      "elapsed_ms": 60112
+    },
+    {
+      "unit": 1,
+      "condition": "fin",
+      "circuit": 1,
+      "seconds": 30,
+      "origin_tick": 1362748,
+      "first_full_at": "2026-11-30T15:12:17.093+08:00",
+      "elapsed_ms": 30078
+    },
+    {
+      "unit": 1,
+      "condition": "fin",
+      "circuit": 1,
+      "seconds": 30,
+      "origin_tick": 1425240,
+      "first_full_at": "2026-11-30T15:13:19.602+08:00",
+      "elapsed_ms": 30100
+    },
+    {
+      "unit": 1,
+      "condition": "fin",
+      "circuit": 2,
+      "seconds": 30,
+      "origin_tick": 1362750,
+      "first_full_at": "2026-11-30T15:12:17.093+08:00",
+      "elapsed_ms": 30076
+    },
+    {
+      "unit": 1,
+      "condition": "fin",
+      "circuit": 2,
+      "seconds": 30,
+      "origin_tick": 1425242,
+      "first_full_at": "2026-11-30T15:13:19.602+08:00",
+      "elapsed_ms": 30098
+    }
+  ],
+  "restored": true
+}

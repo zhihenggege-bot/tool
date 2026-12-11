@@ -1,0 +1,22 @@
+{
+  "scope": "current330ARM validation, not physical HMI button",
+  "results": [
+    {
+      "address": 540,
+      "normal_modbus_write_allowed": 1
+    },
+    {
+      "address": 570,
+      "normal_modbus_write_allowed": 0
+    },
+    {
+      "address": 572,
+      "normal_modbus_write_allowed": 0
+    },
+    {
+      "address": 573,
+      "normal_modbus_write_allowed": 0
+    }
+  ],
+  "board_test_method": "Only legacy HMI input words570/572/573 simulated through current AXF symbols; does not prove normal Modbus write or MCGS button support"
+}

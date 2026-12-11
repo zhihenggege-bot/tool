@@ -1,0 +1,21 @@
+{
+  "scope": "current ARM readonly code examination, no board writes",
+  "firmware": "V10.81",
+  "write_entry_checks": [
+    {
+      "existing_address": 329,
+      "existing_value": 3,
+      "write_address": 336,
+      "write_value": 2,
+      "allowed": 1
+    },
+    {
+      "existing_address": 336,
+      "existing_value": 2,
+      "write_address": 329,
+      "write_value": 3,
+      "allowed": 1
+    }
+  ],
+  "conclusion": "Runtime mutual exclusion is present; raw firmware parameter writes can store invalidpair; GUI has separate checks"
+}

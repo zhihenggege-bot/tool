@@ -1,0 +1,5 @@
+{
+  "at": "2026-11-26T18:27:18.021+08:00",
+  "scope": "HMI read only after STLink AP error, no restart",
+  "error": "SerialException(\"could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2)\")"
+}

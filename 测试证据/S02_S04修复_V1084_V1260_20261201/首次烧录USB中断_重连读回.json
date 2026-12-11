@@ -1,0 +1,9 @@
+{
+  "started": "2026-12-01T11:31:56.512+08:00",
+  "board": "316_WJ1",
+  "scope": "reconnect after programming/verify USB error; verify before reset; no programming",
+  "verified_bytes": 84132,
+  "debug": 2118123264,
+  "reset_after_complete_verification": true,
+  "passed": true
+}

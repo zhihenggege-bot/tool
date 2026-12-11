@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "method": "Actual ARM predicate and SensorErr accumulation; other required-use modes not exercised",
+  "rows": [
+    {
+      "channel": 0,
+      "custom_invalid_predicate": true,
+      "existing_fault_accumulator_sets": true,
+      "strict_fault_threshold_equal_valid": true,
+      "required_use_aggregate_not_claimed": true
+    },
+    {
+      "channel": 2,
+      "custom_invalid_predicate": true,
+      "existing_fault_accumulator_sets": true,
+      "strict_fault_threshold_equal_valid": true,
+      "required_use_aggregate_not_claimed": true
+    },
+    {
+      "channel": 4,
+      "custom_invalid_predicate": true,
+      "existing_fault_accumulator_sets": true,
+      "strict_fault_threshold_equal_valid": true,
+      "required_use_aggregate_not_claimed": true
+    }
+  ]
+}

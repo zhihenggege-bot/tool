@@ -1,0 +1,697 @@
+{
+  "at": "2026-11-30T16:14:19.396+08:00",
+  "scope": "Actual compiled ADProcess ARM offline; no physical voltage/current applied, no hardware writes",
+  "versions": {
+    "330": "10.83",
+    "316": "12.59"
+  },
+  "interpretation": "Both ADProcess return voltage in0.01V scale or current in0.01mA scale.330 scales configured endpoints by10,316 uses endpoints directly. Type selects acquisition path; spans still need explicit configuration.",
+  "low_end_limit": "Raw0 yields SensorStatus1 in both types.0V and0mA cannot be claimed valid solely by configuring lower endpoint0. User fault-low threshold0 does not bypass underlying acquisition check.",
+  "warning": "Legacy AI通道配置填写说明与地址表.md claiming316400..2000 equals0.5..4.5V is inconsistent with current ADProcess code; use current selected-type scale and physical calibration.",
+  "rows": [
+    {
+      "model": 330,
+      "version": "10.83",
+      "signal_type": 0,
+      "raw_adc": 0,
+      "AI": [
+        9999,
+        9999,
+        9999,
+        9999,
+        9999
+      ],
+      "sensor_status": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "model": 330,
+      "version": "10.83",
+      "signal_type": 0,
+      "raw_adc": 100,
+      "AI": [
+        9999,
+        9999,
+        9999,
+        9999,
+        9999
+      ],
+      "sensor_status": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "model": 330,
+      "version": "10.83",
+      "signal_type": 0,
+      "raw_adc": 150,
+      "AI": [
+        40,
+        40,
+        40,
+        40,
+        40
+      ],
+      "sensor_status": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "model": 330,
+      "version": "10.83",
+      "signal_type": 0,
+      "raw_adc": 400,
+      "AI": [
+        107,
+        107,
+        107,
+        107,
+        107
+      ],
+      "sensor_status": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "model": 330,
+      "version": "10.83",
+      "signal_type": 0,
+      "raw_adc": 745,
+      "AI": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "sensor_status": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "model": 330,
+      "version": "10.83",
+      "signal_type": 0,
+      "raw_adc": 1862,
+      "AI": [
+        499,
+        499,
+        499,
+        499,
+        499
+      ],
+      "sensor_status": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "model": 330,
+      "version": "10.83",
+      "signal_type": 0,
+      "raw_adc": 3724,
+      "AI": [
+        998,
+        998,
+        998,
+        998,
+        998
+      ],
+      "sensor_status": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "model": 330,
+      "version": "10.83",
+      "signal_type": 0,
+      "raw_adc": 3800,
+      "AI": [
+        9999,
+        9999,
+        9999,
+        9999,
+        9999
+      ],
+      "sensor_status": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "model": 330,
+      "version": "10.83",
+      "signal_type": 0,
+      "raw_adc": 4095,
+      "AI": [
+        9999,
+        9999,
+        9999,
+        9999,
+        9999
+      ],
+      "sensor_status": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "model": 330,
+      "version": "10.83",
+      "signal_type": 1,
+      "raw_adc": 0,
+      "AI": [
+        9999,
+        9999,
+        9999,
+        9999,
+        9999
+      ],
+      "sensor_status": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "model": 330,
+      "version": "10.83",
+      "signal_type": 1,
+      "raw_adc": 100,
+      "AI": [
+        9999,
+        9999,
+        9999,
+        9999,
+        9999
+      ],
+      "sensor_status": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "model": 330,
+      "version": "10.83",
+      "signal_type": 1,
+      "raw_adc": 150,
+      "AI": [
+        9999,
+        9999,
+        9999,
+        9999,
+        9999
+      ],
+      "sensor_status": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "model": 330,
+      "version": "10.83",
+      "signal_type": 1,
+      "raw_adc": 400,
+      "AI": [
+        9999,
+        9999,
+        9999,
+        9999,
+        9999
+      ],
+      "sensor_status": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "model": 330,
+      "version": "10.83",
+      "signal_type": 1,
+      "raw_adc": 745,
+      "AI": [
+        400,
+        400,
+        400,
+        400,
+        400
+      ],
+      "sensor_status": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "model": 330,
+      "version": "10.83",
+      "signal_type": 1,
+      "raw_adc": 1862,
+      "AI": [
+        1000,
+        1000,
+        1000,
+        1000,
+        1000
+      ],
+      "sensor_status": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "model": 330,
+      "version": "10.83",
+      "signal_type": 1,
+      "raw_adc": 3724,
+      "AI": [
+        2000,
+        2000,
+        2000,
+        2000,
+        2000
+      ],
+      "sensor_status": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "model": 330,
+      "version": "10.83",
+      "signal_type": 1,
+      "raw_adc": 3800,
+      "AI": [
+        9999,
+        9999,
+        9999,
+        9999,
+        9999
+      ],
+      "sensor_status": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "model": 330,
+      "version": "10.83",
+      "signal_type": 1,
+      "raw_adc": 4095,
+      "AI": [
+        9999,
+        9999,
+        9999,
+        9999,
+        9999
+      ],
+      "sensor_status": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "model": 316,
+      "version": "12.59",
+      "signal_type": 0,
+      "raw_adc": 0,
+      "AI": [
+        9999,
+        9999,
+        9999,
+        9999
+      ],
+      "sensor_status": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "model": 316,
+      "version": "12.59",
+      "signal_type": 0,
+      "raw_adc": 100,
+      "AI": [
+        9999,
+        9999,
+        9999,
+        9999
+      ],
+      "sensor_status": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "model": 316,
+      "version": "12.59",
+      "signal_type": 0,
+      "raw_adc": 150,
+      "AI": [
+        40,
+        40,
+        40,
+        40
+      ],
+      "sensor_status": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "model": 316,
+      "version": "12.59",
+      "signal_type": 0,
+      "raw_adc": 400,
+      "AI": [
+        107,
+        107,
+        107,
+        107
+      ],
+      "sensor_status": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "model": 316,
+      "version": "12.59",
+      "signal_type": 0,
+      "raw_adc": 745,
+      "AI": [
+        200,
+        200,
+        200,
+        200
+      ],
+      "sensor_status": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "model": 316,
+      "version": "12.59",
+      "signal_type": 0,
+      "raw_adc": 1862,
+      "AI": [
+        499,
+        499,
+        499,
+        499
+      ],
+      "sensor_status": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "model": 316,
+      "version": "12.59",
+      "signal_type": 0,
+      "raw_adc": 3724,
+      "AI": [
+        998,
+        998,
+        998,
+        998
+      ],
+      "sensor_status": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "model": 316,
+      "version": "12.59",
+      "signal_type": 0,
+      "raw_adc": 3800,
+      "AI": [
+        9999,
+        9999,
+        9999,
+        9999
+      ],
+      "sensor_status": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "model": 316,
+      "version": "12.59",
+      "signal_type": 0,
+      "raw_adc": 4095,
+      "AI": [
+        9999,
+        9999,
+        9999,
+        9999
+      ],
+      "sensor_status": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "model": 316,
+      "version": "12.59",
+      "signal_type": 1,
+      "raw_adc": 0,
+      "AI": [
+        9999,
+        9999,
+        9999,
+        9999
+      ],
+      "sensor_status": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "model": 316,
+      "version": "12.59",
+      "signal_type": 1,
+      "raw_adc": 100,
+      "AI": [
+        9999,
+        9999,
+        9999,
+        9999
+      ],
+      "sensor_status": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "model": 316,
+      "version": "12.59",
+      "signal_type": 1,
+      "raw_adc": 150,
+      "AI": [
+        9999,
+        9999,
+        9999,
+        9999
+      ],
+      "sensor_status": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "model": 316,
+      "version": "12.59",
+      "signal_type": 1,
+      "raw_adc": 400,
+      "AI": [
+        9999,
+        9999,
+        9999,
+        9999
+      ],
+      "sensor_status": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "model": 316,
+      "version": "12.59",
+      "signal_type": 1,
+      "raw_adc": 745,
+      "AI": [
+        400,
+        400,
+        400,
+        400
+      ],
+      "sensor_status": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "model": 316,
+      "version": "12.59",
+      "signal_type": 1,
+      "raw_adc": 1862,
+      "AI": [
+        1000,
+        1000,
+        1000,
+        1000
+      ],
+      "sensor_status": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "model": 316,
+      "version": "12.59",
+      "signal_type": 1,
+      "raw_adc": 3724,
+      "AI": [
+        2000,
+        2000,
+        2000,
+        2000
+      ],
+      "sensor_status": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "model": 316,
+      "version": "12.59",
+      "signal_type": 1,
+      "raw_adc": 3800,
+      "AI": [
+        9999,
+        9999,
+        9999,
+        9999
+      ],
+      "sensor_status": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "model": 316,
+      "version": "12.59",
+      "signal_type": 1,
+      "raw_adc": 4095,
+      "AI": [
+        9999,
+        9999,
+        9999,
+        9999
+      ],
+      "sensor_status": [
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  ]
+}

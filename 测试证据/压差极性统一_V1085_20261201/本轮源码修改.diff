@@ -1,0 +1,232 @@
+--- PSC330RK-V10-内机/User/UserHead/User.h before
++++ PSC330RK-V10-内机/User/UserHead/User.h after
+@@ -166,8 +166,8 @@
+ #define ExhaustFanOverX11     X11_En  //X11 锟脚凤拷锟斤拷锟斤拷锟?
+ #define ReturnFanOverX12      X12_En  //X12 锟截凤拷锟斤拷锟斤拷锟?
+ #define LeakProtectX13        X13_En  //X13 漏水锟斤拷锟斤拷
+-#define ReturnPressureX14     X14_En  //X14 锟截凤拷锟窖癸拷羁拷兀锟斤拷蘸锟轿拷锟?
+-#define SupplyPressureX15     X15_En  //X15 锟酵凤拷锟窖癸拷羁拷兀锟斤拷蘸锟轿拷锟?
++#define ReturnPressureX14     X14_En  // X14 polarity-adjusted fault input; 1=triggered
++#define SupplyPressureX15     X15_En  // X15 polarity-adjusted fault input; 1=triggered
+ #define FWaterFlowX06         SupplyPressureX15
+ #define PhaseErrX16           PowerPhaseErrX0
+ 
+@@ -697,8 +697,8 @@
+ #define InPutStatusSet17          Parameter[393]  // X11 polarity: 0=invert, 1=normal
+ #define InPutStatusSet18          Parameter[394]  // X12 polarity: 0=invert, 1=normal
+ #define InPutStatusSet19          Parameter[395]  // X13 polarity: 0=invert, 1=normal
+-#define InPutStatusSet20          Parameter[396]  // X14 polarity: 0=invert, 1=normal
+-#define InPutStatusSet21          Parameter[397]  // X15 polarity: 0=invert, 1=normal
++#define InPutStatusSet20          Parameter[396]  // X14: 0=NC/open fault, 1=NO/closed fault
++#define InPutStatusSet21          Parameter[397]  // X15: 0=NC/open fault, 1=NO/closed fault
+ #define HMIOnOffCommandSet        Parameter[398]  // HMI on/off command: 0=stop, 1=start
+ #define HMICommFaultEnableSet     Parameter[399]  // A0B0/HMI comm fault enable: 0=ignore, 1=alarm/stop
+ #define OUTPUT_NONE               0
+@@ -1673,7 +1673,7 @@
+ #define PSC330_VERSION_MODEL        330
+ #define PSC330_VERSION_MAJOR        10
+ #define PSC316_BUS_BAUD               19200
+-#define PSC330_VERSION_MINOR        84
++#define PSC330_VERSION_MINOR        85
+ #define PSC330_VERSION_YEAR         2026
+ #define PSC330_VERSION_MONTH        12
+ #define PSC330_VERSION_DAY          1
+--- PSC330RK-V10-内机/User/UserSrc/user.c before
++++ PSC330RK-V10-内机/User/UserSrc/user.c after
+@@ -560,7 +560,7 @@
+ 	//FIX: read X06~X13 (active-high, polarity per User.h) + 3s debounce; these protection inputs were never sampled before
+ 	X_06 = (InPutStatusSet14)?(X06):(!X06); X_07 = (InPutStatusSet15)?(X07):(!X07); X_10 = (InPutStatusSet16)?(X10):(!X10); X_11 = (InPutStatusSet17)?(X11):(!X11);
+ 	X_12 = (InPutStatusSet18)?(X12):(!X12); X_13 = (InPutStatusSet19)?(X13):(!X13); X_16 = 0; X_17 = 0;
+-	//X14=return-air press switch, X15=supply-air press switch (closed=1=normal); used by IndoorPressureReady.
++	// X14/X15 are fault inputs like X13: 1=triggered; pressure permission requires 0.
+ 	//X15 water-flow misuse (FWaterFlowX06) is gated off in ErrorCheck when PressureProtectEnableSet!=0.
+ 	X_14 = (InPutStatusSet20)?(X14):(!X14); X_15 = (InPutStatusSet21)?(X15):(!X15);
+ 	if(X_06&&Cnd_X06) { X06_Cnt ++; if(X06_Cnt>=500)X06_Cnt=500; }else X06_Cnt = 0;
+--- PSC330RK-V10-内机/User/UserSrc/UserAction.c before
++++ PSC330RK-V10-内机/User/UserSrc/UserAction.c after
+@@ -1165,12 +1165,13 @@
+ } INDOOR_PRESSURE_TIMER;
+ 
+ static unsigned char IndoorPressureChannel(INDOOR_PRESSURE_TIMER *p,
+-    unsigned char active, unsigned char input, unsigned char qualify,
++    unsigned char active, unsigned char faultInput, unsigned char qualify,
+     volatile int16_t *display, volatile int16_t *fault, unsigned int faultCode)
+ {
+     if(!active){p->active=0; p->closed=0; p->bad=0; *display=0; return 0;}
+     if(!p->active){p->active=1; p->activeAt=Systick_1ms;}
+-    if(input)
++    /* X14/X15 use the same 1=fault polarity convention as X13. */
++    if(!faultInput)
+     {
+         p->bad=0;
+         if(qualify)
+--- psc330_monitor_tool/psc330_monitor/app.py before
++++ psc330_monitor_tool/psc330_monitor/app.py after
+@@ -25,7 +25,7 @@
+     pt_tables = None
+ 
+ 
+-MONITOR_VERSION = "FFP-2026.11.26c"
++MONITOR_VERSION = "FFP-2026.12.01a"
+ # 配套330 V10.59 / 316 V12.41；保持原地址，新增故障明细与ERR交叉显示。
+ # 2026.11.10a: 补齐「外机共享设定（广播）」分组 —— 330 广播给全部 316 的
+ #   21~37 / 40~41 / 44~107（modulecontrol.c 的广播块）原先把 90 多项设置
+@@ -447,6 +447,26 @@
+ 
+ AI_TYPE_MAP = {0: "0-10V", 1: "4-20mA"}
+ POLARITY_MAP = {0: "反相/常闭断开报警", 1: "正相/常开闭合报警"}
++
++
++def pressure_fault_input_mode(values: dict[int, int]) -> bool | None:
++    """V10.85统一压差故障输入；旧固件仍使用正常许可含义。"""
++    if values.get(2622) != 330 or 2623 not in values or 2624 not in values:
++        return None
++    return (values[2623], values[2624]) >= (10, 85)
++
++
++def pressure_register_display(address: int, raw: int, values: dict[int, int]) -> str:
++    mode = pressure_fault_input_mode(values)
++    if mode is None:
++        return "待读取330固件版本"
++    if address in (396, 397):
++        if mode:
++            return POLARITY_MAP.get(raw, f"未知值 {raw}")
++        return {0: "旧版：原始输入0=正常许可", 1: "旧版：原始输入1=正常许可"}.get(raw, f"未知值 {raw}")
++    if mode:
++        return {0: "故障输入未触发", 1: "故障输入已触发"}.get(raw, f"未知值 {raw}")
++    return {0: "旧版：正常许可未建立", 1: "旧版：正常许可已建立"}.get(raw, f"未知值 {raw}")
+ OUTDOOR_COMP_ENABLE_MAP = {
+     1: "1: 启用",
+     0: "0: 禁用/不接",
+@@ -1368,10 +1388,10 @@
+     RegisterDef(1359, "X11 排风机过载", formatter=fmt_bool),
+     RegisterDef(1360, "X12 回风机过载", formatter=fmt_bool),
+     RegisterDef(1361, "X13 漏水保护", formatter=fmt_bool),
+-    RegisterDef(1362, "X14 回风压差许可", decoder=decode_map({0: "未建立", 1: "已建立"}),
+-                note="极性处理后的许可状态；1正常，0不满足；故障看[913]，由[386]及回风机配置启用"),
+-    RegisterDef(1363, "X15 送风压差许可", decoder=decode_map({0: "未建立", 1: "已建立"}),
+-                note="极性处理后的许可状态；1正常，0不满足；故障看[912]，由[386]启用"),
++    RegisterDef(1362, "X14 回风压差输入", decoder=decode_map({0: "故障输入未触发", 1: "故障输入已触发"}),
++                note="V10.85起1=故障输入触发（3秒滤波）；旧版为正常许可，按固件版本解释；确认故障看[913]"),
++    RegisterDef(1363, "X15 送风压差输入", decoder=decode_map({0: "故障输入未触发", 1: "故障输入已触发"}),
++                note="V10.85起1=故障输入触发（3秒滤波）；旧版为正常许可，按固件版本解释；确认故障看[912]"),
+     RegisterDef(1364, "X16 预留（无硬件通道，恒 0）", formatter=fmt_bool),
+     RegisterDef(1365, "X17 预留（无硬件通道，恒 0）", formatter=fmt_bool),
+ ]
+@@ -1392,10 +1412,10 @@
+     RegisterDef(393, "X11 极性 排风机过载", "RW", decoder=decode_map(POLARITY_MAP)),
+     RegisterDef(394, "X12 极性 回风机过载", "RW", decoder=decode_map(POLARITY_MAP)),
+     RegisterDef(395, "X13 极性 漏水保护", "RW", decoder=decode_map(POLARITY_MAP)),
+-    RegisterDef(396, "X14 极性 回风压差开关", "RW",
+-                decoder=decode_map({0: "反相：输入0=压差许可", 1: "正相：输入1=压差许可"})),
+-    RegisterDef(397, "X15 极性 送风压差开关", "RW",
+-                decoder=decode_map({0: "反相：输入0=压差许可", 1: "正相：输入1=压差许可"})),
++    RegisterDef(396, "X14 极性 回风压差开关", "RW", decoder=decode_map(POLARITY_MAP),
++                note="V10.85起与X13一致；旧版正常许可含义相反，升级时须核对接线及设定"),
++    RegisterDef(397, "X15 极性 送风压差开关", "RW", decoder=decode_map(POLARITY_MAP),
++                note="V10.85起与X13一致；旧版正常许可含义相反，升级时须核对接线及设定"),
+ ]
+ 
+ # ★ 2026-10-26：沿用电工房地址布局（330 V10.2 已按此实现）：
+@@ -1901,7 +1921,8 @@
+ 
+ 
+ # Confirmed faults keep fixed addresses and 1=fault regardless of DI polarity.
+-# X02 is a control input. X14/X15 are permissions, so their inputs are NOT faults.
++# X02 is a control input. X14/X15 inputs are NOT confirmed faults:
++# V10.85+ uses 1=triggered input; older firmware uses 1=normal permission.
+ INDOOR_DI_FAULT_MAP = (
+     ("X00", 1350, 911), ("X01", 1351, 960), ("X02", 1352, None),
+     ("X03", 1353, 601), ("X04", 1354, 962), ("X05", 1355, 909),
+@@ -2804,6 +2825,8 @@
+             raw = values[reg.address]
+             raw_text = str(raw)
+             display = reg.display_value(raw)
++            if reg.address in (396, 397, 1362, 1363):
++                display = pressure_register_display(reg.address, raw, values)
+             tags = ["rw" if "W" in reg.rw else "ro"]
+             if reg.formatter is fmt_bool:
+                 tags.append("on" if raw else "ro")
+@@ -3171,8 +3194,10 @@
+         for reg in self.registers:
+             raw = values.get(reg.address)
+             if raw is not None:
++                text = (pressure_register_display(reg.address, raw, values)
++                        if reg.address in (396, 397) else self._state_text(raw))
+                 self.state_labels[reg.address].configure(
+-                    text=f"{raw} · {self._state_text(raw)}"
++                    text=f"{raw} · {text}"
+                 )
+             self._check_pending(reg.address, raw)
+         self._sync_buttons()
+@@ -7052,7 +7077,8 @@
+                 self.event_queue.put(
+                     (
+                         "status",
+-                        f"{name} 已写入极性 {target}（{POLARITY_MAP.get(target, target)}），"
++                        f"{name} 已写入极性 {target}（"
++                        f"{pressure_register_display(address, target, self.values) if address in (396, 397) else POLARITY_MAP.get(target, target)}），"
+                         "等下一轮轮询确认",
+                     )
+                 )
+@@ -7258,7 +7284,7 @@
+         bits.pack(fill="both", expand=True, padx=4, pady=4)
+         ttk.Label(digital, text="故障地址与1=故障含义固定；极性只决定闭合或断开触发。输入状态与确认故障分开显示。",
+                   wraplength=1050).pack(anchor="w", padx=10, pady=(8, 2))
+-        ttk.Label(digital, text="X02仅远程启停；X14/X15输入1表示压差许可。检测使能、延时、停机和复位条件均沿用固件。",
++        ttk.Label(digital, text="X02仅远程启停；X14/X15按固件版本显示：V10.85起1=故障输入触发，旧版1=正常许可；确认故障看912/913。",
+                   wraplength=1050).pack(anchor="w", padx=10, pady=(0, 4))
+         ttk.Label(digital, text="605汇总：X01消防、X04风阀联锁、X11排风机过载、X12回风机过载、X13漏水；整机总报警为861。",
+                   wraplength=1050).pack(anchor="w", padx=10, pady=(0, 4))
+--- psc330_monitor_tool/psc330_monitor/README.md before
++++ psc330_monitor_tool/psc330_monitor/README.md after
+@@ -1,4 +1,8 @@
+ # PSC330 / PSC316 485 监控工具
++
++FFP-2026.12.01a 配套330 V10.85、316 V12.60：X14／X15极性与X13统一，396／397设1为常开闭合触发、0为常闭断开触发；1362／1363为极性处理且经3秒滤波的故障输入状态，1表示触发，不代表已经满足保护确认时间。912／913仍为确认故障，1表示报警；风机启动60秒后检测、异常持续10秒停内外机及故障复位规则保持。监控根据330版本识别旧语义：V10.84及更早版本仍显示“正常许可”，版本未知时不推断正常或故障。
++
++升级注意：旧版396／397的正常许可含义与V10.85相反。相同接线如需保持原有效状态，应逐路核对并反转原极性设定；软件不会自动改写参数。当前输入状态与确认故障分开显示，停机或未启用保护时，输入触发不等于912／913已报警。
+ 
+ FFP-2026.11.26b 配套330 V10.79、316 V12.58：“手动调试”支持四台外机各8路DO点检；外机3命令为2892～2899，外机4为2900～2907，外机1／2地址保持。页面支持滚动，分别显示命令值和316软件输出反馈；离线显示反馈无效。MCGS绑定表见交付包。1300=0仍为正常控制，1300=1才是动力负载断开的工厂IO点检；300秒退出及双速互锁保留，EEV原有地址和保护条件保持。
+ 
+@@ -25,7 +29,7 @@
+ 
+ 600仅为NTC2新风温度探头故障，不能用作加湿器故障。605保留综合联锁/保护，861为总故障/报警，819为Y05软件输出。消防、风阀联锁和漏水沿用原3秒输入滤波与故障复位524；输入恢复不会自动清除其已确认故障，未解除时复位会重新置位。其余故障各自沿用原规则。
+ 
+-补齐909～913日常轮询；删除没有固件数据来源的955/957/959/961/963/965/967旧显示，当前输入统一读取1350～1363。X14/X15当前输入是压差许可，1表示许可已建立、0表示不满足；启用后仍按风机启动60秒、异常持续10秒确认故障。极性设置对压差表示许可方向，对X02表示开机请求方向，不能将两者直接当报警位。实体触点、电压不由软件反馈替代。
++补齐909～913日常轮询；删除没有固件数据来源的955/957/959/961/963/965/967旧显示，当前输入统一读取1350～1363。V10.84及更早版本的X14/X15输入表示正常许可，1表示已建立；V10.85起改为故障输入，1表示触发。两版均按风机启动60秒、异常持续10秒确认故障，不能把当前输入直接当成912/913确认报警。X02仍是开机请求方向。实体触点、电压不由软件反馈替代。
+ 
+ FFP-2026.11.19e：按EEV使用流程集中设置入口。模式与设备配置 → 电子膨胀阀与维护，依次显示411起始开度、258压机启动前到位等待、四台外机回读、19压机启动后保持／PID延时。258已从共享广播配置页移入此组。330 EEV页顶部同列411、258、19；316 EEV页顶部新增同一组共用设置。点击参数行可送入寄存器写入区；模式配置页仍可逐行点“写”。
+ 
+--- psc330_monitor_tool/psc330_monitor/test_di_protections.py before
++++ psc330_monitor_tool/psc330_monitor/test_di_protections.py after
+@@ -44,7 +44,28 @@
+             check(f'{di} current input is not confirmed fault',table.tree.item(str(fault))['values'][4]=='未报告故障')
+         for a in (1362,1363):
+             table.update_values(base|{a:1})
+-            check(f'{a} pressure permission1 is normal',table.tree.item(str(a))['values'][4]=='已建立' and 'alarm' not in table.tree.item(str(a))['tags'])
++            check(f'{a} old pressure permission1 is normal',table.tree.item(str(a))['values'][4]=='旧版：正常许可已建立' and 'alarm' not in table.tree.item(str(a))['tags'])
++        for minor in (84,85,86):
++            values=base|{2624:minor}
++            for a in (1362,1363):
++                for raw in (0,1):
++                    table.update_values(values|{a:raw})
++                    expected=(('故障输入已触发' if raw else '故障输入未触发') if minor>=85
++                              else ('旧版：正常许可已建立' if raw else '旧版：正常许可未建立'))
++                    row=table.tree.item(str(a))
++                    check(f'V10.{minor}/{a}/{raw} input interpretation',row['values'][4]==expected)
++                    check(f'V10.{minor}/{a}/{raw} is not confirmed alarm','alarm' not in row['tags'])
++            panel=app.PolarityInvertPanel(root,app.INDOOR_DI_POLARITY,lambda _:None)
++            try:
++                for polarity in (0,1):
++                    panel.update_values(values|{396:polarity,397:polarity})
++                    for a in (396,397):
++                        expected=(app.POLARITY_MAP[polarity] if minor>=85 else f'旧版：原始输入{polarity}=正常许可')
++                        check(f'V10.{minor}/{a}/{polarity} polarity text',panel.state_labels[a].cget('text')==f'{polarity} · {expected}')
++            finally:
++                panel.destroy()
++        for values in ({},{2622:316,2623:10,2624:85},{2622:330,2623:10}):
++            check(f'unknown pressure semantics {values}',app.pressure_register_display(1363,1,values)=='待读取330固件版本')
+         table.update_values(base|{1352:1})
+         check('X02 control input not alarm','alarm' not in table.tree.item('1352')['tags'])
+         for data in ({},version|{2624:75},version|{2622:316}):

@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "live": [
+        3,
+        4
+      ],
+      "factory_exact_frames_and_times_unchanged": true,
+      "old_frames": 82,
+      "new_frames": 82
+    },
+    {
+      "live": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "factory_exact_frames_and_times_unchanged": true,
+      "old_frames": 130,
+      "new_frames": 130
+    },
+    {
+      "live": [
+        4
+      ],
+      "factory_exact_frames_and_times_unchanged": true,
+      "old_frames": 52,
+      "new_frames": 52
+    }
+  ]
+}

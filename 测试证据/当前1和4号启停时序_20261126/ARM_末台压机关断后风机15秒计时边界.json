@@ -1,0 +1,30 @@
+{
+  "scope": "Actual V12.58 ARM function, no hardware access; isolates existing second-pulse counter, fan already above30s minrun",
+  "passed": true,
+  "rows": [
+    {
+      "phase_ms": 10,
+      "stop_observation_ms": 100010,
+      "first_second_pulse_ms": 101000,
+      "fan_command_off_ms": 115000,
+      "elapsed_ms": 14990,
+      "second_pulses_counted": 15
+    },
+    {
+      "phase_ms": 500,
+      "stop_observation_ms": 100500,
+      "first_second_pulse_ms": 101000,
+      "fan_command_off_ms": 115000,
+      "elapsed_ms": 14500,
+      "second_pulses_counted": 15
+    },
+    {
+      "phase_ms": 990,
+      "stop_observation_ms": 100990,
+      "first_second_pulse_ms": 101000,
+      "fan_command_off_ms": 115000,
+      "elapsed_ms": 14010,
+      "second_pulses_counted": 15
+    }
+  ]
+}

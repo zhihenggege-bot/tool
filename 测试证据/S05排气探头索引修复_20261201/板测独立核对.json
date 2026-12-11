@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "board_runs": [
+    "board_S05_1796091999027984800.json",
+    "board_S05_1796092578276032700.json"
+  ],
+  "failed_runs_retained": [
+    "board_S05_1796091999027984800.json"
+  ],
+  "cases": 12,
+  "stations": [
+    1,
+    2
+  ],
+  "circuits": 4,
+  "capture_samples": 2059,
+  "max_stimulus_gap_s": 0.07899999991059303,
+  "outputs_stayed_stopped": true,
+  "raw_stimulus_released": true,
+  "outdoor_faults_600_to_627_clear": true,
+  "limitation": "Stopped board raw NTC simulation; no loaded compressor trip or physical contact/voltage measurement"
+}

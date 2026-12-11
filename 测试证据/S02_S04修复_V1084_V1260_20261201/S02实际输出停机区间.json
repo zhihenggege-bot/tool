@@ -1,0 +1,28 @@
+[
+  {
+    "system": 2,
+    "last_ON_before_stop": "2026-12-01T12:09:08.654+08:00",
+    "first_OFF": "2026-12-01T12:09:10.358+08:00",
+    "last_OFF_before_start": "2026-12-01T12:11:08.544+08:00",
+    "first_ON": "2026-12-01T12:11:10.335+08:00",
+    "physical_off_interval_bracket_s": [
+      118.188,
+      121.672
+    ],
+    "first_observation_interval_s": 119.96900000004098,
+    "firmware_continuous_off_ms_at_observation": 121466
+  },
+  {
+    "system": 1,
+    "last_ON_before_stop": "2026-12-01T12:13:44.391+08:00",
+    "first_OFF": "2026-12-01T12:13:46.164+08:00",
+    "last_OFF_before_start": "2026-12-01T12:15:44.594+08:00",
+    "first_ON": "2026-12-01T12:15:45.491+08:00",
+    "physical_off_interval_bracket_s": [
+      118.438,
+      121.094
+    ],
+    "first_observation_interval_s": 119.32799999997951,
+    "firmware_continuous_off_ms_at_observation": 120825
+  }
+]

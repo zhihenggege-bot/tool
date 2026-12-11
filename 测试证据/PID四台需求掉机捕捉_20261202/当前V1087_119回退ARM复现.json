@@ -1,0 +1,9 @@
+{
+  "image": ".codex-tmp\\pid_deadband_v1087_20261202\\PRODUCTION\\PSC330_V10.87_PRODUCTION.axf",
+  "hardware_access": false,
+  "count_before": 4,
+  "max119": 2,
+  "count_after_save_validation": 2,
+  "count_after_refresh": 4,
+  "reproduced": true
+}

@@ -1,0 +1,432 @@
+{
+  "start": {
+    "at": "2026-11-27T08:48:57.325+08:00",
+    "t": 759411.359,
+    "address": 398,
+    "value": 1
+  },
+  "stop": {
+    "at": "2026-11-27T08:54:27.616+08:00",
+    "t": 759741.64,
+    "address": 398,
+    "value": 0
+  },
+  "last_sample": "2026-11-27T08:59:02.427+08:00",
+  "samples": 3617,
+  "elapsed_seconds": 605.1720000000205,
+  "capture_complete": true,
+  "units": {
+    "1": {
+      "GPIO_edges": [
+        {
+          "at": "2026-11-27T08:52:04.461+08:00",
+          "t": 759598.484,
+          "output": "Y03",
+          "value": 1,
+          "after_start_s": 187.125,
+          "after_stop_s": null
+        },
+        {
+          "at": "2026-11-27T08:52:21.221+08:00",
+          "t": 759615.25,
+          "output": "Y00",
+          "value": 1,
+          "after_start_s": 203.89099999994505,
+          "after_stop_s": null
+        },
+        {
+          "at": "2026-11-27T08:52:53.726+08:00",
+          "t": 759647.75,
+          "output": "Y01",
+          "value": 1,
+          "after_start_s": 236.39099999994505,
+          "after_stop_s": null
+        },
+        {
+          "at": "2026-11-27T08:55:23.944+08:00",
+          "t": 759797.968,
+          "output": "Y00",
+          "value": 0,
+          "after_start_s": 386.60899999993853,
+          "after_stop_s": 56.32799999997951
+        },
+        {
+          "at": "2026-11-27T08:55:56.040+08:00",
+          "t": 759830.062,
+          "output": "Y01",
+          "value": 0,
+          "after_start_s": 418.7029999999795,
+          "after_stop_s": 88.42200000002049
+        },
+        {
+          "at": "2026-11-27T08:56:11.023+08:00",
+          "t": 759845.046,
+          "output": "Y03",
+          "value": 0,
+          "after_start_s": 433.68699999991804,
+          "after_stop_s": 103.40599999995902
+        }
+      ],
+      "EEV_events": [
+        {
+          "at": "2026-11-27T08:52:02.358+08:00",
+          "t": 759596.39,
+          "comp": 1,
+          "event": "预开目标200步",
+          "current": 2,
+          "preopen_tick": 0
+        },
+        {
+          "at": "2026-11-27T08:52:09.126+08:00",
+          "t": 759603.156,
+          "comp": 1,
+          "event": "首次观测到200步",
+          "current": 200,
+          "preopen_tick": 1027062
+        },
+        {
+          "at": "2026-11-27T08:52:19.009+08:00",
+          "t": 759613.031,
+          "comp": 1,
+          "event": "到位等待完成",
+          "current": 200,
+          "preopen_tick": 1027062
+        },
+        {
+          "at": "2026-11-27T08:52:22.550+08:00",
+          "t": 759616.578,
+          "comp": 2,
+          "event": "预开目标200步",
+          "current": 7,
+          "preopen_tick": 0
+        },
+        {
+          "at": "2026-11-27T08:52:29.010+08:00",
+          "t": 759623.031,
+          "comp": 2,
+          "event": "首次观测到200步",
+          "current": 200,
+          "preopen_tick": 1047161
+        },
+        {
+          "at": "2026-11-27T08:52:39.009+08:00",
+          "t": 759633.031,
+          "comp": 2,
+          "event": "到位等待完成",
+          "current": 200,
+          "preopen_tick": 1047161
+        },
+        {
+          "at": "2026-11-27T08:55:36.076+08:00",
+          "t": 759810.109,
+          "comp": 1,
+          "event": "停机后归零",
+          "current": 0,
+          "preopen_tick": 1027062
+        },
+        {
+          "at": "2026-11-27T08:55:58.575+08:00",
+          "t": 759832.609,
+          "comp": 2,
+          "event": "首次观测到200步",
+          "current": 200,
+          "preopen_tick": 1047161
+        },
+        {
+          "at": "2026-11-27T08:56:09.275+08:00",
+          "t": 759843.296,
+          "comp": 2,
+          "event": "停机后归零",
+          "current": 0,
+          "preopen_tick": 1047161
+        }
+      ],
+      "compressor_start_gap_s": 32.5,
+      "compressor_stop_gap_s": 32.09400000004098,
+      "last_comp_to_first_fan_off_s": 14.983999999938533,
+      "fourway_always_off": true,
+      "nonzero_fault_samples": [],
+      "comm_fault_samples": [],
+      "max_observed_response_gap_ms": 2192,
+      "start_preopen_checks": [
+        {
+          "comp": 1,
+          "current": 200,
+          "ready": 1,
+          "seconds_since_preopen_timing": 12.246
+        },
+        {
+          "comp": 2,
+          "current": 200,
+          "ready": 1,
+          "seconds_since_preopen_timing": 24.656
+        }
+      ],
+      "stop_delay_sampling_bounds": {
+        "last_comp_edge_bracket_s": 0.125,
+        "fan_edge_bracket_s": 0.125,
+        "delay_lower_s": 14.858999999938533,
+        "delay_upper_s": 15.108999999938533,
+        "strict15_definitely_short_within_observed_brackets": false
+      }
+    },
+    "4": {
+      "GPIO_edges": [
+        {
+          "at": "2026-11-27T08:52:54.434+08:00",
+          "t": 759648.453,
+          "output": "Y02",
+          "value": 1,
+          "after_start_s": 237.09399999992456,
+          "after_stop_s": null
+        },
+        {
+          "at": "2026-11-27T08:53:24.957+08:00",
+          "t": 759678.984,
+          "output": "Y00",
+          "value": 1,
+          "after_start_s": 267.625,
+          "after_stop_s": null
+        },
+        {
+          "at": "2026-11-27T08:54:01.674+08:00",
+          "t": 759715.703,
+          "output": "Y01",
+          "value": 1,
+          "after_start_s": 304.34399999992456,
+          "after_stop_s": null
+        },
+        {
+          "at": "2026-11-27T08:56:28.339+08:00",
+          "t": 759862.359,
+          "output": "Y00",
+          "value": 0,
+          "after_start_s": 451.0,
+          "after_stop_s": 120.71900000004098
+        },
+        {
+          "at": "2026-11-27T08:57:04.409+08:00",
+          "t": 759898.437,
+          "output": "Y01",
+          "value": 0,
+          "after_start_s": 487.0779999999795,
+          "after_stop_s": 156.7970000000205
+        },
+        {
+          "at": "2026-11-27T08:57:19.159+08:00",
+          "t": 759913.187,
+          "output": "Y02",
+          "value": 0,
+          "after_start_s": 501.8279999999795,
+          "after_stop_s": 171.5470000000205
+        }
+      ],
+      "EEV_events": [
+        {
+          "at": "2026-11-27T08:52:54.094+08:00",
+          "t": 759648.125,
+          "comp": 1,
+          "event": "预开目标200步",
+          "current": 3,
+          "preopen_tick": 0
+        },
+        {
+          "at": "2026-11-27T08:53:01.356+08:00",
+          "t": 759655.39,
+          "comp": 1,
+          "event": "首次观测到200步",
+          "current": 200,
+          "preopen_tick": 1079428
+        },
+        {
+          "at": "2026-11-27T08:53:11.393+08:00",
+          "t": 759665.421,
+          "comp": 1,
+          "event": "到位等待完成",
+          "current": 200,
+          "preopen_tick": 1079428
+        },
+        {
+          "at": "2026-11-27T08:53:42.626+08:00",
+          "t": 759696.656,
+          "comp": 2,
+          "event": "预开目标200步",
+          "current": 1,
+          "preopen_tick": 0
+        },
+        {
+          "at": "2026-11-27T08:53:50.457+08:00",
+          "t": 759704.484,
+          "comp": 2,
+          "event": "首次观测到200步",
+          "current": 200,
+          "preopen_tick": 1128488
+        },
+        {
+          "at": "2026-11-27T08:54:00.354+08:00",
+          "t": 759714.375,
+          "comp": 2,
+          "event": "到位等待完成",
+          "current": 200,
+          "preopen_tick": 1128488
+        },
+        {
+          "at": "2026-11-27T08:56:41.410+08:00",
+          "t": 759875.437,
+          "comp": 1,
+          "event": "停机后归零",
+          "current": 0,
+          "preopen_tick": 1079428
+        },
+        {
+          "at": "2026-11-27T08:57:07.340+08:00",
+          "t": 759901.359,
+          "comp": 2,
+          "event": "首次观测到200步",
+          "current": 200,
+          "preopen_tick": 1128488
+        },
+        {
+          "at": "2026-11-27T08:57:17.379+08:00",
+          "t": 759911.406,
+          "comp": 2,
+          "event": "停机后归零",
+          "current": 0,
+          "preopen_tick": 1128488
+        }
+      ],
+      "compressor_start_gap_s": 36.71899999992456,
+      "compressor_stop_gap_s": 36.07799999997951,
+      "last_comp_to_first_fan_off_s": 14.75,
+      "fourway_always_off": true,
+      "nonzero_fault_samples": [],
+      "comm_fault_samples": [],
+      "max_observed_response_gap_ms": 1442,
+      "start_preopen_checks": [
+        {
+          "comp": 1,
+          "current": 200,
+          "ready": 1,
+          "seconds_since_preopen_timing": 23.642
+        },
+        {
+          "comp": 2,
+          "current": 200,
+          "ready": 1,
+          "seconds_since_preopen_timing": 11.301
+        }
+      ],
+      "stop_delay_sampling_bounds": {
+        "last_comp_edge_bracket_s": 0.1410000000614673,
+        "fan_edge_bracket_s": 0.3440000000409782,
+        "delay_lower_s": 14.405999999959022,
+        "delay_upper_s": 14.891000000061467,
+        "strict15_definitely_short_within_observed_brackets": true
+      }
+    }
+  },
+  "indoor_edges": [
+    {
+      "at": "2026-11-27T08:48:57.330+08:00",
+      "t": 759411.359,
+      "step": 1,
+      "supplyAO": 0,
+      "returnAO": 0,
+      "Y04": 1,
+      "Y07": 1
+    },
+    {
+      "at": "2026-11-27T08:51:27.375+08:00",
+      "t": 759561.406,
+      "step": 1,
+      "supplyAO": 1000,
+      "returnAO": 0,
+      "Y04": 1,
+      "Y07": 1
+    },
+    {
+      "at": "2026-11-27T08:51:57.375+08:00",
+      "t": 759591.406,
+      "step": 2,
+      "supplyAO": 1000,
+      "returnAO": 1000,
+      "Y04": 1,
+      "Y07": 1
+    },
+    {
+      "at": "2026-11-27T08:54:28.077+08:00",
+      "t": 759742.109,
+      "step": 3,
+      "supplyAO": 1000,
+      "returnAO": 1000,
+      "Y04": 1,
+      "Y07": 1
+    },
+    {
+      "at": "2026-11-27T08:57:50.373+08:00",
+      "t": 759944.406,
+      "step": 4,
+      "supplyAO": 0,
+      "returnAO": 1000,
+      "Y04": 1,
+      "Y07": 1
+    },
+    {
+      "at": "2026-11-27T08:58:20.454+08:00",
+      "t": 759974.484,
+      "step": 4,
+      "supplyAO": 0,
+      "returnAO": 0,
+      "Y04": 1,
+      "Y07": 1
+    },
+    {
+      "at": "2026-11-27T08:58:50.459+08:00",
+      "t": 760004.484,
+      "step": 0,
+      "supplyAO": 0,
+      "returnAO": 0,
+      "Y04": 0,
+      "Y07": 0
+    }
+  ],
+  "timing_exceptions": [
+    {
+      "unit": 1,
+      "item": "末台压机实际关闭后风机未满15秒即关",
+      "measured_seconds": 14.983999999938533,
+      "scope": "current uncompensated second-pulse counter, source+previousARM evidence; timestamps have sampling tolerance"
+    },
+    {
+      "unit": 4,
+      "item": "末台压机实际关闭后风机未满15秒即关",
+      "measured_seconds": 14.75,
+      "scope": "current uncompensated second-pulse counter, source+previousARM evidence; timestamps have sampling tolerance"
+    }
+  ],
+  "final_state": [
+    0,
+    0,
+    0,
+    2,
+    8,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "final_EEV": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "all_timing_accepted": false,
+  "max_sample_gap_s": 0.859000000054948
+}

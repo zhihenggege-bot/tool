@@ -1,0 +1,223 @@
+DEFROST baseline 2026-11-27T09:53:31.793+08:00 owner 0 step 0 [(4, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 156], [0, 0]), (1, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 158], [180, 0])]
+MARK heat settings propagated
+DEFROST unit1 first heat compressor 2026-11-27T09:53:56.800+08:00 owner 0 step 1 [(4, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 80], [0, 0]), (1, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 80], [180, 0])]
+DEFROST unit1 first heat compressor 2026-11-27T09:54:21.855+08:00 owner 0 step 1 [(4, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 80], [0, 0]), (1, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 80], [180, 0])]
+DEFROST unit1 first heat compressor 2026-11-27T09:54:46.921+08:00 owner 0 step 1 [(4, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 80], [0, 0]), (1, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 80], [180, 0])]
+DEFROST unit1 first heat compressor 2026-11-27T09:55:11.990+08:00 owner 0 step 1 [(4, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 80], [0, 0]), (1, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 80], [180, 0])]
+DEFROST unit1 first heat compressor 2026-11-27T09:55:37.002+08:00 owner 0 step 1 [(4, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 80], [0, 0]), (1, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 80], [180, 0])]
+DEFROST unit1 first heat compressor 2026-11-27T09:56:02.065+08:00 owner 0 step 1 [(4, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 80], [0, 0]), (1, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 80], [180, 0])]
+DEFROST unit1 first heat compressor 2026-11-27T09:56:27.077+08:00 owner 0 step 2 [(4, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 80], [0, 0]), (1, [0, 0, 0, 1, 0, 0, 0, 0], [0, 0, 80], [180, 0])]
+MARK unit1 first heat compressor
+MARK manual partner initial outputs
+MARK 330 confirmed selected circuit heat feedback
+MARK manual command consumed
+MARK manual unit1 active
+DEFROST manual unit1 both compressors 2026-11-27T09:56:52.120+08:00 owner 1 step 2 [(4, [0, 0, 1, 1, 0, 0, 0, 0], [0, 0, 80], [0, 0]), (1, [0, 1, 0, 0, 0, 0, 0, 0], [8, 8, 80], [180, 4])]
+MARK manual unit1 both compressors
+MARK manual active outputs stable
+MARK manual exit feedback circuit1
+MARK 330 confirmed selected circuit defrost feedback
+MARK manual command consumed
+MARK manual circuit1 GPIO off
+MARK manual exit feedback circuit2
+MARK 330 confirmed selected circuit defrost feedback
+MARK manual command consumed
+MARK manual circuit2 GPIO off
+MARK manual unit1 recovery entered
+DEFROST manual unit1 full60s recovery ended 2026-11-27T09:57:17.128+08:00 owner 1 step 2 [(4, [1, 0, 1, 1, 0, 0, 0, 0], [0, 0, 80], [15, 0]), (1, [0, 0, 0, 0, 0, 0, 0, 0], [7, 7, 80], [180, 4])]
+DEFROST manual unit1 full60s recovery ended 2026-11-27T09:57:42.175+08:00 owner 1 step 2 [(4, [1, 0, 1, 1, 1, 0, 0, 0], [0, 0, 80], [40, 0]), (1, [0, 0, 0, 0, 0, 0, 0, 0], [7, 7, 80], [180, 4])]
+DEFROST manual unit1 full60s recovery ended 2026-11-27T09:58:07.222+08:00 owner 1 step 2 [(4, [1, 1, 1, 1, 1, 0, 0, 0], [0, 0, 80], [65, 21]), (1, [0, 0, 0, 0, 0, 0, 0, 0], [7, 7, 80], [180, 4])]
+MARK manual unit1 full60s recovery ended
+MARK manual unit1 owner released
+DEFROST four compressors reloaded 2026-11-27T09:58:32.281+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 80], [90, 46]), (1, [0, 0, 1, 1, 0, 0, 0, 0], [0, 0, 80], [0, 0])]
+DEFROST four compressors reloaded 2026-11-27T09:58:57.297+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 80], [115, 71]), (1, [0, 0, 1, 1, 0, 0, 0, 0], [0, 0, 80], [0, 0])]
+DEFROST four compressors reloaded 2026-11-27T09:59:22.406+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 80], [141, 97]), (1, [0, 1, 1, 1, 0, 0, 0, 0], [0, 0, 80], [0, 7])]
+MARK four compressors reloaded
+MARK 330 confirmed selected circuit heat feedback
+MARK manual command consumed
+DEFROST manual unit4 temperature trial active 2026-11-27T09:59:47.457+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [5, 0, 80], [166, 122]), (1, [1, 1, 1, 1, 0, 1, 0, 0], [0, 0, 80], [0, 32])]
+MARK manual unit4 temperature trial active
+MARK end30C below threshold
+MARK end30C first circuit off only
+MARK end60C setting reached316
+MARK end60C below threshold
+MARK end60C recovery entered
+DEFROST end60C full60s recovery ended 2026-11-27T10:00:12.552+08:00 owner 4 step 2 [(4, [0, 0, 0, 0, 0, 0, 0, 0], [7, 7, 80], [169, 125]), (1, [1, 1, 1, 1, 0, 1, 0, 0], [0, 0, 80], [25, 57])]
+DEFROST end60C full60s recovery ended 2026-11-27T10:00:37.587+08:00 owner 4 step 2 [(4, [0, 0, 0, 0, 0, 0, 0, 0], [7, 7, 80], [169, 125]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 80], [50, 82])]
+DEFROST end60C full60s recovery ended 2026-11-27T10:01:02.613+08:00 owner 4 step 2 [(4, [0, 0, 0, 0, 0, 0, 0, 0], [7, 7, 80], [169, 125]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 80], [75, 107])]
+MARK end60C full60s recovery ended
+MARK end60C owner released
+DEFROST four compressors reloaded 2026-11-27T10:01:27.644+08:00 owner 0 step 2 [(4, [0, 0, 1, 1, 0, 0, 0, 0], [0, 0, 80], [0, 0]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 80], [100, 132])]
+DEFROST four compressors reloaded 2026-11-27T10:01:52.664+08:00 owner 0 step 2 [(4, [0, 0, 1, 1, 0, 0, 0, 0], [0, 0, 80], [0, 0]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 80], [126, 158])]
+DEFROST four compressors reloaded 2026-11-27T10:02:17.710+08:00 owner 0 step 2 [(4, [1, 0, 1, 1, 0, 0, 0, 0], [0, 0, 80], [19, 0]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 80], [151, 183])]
+MARK four compressors reloaded
+DEFROST auto round1 actual intervals qualified 2026-11-27T10:02:42.773+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 0, 0, 0], [0, 0, 100], [44, 14]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [176, 208])]
+DEFROST auto round1 actual intervals qualified 2026-11-27T10:03:07.781+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [69, 39]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [201, 233])]
+DEFROST auto round1 actual intervals qualified 2026-11-27T10:03:32.807+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [94, 64]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [226, 258])]
+DEFROST auto round1 actual intervals qualified 2026-11-27T10:03:57.841+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [119, 89]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [251, 283])]
+DEFROST auto round1 actual intervals qualified 2026-11-27T10:04:22.952+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [144, 114]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [276, 308])]
+DEFROST auto round1 actual intervals qualified 2026-11-27T10:04:48.034+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [169, 139]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [301, 333])]
+DEFROST auto round1 actual intervals qualified 2026-11-27T10:05:13.124+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [194, 164]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [326, 358])]
+DEFROST auto round1 actual intervals qualified 2026-11-27T10:05:38.194+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [219, 189]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [351, 383])]
+DEFROST auto round1 actual intervals qualified 2026-11-27T10:06:03.269+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [244, 214]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [376, 408])]
+DEFROST auto round1 actual intervals qualified 2026-11-27T10:06:28.323+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [269, 239]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [401, 433])]
+DEFROST auto round1 actual intervals qualified 2026-11-27T10:06:53.422+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [294, 264]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [426, 458])]
+DEFROST auto round1 actual intervals qualified 2026-11-27T10:07:18.482+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [319, 289]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [451, 483])]
+DEFROST auto round1 actual intervals qualified 2026-11-27T10:07:43.530+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [344, 314]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [476, 508])]
+DEFROST auto round1 actual intervals qualified 2026-11-27T10:08:08.582+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [369, 339]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [501, 533])]
+DEFROST auto round1 actual intervals qualified 2026-11-27T10:08:33.593+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [394, 364]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [526, 558])]
+DEFROST auto round1 actual intervals qualified 2026-11-27T10:08:58.633+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [419, 389]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [551, 583])]
+DEFROST auto round1 actual intervals qualified 2026-11-27T10:09:23.732+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [444, 414]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [576, 608])]
+DEFROST auto round1 actual intervals qualified 2026-11-27T10:09:48.781+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [470, 440]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [601, 633])]
+DEFROST auto round1 actual intervals qualified 2026-11-27T10:10:13.844+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [495, 465]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [626, 658])]
+DEFROST auto round1 actual intervals qualified 2026-11-27T10:10:38.938+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [520, 490]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [651, 683])]
+DEFROST auto round1 actual intervals qualified 2026-11-27T10:11:03.957+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [545, 515]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [677, 709])]
+DEFROST auto round1 actual intervals qualified 2026-11-27T10:11:29.063+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [570, 540]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [702, 734])]
+DEFROST auto round1 actual intervals qualified 2026-11-27T10:11:54.177+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [595, 565]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [727, 759])]
+DEFROST auto round1 actual intervals qualified 2026-11-27T10:12:19.191+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [620, 590]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [752, 784])]
+DEFROST auto round1 actual intervals qualified 2026-11-27T10:12:44.222+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [645, 615]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [777, 809])]
+DEFROST auto round1 actual intervals qualified 2026-11-27T10:13:09.322+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [670, 640]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [802, 834])]
+DEFROST auto round1 actual intervals qualified 2026-11-27T10:13:34.391+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [695, 665]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [827, 859])]
+DEFROST auto round1 actual intervals qualified 2026-11-27T10:13:59.426+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [720, 690]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [852, 884])]
+DEFROST auto round1 actual intervals qualified 2026-11-27T10:14:24.507+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [745, 715]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [877, 909])]
+DEFROST auto round1 actual intervals qualified 2026-11-27T10:14:49.551+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [770, 740]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [902, 934])]
+DEFROST auto round1 actual intervals qualified 2026-11-27T10:15:14.579+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [795, 765]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [927, 959])]
+DEFROST auto round1 actual intervals qualified 2026-11-27T10:15:39.604+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [820, 790]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [952, 984])]
+DEFROST auto round1 actual intervals qualified 2026-11-27T10:16:04.681+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [845, 815]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [977, 1009])]
+DEFROST auto round1 actual intervals qualified 2026-11-27T10:16:29.720+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [870, 840]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [1002, 1034])]
+DEFROST auto round1 actual intervals qualified 2026-11-27T10:16:54.735+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [895, 865]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [1027, 1059])]
+DEFROST auto round1 actual intervals qualified 2026-11-27T10:17:19.798+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [920, 890]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [1052, 1084])]
+DEFROST auto round1 actual intervals qualified 2026-11-27T10:17:44.839+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [945, 915]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [1077, 1109])]
+MARK auto round1 actual intervals qualified
+DEFROST auto ambient60s while fin equals start 2026-11-27T10:18:09.861+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [970, 940]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 90], [1102, 1134])]
+DEFROST auto ambient60s while fin equals start 2026-11-27T10:18:34.959+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [995, 965]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 90], [1127, 1159])]
+DEFROST auto ambient60s while fin equals start 2026-11-27T10:19:00.041+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [1021, 991]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 90], [1152, 1184])]
+MARK auto ambient60s while fin equals start
+DEFROST auto fin less than30s 2026-11-27T10:19:25.065+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [1046, 1016]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 90], [1177, 1209])]
+MARK auto fin less than30s
+MARK auto fin hold resets at equality
+DEFROST auto round1 natural entry/timeouts 2026-11-27T10:19:50.108+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, -10], [1071, 1041]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 90], [1202, 1234])]
+MARK auto1 unit1 entered
+DEFROST auto round1 natural entry/timeouts 2026-11-27T10:20:15.200+08:00 owner 1 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, -10], [1096, 1066]), (1, [1, 1, 0, 0, 0, 0, 0, 0], [8, 8, 90], [1217, 1249])]
+DEFROST auto round1 natural entry/timeouts 2026-11-27T10:20:40.210+08:00 owner 1 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [1, 1, -10], [1121, 1091]), (1, [1, 1, 0, 0, 0, 0, 0, 0], [8, 8, 90], [1217, 1249])]
+DEFROST auto round1 natural entry/timeouts 2026-11-27T10:21:05.248+08:00 owner 1 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [1, 1, -10], [1146, 1116]), (1, [1, 1, 0, 0, 0, 0, 0, 0], [8, 8, 90], [1217, 1249])]
+DEFROST auto round1 natural entry/timeouts 2026-11-27T10:21:30.293+08:00 owner 1 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [1, 1, -10], [1171, 1141]), (1, [1, 1, 0, 0, 0, 0, 0, 0], [8, 8, 90], [1217, 1249])]
+DEFROST auto round1 natural entry/timeouts 2026-11-27T10:21:55.339+08:00 owner 1 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [1, 1, -10], [1196, 1166]), (1, [1, 1, 0, 0, 0, 0, 0, 0], [8, 8, 90], [1217, 1249])]
+MARK auto1 unit1 timeout exit
+DEFROST auto round1 natural entry/timeouts 2026-11-27T10:22:20.428+08:00 owner 1 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [1, 1, -10], [1221, 1191]), (1, [0, 0, 0, 0, 0, 0, 0, 0], [7, 7, 100], [1217, 1249])]
+DEFROST auto round1 natural entry/timeouts 2026-11-27T10:22:45.457+08:00 owner 1 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [1, 1, -10], [1246, 1216]), (1, [0, 0, 0, 0, 0, 0, 0, 0], [7, 7, 100], [1217, 1249])]
+MARK auto1 unit4 entered
+DEFROST auto round1 natural entry/timeouts 2026-11-27T10:23:10.505+08:00 owner 4 step 2 [(4, [1, 1, 0, 0, 0, 0, 0, 0], [8, 8, -10], [1265, 1235]), (1, [0, 0, 0, 1, 0, 0, 0, 0], [0, 0, 100], [0, 0])]
+DEFROST auto round1 natural entry/timeouts 2026-11-27T10:23:35.525+08:00 owner 4 step 2 [(4, [1, 1, 0, 0, 0, 0, 0, 0], [8, 8, -10], [1265, 1235]), (1, [0, 0, 1, 1, 0, 0, 0, 0], [0, 0, 100], [0, 0])]
+DEFROST auto round1 natural entry/timeouts 2026-11-27T10:24:00.630+08:00 owner 4 step 2 [(4, [1, 1, 0, 0, 0, 0, 0, 0], [8, 8, -10], [1265, 1235]), (1, [0, 0, 1, 1, 0, 0, 0, 0], [0, 0, 100], [0, 0])]
+DEFROST auto round1 natural entry/timeouts 2026-11-27T10:24:25.638+08:00 owner 4 step 2 [(4, [1, 1, 0, 0, 0, 0, 0, 0], [8, 8, -10], [1265, 1235]), (1, [1, 0, 1, 1, 0, 0, 0, 0], [0, 0, 100], [21, 0])]
+DEFROST auto round1 natural entry/timeouts 2026-11-27T10:24:50.748+08:00 owner 4 step 2 [(4, [1, 1, 0, 0, 0, 0, 0, 0], [8, 8, -10], [1265, 1235]), (1, [1, 1, 1, 1, 1, 0, 0, 0], [0, 0, 100], [46, 16])]
+DEFROST auto round1 natural entry/timeouts 2026-11-27T10:25:15.775+08:00 owner 4 step 2 [(4, [1, 1, 0, 0, 0, 0, 0, 0], [8, 8, -10], [1265, 1235]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [71, 41])]
+DEFROST auto round1 natural entry/timeouts 2026-11-27T10:25:40.791+08:00 owner 4 step 2 [(4, [1, 1, 0, 0, 0, 0, 0, 0], [8, 8, -10], [1265, 1235]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [96, 66])]
+MARK auto1 unit4 timeout exit
+DEFROST auto round1 both recovery clear 2026-11-27T10:26:05.850+08:00 owner 4 step 2 [(4, [0, 0, 0, 0, 0, 0, 0, 0], [7, 7, 100], [1265, 1235]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [121, 91])]
+DEFROST auto round1 both recovery clear 2026-11-27T10:26:30.911+08:00 owner 4 step 2 [(4, [0, 0, 0, 0, 0, 0, 0, 0], [7, 7, 100], [1265, 1235]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [146, 116])]
+DEFROST auto round1 both recovery clear 2026-11-27T10:26:55.939+08:00 owner 4 step 2 [(4, [0, 0, 0, 0, 0, 0, 0, 0], [7, 7, 100], [1265, 1235]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [171, 141])]
+MARK auto round1 both recovery clear
+DEFROST auto round1 heat reload 2026-11-27T10:27:21.046+08:00 owner 0 step 2 [(4, [0, 0, 1, 1, 0, 0, 0, 0], [0, 0, 100], [0, 0]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [196, 166])]
+DEFROST auto round1 heat reload 2026-11-27T10:27:46.142+08:00 owner 0 step 2 [(4, [0, 0, 1, 1, 0, 0, 0, 0], [0, 0, 100], [0, 0]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [221, 191])]
+DEFROST auto round1 heat reload 2026-11-27T10:28:11.236+08:00 owner 0 step 2 [(4, [1, 0, 1, 1, 0, 0, 0, 0], [0, 0, 100], [6, 0]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [246, 216])]
+MARK auto round1 heat reload
+DEFROST auto round2 actual intervals qualified 2026-11-27T10:28:36.264+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 0, 0, 0], [0, 0, 100], [31, 1]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [271, 241])]
+DEFROST auto round2 actual intervals qualified 2026-11-27T10:29:01.355+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 0, 0, 0], [0, 0, 100], [57, 27]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [296, 266])]
+DEFROST auto round2 actual intervals qualified 2026-11-27T10:29:26.366+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [82, 52]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [321, 291])]
+DEFROST auto round2 actual intervals qualified 2026-11-27T10:29:51.454+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [107, 77]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [346, 316])]
+DEFROST auto round2 actual intervals qualified 2026-11-27T10:30:16.559+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [132, 102]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [371, 341])]
+DEFROST auto round2 actual intervals qualified 2026-11-27T10:30:41.604+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [157, 127]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [396, 366])]
+DEFROST auto round2 actual intervals qualified 2026-11-27T10:31:06.638+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [182, 152]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [421, 391])]
+DEFROST auto round2 actual intervals qualified 2026-11-27T10:31:31.743+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [207, 177]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [447, 417])]
+DEFROST auto round2 actual intervals qualified 2026-11-27T10:31:56.764+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [232, 202]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [472, 442])]
+DEFROST auto round2 actual intervals qualified 2026-11-27T10:32:21.863+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [257, 227]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [497, 467])]
+DEFROST auto round2 actual intervals qualified 2026-11-27T10:32:46.890+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [282, 252]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [522, 492])]
+DEFROST auto round2 actual intervals qualified 2026-11-27T10:33:11.946+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [307, 277]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [547, 517])]
+DEFROST auto round2 actual intervals qualified 2026-11-27T10:33:36.955+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [332, 302]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [572, 542])]
+DEFROST auto round2 actual intervals qualified 2026-11-27T10:34:01.997+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [357, 327]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [597, 567])]
+DEFROST auto round2 actual intervals qualified 2026-11-27T10:34:27.058+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [382, 352]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [622, 592])]
+DEFROST auto round2 actual intervals qualified 2026-11-27T10:34:52.112+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [407, 377]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [647, 617])]
+DEFROST auto round2 actual intervals qualified 2026-11-27T10:35:17.216+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [432, 402]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [672, 642])]
+DEFROST auto round2 actual intervals qualified 2026-11-27T10:35:42.325+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [457, 427]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [697, 667])]
+DEFROST auto round2 actual intervals qualified 2026-11-27T10:36:07.369+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [482, 452]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [722, 692])]
+DEFROST auto round2 actual intervals qualified 2026-11-27T10:36:32.431+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [507, 477]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [747, 717])]
+DEFROST auto round2 actual intervals qualified 2026-11-27T10:36:57.464+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [532, 502]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [772, 742])]
+DEFROST auto round2 actual intervals qualified 2026-11-27T10:37:22.509+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [557, 527]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [797, 767])]
+DEFROST auto round2 actual intervals qualified 2026-11-27T10:37:47.591+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [583, 553]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [822, 792])]
+DEFROST auto round2 actual intervals qualified 2026-11-27T10:38:12.630+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [608, 578]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [847, 817])]
+DEFROST auto round2 actual intervals qualified 2026-11-27T10:38:37.728+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [633, 603]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [872, 842])]
+DEFROST auto round2 actual intervals qualified 2026-11-27T10:39:02.752+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [658, 628]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [897, 867])]
+DEFROST auto round2 actual intervals qualified 2026-11-27T10:39:27.803+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [683, 653]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [922, 892])]
+DEFROST auto round2 actual intervals qualified 2026-11-27T10:39:52.878+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [708, 678]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [947, 917])]
+DEFROST auto round2 actual intervals qualified 2026-11-27T10:40:17.927+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [733, 703]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [972, 942])]
+DEFROST auto round2 actual intervals qualified 2026-11-27T10:40:42.999+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [758, 728]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [997, 967])]
+DEFROST auto round2 actual intervals qualified 2026-11-27T10:41:08.035+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [783, 753]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [1022, 992])]
+DEFROST auto round2 actual intervals qualified 2026-11-27T10:41:33.071+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [808, 778]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [1047, 1017])]
+DEFROST auto round2 actual intervals qualified 2026-11-27T10:41:58.082+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [833, 803]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [1073, 1043])]
+DEFROST auto round2 actual intervals qualified 2026-11-27T10:42:23.120+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [858, 828]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [1098, 1068])]
+DEFROST auto round2 actual intervals qualified 2026-11-27T10:42:48.146+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [883, 853]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [1123, 1093])]
+MARK auto round2 actual intervals qualified
+DEFROST auto round2 natural entry/timeouts 2026-11-27T10:43:13.186+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, -10], [908, 878]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 90], [1148, 1118])]
+DEFROST auto round2 natural entry/timeouts 2026-11-27T10:43:38.223+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, -10], [933, 903]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 90], [1173, 1143])]
+DEFROST auto round2 natural entry/timeouts 2026-11-27T10:44:03.318+08:00 owner 0 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, -10], [958, 928]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 90], [1198, 1168])]
+MARK auto2 unit1 entered
+DEFROST auto round2 natural entry/timeouts 2026-11-27T10:44:28.387+08:00 owner 1 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [1, 1, -10], [983, 953]), (1, [1, 1, 0, 0, 0, 0, 0, 0], [8, 8, 90], [1199, 1169])]
+DEFROST auto round2 natural entry/timeouts 2026-11-27T10:44:53.451+08:00 owner 1 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [1, 1, -10], [1008, 978]), (1, [1, 1, 0, 0, 0, 0, 0, 0], [8, 8, 90], [1199, 1169])]
+DEFROST auto round2 natural entry/timeouts 2026-11-27T10:45:18.505+08:00 owner 1 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [1, 1, -10], [1033, 1003]), (1, [1, 1, 0, 0, 0, 0, 0, 0], [8, 8, 90], [1199, 1169])]
+DEFROST auto round2 natural entry/timeouts 2026-11-27T10:45:43.515+08:00 owner 1 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [1, 1, -10], [1058, 1028]), (1, [1, 1, 0, 0, 0, 0, 0, 0], [8, 8, 90], [1199, 1169])]
+DEFROST auto round2 natural entry/timeouts 2026-11-27T10:46:08.609+08:00 owner 1 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [1, 1, -10], [1083, 1053]), (1, [1, 1, 0, 0, 0, 0, 0, 0], [8, 8, 90], [1199, 1169])]
+DEFROST auto round2 natural entry/timeouts 2026-11-27T10:46:33.658+08:00 owner 1 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [1, 1, -10], [1108, 1078]), (1, [1, 1, 0, 0, 0, 0, 0, 0], [8, 8, 90], [1199, 1169])]
+DEFROST auto round2 natural entry/timeouts 2026-11-27T10:46:58.705+08:00 owner 1 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [1, 1, -10], [1133, 1103]), (1, [1, 1, 0, 0, 0, 0, 0, 0], [8, 8, 90], [1199, 1169])]
+DEFROST auto round2 natural entry/timeouts 2026-11-27T10:47:23.741+08:00 owner 1 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [1, 1, -10], [1158, 1128]), (1, [1, 1, 0, 0, 0, 0, 0, 0], [8, 8, 90], [1199, 1169])]
+DEFROST auto round2 natural entry/timeouts 2026-11-27T10:47:48.828+08:00 owner 1 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [1, 1, -10], [1183, 1153]), (1, [1, 1, 0, 0, 0, 0, 0, 0], [8, 8, 90], [1199, 1169])]
+MARK auto2 unit1 timeout exit
+DEFROST auto round2 natural entry/timeouts 2026-11-27T10:48:13.855+08:00 owner 1 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [1, 1, -10], [1208, 1178]), (1, [0, 0, 0, 0, 0, 0, 0, 0], [7, 7, 100], [1199, 1169])]
+DEFROST auto round2 natural entry/timeouts 2026-11-27T10:48:38.915+08:00 owner 1 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [1, 1, -10], [1233, 1203]), (1, [0, 0, 0, 0, 0, 0, 0, 0], [7, 7, 100], [1199, 1169])]
+DEFROST auto round2 natural entry/timeouts 2026-11-27T10:49:03.983+08:00 owner 1 step 2 [(4, [1, 1, 1, 1, 1, 1, 0, 0], [1, 1, -10], [1259, 1229]), (1, [0, 0, 0, 0, 0, 0, 0, 0], [7, 7, 100], [1199, 1169])]
+MARK auto2 unit4 entered
+DEFROST auto round2 natural entry/timeouts 2026-11-27T10:49:29.002+08:00 owner 4 step 2 [(4, [1, 1, 0, 0, 0, 0, 0, 0], [8, 8, -10], [1260, 1230]), (1, [0, 0, 1, 1, 0, 0, 0, 0], [0, 0, 100], [0, 0])]
+DEFROST auto round2 natural entry/timeouts 2026-11-27T10:49:54.051+08:00 owner 4 step 2 [(4, [1, 1, 0, 0, 0, 0, 0, 0], [8, 8, -10], [1260, 1230]), (1, [0, 0, 1, 1, 0, 0, 0, 0], [0, 0, 100], [0, 0])]
+DEFROST auto round2 natural entry/timeouts 2026-11-27T10:50:19.098+08:00 owner 4 step 2 [(4, [1, 1, 0, 0, 0, 0, 0, 0], [8, 8, -10], [1260, 1230]), (1, [1, 0, 1, 1, 0, 0, 0, 0], [0, 0, 100], [14, 0])]
+DEFROST auto round2 natural entry/timeouts 2026-11-27T10:50:44.108+08:00 owner 4 step 2 [(4, [1, 1, 0, 0, 0, 0, 0, 0], [8, 8, -10], [1260, 1230]), (1, [1, 1, 1, 1, 1, 0, 0, 0], [0, 0, 100], [39, 9])]
+MARK auto2 unit4 timeout exit
+DEFROST auto round2 both recovery clear 2026-11-27T10:51:09.174+08:00 owner 4 step 2 [(4, [0, 0, 0, 0, 0, 0, 0, 0], [7, 7, 100], [1260, 1230]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [64, 34])]
+DEFROST auto round2 both recovery clear 2026-11-27T10:51:34.255+08:00 owner 4 step 2 [(4, [0, 0, 0, 0, 0, 0, 0, 0], [7, 7, 100], [1260, 1230]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [89, 59])]
+DEFROST auto round2 both recovery clear 2026-11-27T10:51:59.274+08:00 owner 4 step 2 [(4, [0, 0, 0, 0, 0, 0, 0, 0], [7, 7, 100], [1260, 1230]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [114, 84])]
+MARK auto round2 both recovery clear
+DEFROST auto round2 heat reload 2026-11-27T10:52:24.279+08:00 owner 0 step 2 [(4, [0, 0, 1, 1, 0, 0, 0, 0], [0, 0, 100], [0, 0]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [139, 109])]
+DEFROST auto round2 heat reload 2026-11-27T10:52:49.398+08:00 owner 0 step 2 [(4, [0, 0, 1, 1, 0, 0, 0, 0], [0, 0, 100], [0, 0]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [164, 134])]
+DEFROST auto round2 heat reload 2026-11-27T10:53:14.496+08:00 owner 0 step 2 [(4, [1, 0, 1, 1, 0, 0, 0, 0], [0, 0, 100], [9, 0]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 100], [190, 160])]
+MARK auto round2 heat reload
+DEFROST cleanup normalstop all outputs off 2026-11-27T10:53:39.500+08:00 owner 0 step 3 [(4, [1, 0, 1, 1, 1, 0, 0, 0], [0, 0, 80], [34, 1]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 80], [214, 184])]
+DEFROST cleanup normalstop all outputs off 2026-11-27T10:54:04.539+08:00 owner 0 step 3 [(4, [1, 0, 1, 1, 1, 0, 0, 0], [0, 0, 80], [59, 1]), (1, [1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 80], [240, 210])]
+DEFROST cleanup normalstop all outputs off 2026-11-27T10:54:29.585+08:00 owner 0 step 3 [(4, [1, 0, 1, 1, 1, 0, 0, 0], [0, 0, 80], [84, 1]), (1, [0, 1, 1, 1, 0, 1, 0, 0], [0, 0, 80], [244, 235])]
+DEFROST cleanup normalstop all outputs off 2026-11-27T10:54:54.608+08:00 owner 0 step 3 [(4, [1, 0, 1, 1, 1, 0, 0, 0], [0, 0, 80], [109, 1]), (1, [0, 0, 1, 1, 0, 0, 0, 0], [0, 0, 80], [244, 246])]
+DEFROST cleanup normalstop all outputs off 2026-11-27T10:55:19.728+08:00 owner 0 step 3 [(4, [1, 0, 1, 1, 1, 0, 0, 0], [0, 0, 80], [134, 1]), (1, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 80], [244, 246])]
+DEFROST cleanup normalstop all outputs off 2026-11-27T10:55:44.750+08:00 owner 0 step 3 [(4, [1, 0, 1, 1, 1, 0, 0, 0], [0, 0, 80], [159, 1]), (1, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 80], [244, 246])]
+DEFROST cleanup normalstop all outputs off 2026-11-27T10:56:09.790+08:00 owner 0 step 3 [(4, [0, 0, 1, 1, 0, 0, 0, 0], [0, 0, 80], [180, 1]), (1, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 80], [244, 246])]
+DEFROST cleanup normalstop all outputs off 2026-11-27T10:56:34.827+08:00 owner 0 step 3 [(4, [0, 0, 0, 1, 0, 0, 0, 0], [0, 0, 80], [180, 1]), (1, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 80], [244, 246])]
+DEFROST cleanup normalstop all outputs off 2026-11-27T10:56:59.928+08:00 owner 0 step 3 [(4, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 80], [180, 1]), (1, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 80], [244, 246])]
+DEFROST cleanup normalstop all outputs off 2026-11-27T10:57:24.982+08:00 owner 0 step 3 [(4, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 80], [180, 1]), (1, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 80], [244, 246])]
+DEFROST cleanup normalstop all outputs off 2026-11-27T10:57:50.070+08:00 owner 0 step 4 [(4, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 80], [180, 1]), (1, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 80], [244, 246])]
+MARK cleanup normalstop all outputs off
+DEFROST real inputs restored stopped 2026-11-27T10:58:15.109+08:00 owner 0 step 0 [(4, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 156], [180, 1]), (1, [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 158], [244, 246])]
+MARK real inputs restored stopped
+Traceback (most recent call last):
+  File "D:\Companty\WEll thinker\F\code\tools\board_defrost_supplement_20261127.py", line 327, in <module>
+    
+  File "D:\Companty\WEll thinker\F\code\tools\board_defrost_supplement_20261127.py", line 321, in main
+    for w in self.workers.values():
+^^^^^^^
+  File "D:\Companty\WEll thinker\F\code\tools\board_defrost_supplement_20261127.py", line 273, in run
+    entered.add(u);self.mark('auto'+str(round_no)+' unit'+str(u)+' entered',z)
+                                                    ^^^^^^^^^^^^
+  File "D:\Companty\WEll thinker\F\code\tools\board_defrost_supplement_20261127.py", line 130, in wr
+    
+  File "D:\Companty\WEll thinker\F\code\tools\board_defrost_supplement_20261127.py", line 88, in save
+    def save(self):
+                    
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\pathlib.py", line 1376, in replace
+    os.replace(self, target)
+PermissionError: [WinError 5] �ܾ����ʡ�: 'D:\\Companty\\WEll thinker\\F\\code\\����֤��\\��˪��������_V1082_V1258_20261127_��2��\\������.tmp' -> 'D:\\Companty\\WEll thinker\\F\\code\\����֤��\\��˪��������_V1082_V1258_20261127_��2��\\������.json'

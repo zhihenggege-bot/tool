@@ -1,0 +1,33 @@
+{
+  "start_request": {
+    "at": "2026-11-26T14:25:35.309+08:00",
+    "t": 693209.328,
+    "address": 398,
+    "value": 1
+  },
+  "stop_request": {
+    "at": "2026-11-26T14:29:11.203+08:00",
+    "t": 693425.234,
+    "address": 398,
+    "value": 0
+  },
+  "normal_run_elapsed_s": 180.609,
+  "normal_stop_elapsed_s": 150.625,
+  "observed_DO_edges": [
+    {
+      "action": "排风机Y10开启",
+      "at": "2026-11-26T14:28:05.306+08:00",
+      "elapsed_s": 150.0,
+      "reference": "开机指令"
+    },
+    {
+      "action": "排风机Y10关闭",
+      "at": "2026-11-26T14:31:11.356+08:00",
+      "elapsed_s": 120.141,
+      "reference": "停机指令"
+    }
+  ],
+  "scope": "first observed330 softwareDO; timestamp sampling bounds; outdoorGPIO recorded in raw file",
+  "supplyfan_Y03_ever_on": false,
+  "limitation": "329=3 and336=2 conflict forDA7: originalinterlock inhibits supplyAO andY03; runstep2 only, not allfanloading passed"
+}

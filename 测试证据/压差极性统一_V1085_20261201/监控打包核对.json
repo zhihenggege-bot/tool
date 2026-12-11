@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "version": "FFP-2026.12.01a",
+  "exe_sha256": "7caab48ee020266b321c835c2fbe7ed0ab995e60bb0f7bcc67b1295f0d4cf121",
+  "app_sha256": "ee4ae095c613d192ff87b7da5dfec5f973f23350e13bfb2b78b9542712eef375",
+  "archive_sha256": "ab21b0dd33da7660ceed3c9cc6f7e8c3a98030dae980cbcf3157acadee7036e0",
+  "archive_verified": true,
+  "standard_release_updated": true,
+  "source_checks": 154,
+  "exe_smoke": {
+    "version": "FFP-2026.12.01a",
+    "gui_created": true,
+    "outdoor_frames": 4,
+    "serial_opened": false,
+    "sample_fault": "系统1级故障 | 排气1探头故障（端子NTC3）（ERR报告，逐条待同步） | 逐条故障与ERR暂不一致，等待刷新核对 | 故障数据尚未读全"
+  },
+  "flashed": true,
+  "hardware_tested": true,
+  "online_reverse_button_actions": 4,
+  "pressure_cases": 4
+}

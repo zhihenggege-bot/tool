@@ -1,0 +1,53 @@
+{
+  "checks": [
+    {
+      "system": 1,
+      "before5s_alarm": 0,
+      "at5s_alarm": 1,
+      "passed": true
+    },
+    {
+      "system": 2,
+      "before5s_alarm": 0,
+      "at5s_alarm": 1,
+      "passed": true
+    },
+    {
+      "system": 1,
+      "cause": "disable",
+      "supplement_stays_off": true,
+      "passed": true
+    },
+    {
+      "system": 1,
+      "cause": "fault",
+      "supplement_stays_off": true,
+      "passed": true
+    },
+    {
+      "system": 1,
+      "cause": "manual_exit",
+      "supplement_stays_off": true,
+      "passed": true
+    },
+    {
+      "system": 2,
+      "cause": "disable",
+      "supplement_stays_off": true,
+      "passed": true
+    },
+    {
+      "system": 2,
+      "cause": "fault",
+      "supplement_stays_off": true,
+      "passed": true
+    },
+    {
+      "system": 2,
+      "cause": "manual_exit",
+      "supplement_stays_off": true,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

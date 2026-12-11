@@ -1,0 +1,9 @@
+{
+  "date": "2026-11-30",
+  "user_instruction": "这个不用管 2型必须要装高压传感器",
+  "scope": "Ⅱ型",
+  "requirement": "必须安装高压传感器，对应高压AI保持启用",
+  "disposition": "按用户要求保留，不改固件；不列为Ⅱ型待修复缺陷",
+  "original_evidence_preserved": true,
+  "not_reclassified_as_pass": true
+}

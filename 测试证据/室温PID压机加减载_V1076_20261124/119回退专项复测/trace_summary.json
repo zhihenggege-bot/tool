@@ -1,0 +1,31 @@
+{
+  "started": "2026-11-24T17:31:19.538+08:00",
+  "firmware_changed": false,
+  "hardware_forced_state": false,
+  "structure_stride": 196,
+  "comp_status_offset": 98,
+  "observation": "Asynchronous SWD reads;only stable feedback/GPIO windows support count defect classification.",
+  "max119": 2,
+  "max118": 8,
+  "four_compressor_hold_completed": true,
+  "stat": {
+    "rows": 16329,
+    "rollback_samples": 1552,
+    "matched_counts": {
+      "0": 2054,
+      "1": 1883,
+      "2": 5243,
+      "3": 2984,
+      "4": 2613
+    },
+    "rollback_counts": {
+      "3": 814,
+      "4": 738
+    },
+    "save_index119_samples": 7375
+  },
+  "trace_error": [],
+  "trace_thread_ended": true,
+  "finished": "2026-11-24T17:36:16.156+08:00",
+  "restored": true
+}

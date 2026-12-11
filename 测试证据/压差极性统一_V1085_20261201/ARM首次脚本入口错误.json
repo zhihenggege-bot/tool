@@ -1,0 +1,72 @@
+{
+  "scope": "Execute production ARM pressure/DI paths in isolated RAM; no board access.",
+  "image": ".codex-tmp\\pressure_polarity_v1085_20261201\\PRODUCTION\\PSC330_V10.85_PRODUCTION.axf",
+  "checks": [
+    {
+      "name": "DI polarity matches X13",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "polarity": 0,
+      "raw": 0,
+      "channel": "13"
+    },
+    {
+      "name": "filtered DI is triggered input",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "polarity": 0,
+      "raw": 0,
+      "channel": "13"
+    },
+    {
+      "name": "DI polarity matches X13",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "polarity": 0,
+      "raw": 0,
+      "channel": "14"
+    },
+    {
+      "name": "filtered DI is triggered input",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "polarity": 0,
+      "raw": 0,
+      "channel": "14"
+    },
+    {
+      "name": "DI polarity matches X13",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "polarity": 0,
+      "raw": 0,
+      "channel": "15"
+    },
+    {
+      "name": "filtered DI is triggered input",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "polarity": 0,
+      "raw": 0,
+      "channel": "15"
+    },
+    {
+      "name": "X14 diagnostic input",
+      "actual": 0,
+      "expected": 1,
+      "passed": false,
+      "polarity": 0,
+      "raw": 0
+    }
+  ],
+  "passed": false,
+  "hardware_tested": false,
+  "error": "Traceback (most recent call last):\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\test_pressure_polarity_v1085_20261201.py\", line 181, in main\n    inputs();timing();interruptions();installation();stop_chain()\n    ^^^^^^^^\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\test_pressure_polarity_v1085_20261201.py\", line 72, in inputs\n    check('X14 diagnostic input',f.p(1362),expected,polarity=polarity,raw=raw)\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\test_pressure_polarity_v1085_20261201.py\", line 20, in check\n    assert row['passed'], row\n           ~~~^^^^^^^^^^\nAssertionError: {'name': 'X14 diagnostic input', 'actual': 0, 'expected': 1, 'passed': False, 'polarity': 0, 'raw': 0}\n",
+  "total": 7
+}

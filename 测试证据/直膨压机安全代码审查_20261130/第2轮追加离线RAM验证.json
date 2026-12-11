@@ -1,0 +1,1050 @@
+{
+  "pass_number": 2,
+  "hardware_access": false,
+  "firmware_modified": false,
+  "images": {
+    "330": {
+      "path": ".codex-tmp\\defrost_clock_v1259_20261130\\PRODUCTION\\PSC330_V10.83_PRODUCTION.axf",
+      "sha256": "db5dd29308267bd77343e3aa1d4a987e154f080c63a0602bf6c78d617eb05357"
+    },
+    "316": {
+      "path": ".codex-tmp\\defrost_clock_v1259_20261130\\PRODUCTION\\PSC316_V12.59_PRODUCTION.axf",
+      "sha256": "8d9c90a5259cd213e98b5c7af2564d83540226b6d4cf9c319f48d0310e9003f4"
+    }
+  },
+  "results": {
+    "defrost_fault_matrix": [
+      {
+        "initial_running": [
+          1,
+          1
+        ],
+        "system": 1,
+        "cause": "HP",
+        "comp_DO": [
+          0,
+          1
+        ],
+        "state": 1,
+        "passed": true
+      },
+      {
+        "initial_running": [
+          1,
+          1
+        ],
+        "system": 1,
+        "cause": "sensor",
+        "comp_DO": [
+          0,
+          1
+        ],
+        "state": 1,
+        "passed": true
+      },
+      {
+        "initial_running": [
+          1,
+          1
+        ],
+        "system": 1,
+        "cause": "disable",
+        "comp_DO": [
+          0,
+          1
+        ],
+        "state": 1,
+        "passed": true
+      },
+      {
+        "initial_running": [
+          1,
+          1
+        ],
+        "system": 1,
+        "cause": "unit_disable",
+        "comp_DO": [
+          0,
+          0
+        ],
+        "state": 2,
+        "passed": true
+      },
+      {
+        "initial_running": [
+          1,
+          1
+        ],
+        "system": 1,
+        "cause": "emergency",
+        "comp_DO": [
+          0,
+          0
+        ],
+        "state": 0,
+        "passed": true
+      },
+      {
+        "initial_running": [
+          1,
+          1
+        ],
+        "system": 1,
+        "cause": "communication",
+        "comp_DO": [
+          0,
+          0
+        ],
+        "state": 2,
+        "passed": true
+      },
+      {
+        "initial_running": [
+          1,
+          1
+        ],
+        "system": 2,
+        "cause": "HP",
+        "comp_DO": [
+          1,
+          0
+        ],
+        "state": 1,
+        "passed": true
+      },
+      {
+        "initial_running": [
+          1,
+          1
+        ],
+        "system": 2,
+        "cause": "sensor",
+        "comp_DO": [
+          1,
+          0
+        ],
+        "state": 1,
+        "passed": true
+      },
+      {
+        "initial_running": [
+          1,
+          1
+        ],
+        "system": 2,
+        "cause": "disable",
+        "comp_DO": [
+          1,
+          0
+        ],
+        "state": 1,
+        "passed": true
+      },
+      {
+        "initial_running": [
+          1,
+          1
+        ],
+        "system": 2,
+        "cause": "unit_disable",
+        "comp_DO": [
+          0,
+          0
+        ],
+        "state": 2,
+        "passed": true
+      },
+      {
+        "initial_running": [
+          1,
+          1
+        ],
+        "system": 2,
+        "cause": "emergency",
+        "comp_DO": [
+          0,
+          0
+        ],
+        "state": 0,
+        "passed": true
+      },
+      {
+        "initial_running": [
+          1,
+          1
+        ],
+        "system": 2,
+        "cause": "communication",
+        "comp_DO": [
+          0,
+          0
+        ],
+        "state": 2,
+        "passed": true
+      },
+      {
+        "initial_running": [
+          1,
+          0
+        ],
+        "system": 1,
+        "cause": "HP",
+        "comp_DO": [
+          0,
+          1
+        ],
+        "state": 1,
+        "passed": true
+      },
+      {
+        "initial_running": [
+          1,
+          0
+        ],
+        "system": 1,
+        "cause": "sensor",
+        "comp_DO": [
+          0,
+          1
+        ],
+        "state": 1,
+        "passed": true
+      },
+      {
+        "initial_running": [
+          1,
+          0
+        ],
+        "system": 1,
+        "cause": "disable",
+        "comp_DO": [
+          0,
+          1
+        ],
+        "state": 1,
+        "passed": true
+      },
+      {
+        "initial_running": [
+          1,
+          0
+        ],
+        "system": 1,
+        "cause": "unit_disable",
+        "comp_DO": [
+          0,
+          0
+        ],
+        "state": 2,
+        "passed": true
+      },
+      {
+        "initial_running": [
+          1,
+          0
+        ],
+        "system": 1,
+        "cause": "emergency",
+        "comp_DO": [
+          0,
+          0
+        ],
+        "state": 0,
+        "passed": true
+      },
+      {
+        "initial_running": [
+          1,
+          0
+        ],
+        "system": 1,
+        "cause": "communication",
+        "comp_DO": [
+          0,
+          0
+        ],
+        "state": 2,
+        "passed": true
+      },
+      {
+        "initial_running": [
+          1,
+          0
+        ],
+        "system": 2,
+        "cause": "HP",
+        "comp_DO": [
+          1,
+          0
+        ],
+        "state": 1,
+        "passed": true
+      },
+      {
+        "initial_running": [
+          1,
+          0
+        ],
+        "system": 2,
+        "cause": "sensor",
+        "comp_DO": [
+          1,
+          0
+        ],
+        "state": 1,
+        "passed": true
+      },
+      {
+        "initial_running": [
+          1,
+          0
+        ],
+        "system": 2,
+        "cause": "disable",
+        "comp_DO": [
+          1,
+          0
+        ],
+        "state": 1,
+        "passed": true
+      },
+      {
+        "initial_running": [
+          1,
+          0
+        ],
+        "system": 2,
+        "cause": "unit_disable",
+        "comp_DO": [
+          0,
+          0
+        ],
+        "state": 2,
+        "passed": true
+      },
+      {
+        "initial_running": [
+          1,
+          0
+        ],
+        "system": 2,
+        "cause": "emergency",
+        "comp_DO": [
+          0,
+          0
+        ],
+        "state": 0,
+        "passed": true
+      },
+      {
+        "initial_running": [
+          1,
+          0
+        ],
+        "system": 2,
+        "cause": "communication",
+        "comp_DO": [
+          0,
+          0
+        ],
+        "state": 2,
+        "passed": true
+      },
+      {
+        "initial_running": [
+          0,
+          1
+        ],
+        "system": 1,
+        "cause": "HP",
+        "comp_DO": [
+          0,
+          1
+        ],
+        "state": 1,
+        "passed": true
+      },
+      {
+        "initial_running": [
+          0,
+          1
+        ],
+        "system": 1,
+        "cause": "sensor",
+        "comp_DO": [
+          0,
+          1
+        ],
+        "state": 1,
+        "passed": true
+      },
+      {
+        "initial_running": [
+          0,
+          1
+        ],
+        "system": 1,
+        "cause": "disable",
+        "comp_DO": [
+          0,
+          1
+        ],
+        "state": 1,
+        "passed": true
+      },
+      {
+        "initial_running": [
+          0,
+          1
+        ],
+        "system": 1,
+        "cause": "unit_disable",
+        "comp_DO": [
+          0,
+          0
+        ],
+        "state": 2,
+        "passed": true
+      },
+      {
+        "initial_running": [
+          0,
+          1
+        ],
+        "system": 1,
+        "cause": "emergency",
+        "comp_DO": [
+          0,
+          0
+        ],
+        "state": 0,
+        "passed": true
+      },
+      {
+        "initial_running": [
+          0,
+          1
+        ],
+        "system": 1,
+        "cause": "communication",
+        "comp_DO": [
+          0,
+          0
+        ],
+        "state": 2,
+        "passed": true
+      },
+      {
+        "initial_running": [
+          0,
+          1
+        ],
+        "system": 2,
+        "cause": "HP",
+        "comp_DO": [
+          1,
+          0
+        ],
+        "state": 1,
+        "passed": true
+      },
+      {
+        "initial_running": [
+          0,
+          1
+        ],
+        "system": 2,
+        "cause": "sensor",
+        "comp_DO": [
+          1,
+          0
+        ],
+        "state": 1,
+        "passed": true
+      },
+      {
+        "initial_running": [
+          0,
+          1
+        ],
+        "system": 2,
+        "cause": "disable",
+        "comp_DO": [
+          1,
+          0
+        ],
+        "state": 1,
+        "passed": true
+      },
+      {
+        "initial_running": [
+          0,
+          1
+        ],
+        "system": 2,
+        "cause": "unit_disable",
+        "comp_DO": [
+          0,
+          0
+        ],
+        "state": 2,
+        "passed": true
+      },
+      {
+        "initial_running": [
+          0,
+          1
+        ],
+        "system": 2,
+        "cause": "emergency",
+        "comp_DO": [
+          0,
+          0
+        ],
+        "state": 0,
+        "passed": true
+      },
+      {
+        "initial_running": [
+          0,
+          1
+        ],
+        "system": 2,
+        "cause": "communication",
+        "comp_DO": [
+          0,
+          0
+        ],
+        "state": 2,
+        "passed": true
+      }
+    ],
+    "asymmetric_defrost": {
+      "scenario": "330 marks unit1 offline while316 unit1 has not reached its own link-loss protection; unit2 requests defrost",
+      "trace": [
+        {
+          "at_ms": 100000,
+          "owner": 1,
+          "permits": [
+            1,
+            0
+          ],
+          "outdoor_states": [
+            1,
+            0
+          ]
+        },
+        {
+          "at_ms": 103001,
+          "owner": 2,
+          "permits": [
+            0,
+            1
+          ],
+          "outdoor_states": [
+            1,
+            1
+          ],
+          "outdoor_comp_DO": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "unit1_local_comm_fault": 0
+        },
+        {
+          "at_ms": 103002,
+          "unit1_received_permit": 0,
+          "unit1_state": 1
+        }
+      ],
+      "conclusion": "Two ARM outdoor state machines remain active in defrost after owner reassignment.",
+      "limitation": "Explicit RAM communication-state injection; actual bus loss/timeout timing requires online validation."
+    },
+    "manual_EEV_receiver": [
+      {
+        "board": "316",
+        "system": 1,
+        "hand_debug": 0,
+        "comp_DO": 1,
+        "manual_enable": 1,
+        "target": 500,
+        "scope": "Receiver local action;330 normally cancels manual enable when SysStep leaves0"
+      },
+      {
+        "board": "316",
+        "system": 2,
+        "hand_debug": 0,
+        "comp_DO": 1,
+        "manual_enable": 1,
+        "target": 500,
+        "scope": "Receiver local action;330 normally cancels manual enable when SysStep leaves0"
+      }
+    ],
+    "indoor_AI_custom_invalid": [
+      {
+        "channel": 2,
+        "raw_ADC": 1676,
+        "raw_001V": 449,
+        "acquired_sensor_fault": 0,
+        "fault_below_config_01V": 50,
+        "scale_result": 0,
+        "sensor_status": 0,
+        "alarm_address": 619,
+        "alarm": 0,
+        "partial_stop": 0,
+        "config_invalid_function": 1
+      },
+      {
+        "channel": 4,
+        "raw_ADC": 1676,
+        "raw_001V": 449,
+        "acquired_sensor_fault": 0,
+        "fault_below_config_01V": 50,
+        "scale_result": 0,
+        "sensor_status": 0,
+        "alarm_address": 617,
+        "alarm": 0,
+        "partial_stop": 0,
+        "config_invalid_function": 1
+      }
+    ],
+    "EEPROM_software_restart": {
+      "normal_six_saves": [
+        {
+          "setting": 11,
+          "reloaded": 11,
+          "seq": [
+            255,
+            1
+          ],
+          "passed": true
+        },
+        {
+          "setting": 22,
+          "reloaded": 22,
+          "seq": [
+            1,
+            1
+          ],
+          "passed": true
+        },
+        {
+          "setting": 33,
+          "reloaded": 33,
+          "seq": [
+            1,
+            2
+          ],
+          "passed": true
+        },
+        {
+          "setting": 44,
+          "reloaded": 44,
+          "seq": [
+            2,
+            2
+          ],
+          "passed": true
+        },
+        {
+          "setting": 55,
+          "reloaded": 55,
+          "seq": [
+            2,
+            3
+          ],
+          "passed": true
+        },
+        {
+          "setting": 66,
+          "reloaded": 66,
+          "seq": [
+            3,
+            3
+          ],
+          "passed": true
+        }
+      ],
+      "one_valid_one_erased_slot": {
+        "preexisting_valid_slot_A_seq": 10,
+        "invalid_slot_B": "erasedFF",
+        "initial_loaded": 11,
+        "new_setting": 22,
+        "writer_dirty_after_verify": 0,
+        "sequences": [
+          10,
+          0
+        ],
+        "reloaded": 11,
+        "scope": "EEPROM-device functions replaced by byte-array storage; actual ARM record build, CRC, load and save task executed"
+      }
+    },
+    "no_supply_heater_outputs": [
+      {
+        "conflict": false,
+        "heat_mode_128": 2,
+        "hand_debug": 0,
+        "supply_DO": 1,
+        "supply_AO": 0,
+        "heat_DO": [
+          0,
+          0,
+          0
+        ],
+        "heat_AO": 1000,
+        "configuration_fault_word": 0,
+        "system_fault": 0,
+        "reheat_demand": 1000
+      },
+      {
+        "conflict": false,
+        "heat_mode_128": 3,
+        "hand_debug": 0,
+        "supply_DO": 1,
+        "supply_AO": 0,
+        "heat_DO": [
+          1,
+          0,
+          0
+        ],
+        "heat_AO": 0,
+        "configuration_fault_word": 0,
+        "system_fault": 0,
+        "reheat_demand": 1000
+      },
+      {
+        "conflict": false,
+        "heat_mode_128": 4,
+        "hand_debug": 0,
+        "supply_DO": 1,
+        "supply_AO": 0,
+        "heat_DO": [
+          1,
+          0,
+          0
+        ],
+        "heat_AO": 0,
+        "configuration_fault_word": 0,
+        "system_fault": 0,
+        "reheat_demand": 1000
+      },
+      {
+        "conflict": false,
+        "heat_mode_128": 5,
+        "hand_debug": 0,
+        "supply_DO": 1,
+        "supply_AO": 0,
+        "heat_DO": [
+          1,
+          0,
+          0
+        ],
+        "heat_AO": 1000,
+        "configuration_fault_word": 0,
+        "system_fault": 0,
+        "reheat_demand": 1000
+      },
+      {
+        "conflict": true,
+        "heat_mode_128": 2,
+        "hand_debug": 0,
+        "supply_DO": 0,
+        "supply_AO": 0,
+        "heat_DO": [
+          0,
+          0,
+          0
+        ],
+        "heat_AO": 1000,
+        "configuration_fault_word": 4,
+        "system_fault": 0,
+        "reheat_demand": 1000
+      },
+      {
+        "conflict": true,
+        "heat_mode_128": 3,
+        "hand_debug": 0,
+        "supply_DO": 0,
+        "supply_AO": 0,
+        "heat_DO": [
+          1,
+          0,
+          0
+        ],
+        "heat_AO": 0,
+        "configuration_fault_word": 4,
+        "system_fault": 0,
+        "reheat_demand": 1000
+      },
+      {
+        "conflict": true,
+        "heat_mode_128": 4,
+        "hand_debug": 0,
+        "supply_DO": 0,
+        "supply_AO": 0,
+        "heat_DO": [
+          1,
+          0,
+          0
+        ],
+        "heat_AO": 0,
+        "configuration_fault_word": 4,
+        "system_fault": 0,
+        "reheat_demand": 1000
+      },
+      {
+        "conflict": true,
+        "heat_mode_128": 5,
+        "hand_debug": 0,
+        "supply_DO": 0,
+        "supply_AO": 0,
+        "heat_DO": [
+          1,
+          0,
+          0
+        ],
+        "heat_AO": 1000,
+        "configuration_fault_word": 4,
+        "system_fault": 0,
+        "reheat_demand": 1000
+      }
+    ],
+    "evap_and_sensor_mapping": [
+      {
+        "channel": 1,
+        "evap_display": 515,
+        "protect_word": 640,
+        "input_low_C": -3,
+        "threshold_C": -2,
+        "confirm_pulses": 60,
+        "release_C": 5,
+        "actual": [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "passed": true,
+        "limitation": "Second-pulse condition test, not proof of full wall-clock minute"
+      },
+      {
+        "channel": 2,
+        "evap_display": 516,
+        "protect_word": 641,
+        "input_low_C": -3,
+        "threshold_C": -2,
+        "confirm_pulses": 60,
+        "release_C": 5,
+        "actual": [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "passed": true,
+        "limitation": "Second-pulse condition test, not proof of full wall-clock minute"
+      },
+      {
+        "channel": 3,
+        "evap_display": 514,
+        "protect_word": 642,
+        "input_low_C": -3,
+        "threshold_C": -2,
+        "confirm_pulses": 60,
+        "release_C": 5,
+        "actual": [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "passed": true,
+        "limitation": "Second-pulse condition test, not proof of full wall-clock minute"
+      },
+      {
+        "channel": 4,
+        "evap_display": 517,
+        "protect_word": 643,
+        "input_low_C": -3,
+        "threshold_C": -2,
+        "confirm_pulses": 60,
+        "release_C": 5,
+        "actual": [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "passed": true,
+        "limitation": "Second-pulse condition test, not proof of full wall-clock minute"
+      },
+      {
+        "channel": 5,
+        "evap_display": 520,
+        "protect_word": 644,
+        "input_low_C": -3,
+        "threshold_C": -2,
+        "confirm_pulses": 60,
+        "release_C": 5,
+        "actual": [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "passed": true,
+        "limitation": "Second-pulse condition test, not proof of full wall-clock minute"
+      },
+      {
+        "channel": 6,
+        "evap_display": 521,
+        "protect_word": 645,
+        "input_low_C": -3,
+        "threshold_C": -2,
+        "confirm_pulses": 60,
+        "release_C": 5,
+        "actual": [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "passed": true,
+        "limitation": "Second-pulse condition test, not proof of full wall-clock minute"
+      },
+      {
+        "channel": 7,
+        "evap_display": 522,
+        "protect_word": 646,
+        "input_low_C": -3,
+        "threshold_C": -2,
+        "confirm_pulses": 60,
+        "release_C": 5,
+        "actual": [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "passed": true,
+        "limitation": "Second-pulse condition test, not proof of full wall-clock minute"
+      },
+      {
+        "channel": 8,
+        "evap_display": 523,
+        "protect_word": 647,
+        "input_low_C": -3,
+        "threshold_C": -2,
+        "confirm_pulses": 60,
+        "release_C": 5,
+        "actual": [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "passed": true,
+        "limitation": "Second-pulse condition test, not proof of full wall-clock minute"
+      },
+      {
+        "mode": 0,
+        "failed_evap_channel": 1,
+        "partial_stop": 1,
+        "passed": true
+      },
+      {
+        "mode": 1,
+        "failed_evap_channel": 1,
+        "partial_stop": 1,
+        "passed": true
+      },
+      {
+        "mode": 2,
+        "failed_evap_channel": 1,
+        "partial_stop": 0,
+        "passed": true
+      }
+    ],
+    "local_link_loss_counter": {
+      "samples": [
+        {
+          "uc100ms_pulses": 30,
+          "error": 0
+        },
+        {
+          "uc100ms_pulses": 31,
+          "error": 0
+        },
+        {
+          "uc100ms_pulses": 49,
+          "error": 0
+        },
+        {
+          "uc100ms_pulses": 50,
+          "error": 1
+        }
+      ],
+      "note": "Normal communication fault has50x100ms threshold; factory-IO watchdog is a separate10s mechanism."
+    },
+    "EEPROM_each_save_followed_by_restart": {
+      "initial_storage": "fully erased FF",
+      "rows": [
+        {
+          "loaded": 0,
+          "setting": 11,
+          "reloaded": 11,
+          "writer_dirty_after_verify": 0,
+          "sequences": [
+            255,
+            1
+          ]
+        },
+        {
+          "loaded": 11,
+          "setting": 22,
+          "reloaded": 11,
+          "writer_dirty_after_verify": 0,
+          "sequences": [
+            0,
+            1
+          ]
+        },
+        {
+          "loaded": 11,
+          "setting": 33,
+          "reloaded": 33,
+          "writer_dirty_after_verify": 0,
+          "sequences": [
+            1,
+            1
+          ]
+        },
+        {
+          "loaded": 33,
+          "setting": 44,
+          "reloaded": 44,
+          "writer_dirty_after_verify": 0,
+          "sequences": [
+            1,
+            2
+          ]
+        }
+      ],
+      "scope": "Actual ARM with byte-array EEPROM; fresh RAM before each save"
+    }
+  }
+}

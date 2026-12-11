@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-25T08:50:52.055+08:00",
+  "read_only": true,
+  "boards": [
+    {
+      "board": "316_WJ1",
+      "current39": 3,
+      "factory_default39": 3
+    },
+    {
+      "board": "316_WJ2",
+      "current39": 3,
+      "factory_default39": 3
+    },
+    {
+      "board": "330",
+      "current39": 3,
+      "factory_default39": 3
+    }
+  ],
+  "330_Modbus39": 3
+}

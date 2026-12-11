@@ -1,0 +1,101 @@
+--- PSC316RK-V12-外机/WELLTHINKER/User/UserAction.c before
++++ PSC316RK-V12-外机/WELLTHINKER/User/UserAction.c after
+@@ -76,6 +76,15 @@
+ 	}
+ 	Parameter[OUTDOOR_AI_TYPE_FIX_ADDR] = OUTDOOR_AI_TYPE_FIX_MAGIC;
+ }
++/* V12.57: installed analog pressure probes follow EACH outdoor type.
++   TypeI uses fin temperature and low-pressure probes only; typesII/III
++   require high+low. Apply before scaling and protection every scan,
++   including retained EEPROM and legacy master writes. HP DI stays active. */
++void OutdoorPressureModeByType(void)
++{
++	PressSensor = (OutdoorUnitTypeSet == 0) ? 2 : 1;
++}
++
+ void System_Real(void) 
+ {	
+ 	unsigned int i=0;
+@@ -93,6 +102,7 @@
+ 	///*  锟斤拷压锟斤拷 0.5V~4.5V
+ 	PressureLow    =400;		//压锟斤拷锟斤拷锟斤拷锟斤拷锟斤拷	0.50		0.50锟斤拷应50
+ 	PressureHigh   =2000;	//压锟斤拷锟斤拷锟斤拷锟斤拷锟斤拷 4.50		4.50锟斤拷应450
++	OutdoorPressureModeByType();
+ 	/* Seed/repair the AI configuration block regardless of PressSensor. */
+ 	OutdoorAiConfigMigrate();
+ 	OutdoorAiTypeRepair();
+--- PSC316RK-V12-外机/WELLTHINKER/User/user.c before
++++ PSC316RK-V12-外机/WELLTHINKER/User/user.c after
+@@ -214,7 +214,7 @@
+ 		unsigned int i=0;
+     Parameter_min[TIME+2]=PSC_COMP_MIN_STOP_SECONDS;
+     Parameter_min[TIME+3]=PSC_COMP_MIN_RUN_SECONDS;
+-	Parameter_max[107]=2; Parameter_min[107]=1; Parameter_def[107]=1;
++	Parameter_max[107]=2; Parameter_min[107]=1; Parameter_def[107]=2; /* default typeI: low only */
+ 	/* [V12.13] UserAction copies [190] (defrost end fin temp, range up to 600)
+ 	   into [72] every scan. With max[72]=350 that value is permanently
+ 	   out of range, and the EEPROM save loop stops at index 72 and reverts --
+--- PSC316RK-V12-外机/WELLTHINKER/User/User.h before
++++ PSC316RK-V12-外机/WELLTHINKER/User/User.h after
+@@ -33,10 +33,10 @@
+ #define PSC316_VERSION_MODEL 316
+ #define PSC316_VERSION_MAJOR 12
+ #define PSC316_BUS_BAUD               19200
+-#define PSC316_VERSION_MINOR 56
++#define PSC316_VERSION_MINOR 57
+ #define PSC316_VERSION_YEAR 2026
+ #define PSC316_VERSION_MONTH 11
+-#define PSC316_VERSION_DAY 23
++#define PSC316_VERSION_DAY 25
+ #define  ParameterSaveSize	   500       //锟斤拷锟斤拷锟睫改ｏ拷锟斤拷锟斤拷删锟斤拷锟斤拷锟斤拷锟�500锟斤拷锟斤拷锟界保锟斤拷锟斤拷锟斤拷锟阶拷獠灰拷锟斤拷锟斤拷薷锟�
+ #define  ModuleNumMaxSet       8 		 //系统锟缴斤拷锟斤拷锟斤拷锟侥ｏ拷锟斤拷锟�		
+ 
+--- PSC330RK-V10-内机/User/UserSrc/user.c before
++++ PSC330RK-V10-内机/User/UserSrc/user.c after
+@@ -220,7 +220,7 @@
+ {
+ 
+ 	unsigned int i=0,j=0;
+-	Parameter_max[107]=2; Parameter_min[107]=1; Parameter_def[107]=1;
++	Parameter_max[107]=2; Parameter_min[107]=1; Parameter_def[107]=2; /* typeI default; unit1 type mirror */
+ 	/* [V10.17] CompNumSet [118]: the static table declared max 2, so a demand
+ 	   above 2 was treated as out of range by the EEPROM writer, reverted, and
+ 	   the demand oscillated 4<->0 -- the unit could never load 4 compressors. */
+--- PSC330RK-V10-内机/User/UserSrc/modulecontrol.c before
++++ PSC330RK-V10-内机/User/UserSrc/modulecontrol.c after
+@@ -310,6 +310,9 @@
+         for(i=0; i<2; i++)Parameter[SharedTypeBase+i]=PSC316SetMirror[0][i];
+         PSC316SharedTypeSeeded=1;
+     }
++	/* V10.77:107 is a unit1 type-derived display, not a global override.
++	   Each316 independently selects its own installed probe set. */
++	if(PSC316SetValid[0])PressSensor = (PSC316SetMirror[0][0] == 0) ? 2 : 1;
+ 	/* New RAM sources must be seeded before any shared broadcast.  Existing
+ 	   saved outdoor values are read first; zero minimum frequency is legal. */
+ 	if(!PSC316SharedVfdSeeded)
+@@ -1220,8 +1223,8 @@
+ 		}
+ 		else if(SendParaAddr1==5)
+ 		{
+-			Addr = 81;//Broadcast Parameter[81]-[107]
+-			Num  = 27;	//20230620A
++			Addr = 81;//Broadcast Parameter[81]-[106];107 is local to each outdoor type
++			Num  = 26;	//20230620A
+ 			SendParaAddr1++;
+ 		}	
+ 		else if(SendParaAddr1==6)
+--- PSC330RK-V10-内机/User/UserHead/User.h before
++++ PSC330RK-V10-内机/User/UserHead/User.h after
+@@ -1660,10 +1660,10 @@
+ #define PSC330_VERSION_MODEL        330
+ #define PSC330_VERSION_MAJOR        10
+ #define PSC316_BUS_BAUD               19200
+-#define PSC330_VERSION_MINOR        76
++#define PSC330_VERSION_MINOR        77
+ #define PSC330_VERSION_YEAR         2026
+ #define PSC330_VERSION_MONTH        11
+-#define PSC330_VERSION_DAY          24
++#define PSC330_VERSION_DAY          25
+ #define PSC316_HMI_DIAG_OFFSET   42
+ #define PSC316_HMI_UNIT_NUM      4
+ 

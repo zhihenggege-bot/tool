@@ -1,0 +1,989 @@
+{
+  "checks": [
+    {
+      "name": "normal-auto stages completed before PC interruption",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "timed continuation completed",
+      "actual": false,
+      "expected": true,
+      "passed": false
+    },
+    {
+      "name": "both runs restored original settings and real inputs",
+      "actual": false,
+      "expected": true,
+      "passed": false
+    },
+    {
+      "name": "no timed continuation execution error",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "no cleanup error",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "no timed continuation cleanup error",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "baseline stations retained",
+      "actual": [
+        1,
+        4
+      ],
+      "expected": [
+        1,
+        4
+      ],
+      "passed": true
+    },
+    {
+      "name": "unit4 cycle1 complete lifecycle",
+      "actual": [
+        1,
+        2,
+        0
+      ],
+      "expected": [
+        1,
+        2,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "unit4 cycle1 active fan/coils/AO off",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "unit4 cycle1 recovery outputs off",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "unit4 cycle1 60s recovery bracket consistent",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "unit4 cycle2 complete lifecycle",
+      "actual": [
+        1,
+        2,
+        0
+      ],
+      "expected": [
+        1,
+        2,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "unit4 cycle2 active fan/coils/AO off",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "unit4 cycle2 recovery outputs off",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "unit4 cycle2 60s recovery bracket consistent",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "unit4 cycle3 complete lifecycle",
+      "actual": [
+        1,
+        2,
+        0
+      ],
+      "expected": [
+        1,
+        2,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "unit4 cycle3 active fan/coils/AO off",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "unit4 cycle3 recovery outputs off",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "unit4 cycle3 60s recovery bracket consistent",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "unit1 cycle1 complete lifecycle",
+      "actual": [
+        1,
+        2,
+        0
+      ],
+      "expected": [
+        1,
+        2,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "unit1 cycle1 active fan/coils/AO off",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "unit1 cycle1 recovery outputs off",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "unit1 cycle1 60s recovery bracket consistent",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "unit1 cycle2 complete lifecycle",
+      "actual": [
+        1,
+        2,
+        0
+      ],
+      "expected": [
+        1,
+        2,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "unit1 cycle2 active fan/coils/AO off",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "unit1 cycle2 recovery outputs off",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "unit1 cycle2 60s recovery bracket consistent",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "unit1 cycle3 complete lifecycle",
+      "actual": [
+        1,
+        2,
+        0
+      ],
+      "expected": [
+        1,
+        2,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "unit1 cycle3 active fan/coils/AO off",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "unit1 cycle3 recovery outputs off",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "unit1 cycle3 60s recovery bracket consistent",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "unit1 cycle4 complete lifecycle",
+      "actual": [
+        1,
+        2,
+        0
+      ],
+      "expected": [
+        1,
+        2,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "unit1 cycle4 active fan/coils/AO off",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "unit1 cycle4 recovery outputs off",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "unit1 cycle4 60s recovery bracket consistent",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "unit1 cycle5 complete lifecycle",
+      "actual": [
+        1,
+        2,
+        0
+      ],
+      "expected": [
+        1,
+        2,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "unit1 cycle5 active fan/coils/AO off",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "unit1 cycle5 recovery outputs off",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "unit1 cycle5 60s recovery bracket consistent",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "manual partner precondition exactly one running",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "manual partner30s output window",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "end30C below threshold actual published fin",
+      "actual": [
+        299,
+        100
+      ],
+      "expected": [
+        299,
+        100
+      ],
+      "passed": true
+    },
+    {
+      "name": "end30C below threshold actual GPIO",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "end30C first circuit off only actual published fin",
+      "actual": [
+        300,
+        100
+      ],
+      "expected": [
+        300,
+        100
+      ],
+      "passed": true
+    },
+    {
+      "name": "end30C first circuit off only actual GPIO",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "end60C below threshold actual published fin",
+      "actual": [
+        300,
+        599
+      ],
+      "expected": [
+        300,
+        599
+      ],
+      "passed": true
+    },
+    {
+      "name": "end60C below threshold actual GPIO",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "end60C recovery entered actual published fin",
+      "actual": [
+        300,
+        600
+      ],
+      "expected": [
+        300,
+        600
+      ],
+      "passed": true
+    },
+    {
+      "name": "end60C recovery entered actual GPIO",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "changed60C setting reached316",
+      "actual": 600,
+      "expected": 600,
+      "passed": true
+    },
+    {
+      "name": "fin30s interruption reset observed",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "auto1/unit1 normal mode",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "auto1/unit1 configured duration",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "auto1/unit1 minute counter reached",
+      "actual": [
+        120,
+        120
+      ],
+      "expected": [
+        120,
+        120
+      ],
+      "passed": true
+    },
+    {
+      "name": "auto1/unit1 ambient qualifier",
+      "actual": 60,
+      "expected": 60,
+      "passed": true
+    },
+    {
+      "name": "auto1/unit1 actual fin qualifier",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "auto1/unit1 actual minimum run",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "auto1/unit4 normal mode",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "auto1/unit4 configured duration",
+      "actual": 3,
+      "expected": 3,
+      "passed": true
+    },
+    {
+      "name": "auto1/unit4 minute counter reached",
+      "actual": [
+        180,
+        180
+      ],
+      "expected": [
+        180,
+        180
+      ],
+      "passed": true
+    },
+    {
+      "name": "auto1/unit4 ambient qualifier",
+      "actual": 60,
+      "expected": 60,
+      "passed": true
+    },
+    {
+      "name": "auto1/unit4 actual fin qualifier",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "auto1/unit4 actual minimum run",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "auto2/unit1 normal mode",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "auto2/unit1 configured duration",
+      "actual": 4,
+      "expected": 4,
+      "passed": true
+    },
+    {
+      "name": "auto2/unit1 minute counter reached",
+      "actual": [
+        240,
+        240
+      ],
+      "expected": [
+        240,
+        240
+      ],
+      "passed": true
+    },
+    {
+      "name": "auto2/unit1 ambient qualifier",
+      "actual": 60,
+      "expected": 60,
+      "passed": true
+    },
+    {
+      "name": "auto2/unit1 actual fin qualifier",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "auto2/unit1 actual minimum run",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "auto2/unit4 normal mode",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "auto2/unit4 configured duration",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "auto2/unit4 minute counter reached",
+      "actual": [
+        120,
+        120
+      ],
+      "expected": [
+        120,
+        120
+      ],
+      "passed": true
+    },
+    {
+      "name": "auto2/unit4 ambient qualifier",
+      "actual": 60,
+      "expected": 60,
+      "passed": true
+    },
+    {
+      "name": "auto2/unit4 actual fin qualifier",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "auto2/unit4 actual minimum run",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "timed1 timed mode selected",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "timed1 failed circuit remains off",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "timed1 healthy circuit runs",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "timed1 unavailable circuit published6",
+      "actual": 6,
+      "expected": 6,
+      "passed": true
+    },
+    {
+      "name": "timed1 healthy counter reaches required duration",
+      "actual": 60,
+      "expected": 60,
+      "passed": true
+    },
+    {
+      "name": "timed1 equality inhibits",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "timed1 above inhibits",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "timed2 timed mode selected",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "timed2 failed circuit remains off",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "timed2 healthy circuit runs",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "timed2 unavailable circuit published6",
+      "actual": 6,
+      "expected": 6,
+      "passed": true
+    },
+    {
+      "name": "timed2 healthy counter reaches required duration",
+      "actual": 180,
+      "expected": 180,
+      "passed": true
+    },
+    {
+      "name": "timed2 equality inhibits",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "timed2 above inhibits",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "cross-machine active/recovery mutually exclusive",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "firmware source remained unchanged",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    }
+  ],
+  "notes": [
+    {
+      "name": "Recorded PC logging interruption",
+      "error": "Traceback (most recent call last):\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\board_defrost_supplement_20261127.py\", line 321, in main\n    try:b.run()\n        ^^^^^^^\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\board_defrost_supplement_20261127.py\", line 273, in run\n    for a,v in {1389:threshold,1390:20,1391:configured}.items():self.wr(a,v)\n                                                                ^^^^^^^^^^^^\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\board_defrost_supplement_20261127.py\", line 130, in wr\n    self.c.write_single_register(1,a,v);e['readback']=self.rd(a);assert e['readback']==v,e;self.save()\n                                                                                           ^^^^^^^^^^^\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\board_defrost_supplement_20261127.py\", line 88, in save\n    p=self.path.with_suffix('.tmp');p.write_text(json.dumps(self.log,ensure_ascii=False,indent=2),'utf8');p.replace(self.path)\n                                                                                                          ^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\pathlib.py\", line 1376, in replace\n    os.replace(self, target)\nPermissionError: [WinError 5] 拒绝访问。: 'D:\\\\Companty\\\\WEll thinker\\\\F\\\\code\\\\测试证据\\\\化霜参数补测_V1082_V1258_20261127_第2轮\\\\补测结果.tmp' -> 'D:\\\\Companty\\\\WEll thinker\\\\F\\\\code\\\\测试证据\\\\化霜参数补测_V1082_V1258_20261127_第2轮\\\\补测结果.json'\n",
+      "handling": "Second run completed manual/normal-auto stages and restored;third run resumes only timed fallback. First/second original failures are preserved."
+    },
+    {
+      "name": "unit4 cycle3 non-atomic transition samples",
+      "entry": [
+        {
+          "at": "2026-11-27T10:49:04.902+08:00",
+          "gpio": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "AO": [
+            0,
+            0
+          ]
+        }
+      ],
+      "recovery": [],
+      "limitation": "First state transition sample is not atomic with GPIO read; raw previous/next samples retained for review"
+    },
+    {
+      "name": "unit1 cycle2 non-atomic transition samples",
+      "entry": [],
+      "recovery": [
+        {
+          "at": "2026-11-27T10:22:04.267+08:00",
+          "gpio": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "AO": [
+            0,
+            0
+          ],
+          "sample_tick": 3149077,
+          "recovery_tick": 3149080,
+          "reason": "GPIO/tick read preceded recovery-start timestamp read later in the same non-atomic sample"
+        }
+      ],
+      "limitation": "First state transition sample is not atomic with GPIO read; raw previous/next samples retained for review"
+    },
+    {
+      "name": "unit1 cycle5 non-atomic transition samples",
+      "entry": [
+        {
+          "at": "2026-11-27T11:42:00.464+08:00",
+          "gpio": [
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          "AO": [
+            0,
+            0
+          ]
+        }
+      ],
+      "recovery": [],
+      "limitation": "First state transition sample is not atomic with GPIO read; raw previous/next samples retained for review"
+    },
+    {
+      "name": "manual partner30s",
+      "observed_interval_s": [
+        29.468999999924563,
+        29.718999999924563
+      ],
+      "criterion": "User previously accepted >=29.4s for nominal30s compressor stagger; strict60s recovery evaluated separately"
+    },
+    {
+      "name": "auto1/unit1 real active phase",
+      "expected_s": 120,
+      "observed_interval_s": [
+        119.70299999997951,
+        119.95299999997951
+      ],
+      "strict_full_seconds_confirmed": false,
+      "definitively_short_of_full_seconds": true
+    },
+    {
+      "name": "auto1/unit1/compressor1 GPIO defrost interval",
+      "expected_s": 120,
+      "observed_interval_s": [
+        119.82799999997951,
+        120.07799999997951
+      ],
+      "strict_full_seconds_confirmed": false,
+      "definitively_short_of_full_seconds": false
+    },
+    {
+      "name": "auto1/unit1/compressor2 GPIO defrost interval",
+      "expected_s": 120,
+      "observed_interval_s": [
+        119.82799999997951,
+        120.07799999997951
+      ],
+      "strict_full_seconds_confirmed": false,
+      "definitively_short_of_full_seconds": false
+    },
+    {
+      "name": "auto1/unit4 real active phase",
+      "expected_s": 180,
+      "observed_interval_s": [
+        179.01600000006147,
+        179.26600000006147
+      ],
+      "strict_full_seconds_confirmed": false,
+      "definitively_short_of_full_seconds": true
+    },
+    {
+      "name": "auto1/unit4/compressor1 GPIO defrost interval",
+      "expected_s": 180,
+      "observed_interval_s": [
+        179.01600000006147,
+        179.26600000006147
+      ],
+      "strict_full_seconds_confirmed": false,
+      "definitively_short_of_full_seconds": true
+    },
+    {
+      "name": "auto1/unit4/compressor2 GPIO defrost interval",
+      "expected_s": 180,
+      "observed_interval_s": [
+        179.01600000006147,
+        179.26600000006147
+      ],
+      "strict_full_seconds_confirmed": false,
+      "definitively_short_of_full_seconds": true
+    },
+    {
+      "name": "auto2/unit1 real active phase",
+      "expected_s": 240,
+      "observed_interval_s": [
+        239.125,
+        239.375
+      ],
+      "strict_full_seconds_confirmed": false,
+      "definitively_short_of_full_seconds": true
+    },
+    {
+      "name": "auto2/unit1/compressor1 GPIO defrost interval",
+      "expected_s": 240,
+      "observed_interval_s": [
+        239.125,
+        239.375
+      ],
+      "strict_full_seconds_confirmed": false,
+      "definitively_short_of_full_seconds": true
+    },
+    {
+      "name": "auto2/unit1/compressor2 GPIO defrost interval",
+      "expected_s": 240,
+      "observed_interval_s": [
+        239.125,
+        239.375
+      ],
+      "strict_full_seconds_confirmed": false,
+      "definitively_short_of_full_seconds": true
+    },
+    {
+      "name": "auto2/unit4 real active phase",
+      "expected_s": 120,
+      "observed_interval_s": [
+        119.95400000002701,
+        120.20400000002701
+      ],
+      "strict_full_seconds_confirmed": false,
+      "definitively_short_of_full_seconds": false
+    },
+    {
+      "name": "auto2/unit4/compressor1 GPIO defrost interval",
+      "expected_s": 120,
+      "observed_interval_s": [
+        119.95400000002701,
+        120.20400000002701
+      ],
+      "strict_full_seconds_confirmed": false,
+      "definitively_short_of_full_seconds": false
+    },
+    {
+      "name": "auto2/unit4/compressor2 GPIO defrost interval",
+      "expected_s": 120,
+      "observed_interval_s": [
+        119.95400000002701,
+        120.20400000002701
+      ],
+      "strict_full_seconds_confirmed": false,
+      "definitively_short_of_full_seconds": false
+    },
+    {
+      "name": "timed1/unit1/compressor2 GPIO defrost interval",
+      "expected_s": 60,
+      "observed_interval_s": [
+        59.453000000095926,
+        59.703000000095926
+      ],
+      "strict_full_seconds_confirmed": false,
+      "definitively_short_of_full_seconds": true
+    },
+    {
+      "name": "timed2/unit1/compressor2 GPIO defrost interval",
+      "expected_s": 180,
+      "observed_interval_s": [
+        179.59399999992456,
+        179.85899999993853
+      ],
+      "strict_full_seconds_confirmed": false,
+      "definitively_short_of_full_seconds": true
+    }
+  ],
+  "functional_checks_passed": false,
+  "strict_defrost_duration_accepted": false,
+  "strict_duration_short_evidence": [
+    {
+      "name": "auto1/unit4/compressor1 GPIO defrost interval",
+      "expected_s": 180,
+      "observed_interval_s": [
+        179.01600000006147,
+        179.26600000006147
+      ],
+      "strict_full_seconds_confirmed": false,
+      "definitively_short_of_full_seconds": true
+    },
+    {
+      "name": "auto1/unit4/compressor2 GPIO defrost interval",
+      "expected_s": 180,
+      "observed_interval_s": [
+        179.01600000006147,
+        179.26600000006147
+      ],
+      "strict_full_seconds_confirmed": false,
+      "definitively_short_of_full_seconds": true
+    },
+    {
+      "name": "auto2/unit1/compressor1 GPIO defrost interval",
+      "expected_s": 240,
+      "observed_interval_s": [
+        239.125,
+        239.375
+      ],
+      "strict_full_seconds_confirmed": false,
+      "definitively_short_of_full_seconds": true
+    },
+    {
+      "name": "auto2/unit1/compressor2 GPIO defrost interval",
+      "expected_s": 240,
+      "observed_interval_s": [
+        239.125,
+        239.375
+      ],
+      "strict_full_seconds_confirmed": false,
+      "definitively_short_of_full_seconds": true
+    },
+    {
+      "name": "timed1/unit1/compressor2 GPIO defrost interval",
+      "expected_s": 60,
+      "observed_interval_s": [
+        59.453000000095926,
+        59.703000000095926
+      ],
+      "strict_full_seconds_confirmed": false,
+      "definitively_short_of_full_seconds": true
+    },
+    {
+      "name": "timed2/unit1/compressor2 GPIO defrost interval",
+      "expected_s": 180,
+      "observed_interval_s": [
+        179.59399999992456,
+        179.85899999993853
+      ],
+      "strict_full_seconds_confirmed": false,
+      "definitively_short_of_full_seconds": true
+    }
+  ],
+  "manual_normal_modbus_interface_accepted": false,
+  "passed": false,
+  "limitation": "Passing functional/counter checks does not close strict real-second timing, all parameter combinations, real sensor/terminal/mechanical measurements or unresolved0/4/6C specification boundaries"
+}

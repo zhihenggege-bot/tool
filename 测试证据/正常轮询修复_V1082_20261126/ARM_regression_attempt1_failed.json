@@ -1,0 +1,1657 @@
+{
+  "passed": false,
+  "hardware": false,
+  "checks": [
+    {
+      "name": "V10.81 count4/live3,4 reproduces false offline",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "V10.81 minstop repeatedly fails to reach120",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1,)/50ms unit1: no false commfault",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "(1,)/50ms unit1: settings ready",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "(1,)/50ms unit1: stop observation exceeds120",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1,)/50ms unit1: response gap below3s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1,)/50ms unit1: ambient/wait readbacks stay under10s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1,)/50ms missing2: probes backedoff5s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1,)/50ms missing3: probes backedoff5s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1,)/50ms missing4: probes backedoff5s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(2,)/50ms unit2: no false commfault",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "(2,)/50ms unit2: settings ready",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "(2,)/50ms unit2: stop observation exceeds120",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(2,)/50ms unit2: response gap below3s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(2,)/50ms unit2: ambient/wait readbacks stay under10s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(2,)/50ms missing1: probes backedoff5s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(2,)/50ms missing3: probes backedoff5s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(2,)/50ms missing4: probes backedoff5s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(3,)/50ms unit3: no false commfault",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "(3,)/50ms unit3: settings ready",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "(3,)/50ms unit3: stop observation exceeds120",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(3,)/50ms unit3: response gap below3s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(3,)/50ms unit3: ambient/wait readbacks stay under10s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(3,)/50ms missing1: probes backedoff5s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(3,)/50ms missing2: probes backedoff5s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(3,)/50ms missing4: probes backedoff5s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(4,)/50ms unit4: no false commfault",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "(4,)/50ms unit4: settings ready",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "(4,)/50ms unit4: stop observation exceeds120",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(4,)/50ms unit4: response gap below3s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(4,)/50ms unit4: ambient/wait readbacks stay under10s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(4,)/50ms missing1: probes backedoff5s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(4,)/50ms missing2: probes backedoff5s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(4,)/50ms missing3: probes backedoff5s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 2)/50ms unit1: no false commfault",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "(1, 2)/50ms unit1: settings ready",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "(1, 2)/50ms unit1: stop observation exceeds120",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 2)/50ms unit1: response gap below3s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 2)/50ms unit1: ambient/wait readbacks stay under10s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 2)/50ms unit2: no false commfault",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "(1, 2)/50ms unit2: settings ready",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "(1, 2)/50ms unit2: stop observation exceeds120",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 2)/50ms unit2: response gap below3s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 2)/50ms unit2: ambient/wait readbacks stay under10s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 2)/50ms missing3: probes backedoff5s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 2)/50ms missing4: probes backedoff5s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 3)/50ms unit1: no false commfault",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "(1, 3)/50ms unit1: settings ready",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "(1, 3)/50ms unit1: stop observation exceeds120",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 3)/50ms unit1: response gap below3s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 3)/50ms unit1: ambient/wait readbacks stay under10s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 3)/50ms unit3: no false commfault",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "(1, 3)/50ms unit3: settings ready",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "(1, 3)/50ms unit3: stop observation exceeds120",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 3)/50ms unit3: response gap below3s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 3)/50ms unit3: ambient/wait readbacks stay under10s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 3)/50ms missing2: probes backedoff5s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 3)/50ms missing4: probes backedoff5s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 4)/50ms unit1: no false commfault",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "(1, 4)/50ms unit1: settings ready",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "(1, 4)/50ms unit1: stop observation exceeds120",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 4)/50ms unit1: response gap below3s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 4)/50ms unit1: ambient/wait readbacks stay under10s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 4)/50ms unit4: no false commfault",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "(1, 4)/50ms unit4: settings ready",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "(1, 4)/50ms unit4: stop observation exceeds120",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 4)/50ms unit4: response gap below3s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 4)/50ms unit4: ambient/wait readbacks stay under10s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 4)/50ms missing2: probes backedoff5s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 4)/50ms missing3: probes backedoff5s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(2, 3)/50ms unit2: no false commfault",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "(2, 3)/50ms unit2: settings ready",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "(2, 3)/50ms unit2: stop observation exceeds120",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(2, 3)/50ms unit2: response gap below3s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(2, 3)/50ms unit2: ambient/wait readbacks stay under10s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(2, 3)/50ms unit3: no false commfault",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "(2, 3)/50ms unit3: settings ready",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "(2, 3)/50ms unit3: stop observation exceeds120",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(2, 3)/50ms unit3: response gap below3s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(2, 3)/50ms unit3: ambient/wait readbacks stay under10s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(2, 3)/50ms missing1: probes backedoff5s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(2, 3)/50ms missing4: probes backedoff5s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(2, 4)/50ms unit2: no false commfault",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "(2, 4)/50ms unit2: settings ready",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "(2, 4)/50ms unit2: stop observation exceeds120",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(2, 4)/50ms unit2: response gap below3s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(2, 4)/50ms unit2: ambient/wait readbacks stay under10s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(2, 4)/50ms unit4: no false commfault",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "(2, 4)/50ms unit4: settings ready",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "(2, 4)/50ms unit4: stop observation exceeds120",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(2, 4)/50ms unit4: response gap below3s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(2, 4)/50ms unit4: ambient/wait readbacks stay under10s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(2, 4)/50ms missing1: probes backedoff5s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(2, 4)/50ms missing3: probes backedoff5s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(3, 4)/50ms unit3: no false commfault",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "(3, 4)/50ms unit3: settings ready",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "(3, 4)/50ms unit3: stop observation exceeds120",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(3, 4)/50ms unit3: response gap below3s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(3, 4)/50ms unit3: ambient/wait readbacks stay under10s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(3, 4)/50ms unit4: no false commfault",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "(3, 4)/50ms unit4: settings ready",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "(3, 4)/50ms unit4: stop observation exceeds120",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(3, 4)/50ms unit4: response gap below3s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(3, 4)/50ms unit4: ambient/wait readbacks stay under10s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(3, 4)/50ms missing1: probes backedoff5s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(3, 4)/50ms missing2: probes backedoff5s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 2, 3)/50ms unit1: no false commfault",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "(1, 2, 3)/50ms unit1: settings ready",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "(1, 2, 3)/50ms unit1: stop observation exceeds120",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 2, 3)/50ms unit1: response gap below3s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 2, 3)/50ms unit1: ambient/wait readbacks stay under10s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 2, 3)/50ms unit2: no false commfault",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "(1, 2, 3)/50ms unit2: settings ready",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "(1, 2, 3)/50ms unit2: stop observation exceeds120",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 2, 3)/50ms unit2: response gap below3s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 2, 3)/50ms unit2: ambient/wait readbacks stay under10s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 2, 3)/50ms unit3: no false commfault",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "(1, 2, 3)/50ms unit3: settings ready",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "(1, 2, 3)/50ms unit3: stop observation exceeds120",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 2, 3)/50ms unit3: response gap below3s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 2, 3)/50ms unit3: ambient/wait readbacks stay under10s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 2, 3)/50ms missing4: probes backedoff5s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 2, 4)/50ms unit1: no false commfault",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "(1, 2, 4)/50ms unit1: settings ready",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "(1, 2, 4)/50ms unit1: stop observation exceeds120",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 2, 4)/50ms unit1: response gap below3s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 2, 4)/50ms unit1: ambient/wait readbacks stay under10s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 2, 4)/50ms unit2: no false commfault",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "(1, 2, 4)/50ms unit2: settings ready",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "(1, 2, 4)/50ms unit2: stop observation exceeds120",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 2, 4)/50ms unit2: response gap below3s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 2, 4)/50ms unit2: ambient/wait readbacks stay under10s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 2, 4)/50ms unit4: no false commfault",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "(1, 2, 4)/50ms unit4: settings ready",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "(1, 2, 4)/50ms unit4: stop observation exceeds120",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 2, 4)/50ms unit4: response gap below3s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 2, 4)/50ms unit4: ambient/wait readbacks stay under10s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 2, 4)/50ms missing3: probes backedoff5s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 3, 4)/50ms unit1: no false commfault",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "(1, 3, 4)/50ms unit1: settings ready",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "(1, 3, 4)/50ms unit1: stop observation exceeds120",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 3, 4)/50ms unit1: response gap below3s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 3, 4)/50ms unit1: ambient/wait readbacks stay under10s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 3, 4)/50ms unit3: no false commfault",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "(1, 3, 4)/50ms unit3: settings ready",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "(1, 3, 4)/50ms unit3: stop observation exceeds120",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 3, 4)/50ms unit3: response gap below3s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 3, 4)/50ms unit3: ambient/wait readbacks stay under10s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 3, 4)/50ms unit4: no false commfault",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "(1, 3, 4)/50ms unit4: settings ready",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "(1, 3, 4)/50ms unit4: stop observation exceeds120",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 3, 4)/50ms unit4: response gap below3s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 3, 4)/50ms unit4: ambient/wait readbacks stay under10s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 3, 4)/50ms missing2: probes backedoff5s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(2, 3, 4)/50ms unit2: no false commfault",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "(2, 3, 4)/50ms unit2: settings ready",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "(2, 3, 4)/50ms unit2: stop observation exceeds120",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(2, 3, 4)/50ms unit2: response gap below3s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(2, 3, 4)/50ms unit2: ambient/wait readbacks stay under10s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(2, 3, 4)/50ms unit3: no false commfault",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "(2, 3, 4)/50ms unit3: settings ready",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "(2, 3, 4)/50ms unit3: stop observation exceeds120",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(2, 3, 4)/50ms unit3: response gap below3s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(2, 3, 4)/50ms unit3: ambient/wait readbacks stay under10s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(2, 3, 4)/50ms unit4: no false commfault",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "(2, 3, 4)/50ms unit4: settings ready",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "(2, 3, 4)/50ms unit4: stop observation exceeds120",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(2, 3, 4)/50ms unit4: response gap below3s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(2, 3, 4)/50ms unit4: ambient/wait readbacks stay under10s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(2, 3, 4)/50ms missing1: probes backedoff5s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 2, 3, 4)/50ms unit1: no false commfault",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "(1, 2, 3, 4)/50ms unit1: settings ready",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "(1, 2, 3, 4)/50ms unit1: stop observation exceeds120",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 2, 3, 4)/50ms unit1: response gap below3s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 2, 3, 4)/50ms unit1: ambient/wait readbacks stay under10s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 2, 3, 4)/50ms unit2: no false commfault",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "(1, 2, 3, 4)/50ms unit2: settings ready",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "(1, 2, 3, 4)/50ms unit2: stop observation exceeds120",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 2, 3, 4)/50ms unit2: response gap below3s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 2, 3, 4)/50ms unit2: ambient/wait readbacks stay under10s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 2, 3, 4)/50ms unit3: no false commfault",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "(1, 2, 3, 4)/50ms unit3: settings ready",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "(1, 2, 3, 4)/50ms unit3: stop observation exceeds120",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 2, 3, 4)/50ms unit3: response gap below3s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 2, 3, 4)/50ms unit3: ambient/wait readbacks stay under10s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 2, 3, 4)/50ms unit4: no false commfault",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "(1, 2, 3, 4)/50ms unit4: settings ready",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "(1, 2, 3, 4)/50ms unit4: stop observation exceeds120",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 2, 3, 4)/50ms unit4: response gap below3s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(1, 2, 3, 4)/50ms unit4: ambient/wait readbacks stay under10s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(3, 4)/180ms unit3: no false commfault",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "(3, 4)/180ms unit3: settings ready",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "(3, 4)/180ms unit3: stop observation exceeds120",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(3, 4)/180ms unit3: response gap below3s",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "(3, 4)/180ms unit3: ambient/wait readbacks stay under10s",
+      "actual": false,
+      "expected": true,
+      "passed": false
+    }
+  ],
+  "scenarios": [
+    {
+      "live": [
+        1
+      ],
+      "delay": 50,
+      "unit": 1,
+      "response_gap": 1248,
+      "status_gap": 7428,
+      "ambient_gap": 7906,
+      "wait_gap": 7848,
+      "minstop": 159,
+      "settings": 1
+    },
+    {
+      "live": [
+        2
+      ],
+      "delay": 50,
+      "unit": 2,
+      "response_gap": 1318,
+      "status_gap": 8956,
+      "ambient_gap": 8560,
+      "wait_gap": 9038,
+      "minstop": 159,
+      "settings": 1
+    },
+    {
+      "live": [
+        3
+      ],
+      "delay": 50,
+      "unit": 3,
+      "response_gap": 1248,
+      "status_gap": 8968,
+      "ambient_gap": 8968,
+      "wait_gap": 9026,
+      "minstop": 159,
+      "settings": 1
+    },
+    {
+      "live": [
+        4
+      ],
+      "delay": 50,
+      "unit": 4,
+      "response_gap": 1178,
+      "status_gap": 8898,
+      "ambient_gap": 8956,
+      "wait_gap": 8956,
+      "minstop": 159,
+      "settings": 1
+    },
+    {
+      "live": [
+        1,
+        2
+      ],
+      "delay": 50,
+      "unit": 1,
+      "response_gap": 1166,
+      "status_gap": 7856,
+      "ambient_gap": 8392,
+      "wait_gap": 7762,
+      "minstop": 159,
+      "settings": 1
+    },
+    {
+      "live": [
+        1,
+        2
+      ],
+      "delay": 50,
+      "unit": 2,
+      "response_gap": 1166,
+      "status_gap": 7856,
+      "ambient_gap": 8392,
+      "wait_gap": 7762,
+      "minstop": 159,
+      "settings": 1
+    },
+    {
+      "live": [
+        1,
+        3
+      ],
+      "delay": 50,
+      "unit": 1,
+      "response_gap": 1166,
+      "status_gap": 7728,
+      "ambient_gap": 8264,
+      "wait_gap": 7634,
+      "minstop": 159,
+      "settings": 1
+    },
+    {
+      "live": [
+        1,
+        3
+      ],
+      "delay": 50,
+      "unit": 3,
+      "response_gap": 1376,
+      "status_gap": 9010,
+      "ambient_gap": 8952,
+      "wait_gap": 8952,
+      "minstop": 159,
+      "settings": 1
+    },
+    {
+      "live": [
+        1,
+        4
+      ],
+      "delay": 50,
+      "unit": 1,
+      "response_gap": 1306,
+      "status_gap": 7004,
+      "ambient_gap": 6876,
+      "wait_gap": 7774,
+      "minstop": 159,
+      "settings": 1
+    },
+    {
+      "live": [
+        1,
+        4
+      ],
+      "delay": 50,
+      "unit": 4,
+      "response_gap": 1434,
+      "status_gap": 7750,
+      "ambient_gap": 8124,
+      "wait_gap": 8124,
+      "minstop": 159,
+      "settings": 1
+    },
+    {
+      "live": [
+        2,
+        3
+      ],
+      "delay": 50,
+      "unit": 2,
+      "response_gap": 1376,
+      "status_gap": 8766,
+      "ambient_gap": 8766,
+      "wait_gap": 8824,
+      "minstop": 160,
+      "settings": 1
+    },
+    {
+      "live": [
+        2,
+        3
+      ],
+      "delay": 50,
+      "unit": 3,
+      "response_gap": 1376,
+      "status_gap": 8766,
+      "ambient_gap": 8766,
+      "wait_gap": 8824,
+      "minstop": 160,
+      "settings": 1
+    },
+    {
+      "live": [
+        2,
+        4
+      ],
+      "delay": 50,
+      "unit": 2,
+      "response_gap": 1376,
+      "status_gap": 8766,
+      "ambient_gap": 8766,
+      "wait_gap": 8824,
+      "minstop": 159,
+      "settings": 1
+    },
+    {
+      "live": [
+        2,
+        4
+      ],
+      "delay": 50,
+      "unit": 4,
+      "response_gap": 1306,
+      "status_gap": 8696,
+      "ambient_gap": 8754,
+      "wait_gap": 8754,
+      "minstop": 159,
+      "settings": 1
+    },
+    {
+      "live": [
+        3,
+        4
+      ],
+      "delay": 50,
+      "unit": 3,
+      "response_gap": 1306,
+      "status_gap": 8696,
+      "ambient_gap": 8696,
+      "wait_gap": 8754,
+      "minstop": 159,
+      "settings": 1
+    },
+    {
+      "live": [
+        3,
+        4
+      ],
+      "delay": 50,
+      "unit": 4,
+      "response_gap": 1306,
+      "status_gap": 8696,
+      "ambient_gap": 8696,
+      "wait_gap": 8754,
+      "minstop": 159,
+      "settings": 1
+    },
+    {
+      "live": [
+        1,
+        2,
+        3
+      ],
+      "delay": 50,
+      "unit": 1,
+      "response_gap": 1422,
+      "status_gap": 7794,
+      "ambient_gap": 7864,
+      "wait_gap": 7642,
+      "minstop": 159,
+      "settings": 1
+    },
+    {
+      "live": [
+        1,
+        2,
+        3
+      ],
+      "delay": 50,
+      "unit": 2,
+      "response_gap": 1294,
+      "status_gap": 7524,
+      "ambient_gap": 8166,
+      "wait_gap": 8294,
+      "minstop": 159,
+      "settings": 1
+    },
+    {
+      "live": [
+        1,
+        2,
+        3
+      ],
+      "delay": 50,
+      "unit": 3,
+      "response_gap": 1294,
+      "status_gap": 7886,
+      "ambient_gap": 7864,
+      "wait_gap": 7292,
+      "minstop": 159,
+      "settings": 1
+    },
+    {
+      "live": [
+        1,
+        2,
+        4
+      ],
+      "delay": 50,
+      "unit": 1,
+      "response_gap": 1294,
+      "status_gap": 6920,
+      "ambient_gap": 6476,
+      "wait_gap": 7012,
+      "minstop": 159,
+      "settings": 1
+    },
+    {
+      "live": [
+        1,
+        2,
+        4
+      ],
+      "delay": 50,
+      "unit": 2,
+      "response_gap": 1294,
+      "status_gap": 7828,
+      "ambient_gap": 7024,
+      "wait_gap": 7012,
+      "minstop": 159,
+      "settings": 1
+    },
+    {
+      "live": [
+        1,
+        2,
+        4
+      ],
+      "delay": 50,
+      "unit": 4,
+      "response_gap": 1434,
+      "status_gap": 7886,
+      "ambient_gap": 6920,
+      "wait_gap": 6850,
+      "minstop": 159,
+      "settings": 1
+    },
+    {
+      "live": [
+        1,
+        3,
+        4
+      ],
+      "delay": 50,
+      "unit": 1,
+      "response_gap": 1294,
+      "status_gap": 6966,
+      "ambient_gap": 6966,
+      "wait_gap": 7548,
+      "minstop": 159,
+      "settings": 1
+    },
+    {
+      "live": [
+        1,
+        3,
+        4
+      ],
+      "delay": 50,
+      "unit": 3,
+      "response_gap": 1434,
+      "status_gap": 7944,
+      "ambient_gap": 7712,
+      "wait_gap": 8038,
+      "minstop": 159,
+      "settings": 1
+    },
+    {
+      "live": [
+        1,
+        3,
+        4
+      ],
+      "delay": 50,
+      "unit": 4,
+      "response_gap": 1434,
+      "status_gap": 7386,
+      "ambient_gap": 7362,
+      "wait_gap": 7584,
+      "minstop": 159,
+      "settings": 1
+    },
+    {
+      "live": [
+        2,
+        3,
+        4
+      ],
+      "delay": 50,
+      "unit": 2,
+      "response_gap": 1434,
+      "status_gap": 7922,
+      "ambient_gap": 8214,
+      "wait_gap": 8214,
+      "minstop": 159,
+      "settings": 1
+    },
+    {
+      "live": [
+        2,
+        3,
+        4
+      ],
+      "delay": 50,
+      "unit": 3,
+      "response_gap": 1434,
+      "status_gap": 8120,
+      "ambient_gap": 8214,
+      "wait_gap": 8214,
+      "minstop": 159,
+      "settings": 1
+    },
+    {
+      "live": [
+        2,
+        3,
+        4
+      ],
+      "delay": 50,
+      "unit": 4,
+      "response_gap": 1434,
+      "status_gap": 8062,
+      "ambient_gap": 8214,
+      "wait_gap": 8214,
+      "minstop": 159,
+      "settings": 1
+    },
+    {
+      "live": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "delay": 50,
+      "unit": 1,
+      "response_gap": 640,
+      "status_gap": 7088,
+      "ambient_gap": 7088,
+      "wait_gap": 7088,
+      "minstop": 159,
+      "settings": 1
+    },
+    {
+      "live": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "delay": 50,
+      "unit": 2,
+      "response_gap": 640,
+      "status_gap": 6506,
+      "ambient_gap": 6506,
+      "wait_gap": 6716,
+      "minstop": 159,
+      "settings": 1
+    },
+    {
+      "live": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "delay": 50,
+      "unit": 3,
+      "response_gap": 640,
+      "status_gap": 6506,
+      "ambient_gap": 6506,
+      "wait_gap": 6518,
+      "minstop": 159,
+      "settings": 1
+    },
+    {
+      "live": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "delay": 50,
+      "unit": 4,
+      "response_gap": 640,
+      "status_gap": 6518,
+      "ambient_gap": 6518,
+      "wait_gap": 6576,
+      "minstop": 159,
+      "settings": 1
+    },
+    {
+      "live": [
+        3,
+        4
+      ],
+      "delay": 180,
+      "unit": 3,
+      "response_gap": 1566,
+      "status_gap": 11350,
+      "ambient_gap": 11350,
+      "wait_gap": 11350,
+      "minstop": 160,
+      "settings": 1
+    }
+  ],
+  "error": "Traceback (most recent call last):\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\test_normal_poll_v1082_20261126.py\", line 64, in main\n    ck(f'{live}/{delay}ms unit{u}: ambient/wait readbacks stay under10s',max(s['ambient_gap'],s['wait_gap'])<10000)\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\test_normal_poll_v1082_20261126.py\", line 11, in ck\n    assert actual==expected,checks[-1]\n           ^^^^^^^^^^^^^^^^\nAssertionError: {'name': '(3, 4)/180ms unit3: ambient/wait readbacks stay under10s', 'actual': False, 'expected': True, 'passed': False}\n"
+}

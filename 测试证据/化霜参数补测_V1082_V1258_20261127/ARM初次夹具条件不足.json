@@ -1,0 +1,421 @@
+{
+  "scope": "Current ARM functions only, isolated gates; no serial/scanning/physical timing acceptance",
+  "strict_wording_difference": "DefEnable uses >= at minute counters, whereas original says exceeds/greater; recorded separately, not silently treated as exact specification equality",
+  "checks": [
+    {
+      "name": "start-40/fin-40",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "start-40/fin-41",
+      "actual": 0,
+      "expected": 1,
+      "passed": false
+    },
+    {
+      "name": "start-20/fin-20",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "start-20/fin-21",
+      "actual": 0,
+      "expected": 1,
+      "passed": false
+    },
+    {
+      "name": "start-10/fin-10",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "start-10/fin-11",
+      "actual": 0,
+      "expected": 1,
+      "passed": false
+    },
+    {
+      "name": "delta50/extra0",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "delta50/extra1",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "delta100/extra0",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "delta100/extra1",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "delta150/extra0",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "delta150/extra1",
+      "actual": 0,
+      "expected": 1,
+      "passed": false
+    },
+    {
+      "name": "gap ambient50/15min/offset-1",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gap ambient50/15min/offset0",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "gap ambient50/30min/offset-1",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gap ambient50/30min/offset0",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "gap ambient50/60min/offset-1",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gap ambient50/60min/offset0",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "gap ambient-10/15min/offset-1",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gap ambient-10/15min/offset0",
+      "actual": 0,
+      "expected": 1,
+      "passed": false
+    },
+    {
+      "name": "gap ambient-10/35min/offset-1",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gap ambient-10/35min/offset0",
+      "actual": 0,
+      "expected": 1,
+      "passed": false
+    },
+    {
+      "name": "gap ambient-10/70min/offset-1",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gap ambient-10/70min/offset0",
+      "actual": 0,
+      "expected": 1,
+      "passed": false
+    },
+    {
+      "name": "minrun5min/offset-1",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "minrun5min/offset0",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "minrun10min/offset-1",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "minrun10min/offset0",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "minrun30min/offset-1",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "minrun30min/offset0",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "active normal ambient50/2min",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "duration ambient50/2min before",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "duration ambient50/2min end",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "active normal ambient50/4min",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "duration ambient50/4min before",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "duration ambient50/4min end",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "active normal ambient50/8min",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "duration ambient50/8min before",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "duration ambient50/8min end",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "active normal ambient-10/2min",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "duration ambient-10/2min before",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "duration ambient-10/2min end",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "active normal ambient-10/4min",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "duration ambient-10/4min before",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "duration ambient-10/4min end",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "active normal ambient-10/8min",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "duration ambient-10/8min before",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "duration ambient-10/8min end",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "endtemp300 below",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "endtemp300 corresponding only",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "endtemp400 below",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "endtemp400 corresponding only",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "endtemp600 below",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "endtemp600 corresponding only",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "timedthreshold50/ambient50",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "timedthreshold50/ambient49",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "timedthreshold100/ambient100",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "timedthreshold100/ambient99",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "timedthreshold150/ambient150",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "timedthreshold150/ambient149",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "timedduration ambient30/2min",
+      "actual": 120,
+      "expected": 120,
+      "passed": true
+    },
+    {
+      "name": "timedduration ambient30/4min",
+      "actual": 240,
+      "expected": 240,
+      "passed": true
+    },
+    {
+      "name": "timedduration ambient30/8min",
+      "actual": 480,
+      "expected": 480,
+      "passed": true
+    },
+    {
+      "name": "timedduration ambient70/2min",
+      "actual": 60,
+      "expected": 60,
+      "passed": true
+    },
+    {
+      "name": "timedduration ambient70/4min",
+      "actual": 180,
+      "expected": 180,
+      "passed": true
+    },
+    {
+      "name": "timedduration ambient70/8min",
+      "actual": 420,
+      "expected": 420,
+      "passed": true
+    }
+  ],
+  "passed": false
+}

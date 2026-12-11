@@ -1,0 +1,126 @@
+{
+  "hardware_access": false,
+  "passed": true,
+  "cases": [
+    {
+      "mode": 0,
+      "feedback_state": 0,
+      "old": {
+        "N": 300,
+        "target": 0,
+        "request": 1
+      },
+      "new": {
+        "N": 300,
+        "target": 0,
+        "request": 0
+      },
+      "passed": true
+    },
+    {
+      "mode": 0,
+      "feedback_state": 2,
+      "old": {
+        "N": 300,
+        "target": 1,
+        "request": 1
+      },
+      "new": {
+        "N": 300,
+        "target": 1,
+        "request": 1
+      },
+      "passed": true
+    },
+    {
+      "mode": 0,
+      "feedback_state": 3,
+      "old": {
+        "N": 300,
+        "target": 1,
+        "request": 1
+      },
+      "new": {
+        "N": 300,
+        "target": 1,
+        "request": 1
+      },
+      "passed": true
+    },
+    {
+      "mode": 0,
+      "feedback_state": 4,
+      "old": {
+        "N": 300,
+        "target": 1,
+        "request": 1
+      },
+      "new": {
+        "N": 300,
+        "target": 1,
+        "request": 1
+      },
+      "passed": true
+    },
+    {
+      "mode": 1,
+      "feedback_state": 0,
+      "old": {
+        "N": 300,
+        "target": 0,
+        "request": 1
+      },
+      "new": {
+        "N": 300,
+        "target": 0,
+        "request": 0
+      },
+      "passed": true
+    },
+    {
+      "mode": 1,
+      "feedback_state": 2,
+      "old": {
+        "N": 300,
+        "target": 1,
+        "request": 1
+      },
+      "new": {
+        "N": 300,
+        "target": 1,
+        "request": 1
+      },
+      "passed": true
+    },
+    {
+      "mode": 1,
+      "feedback_state": 3,
+      "old": {
+        "N": 300,
+        "target": 1,
+        "request": 1
+      },
+      "new": {
+        "N": 300,
+        "target": 1,
+        "request": 1
+      },
+      "passed": true
+    },
+    {
+      "mode": 1,
+      "feedback_state": 4,
+      "old": {
+        "N": 300,
+        "target": 1,
+        "request": 1
+      },
+      "new": {
+        "N": 300,
+        "target": 1,
+        "request": 1
+      },
+      "passed": true
+    }
+  ]
+}

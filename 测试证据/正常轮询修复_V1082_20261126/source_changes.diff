@@ -1,0 +1,187 @@
+--- PSC330RK-V10-内机/User/UserHead/User.h V10.81
++++ PSC330RK-V10-内机/User/UserHead/User.h V10.82
+@@ -1667,7 +1667,7 @@
+ #define PSC330_VERSION_MODEL        330
+ #define PSC330_VERSION_MAJOR        10
+ #define PSC316_BUS_BAUD               19200
+-#define PSC330_VERSION_MINOR        81
++#define PSC330_VERSION_MINOR        82
+ #define PSC330_VERSION_YEAR         2026
+ #define PSC330_VERSION_MONTH        11
+ #define PSC330_VERSION_DAY          26
+--- PSC330RK-V10-内机/User/UserSrc/modulecontrol.c V10.81
++++ PSC330RK-V10-内机/User/UserSrc/modulecontrol.c V10.82
+@@ -65,6 +65,32 @@
+ static uint8_t PSC316PollPreempted[PSC316_HMI_UNIT_NUM] = {0,0,0,0};
+ static uint64_t PSC316UnitLastRespTick[PSC316_HMI_UNIT_NUM] = {0,0,0,0};
+ static void PSC316Gateway_NoteResponse(uint8_t unitNo);
++/* V10.82: only normal transport scheduling changes. Actual communication
++   loss still invalidates settings and resets the minimum-stop observation. */
++static uint64_t PSC316NormalProbeAt[PSC316_HMI_UNIT_NUM]={0,0,0,0};
++static uint32_t PSC316TxSerial=0;
++static uint64_t PSC316NormalControlAt[4]={0},PSC316NormalStatusAt[4]={0};
++static uint64_t PSC316NormalAmbientAt[4]={0},PSC316NormalWaitAt[4]={0};
++static unsigned char PSC316NormalProbeDue(uint8_t unit)
++{
++    uint8_t i=unit-1;
++    if(HandDebug || unit<1 || unit>PSC316_HMI_UNIT_NUM)return 1;
++    if(PSC316UnitLastRespTick[i] && Systick_1ms-PSC316UnitLastRespTick[i]<3000U)return 1;
++    return (!PSC316NormalProbeAt[i] || Systick_1ms-PSC316NormalProbeAt[i]>=5000U) ? 1:0;
++}
++static uint8_t PSC316NormalPriorityUnit(void)
++{
++    uint8_t u,pick=0;
++    uint64_t age,best=999U;
++    if(HandDebug)return 0;
++    for(u=1;u<=PSC316_HMI_UNIT_NUM && u<ModuleNumSet;u++)
++    {
++        if(!PSC316UnitLastRespTick[u-1])continue;
++        age=Systick_1ms-PSC316UnitLastRespTick[u-1];
++        if(age<3000U && age>best){pick=u;best=age;}
++    }
++    return pick;
++}
+ 
+ static int16_t PSC316CompChoiceMirror[PSC316_HMI_UNIT_NUM];
+ static uint8_t PSC316StatusValid[PSC316_HMI_UNIT_NUM];
+@@ -224,9 +250,21 @@
+ {
+     unsigned char fn=ucUart5Buff[1];
+     unsigned char unit=ucUart5Buff[0];
++    PSC316TxSerial++;
+     if(unit==0 || unit>=254 || (fn!=3 && fn!=6 && fn!=16))return;
+     FIOTxKind=FIOSendingKind;FIOSendingKind=0;FIOTxGeneration=FIOGeneration;
+-    if(unit>=1 && unit<=4)FIOProbeAt[unit-1]=Systick_1ms;
++    if(unit>=1 && unit<=4)
++    {
++        FIOProbeAt[unit-1]=Systick_1ms;
++        if(!HandDebug && !FIOTxKind)
++        {
++            uint16_t addr=((uint16_t)ucUart5Buff[2]<<8)|ucUart5Buff[3];
++            PSC316NormalProbeAt[unit-1]=Systick_1ms;
++            if(fn==3 && addr==1420)PSC316NormalStatusAt[unit-1]=Systick_1ms;
++            if(fn==3 && addr==PSC_TIMING_RECOVERY_ADDR)PSC316NormalAmbientAt[unit-1]=Systick_1ms;
++            if(fn==3 && addr==207)PSC316NormalWaitAt[unit-1]=Systick_1ms;
++        }
++    }
+     PSC316BusUnit=unit;
+     PSC316BusFunction=fn;
+     PSC316BusAddress=((unsigned short)ucUart5Buff[2]<<8)|ucUart5Buff[3];
+@@ -1294,9 +1332,18 @@
+ 	uint16_t BroadcastValue;
+ 	uint8_t SharedChunk=0;
+ 	unsigned char SyncEEVParameters=0;
++    static uint8_t normalPreempted=0;
++    uint8_t normalResume=0,normalPriority,pollSteps=0,normalPhase=255;
++    uint32_t serialBefore;
+ 	if(BoardAddressSet>0)return;
+     if(!PSC316BusMaySend())return;
+     if(PSC316FactoryIOSend())return;
++    /* At most one online preemption per ordinary turn: broadcasts, jobs and
++       missing-unit discovery must keep progressing even with slow replies. */
++    if(normalPreempted){normalPriority=0;normalPreempted=0;}
++    else normalPriority=PSC316NormalPriorityUnit();
++    if(normalPriority && normalPriority!=ModuleNum)
++    {normalResume=ModuleNum;ModuleNum=normalPriority;normalPreempted=1;}
+ 	PSC316SharedMirrorFromUnit1();   						 //只有系统板才能发送数据
+ 	if(Parameter[PSC316_VERSION_COMMAND_ADDR] == PSC316_VERSION_COMMAND_READ)
+ 	{
+@@ -1317,6 +1364,8 @@
+         ModuleNum=1;
+         return;
+     }
++    if(ModuleNum>=1 && ModuleNum<ModuleNumSet && ModuleNum<=PSC316_HMI_UNIT_NUM &&
++       !PSC316NormalProbeDue(ModuleNum))goto PSC316ModulePollDone;
+ 	/************************************************/ //20160602A
+ 		UART5Init(PSC316_BUS_BAUD);					//System board resend data
+ 		ucUart5ReceLen = 0;	     //clear receive length
+@@ -1434,6 +1483,7 @@
+ //			SendParaAddr1=0;
+ //		}
+ 
++        if(DebugTarget && !PSC316NormalProbeDue(DebugTarget))goto PSC316ModulePollDone;
+ 		ucUart5Buff[0]   = DebugTarget ? DebugTarget : 254;	//广播数据
+ 		ucUart5Buff[1]   = 16;	//写功能码
+ 		ucUart5Buff[2]   = Addr>>8;//写地址  
+@@ -1595,6 +1645,25 @@
+            (!PSC316UnitLastRespTick[ModuleNum-1] ||
+             Systick_1ms-PSC316UnitLastRespTick[ModuleNum-1]>=3000U))
+         {goto PSC316ModulePollDone;}
++        if(!HandDebug && ModuleNum>=1 && ModuleNum<=4 &&
++           PSC316SetValid[ModuleNum-1] && !PSC316ResetPending(ModuleNum) &&
++           !(PSC316WriteJob.active && PSC316WriteJob.unit==ModuleNum) &&
++           PSC316UnitLastRespTick[ModuleNum-1] &&
++           Systick_1ms-PSC316UnitLastRespTick[ModuleNum-1]<3000U)
++        {
++            /* Keep real status and startup setting readbacks fresh without
++               restarting the auxiliary state machine or discarding its job. */
++            if(Systick_1ms-PSC316NormalStatusAt[ModuleNum-1]>=1500U)
++            {PSC316Gateway_BuildReadFrame(ModuleNum,PSC316_STATUS_BASE,40);goto PSC316ModulePollDone;}
++            if(Systick_1ms-PSC316NormalAmbientAt[ModuleNum-1]>=5000U)
++            {PSC316Gateway_BuildReadFrame(ModuleNum,PSC_TIMING_RECOVERY_ADDR,1);goto PSC316ModulePollDone;}
++            if(Systick_1ms-PSC316NormalWaitAt[ModuleNum-1]>=5000U)
++            {PSC316Gateway_BuildReadFrame(ModuleNum,207,1);goto PSC316ModulePollDone;}
++            if(Systick_1ms-PSC316NormalControlAt[ModuleNum-1]>=1500U && SendParaAddr3[ModuleNum]!=0)
++            {normalPhase=SendParaAddr3[ModuleNum];SendParaAddr3[ModuleNum]=0;}
++        }
++PSC316NormalPollStep:
++        serialBefore=PSC316TxSerial;
+ 		if((ModuleNum>=1)&&(ModuleNum<=4)
+ 			&&(SendParaAddr3[ModuleNum]!=7)
+ 			&&PSC316RuntimePending[ModuleNum])
+@@ -1615,7 +1684,24 @@
+             PSC316PollResume[ModuleNum-1]=255;
+             PSC316PollPreempted[ModuleNum-1]=0;
+         }
+-		if((ModuleNum>=1)&&(ModuleNum<=PSC316_HMI_UNIT_NUM)
++        if(!HandDebug && ModuleNum>=1 && ModuleNum<=PSC316_HMI_UNIT_NUM &&
++           !PSC316ResetPending(ModuleNum) && !PSC316SetValid[ModuleNum-1] &&
++           PSC316UnitLastRespTick[ModuleNum-1] &&
++           Systick_1ms-PSC316UnitLastRespTick[ModuleNum-1]<3000U)
++        {
++            /* Returning units need fresh settings before optional version reads. */
++            PSC316Gateway_BuildReadFrame(ModuleNum,PSC316_SET_BASE,PSC316_SET_NUM);
++        }
++        else if(PSC316WriteJob.active && PSC316WriteJob.unit==ModuleNum &&
++                PSC316WriteJob.phase==2 && !PSC316ResetPending(ModuleNum))
++        {
++            /* Finish an accepted write before optional refreshes can preempt
++               its readback. Keep the same matching-ACK/readback validation. */
++            PSC316Gateway_BuildReadFrame(ModuleNum,PSC316WriteJob.addr,PSC316WriteJob.count);
++            PSC316WriteJob.phase=3;
++            if(SendParaAddr3[ModuleNum]==9)SendParaAddr3[ModuleNum]=10;
++        }
++		else if((ModuleNum>=1)&&(ModuleNum<=PSC316_HMI_UNIT_NUM)
+             &&!PSC316ResetPending(ModuleNum)
+ 			&&PSC316VersionRequestPending[ModuleNum-1])
+ 		{
+@@ -1649,6 +1735,7 @@
+ 		else if(SendParaAddr3[ModuleNum]==0)//发送单元板开关机命令、手动除霜信号
+ 		{
+ 			uint8_t changed;
++            if(!HandDebug)PSC316NormalControlAt[ModuleNum-1]=Systick_1ms;
+ 			if((UnitWriteStatus[ModuleNum].CompControl[0]==1)&&(!IndoorModuleEvapLowErr(ModuleNum, 0)) &&
+                 (UnitReadStatus[ModuleNum].CompStatus[0]==2 || UnitReadStatus[ModuleNum].CompStatus[0]==3 || PSC316AmbientSettingSynced(ModuleNum)) &&
+                 IndoorEEVPreopenReady(ModuleNum,0) &&
+@@ -1890,7 +1977,13 @@
+ 		}		
+ 	}
+ 		
++        /* A skipped auxiliary phase or an unchanged control is not a bus turn.
++           Continue this unit's state machine until one actual frame is sent. */
++        if(!HandDebug && ModuleNum>=1 && ModuleNum<ModuleNumSet && ModuleNum<=PSC316_HMI_UNIT_NUM &&
++           serialBefore==PSC316TxSerial && ++pollSteps<24U)goto PSC316NormalPollStep;
++
+ PSC316ModulePollDone:
++    if(normalPhase!=255)SendParaAddr3[ModuleNum]=normalPhase;
+ 	if(ModuleNum < ModuleNumSet)
+ 	{
+ 		/* [V10.28] A unit that has never answered is not called offline until it
+@@ -1940,6 +2033,7 @@
+ 			PSC316PollPreempted[i-1]=0;
+ 		}
+ 	}
++    if(normalResume){ModuleNum=normalResume;return;}
+ 	if(ModuleNum >= ModuleNumSet+1){ModuleNum=1;}                    //循环发送
+ 	else ModuleNum++;
+ 	

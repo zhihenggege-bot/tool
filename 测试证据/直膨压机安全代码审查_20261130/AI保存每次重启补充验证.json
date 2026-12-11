@@ -1,0 +1,46 @@
+{
+  "initial_storage": "fully erased FF",
+  "rows": [
+    {
+      "loaded": 0,
+      "setting": 11,
+      "reloaded": 11,
+      "dirty": 0,
+      "seq": [
+        255,
+        1
+      ]
+    },
+    {
+      "loaded": 11,
+      "setting": 22,
+      "reloaded": 11,
+      "dirty": 0,
+      "seq": [
+        0,
+        1
+      ]
+    },
+    {
+      "loaded": 11,
+      "setting": 33,
+      "reloaded": 33,
+      "dirty": 0,
+      "seq": [
+        1,
+        1
+      ]
+    },
+    {
+      "loaded": 33,
+      "setting": 44,
+      "reloaded": 44,
+      "dirty": 0,
+      "seq": [
+        1,
+        2
+      ]
+    }
+  ],
+  "scope": "Actual ARM with byte-array EEPROM; fresh RAM before each save"
+}

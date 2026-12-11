@@ -1,0 +1,26 @@
+--- PSC330RK-V10-内机/User/UserSrc/ErrorCheck.c V10.87
++++ PSC330RK-V10-内机/User/UserSrc/ErrorCheck.c V10.88
+@@ -240,6 +240,12 @@
+ 
+ 	for(i=0;i<17;i++)
+ 	{
++        /* V10.88: optional NTC2/3 follow their configured consumers,
++           independent of the manual NTC mask. Clear only these unused
++           latches/timers; preserve raw diagnostics and required-probe
++           fault confirmation, latching and reset behavior. */
++        if((i==7 || i==8) && !IndoorNtcRequired((unsigned char)(i-5)))
++        {SensorErr[i]=0;SensorErrCount[i]=0;continue;}
+         if(i>=5 && i<9 && NtcMaskSet(i-5) && !IndoorNtcRequired((unsigned char)(i-5)))
+         {SensorErr[i]=0;SensorErrCount[i]=0;continue;}
+ 		if((i<INDOOR_AI_CFG_CHANNELS) ? IndoorAiChannelFault((unsigned char)i) : (SensorStatus[i]==1))
+--- PSC330RK-V10-内机/User/UserHead/User.h V10.87
++++ PSC330RK-V10-内机/User/UserHead/User.h V10.88
+@@ -1674,7 +1674,7 @@
+ #define PSC330_VERSION_MODEL        330
+ #define PSC330_VERSION_MAJOR        10
+ #define PSC316_BUS_BAUD               19200
+-#define PSC330_VERSION_MINOR        87
++#define PSC330_VERSION_MINOR        88
+ #define PSC330_VERSION_YEAR         2026
+ #define PSC330_VERSION_MONTH        12
+ #define PSC330_VERSION_DAY          2

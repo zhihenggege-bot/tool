@@ -1,0 +1,174 @@
+{
+  "scope": "Read-only current330V10.82 ARM image validation; no board changes",
+  "results": [
+    {
+      "address": 1323,
+      "gate1300": 0,
+      "step709": 0,
+      "allow_enter1": 0,
+      "allow_exit2": 0
+    },
+    {
+      "address": 1324,
+      "gate1300": 0,
+      "step709": 0,
+      "allow_enter1": 0,
+      "allow_exit2": 0
+    },
+    {
+      "address": 1325,
+      "gate1300": 0,
+      "step709": 0,
+      "allow_enter1": 0,
+      "allow_exit2": 0
+    },
+    {
+      "address": 1326,
+      "gate1300": 0,
+      "step709": 0,
+      "allow_enter1": 0,
+      "allow_exit2": 0
+    },
+    {
+      "address": 1327,
+      "gate1300": 0,
+      "step709": 0,
+      "allow_enter1": 0,
+      "allow_exit2": 0
+    },
+    {
+      "address": 1328,
+      "gate1300": 0,
+      "step709": 0,
+      "allow_enter1": 0,
+      "allow_exit2": 0
+    },
+    {
+      "address": 1329,
+      "gate1300": 0,
+      "step709": 0,
+      "allow_enter1": 0,
+      "allow_exit2": 0
+    },
+    {
+      "address": 1330,
+      "gate1300": 0,
+      "step709": 0,
+      "allow_enter1": 0,
+      "allow_exit2": 0
+    },
+    {
+      "address": 1323,
+      "gate1300": 0,
+      "step709": 2,
+      "allow_enter1": 0,
+      "allow_exit2": 0
+    },
+    {
+      "address": 1324,
+      "gate1300": 0,
+      "step709": 2,
+      "allow_enter1": 0,
+      "allow_exit2": 0
+    },
+    {
+      "address": 1325,
+      "gate1300": 0,
+      "step709": 2,
+      "allow_enter1": 0,
+      "allow_exit2": 0
+    },
+    {
+      "address": 1326,
+      "gate1300": 0,
+      "step709": 2,
+      "allow_enter1": 0,
+      "allow_exit2": 0
+    },
+    {
+      "address": 1327,
+      "gate1300": 0,
+      "step709": 2,
+      "allow_enter1": 0,
+      "allow_exit2": 0
+    },
+    {
+      "address": 1328,
+      "gate1300": 0,
+      "step709": 2,
+      "allow_enter1": 0,
+      "allow_exit2": 0
+    },
+    {
+      "address": 1329,
+      "gate1300": 0,
+      "step709": 2,
+      "allow_enter1": 0,
+      "allow_exit2": 0
+    },
+    {
+      "address": 1330,
+      "gate1300": 0,
+      "step709": 2,
+      "allow_enter1": 0,
+      "allow_exit2": 0
+    },
+    {
+      "address": 1323,
+      "gate1300": 1,
+      "step709": 0,
+      "allow_enter1": 0,
+      "allow_exit2": 0
+    },
+    {
+      "address": 1324,
+      "gate1300": 1,
+      "step709": 0,
+      "allow_enter1": 0,
+      "allow_exit2": 0
+    },
+    {
+      "address": 1325,
+      "gate1300": 1,
+      "step709": 0,
+      "allow_enter1": 0,
+      "allow_exit2": 0
+    },
+    {
+      "address": 1326,
+      "gate1300": 1,
+      "step709": 0,
+      "allow_enter1": 0,
+      "allow_exit2": 0
+    },
+    {
+      "address": 1327,
+      "gate1300": 1,
+      "step709": 0,
+      "allow_enter1": 0,
+      "allow_exit2": 0
+    },
+    {
+      "address": 1328,
+      "gate1300": 1,
+      "step709": 0,
+      "allow_enter1": 0,
+      "allow_exit2": 0
+    },
+    {
+      "address": 1329,
+      "gate1300": 1,
+      "step709": 0,
+      "allow_enter1": 0,
+      "allow_exit2": 0
+    },
+    {
+      "address": 1330,
+      "gate1300": 1,
+      "step709": 0,
+      "allow_enter1": 0,
+      "allow_exit2": 0
+    }
+  ],
+  "all_rejected": true
+}

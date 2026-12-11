@@ -1,0 +1,8554 @@
+{
+  "source": "板测_1796200589876074700.json",
+  "started": "2026-12-02T16:36:29.876+08:00",
+  "finished": "2026-12-02T17:12:31.864+08:00",
+  "scope": "Current configuration: two cooling and two heating load/unload sequences.\n\nProduction images; isolated relays/indicators under existing authorization.\nNormal HMI setpoints and bounded NTC offsets provide stimuli. No RAM, output,\nfault, timer or demand forcing; all original settings are restored on exit.\nAll outdoor DO GPIO, software EEV positions, PID and communication are logged.\nThis does not validate physical pressure/voltage, refrigerant or loaded machinery.\n",
+  "sequence_completed": true,
+  "restored": true,
+  "errors": {},
+  "source_inventory_matches": {
+    "330": true,
+    "316": true
+  },
+  "snapshots": 4549,
+  "max_snapshot_gap_s": 1.468000000109896,
+  "compressor_runs": [
+    {
+      "unit": 1,
+      "compressor": 1,
+      "from_at": "2026-12-02T16:38:16.310+08:00",
+      "to_at": "2026-12-02T16:41:34.800+08:00",
+      "phase": "cooling1 all compressor GPIO OFF",
+      "observed_s": 198.484,
+      "lower_s": 198.015,
+      "upper_s": 198.953,
+      "minimum_required_s": 180,
+      "below_minimum_confirmed": false,
+      "at_least_minimum_confirmed": true,
+      "boundary_within_sampling_uncertainty": false
+    },
+    {
+      "unit": 1,
+      "compressor": 1,
+      "from_at": "2026-12-02T16:43:53.565+08:00",
+      "to_at": "2026-12-02T16:47:57.907+08:00",
+      "phase": "cooling2 complete normal shutdown",
+      "observed_s": 244.343,
+      "lower_s": 243.875,
+      "upper_s": 244.797,
+      "minimum_required_s": 180,
+      "below_minimum_confirmed": false,
+      "at_least_minimum_confirmed": true,
+      "boundary_within_sampling_uncertainty": false
+    },
+    {
+      "unit": 1,
+      "compressor": 1,
+      "from_at": "2026-12-02T16:57:47.542+08:00",
+      "to_at": "2026-12-02T17:00:59.122+08:00",
+      "phase": "heating1 all compressor GPIO OFF",
+      "observed_s": 191.594,
+      "lower_s": 191.109,
+      "upper_s": 192.063,
+      "minimum_required_s": 180,
+      "below_minimum_confirmed": false,
+      "at_least_minimum_confirmed": true,
+      "boundary_within_sampling_uncertainty": false
+    },
+    {
+      "unit": 1,
+      "compressor": 1,
+      "from_at": "2026-12-02T17:04:16.546+08:00",
+      "to_at": "2026-12-02T17:09:24.042+08:00",
+      "phase": "heating2 complete normal shutdown",
+      "observed_s": 307.5,
+      "lower_s": 307.031,
+      "upper_s": 307.969,
+      "minimum_required_s": 180,
+      "below_minimum_confirmed": false,
+      "at_least_minimum_confirmed": true,
+      "boundary_within_sampling_uncertainty": false
+    },
+    {
+      "unit": 1,
+      "compressor": 2,
+      "from_at": "2026-12-02T16:37:45.266+08:00",
+      "to_at": "2026-12-02T16:42:05.474+08:00",
+      "phase": "cooling1 all compressor GPIO OFF",
+      "observed_s": 260.203,
+      "lower_s": 259.75,
+      "upper_s": 260.672,
+      "minimum_required_s": 180,
+      "below_minimum_confirmed": false,
+      "at_least_minimum_confirmed": true,
+      "boundary_within_sampling_uncertainty": false
+    },
+    {
+      "unit": 1,
+      "compressor": 2,
+      "from_at": "2026-12-02T16:45:00.793+08:00",
+      "to_at": "2026-12-02T16:48:29.020+08:00",
+      "phase": "cooling2 complete normal shutdown",
+      "observed_s": 208.234,
+      "lower_s": 207.766,
+      "upper_s": 208.703,
+      "minimum_required_s": 180,
+      "below_minimum_confirmed": false,
+      "at_least_minimum_confirmed": true,
+      "boundary_within_sampling_uncertainty": false
+    },
+    {
+      "unit": 1,
+      "compressor": 2,
+      "from_at": "2026-12-02T16:57:15.377+08:00",
+      "to_at": "2026-12-02T17:00:27.661+08:00",
+      "phase": "heating1 PID target0",
+      "observed_s": 192.297,
+      "lower_s": 191.813,
+      "upper_s": 192.75,
+      "minimum_required_s": 180,
+      "below_minimum_confirmed": false,
+      "at_least_minimum_confirmed": true,
+      "boundary_within_sampling_uncertainty": false
+    },
+    {
+      "unit": 1,
+      "compressor": 2,
+      "from_at": "2026-12-02T17:02:45.941+08:00",
+      "to_at": "2026-12-02T17:08:53.092+08:00",
+      "phase": "heating2 complete normal shutdown",
+      "observed_s": 367.141,
+      "lower_s": 366.672,
+      "upper_s": 367.61,
+      "minimum_required_s": 180,
+      "below_minimum_confirmed": false,
+      "at_least_minimum_confirmed": true,
+      "boundary_within_sampling_uncertainty": false
+    },
+    {
+      "unit": 2,
+      "compressor": 1,
+      "from_at": "2026-12-02T16:39:18.311+08:00",
+      "to_at": "2026-12-02T16:42:37.696+08:00",
+      "phase": "cooling1 all compressor GPIO OFF",
+      "observed_s": 199.39,
+      "lower_s": 198.921,
+      "upper_s": 199.859,
+      "minimum_required_s": 180,
+      "below_minimum_confirmed": false,
+      "at_least_minimum_confirmed": true,
+      "boundary_within_sampling_uncertainty": false
+    },
+    {
+      "unit": 2,
+      "compressor": 1,
+      "from_at": "2026-12-02T16:46:17.839+08:00",
+      "to_at": "2026-12-02T16:49:18.500+08:00",
+      "phase": "cooling2 complete normal shutdown",
+      "observed_s": 180.656,
+      "lower_s": 180.187,
+      "upper_s": 181.125,
+      "minimum_required_s": 180,
+      "below_minimum_confirmed": false,
+      "at_least_minimum_confirmed": true,
+      "boundary_within_sampling_uncertainty": false
+    },
+    {
+      "unit": 2,
+      "compressor": 1,
+      "from_at": "2026-12-02T16:58:18.898+08:00",
+      "to_at": "2026-12-02T17:01:30.790+08:00",
+      "phase": "heating1 all compressor GPIO OFF",
+      "observed_s": 191.891,
+      "lower_s": 191.422,
+      "upper_s": 192.359,
+      "minimum_required_s": 180,
+      "below_minimum_confirmed": false,
+      "at_least_minimum_confirmed": true,
+      "boundary_within_sampling_uncertainty": false
+    },
+    {
+      "unit": 2,
+      "compressor": 1,
+      "from_at": "2026-12-02T17:05:55.442+08:00",
+      "to_at": "2026-12-02T17:09:55.059+08:00",
+      "phase": "heating2 complete normal shutdown",
+      "observed_s": 239.625,
+      "lower_s": 239.156,
+      "upper_s": 240.079,
+      "minimum_required_s": 180,
+      "below_minimum_confirmed": false,
+      "at_least_minimum_confirmed": true,
+      "boundary_within_sampling_uncertainty": false
+    },
+    {
+      "unit": 2,
+      "compressor": 2,
+      "from_at": "2026-12-02T16:38:47.449+08:00",
+      "to_at": "2026-12-02T16:43:09.341+08:00",
+      "phase": "cooling1 all compressor GPIO OFF",
+      "observed_s": 261.891,
+      "lower_s": 261.422,
+      "upper_s": 262.36,
+      "minimum_required_s": 180,
+      "below_minimum_confirmed": false,
+      "at_least_minimum_confirmed": true,
+      "boundary_within_sampling_uncertainty": false
+    },
+    {
+      "unit": 2,
+      "compressor": 2,
+      "from_at": "2026-12-02T16:46:51.795+08:00",
+      "to_at": "2026-12-02T16:49:53.923+08:00",
+      "phase": "cooling2 complete normal shutdown",
+      "observed_s": 182.125,
+      "lower_s": 181.656,
+      "upper_s": 182.594,
+      "minimum_required_s": 180,
+      "below_minimum_confirmed": false,
+      "at_least_minimum_confirmed": true,
+      "boundary_within_sampling_uncertainty": false
+    },
+    {
+      "unit": 2,
+      "compressor": 2,
+      "from_at": "2026-12-02T16:58:50.110+08:00",
+      "to_at": "2026-12-02T17:02:01.856+08:00",
+      "phase": "heating1 all compressor GPIO OFF",
+      "observed_s": 191.75,
+      "lower_s": 191.282,
+      "upper_s": 192.218,
+      "minimum_required_s": 180,
+      "below_minimum_confirmed": false,
+      "at_least_minimum_confirmed": true,
+      "boundary_within_sampling_uncertainty": false
+    },
+    {
+      "unit": 2,
+      "compressor": 2,
+      "from_at": "2026-12-02T17:06:46.367+08:00",
+      "to_at": "2026-12-02T17:10:26.409+08:00",
+      "phase": "heating2 complete normal shutdown",
+      "observed_s": 220.031,
+      "lower_s": 219.563,
+      "upper_s": 220.5,
+      "minimum_required_s": 180,
+      "below_minimum_confirmed": false,
+      "at_least_minimum_confirmed": true,
+      "boundary_within_sampling_uncertainty": false
+    }
+  ],
+  "compressor_stops": [
+    {
+      "unit": 1,
+      "compressor": 1,
+      "from_at": "2026-12-02T16:41:34.800+08:00",
+      "to_at": "2026-12-02T16:43:53.565+08:00",
+      "phase": "cooling2 restart with minimumOFF120 four compressor GPIO ON",
+      "observed_s": 138.766,
+      "lower_s": 138.312,
+      "upper_s": 139.235,
+      "minimum_required_s": 120,
+      "below_minimum_confirmed": false,
+      "at_least_minimum_confirmed": true,
+      "boundary_within_sampling_uncertainty": false
+    },
+    {
+      "unit": 1,
+      "compressor": 1,
+      "from_at": "2026-12-02T16:47:57.907+08:00",
+      "to_at": "2026-12-02T16:57:47.542+08:00",
+      "phase": "heating1 original31C target simulated room four compressor GPIO ON",
+      "observed_s": 589.641,
+      "lower_s": 589.172,
+      "upper_s": 590.109,
+      "minimum_required_s": 120,
+      "below_minimum_confirmed": false,
+      "at_least_minimum_confirmed": true,
+      "boundary_within_sampling_uncertainty": false
+    },
+    {
+      "unit": 1,
+      "compressor": 1,
+      "from_at": "2026-12-02T17:00:59.122+08:00",
+      "to_at": "2026-12-02T17:04:16.546+08:00",
+      "phase": "heating2 restart with minimumOFF120 four compressor GPIO ON",
+      "observed_s": 197.406,
+      "lower_s": 196.937,
+      "upper_s": 197.891,
+      "minimum_required_s": 120,
+      "below_minimum_confirmed": false,
+      "at_least_minimum_confirmed": true,
+      "boundary_within_sampling_uncertainty": false
+    },
+    {
+      "unit": 1,
+      "compressor": 2,
+      "from_at": "2026-12-02T16:42:05.474+08:00",
+      "to_at": "2026-12-02T16:45:00.793+08:00",
+      "phase": "cooling2 restart with minimumOFF120 four compressor GPIO ON",
+      "observed_s": 175.328,
+      "lower_s": 174.859,
+      "upper_s": 175.781,
+      "minimum_required_s": 120,
+      "below_minimum_confirmed": false,
+      "at_least_minimum_confirmed": true,
+      "boundary_within_sampling_uncertainty": false
+    },
+    {
+      "unit": 1,
+      "compressor": 2,
+      "from_at": "2026-12-02T16:48:29.020+08:00",
+      "to_at": "2026-12-02T16:57:15.377+08:00",
+      "phase": "heating1 original31C target simulated room four compressor GPIO ON",
+      "observed_s": 526.344,
+      "lower_s": 525.891,
+      "upper_s": 526.812,
+      "minimum_required_s": 120,
+      "below_minimum_confirmed": false,
+      "at_least_minimum_confirmed": true,
+      "boundary_within_sampling_uncertainty": false
+    },
+    {
+      "unit": 1,
+      "compressor": 2,
+      "from_at": "2026-12-02T17:00:27.661+08:00",
+      "to_at": "2026-12-02T17:02:45.941+08:00",
+      "phase": "heating2 restart with minimumOFF120 four compressor GPIO ON",
+      "observed_s": 138.281,
+      "lower_s": 137.812,
+      "upper_s": 138.765,
+      "minimum_required_s": 120,
+      "below_minimum_confirmed": false,
+      "at_least_minimum_confirmed": true,
+      "boundary_within_sampling_uncertainty": false
+    },
+    {
+      "unit": 2,
+      "compressor": 1,
+      "from_at": "2026-12-02T16:42:37.696+08:00",
+      "to_at": "2026-12-02T16:46:17.839+08:00",
+      "phase": "cooling2 restart with minimumOFF120 four compressor GPIO ON",
+      "observed_s": 220.141,
+      "lower_s": 219.672,
+      "upper_s": 220.61,
+      "minimum_required_s": 120,
+      "below_minimum_confirmed": false,
+      "at_least_minimum_confirmed": true,
+      "boundary_within_sampling_uncertainty": false
+    },
+    {
+      "unit": 2,
+      "compressor": 1,
+      "from_at": "2026-12-02T16:49:18.500+08:00",
+      "to_at": "2026-12-02T16:58:18.898+08:00",
+      "phase": "heating1 original31C target simulated room four compressor GPIO ON",
+      "observed_s": 540.406,
+      "lower_s": 539.938,
+      "upper_s": 540.875,
+      "minimum_required_s": 120,
+      "below_minimum_confirmed": false,
+      "at_least_minimum_confirmed": true,
+      "boundary_within_sampling_uncertainty": false
+    },
+    {
+      "unit": 2,
+      "compressor": 1,
+      "from_at": "2026-12-02T17:01:30.790+08:00",
+      "to_at": "2026-12-02T17:05:55.442+08:00",
+      "phase": "heating2 restart with minimumOFF120 four compressor GPIO ON",
+      "observed_s": 264.641,
+      "lower_s": 264.187,
+      "upper_s": 265.11,
+      "minimum_required_s": 120,
+      "below_minimum_confirmed": false,
+      "at_least_minimum_confirmed": true,
+      "boundary_within_sampling_uncertainty": false
+    },
+    {
+      "unit": 2,
+      "compressor": 2,
+      "from_at": "2026-12-02T16:43:09.341+08:00",
+      "to_at": "2026-12-02T16:46:51.795+08:00",
+      "phase": "cooling2 restart with minimumOFF120 four compressor GPIO ON",
+      "observed_s": 222.453,
+      "lower_s": 221.984,
+      "upper_s": 222.922,
+      "minimum_required_s": 120,
+      "below_minimum_confirmed": false,
+      "at_least_minimum_confirmed": true,
+      "boundary_within_sampling_uncertainty": false
+    },
+    {
+      "unit": 2,
+      "compressor": 2,
+      "from_at": "2026-12-02T16:49:53.923+08:00",
+      "to_at": "2026-12-02T16:58:50.110+08:00",
+      "phase": "heating1 original31C target simulated room four compressor GPIO ON",
+      "observed_s": 536.187,
+      "lower_s": 535.719,
+      "upper_s": 536.656,
+      "minimum_required_s": 120,
+      "below_minimum_confirmed": false,
+      "at_least_minimum_confirmed": true,
+      "boundary_within_sampling_uncertainty": false
+    },
+    {
+      "unit": 2,
+      "compressor": 2,
+      "from_at": "2026-12-02T17:02:01.856+08:00",
+      "to_at": "2026-12-02T17:06:46.367+08:00",
+      "phase": "heating2 restart with minimumOFF120 four compressor GPIO ON",
+      "observed_s": 284.516,
+      "lower_s": 284.047,
+      "upper_s": 284.984,
+      "minimum_required_s": 120,
+      "below_minimum_confirmed": false,
+      "at_least_minimum_confirmed": true,
+      "boundary_within_sampling_uncertainty": false
+    }
+  ],
+  "load_intervals": [
+    {
+      "phase": "cooling1",
+      "from_system": [
+        1,
+        2
+      ],
+      "to_system": [
+        1,
+        1
+      ],
+      "observed_s": 31.047,
+      "lower_s": 30.578,
+      "upper_s": 31.516
+    },
+    {
+      "phase": "cooling1",
+      "from_system": [
+        1,
+        1
+      ],
+      "to_system": [
+        2,
+        2
+      ],
+      "observed_s": 31.14,
+      "lower_s": 30.671,
+      "upper_s": 31.609
+    },
+    {
+      "phase": "cooling1",
+      "from_system": [
+        2,
+        2
+      ],
+      "to_system": [
+        2,
+        1
+      ],
+      "observed_s": 30.86,
+      "lower_s": 30.391,
+      "upper_s": 31.329
+    },
+    {
+      "phase": "cooling2",
+      "from_system": [
+        1,
+        1
+      ],
+      "to_system": [
+        1,
+        2
+      ],
+      "observed_s": 67.234,
+      "lower_s": 66.765,
+      "upper_s": 67.688
+    },
+    {
+      "phase": "cooling2",
+      "from_system": [
+        1,
+        2
+      ],
+      "to_system": [
+        2,
+        1
+      ],
+      "observed_s": 77.047,
+      "lower_s": 76.578,
+      "upper_s": 77.516
+    },
+    {
+      "phase": "cooling2",
+      "from_system": [
+        2,
+        1
+      ],
+      "to_system": [
+        2,
+        2
+      ],
+      "observed_s": 33.953,
+      "lower_s": 33.484,
+      "upper_s": 34.422
+    },
+    {
+      "phase": "heating1",
+      "from_system": [
+        1,
+        2
+      ],
+      "to_system": [
+        1,
+        1
+      ],
+      "observed_s": 32.172,
+      "lower_s": 31.703,
+      "upper_s": 32.625
+    },
+    {
+      "phase": "heating1",
+      "from_system": [
+        1,
+        1
+      ],
+      "to_system": [
+        2,
+        1
+      ],
+      "observed_s": 31.359,
+      "lower_s": 30.891,
+      "upper_s": 31.828
+    },
+    {
+      "phase": "heating1",
+      "from_system": [
+        2,
+        1
+      ],
+      "to_system": [
+        2,
+        2
+      ],
+      "observed_s": 31.203,
+      "lower_s": 30.735,
+      "upper_s": 31.671
+    },
+    {
+      "phase": "heating2",
+      "from_system": [
+        1,
+        2
+      ],
+      "to_system": [
+        1,
+        1
+      ],
+      "observed_s": 90.594,
+      "lower_s": 90.125,
+      "upper_s": 91.063
+    },
+    {
+      "phase": "heating2",
+      "from_system": [
+        1,
+        1
+      ],
+      "to_system": [
+        2,
+        1
+      ],
+      "observed_s": 98.891,
+      "lower_s": 98.437,
+      "upper_s": 99.36
+    },
+    {
+      "phase": "heating2",
+      "from_system": [
+        2,
+        1
+      ],
+      "to_system": [
+        2,
+        2
+      ],
+      "observed_s": 50.937,
+      "lower_s": 50.468,
+      "upper_s": 51.391
+    }
+  ],
+  "unload_intervals": [
+    {
+      "phase": "cooling1",
+      "from_system": [
+        1,
+        1
+      ],
+      "to_system": [
+        1,
+        2
+      ],
+      "observed_s": 30.672,
+      "lower_s": 30.219,
+      "upper_s": 31.141
+    },
+    {
+      "phase": "cooling1",
+      "from_system": [
+        1,
+        2
+      ],
+      "to_system": [
+        2,
+        1
+      ],
+      "observed_s": 32.234,
+      "lower_s": 31.765,
+      "upper_s": 32.687
+    },
+    {
+      "phase": "cooling1",
+      "from_system": [
+        2,
+        1
+      ],
+      "to_system": [
+        2,
+        2
+      ],
+      "observed_s": 31.641,
+      "lower_s": 31.172,
+      "upper_s": 32.11
+    },
+    {
+      "phase": "cooling2",
+      "from_system": [
+        1,
+        1
+      ],
+      "to_system": [
+        1,
+        2
+      ],
+      "observed_s": 31.125,
+      "lower_s": 30.657,
+      "upper_s": 31.593
+    },
+    {
+      "phase": "cooling2",
+      "from_system": [
+        1,
+        2
+      ],
+      "to_system": [
+        2,
+        1
+      ],
+      "observed_s": 49.469,
+      "lower_s": 49.0,
+      "upper_s": 49.937
+    },
+    {
+      "phase": "cooling2",
+      "from_system": [
+        2,
+        1
+      ],
+      "to_system": [
+        2,
+        2
+      ],
+      "observed_s": 35.422,
+      "lower_s": 34.953,
+      "upper_s": 35.891
+    },
+    {
+      "phase": "heating1",
+      "from_system": [
+        1,
+        2
+      ],
+      "to_system": [
+        1,
+        1
+      ],
+      "observed_s": 31.469,
+      "lower_s": 30.984,
+      "upper_s": 31.953
+    },
+    {
+      "phase": "heating1",
+      "from_system": [
+        1,
+        1
+      ],
+      "to_system": [
+        2,
+        1
+      ],
+      "observed_s": 31.656,
+      "lower_s": 31.187,
+      "upper_s": 32.141
+    },
+    {
+      "phase": "heating1",
+      "from_system": [
+        2,
+        1
+      ],
+      "to_system": [
+        2,
+        2
+      ],
+      "observed_s": 31.062,
+      "lower_s": 30.594,
+      "upper_s": 31.531
+    },
+    {
+      "phase": "heating2",
+      "from_system": [
+        1,
+        2
+      ],
+      "to_system": [
+        1,
+        1
+      ],
+      "observed_s": 30.953,
+      "lower_s": 30.484,
+      "upper_s": 31.422
+    },
+    {
+      "phase": "heating2",
+      "from_system": [
+        1,
+        1
+      ],
+      "to_system": [
+        2,
+        1
+      ],
+      "observed_s": 31.016,
+      "lower_s": 30.547,
+      "upper_s": 31.485
+    },
+    {
+      "phase": "heating2",
+      "from_system": [
+        2,
+        1
+      ],
+      "to_system": [
+        2,
+        2
+      ],
+      "observed_s": 31.343,
+      "lower_s": 30.875,
+      "upper_s": 31.812
+    }
+  ],
+  "fourway_delays": [
+    {
+      "unit": 1,
+      "compressor": 1,
+      "phase": "heating1 original31C target simulated room four compressor GPIO ON",
+      "compressor_on": "2026-12-02T16:57:47.542+08:00",
+      "valve_on": "2026-12-02T16:58:16.954+08:00",
+      "observed_s": 29.406,
+      "lower_s": 28.937,
+      "upper_s": 29.875
+    },
+    {
+      "unit": 1,
+      "compressor": 1,
+      "phase": "heating2 restart with minimumOFF120 four compressor GPIO ON",
+      "compressor_on": "2026-12-02T17:04:16.546+08:00",
+      "valve_on": "2026-12-02T17:04:46.282+08:00",
+      "observed_s": 29.734,
+      "lower_s": 29.25,
+      "upper_s": 30.203
+    },
+    {
+      "unit": 1,
+      "compressor": 2,
+      "phase": "heating1 original31C target simulated room four compressor GPIO ON",
+      "compressor_on": "2026-12-02T16:57:15.377+08:00",
+      "valve_on": "2026-12-02T16:57:44.733+08:00",
+      "observed_s": 29.359,
+      "lower_s": 28.891,
+      "upper_s": 29.812
+    },
+    {
+      "unit": 1,
+      "compressor": 2,
+      "phase": "heating2 restart with minimumOFF120 four compressor GPIO ON",
+      "compressor_on": "2026-12-02T17:02:45.941+08:00",
+      "valve_on": "2026-12-02T17:03:15.155+08:00",
+      "observed_s": 29.203,
+      "lower_s": 28.735,
+      "upper_s": 29.672
+    },
+    {
+      "unit": 2,
+      "compressor": 1,
+      "phase": "heating1 original31C target simulated room four compressor GPIO ON",
+      "compressor_on": "2026-12-02T16:58:18.898+08:00",
+      "valve_on": "2026-12-02T16:58:48.715+08:00",
+      "observed_s": 29.813,
+      "lower_s": 29.344,
+      "upper_s": 30.281
+    },
+    {
+      "unit": 2,
+      "compressor": 1,
+      "phase": "heating2 restart with minimumOFF120 four compressor GPIO ON",
+      "compressor_on": "2026-12-02T17:05:55.442+08:00",
+      "valve_on": "2026-12-02T17:06:25.135+08:00",
+      "observed_s": 29.703,
+      "lower_s": 29.234,
+      "upper_s": 30.157
+    },
+    {
+      "unit": 2,
+      "compressor": 2,
+      "phase": "heating1 original31C target simulated room fourway energized for all four systems",
+      "compressor_on": "2026-12-02T16:58:50.110+08:00",
+      "valve_on": "2026-12-02T16:59:19.750+08:00",
+      "observed_s": 29.641,
+      "lower_s": 29.172,
+      "upper_s": 30.109
+    },
+    {
+      "unit": 2,
+      "compressor": 2,
+      "phase": "heating2 restart with minimumOFF120 fourway energized for all four systems",
+      "compressor_on": "2026-12-02T17:06:46.367+08:00",
+      "valve_on": "2026-12-02T17:07:16.247+08:00",
+      "observed_s": 29.875,
+      "lower_s": 29.406,
+      "upper_s": 30.344
+    }
+  ],
+  "fan_intervals": [
+    {
+      "unit": 1,
+      "from_output": "Y02",
+      "to_output": "Y03",
+      "from_state": 1,
+      "to_state": 1,
+      "phase": "cooling1 ambient>25C both fans each board",
+      "observed_s": 205.047,
+      "lower_s": 204.578,
+      "upper_s": 205.516
+    },
+    {
+      "unit": 1,
+      "from_output": "Y03",
+      "to_output": "Y03",
+      "from_state": 1,
+      "to_state": 0,
+      "phase": "cooling1 all compressor GPIO OFF",
+      "observed_s": 87.312,
+      "lower_s": 86.844,
+      "upper_s": 87.781
+    },
+    {
+      "unit": 1,
+      "from_output": "Y03",
+      "to_output": "Y02",
+      "from_state": 0,
+      "to_state": 0,
+      "phase": "cooling1 all compressor GPIO OFF",
+      "observed_s": 14.922,
+      "lower_s": 14.454,
+      "upper_s": 15.39
+    },
+    {
+      "unit": 1,
+      "from_output": "Y02",
+      "to_output": "Y02",
+      "from_state": 0,
+      "to_state": 1,
+      "phase": "cooling2 restart with minimumOFF120 four compressor GPIO ON",
+      "observed_s": 60.594,
+      "lower_s": 60.125,
+      "upper_s": 61.062
+    },
+    {
+      "unit": 1,
+      "from_output": "Y02",
+      "to_output": "Y03",
+      "from_state": 1,
+      "to_state": 1,
+      "phase": "cooling2 restart with minimumOFF120 four compressor GPIO ON",
+      "observed_s": 14.891,
+      "lower_s": 14.438,
+      "upper_s": 15.36
+    },
+    {
+      "unit": 1,
+      "from_output": "Y03",
+      "to_output": "Y03",
+      "from_state": 1,
+      "to_state": 0,
+      "phase": "cooling2 restart with minimumOFF120 four compressor GPIO ON",
+      "observed_s": 30.328,
+      "lower_s": 29.859,
+      "upper_s": 30.781
+    },
+    {
+      "unit": 1,
+      "from_output": "Y03",
+      "to_output": "Y03",
+      "from_state": 0,
+      "to_state": 1,
+      "phase": "cooling2 restart with minimumOFF120 four compressor GPIO ON",
+      "observed_s": 29.906,
+      "lower_s": 29.437,
+      "upper_s": 30.375
+    },
+    {
+      "unit": 1,
+      "from_output": "Y03",
+      "to_output": "Y03",
+      "from_state": 1,
+      "to_state": 0,
+      "phase": "cooling2 complete normal shutdown",
+      "observed_s": 232.609,
+      "lower_s": 232.156,
+      "upper_s": 233.078
+    },
+    {
+      "unit": 1,
+      "from_output": "Y03",
+      "to_output": "Y02",
+      "from_state": 0,
+      "to_state": 0,
+      "phase": "cooling2 complete normal shutdown",
+      "observed_s": 14.938,
+      "lower_s": 14.485,
+      "upper_s": 15.391
+    },
+    {
+      "unit": 1,
+      "from_output": "Y02",
+      "to_output": "Y02",
+      "from_state": 0,
+      "to_state": 1,
+      "phase": "heating1 original31C target simulated room four compressor GPIO ON",
+      "observed_s": 480.094,
+      "lower_s": 479.625,
+      "upper_s": 480.547
+    },
+    {
+      "unit": 1,
+      "from_output": "Y02",
+      "to_output": "Y02",
+      "from_state": 1,
+      "to_state": 0,
+      "phase": "heating1 all compressor GPIO OFF",
+      "observed_s": 255.14,
+      "lower_s": 254.656,
+      "upper_s": 255.609
+    },
+    {
+      "unit": 1,
+      "from_output": "Y02",
+      "to_output": "Y02",
+      "from_state": 0,
+      "to_state": 1,
+      "phase": "heating2 restart with minimumOFF120 four compressor GPIO ON",
+      "observed_s": 75.188,
+      "lower_s": 74.719,
+      "upper_s": 75.672
+    },
+    {
+      "unit": 1,
+      "from_output": "Y02",
+      "to_output": "Y02",
+      "from_state": 1,
+      "to_state": 0,
+      "phase": "heating2 complete normal shutdown",
+      "observed_s": 430.031,
+      "lower_s": 429.562,
+      "upper_s": 430.5
+    },
+    {
+      "unit": 2,
+      "from_output": "Y03",
+      "to_output": "Y02",
+      "from_state": 1,
+      "to_state": 1,
+      "phase": "cooling1 ambient>25C both fans each board",
+      "observed_s": 156.25,
+      "lower_s": 155.781,
+      "upper_s": 156.719
+    },
+    {
+      "unit": 2,
+      "from_output": "Y02",
+      "to_output": "Y02",
+      "from_state": 1,
+      "to_state": 0,
+      "phase": "cooling1 no-demand no-restart observation",
+      "observed_s": 150.359,
+      "lower_s": 149.89,
+      "upper_s": 150.828
+    },
+    {
+      "unit": 2,
+      "from_output": "Y02",
+      "to_output": "Y03",
+      "from_state": 0,
+      "to_state": 0,
+      "phase": "cooling2 restart with minimumOFF120 four compressor GPIO ON",
+      "observed_s": 14.797,
+      "lower_s": 14.328,
+      "upper_s": 15.266
+    },
+    {
+      "unit": 2,
+      "from_output": "Y03",
+      "to_output": "Y03",
+      "from_state": 0,
+      "to_state": 1,
+      "phase": "cooling2 restart with minimumOFF120 four compressor GPIO ON",
+      "observed_s": 140.203,
+      "lower_s": 139.703,
+      "upper_s": 140.672
+    },
+    {
+      "unit": 2,
+      "from_output": "Y03",
+      "to_output": "Y02",
+      "from_state": 1,
+      "to_state": 1,
+      "phase": "cooling2 restart with minimumOFF120 four compressor GPIO ON",
+      "observed_s": 15.125,
+      "lower_s": 14.656,
+      "upper_s": 15.625
+    },
+    {
+      "unit": 2,
+      "from_output": "Y02",
+      "to_output": "Y02",
+      "from_state": 1,
+      "to_state": 0,
+      "phase": "cooling2 complete normal shutdown",
+      "observed_s": 234.031,
+      "lower_s": 233.562,
+      "upper_s": 234.5
+    },
+    {
+      "unit": 2,
+      "from_output": "Y02",
+      "to_output": "Y03",
+      "from_state": 0,
+      "to_state": 0,
+      "phase": "cooling2 complete normal shutdown",
+      "observed_s": 15.016,
+      "lower_s": 14.531,
+      "upper_s": 15.485
+    },
+    {
+      "unit": 2,
+      "from_output": "Y03",
+      "to_output": "Y03",
+      "from_state": 0,
+      "to_state": 1,
+      "phase": "heating1 original31C target simulated room four compressor GPIO ON",
+      "observed_s": 445.422,
+      "lower_s": 444.969,
+      "upper_s": 445.907
+    },
+    {
+      "unit": 2,
+      "from_output": "Y03",
+      "to_output": "Y03",
+      "from_state": 1,
+      "to_state": 0,
+      "phase": "heating1 no-demand no-restart observation",
+      "observed_s": 266.828,
+      "lower_s": 266.359,
+      "upper_s": 267.281
+    },
+    {
+      "unit": 2,
+      "from_output": "Y03",
+      "to_output": "Y03",
+      "from_state": 0,
+      "to_state": 1,
+      "phase": "heating2 restart with minimumOFF120 four compressor GPIO ON",
+      "observed_s": 202.75,
+      "lower_s": 202.281,
+      "upper_s": 203.219
+    },
+    {
+      "unit": 2,
+      "from_output": "Y03",
+      "to_output": "Y03",
+      "from_state": 1,
+      "to_state": 0,
+      "phase": "heating2 complete normal shutdown",
+      "observed_s": 302.812,
+      "lower_s": 302.344,
+      "upper_s": 303.281
+    }
+  ],
+  "fan_runs": [
+    {
+      "unit": 1,
+      "fan": 1,
+      "phase": "cooling1 all compressor GPIO OFF",
+      "from_at": "2026-12-02T16:37:27.998+08:00",
+      "to_at": "2026-12-02T16:42:35.282+08:00",
+      "observed_s": 307.281,
+      "lower_s": 306.813,
+      "upper_s": 307.75,
+      "below_minimum_confirmed": false
+    },
+    {
+      "unit": 1,
+      "fan": 1,
+      "phase": "cooling2 complete normal shutdown",
+      "from_at": "2026-12-02T16:43:35.874+08:00",
+      "to_at": "2026-12-02T16:48:58.550+08:00",
+      "observed_s": 322.672,
+      "lower_s": 322.219,
+      "upper_s": 323.141,
+      "below_minimum_confirmed": false
+    },
+    {
+      "unit": 1,
+      "fan": 1,
+      "phase": "heating1 all compressor GPIO OFF",
+      "from_at": "2026-12-02T16:56:58.638+08:00",
+      "to_at": "2026-12-02T17:01:13.772+08:00",
+      "observed_s": 255.14,
+      "lower_s": 254.656,
+      "upper_s": 255.609,
+      "below_minimum_confirmed": false
+    },
+    {
+      "unit": 1,
+      "fan": 1,
+      "phase": "heating2 complete normal shutdown",
+      "from_at": "2026-12-02T17:02:28.966+08:00",
+      "to_at": "2026-12-02T17:09:39.002+08:00",
+      "observed_s": 430.031,
+      "lower_s": 429.562,
+      "upper_s": 430.5,
+      "below_minimum_confirmed": false
+    },
+    {
+      "unit": 1,
+      "fan": 2,
+      "phase": "cooling1 all compressor GPIO OFF",
+      "from_at": "2026-12-02T16:40:53.038+08:00",
+      "to_at": "2026-12-02T16:42:20.349+08:00",
+      "observed_s": 87.312,
+      "lower_s": 86.844,
+      "upper_s": 87.781,
+      "below_minimum_confirmed": false
+    },
+    {
+      "unit": 1,
+      "fan": 2,
+      "phase": "cooling2 restart with minimumOFF120 four compressor GPIO ON",
+      "from_at": "2026-12-02T16:43:50.766+08:00",
+      "to_at": "2026-12-02T16:44:21.087+08:00",
+      "observed_s": 30.328,
+      "lower_s": 29.859,
+      "upper_s": 30.781,
+      "below_minimum_confirmed": false
+    },
+    {
+      "unit": 1,
+      "fan": 2,
+      "phase": "cooling2 complete normal shutdown",
+      "from_at": "2026-12-02T16:44:50.991+08:00",
+      "to_at": "2026-12-02T16:48:43.614+08:00",
+      "observed_s": 232.609,
+      "lower_s": 232.156,
+      "upper_s": 233.078,
+      "below_minimum_confirmed": false
+    },
+    {
+      "unit": 2,
+      "fan": 1,
+      "phase": "cooling1 no-demand no-restart observation",
+      "from_at": "2026-12-02T16:40:54.062+08:00",
+      "to_at": "2026-12-02T16:43:24.416+08:00",
+      "observed_s": 150.359,
+      "lower_s": 149.89,
+      "upper_s": 150.828,
+      "below_minimum_confirmed": false
+    },
+    {
+      "unit": 2,
+      "fan": 1,
+      "phase": "cooling2 complete normal shutdown",
+      "from_at": "2026-12-02T16:46:14.545+08:00",
+      "to_at": "2026-12-02T16:50:08.577+08:00",
+      "observed_s": 234.031,
+      "lower_s": 233.562,
+      "upper_s": 234.5,
+      "below_minimum_confirmed": false
+    },
+    {
+      "unit": 2,
+      "fan": 2,
+      "phase": "cooling2 restart with minimumOFF120 four compressor GPIO ON",
+      "from_at": "2026-12-02T16:38:17.806+08:00",
+      "to_at": "2026-12-02T16:43:39.208+08:00",
+      "observed_s": 321.406,
+      "lower_s": 320.937,
+      "upper_s": 321.875,
+      "below_minimum_confirmed": false
+    },
+    {
+      "unit": 2,
+      "fan": 2,
+      "phase": "cooling2 complete normal shutdown",
+      "from_at": "2026-12-02T16:45:59.418+08:00",
+      "to_at": "2026-12-02T16:50:23.584+08:00",
+      "observed_s": 264.172,
+      "lower_s": 263.687,
+      "upper_s": 264.672,
+      "below_minimum_confirmed": false
+    },
+    {
+      "unit": 2,
+      "fan": 2,
+      "phase": "heating1 no-demand no-restart observation",
+      "from_at": "2026-12-02T16:57:49.019+08:00",
+      "to_at": "2026-12-02T17:02:15.839+08:00",
+      "observed_s": 266.828,
+      "lower_s": 266.359,
+      "upper_s": 267.281,
+      "below_minimum_confirmed": false
+    },
+    {
+      "unit": 2,
+      "fan": 2,
+      "phase": "heating2 complete normal shutdown",
+      "from_at": "2026-12-02T17:05:38.589+08:00",
+      "to_at": "2026-12-02T17:10:41.405+08:00",
+      "observed_s": 302.812,
+      "lower_s": 302.344,
+      "upper_s": 303.281,
+      "below_minimum_confirmed": false
+    }
+  ],
+  "fan_stops": [
+    {
+      "unit": 1,
+      "fan": 1,
+      "phase": "cooling2 restart with minimumOFF120 four compressor GPIO ON",
+      "from_at": "2026-12-02T16:42:35.282+08:00",
+      "to_at": "2026-12-02T16:43:35.874+08:00",
+      "observed_s": 60.594,
+      "lower_s": 60.125,
+      "upper_s": 61.062,
+      "below_minimum_confirmed": false
+    },
+    {
+      "unit": 1,
+      "fan": 1,
+      "phase": "heating1 original31C target simulated room four compressor GPIO ON",
+      "from_at": "2026-12-02T16:48:58.550+08:00",
+      "to_at": "2026-12-02T16:56:58.638+08:00",
+      "observed_s": 480.094,
+      "lower_s": 479.625,
+      "upper_s": 480.547,
+      "below_minimum_confirmed": false
+    },
+    {
+      "unit": 1,
+      "fan": 1,
+      "phase": "heating2 restart with minimumOFF120 four compressor GPIO ON",
+      "from_at": "2026-12-02T17:01:13.772+08:00",
+      "to_at": "2026-12-02T17:02:28.966+08:00",
+      "observed_s": 75.188,
+      "lower_s": 74.719,
+      "upper_s": 75.672,
+      "below_minimum_confirmed": false
+    },
+    {
+      "unit": 1,
+      "fan": 2,
+      "phase": "cooling2 restart with minimumOFF120 four compressor GPIO ON",
+      "from_at": "2026-12-02T16:42:20.349+08:00",
+      "to_at": "2026-12-02T16:43:50.766+08:00",
+      "observed_s": 90.407,
+      "lower_s": 89.954,
+      "upper_s": 90.875,
+      "below_minimum_confirmed": false
+    },
+    {
+      "unit": 1,
+      "fan": 2,
+      "phase": "cooling2 restart with minimumOFF120 four compressor GPIO ON",
+      "from_at": "2026-12-02T16:44:21.087+08:00",
+      "to_at": "2026-12-02T16:44:50.991+08:00",
+      "observed_s": 29.906,
+      "lower_s": 29.437,
+      "upper_s": 30.375,
+      "below_minimum_confirmed": false
+    },
+    {
+      "unit": 2,
+      "fan": 1,
+      "phase": "cooling2 restart with minimumOFF120 four compressor GPIO ON",
+      "from_at": "2026-12-02T16:43:24.416+08:00",
+      "to_at": "2026-12-02T16:46:14.545+08:00",
+      "observed_s": 170.125,
+      "lower_s": 169.656,
+      "upper_s": 170.594,
+      "below_minimum_confirmed": false
+    },
+    {
+      "unit": 2,
+      "fan": 2,
+      "phase": "cooling2 restart with minimumOFF120 four compressor GPIO ON",
+      "from_at": "2026-12-02T16:43:39.208+08:00",
+      "to_at": "2026-12-02T16:45:59.418+08:00",
+      "observed_s": 140.203,
+      "lower_s": 139.703,
+      "upper_s": 140.672,
+      "below_minimum_confirmed": false
+    },
+    {
+      "unit": 2,
+      "fan": 2,
+      "phase": "heating1 original31C target simulated room four compressor GPIO ON",
+      "from_at": "2026-12-02T16:50:23.584+08:00",
+      "to_at": "2026-12-02T16:57:49.019+08:00",
+      "observed_s": 445.422,
+      "lower_s": 444.969,
+      "upper_s": 445.907,
+      "below_minimum_confirmed": false
+    },
+    {
+      "unit": 2,
+      "fan": 2,
+      "phase": "heating2 restart with minimumOFF120 four compressor GPIO ON",
+      "from_at": "2026-12-02T17:02:15.839+08:00",
+      "to_at": "2026-12-02T17:05:38.589+08:00",
+      "observed_s": 202.75,
+      "lower_s": 202.281,
+      "upper_s": 203.219,
+      "below_minimum_confirmed": false
+    }
+  ],
+  "fourway_stops": [
+    {
+      "unit": 1,
+      "compressor": 1,
+      "phase": "heating1 all compressor GPIO OFF",
+      "compressor_off": "2026-12-02T17:00:59.122+08:00",
+      "valve_off": "2026-12-02T17:00:59.122+08:00",
+      "observed_s": 0.0,
+      "lower_s": -0.485,
+      "upper_s": 0.485
+    },
+    {
+      "unit": 1,
+      "compressor": 1,
+      "phase": "heating2 complete normal shutdown",
+      "compressor_off": "2026-12-02T17:09:24.042+08:00",
+      "valve_off": "2026-12-02T17:09:24.042+08:00",
+      "observed_s": 0.0,
+      "lower_s": -0.469,
+      "upper_s": 0.469
+    },
+    {
+      "unit": 1,
+      "compressor": 2,
+      "phase": "heating1 PID target0",
+      "compressor_off": "2026-12-02T17:00:27.661+08:00",
+      "valve_off": "2026-12-02T17:00:27.661+08:00",
+      "observed_s": 0.0,
+      "lower_s": -0.484,
+      "upper_s": 0.484
+    },
+    {
+      "unit": 1,
+      "compressor": 2,
+      "phase": "heating2 complete normal shutdown",
+      "compressor_off": "2026-12-02T17:08:53.092+08:00",
+      "valve_off": "2026-12-02T17:08:53.092+08:00",
+      "observed_s": 0.0,
+      "lower_s": -0.469,
+      "upper_s": 0.469
+    },
+    {
+      "unit": 2,
+      "compressor": 1,
+      "phase": "heating1 all compressor GPIO OFF",
+      "compressor_off": "2026-12-02T17:01:30.790+08:00",
+      "valve_off": "2026-12-02T17:01:30.790+08:00",
+      "observed_s": 0.0,
+      "lower_s": -0.469,
+      "upper_s": 0.469
+    },
+    {
+      "unit": 2,
+      "compressor": 1,
+      "phase": "heating2 complete normal shutdown",
+      "compressor_off": "2026-12-02T17:09:55.059+08:00",
+      "valve_off": "2026-12-02T17:09:55.059+08:00",
+      "observed_s": 0.0,
+      "lower_s": -0.469,
+      "upper_s": 0.469
+    },
+    {
+      "unit": 2,
+      "compressor": 2,
+      "phase": "heating1 all compressor GPIO OFF",
+      "compressor_off": "2026-12-02T17:02:01.856+08:00",
+      "valve_off": "2026-12-02T17:02:01.856+08:00",
+      "observed_s": 0.0,
+      "lower_s": -0.468,
+      "upper_s": 0.468
+    },
+    {
+      "unit": 2,
+      "compressor": 2,
+      "phase": "heating2 complete normal shutdown",
+      "compressor_off": "2026-12-02T17:10:26.409+08:00",
+      "valve_off": "2026-12-02T17:10:26.409+08:00",
+      "observed_s": 0.0,
+      "lower_s": -0.468,
+      "upper_s": 0.468
+    }
+  ],
+  "eev_prestart": [
+    {
+      "unit": 1,
+      "compressor": 1,
+      "phase": "cooling1 original room16C target four compressor GPIO ON",
+      "at": "2026-12-02T16:38:16.310+08:00",
+      "controller": "indoor",
+      "arrival_tick": 12398362,
+      "controller_tick": 12422455,
+      "elapsed_at_controller_sample_ms": 24093,
+      "ready_at_sample": 1,
+      "sample_t": 1219570.203,
+      "gpio_interval": [
+        1219569.906,
+        1219570.375
+      ]
+    },
+    {
+      "unit": 1,
+      "compressor": 1,
+      "phase": "cooling2 restart with minimumOFF120 four compressor GPIO ON",
+      "at": "2026-12-02T16:43:53.565+08:00",
+      "controller": "indoor",
+      "arrival_tick": 12748079,
+      "controller_tick": 12759740,
+      "elapsed_at_controller_sample_ms": 11661,
+      "ready_at_sample": 1,
+      "sample_t": 1219907.468,
+      "gpio_interval": [
+        1219907.171,
+        1219907.625
+      ]
+    },
+    {
+      "unit": 1,
+      "compressor": 1,
+      "phase": "heating1 original31C target simulated room four compressor GPIO ON",
+      "at": "2026-12-02T16:57:47.542+08:00",
+      "controller": "outdoor",
+      "arrival_tick": 11450760,
+      "controller_tick": 11473937,
+      "elapsed_at_controller_sample_ms": 23177,
+      "ready_at_sample": 1,
+      "sample_t": 1220741.562,
+      "gpio_interval": [
+        1220741.14,
+        1220741.609
+      ]
+    },
+    {
+      "unit": 1,
+      "compressor": 1,
+      "phase": "heating2 restart with minimumOFF120 four compressor GPIO ON",
+      "at": "2026-12-02T17:04:16.546+08:00",
+      "controller": "outdoor",
+      "arrival_tick": 11852604,
+      "controller_tick": 11862962,
+      "elapsed_at_controller_sample_ms": 10358,
+      "ready_at_sample": 1,
+      "sample_t": 1221130.578,
+      "gpio_interval": [
+        1221130.14,
+        1221130.609
+      ]
+    },
+    {
+      "unit": 1,
+      "compressor": 2,
+      "phase": "cooling1 original room16C target four compressor GPIO ON",
+      "at": "2026-12-02T16:37:45.266+08:00",
+      "controller": "indoor",
+      "arrival_tick": 12380624,
+      "controller_tick": 12391409,
+      "elapsed_at_controller_sample_ms": 10785,
+      "ready_at_sample": 1,
+      "sample_t": 1219539.171,
+      "gpio_interval": [
+        1219538.859,
+        1219539.328
+      ]
+    },
+    {
+      "unit": 1,
+      "compressor": 2,
+      "phase": "cooling2 restart with minimumOFF120 four compressor GPIO ON",
+      "at": "2026-12-02T16:45:00.793+08:00",
+      "controller": "indoor",
+      "arrival_tick": 12816100,
+      "controller_tick": 12826973,
+      "elapsed_at_controller_sample_ms": 10873,
+      "ready_at_sample": 1,
+      "sample_t": 1219974.703,
+      "gpio_interval": [
+        1219974.39,
+        1219974.859
+      ]
+    },
+    {
+      "unit": 1,
+      "compressor": 2,
+      "phase": "heating1 original31C target simulated room four compressor GPIO ON",
+      "at": "2026-12-02T16:57:15.377+08:00",
+      "controller": "outdoor",
+      "arrival_tick": 11431713,
+      "controller_tick": 11441770,
+      "elapsed_at_controller_sample_ms": 10057,
+      "ready_at_sample": 1,
+      "sample_t": 1220709.406,
+      "gpio_interval": [
+        1220708.984,
+        1220709.437
+      ]
+    },
+    {
+      "unit": 1,
+      "compressor": 2,
+      "phase": "heating2 restart with minimumOFF120 four compressor GPIO ON",
+      "at": "2026-12-02T17:02:45.941+08:00",
+      "controller": "outdoor",
+      "arrival_tick": 11762111,
+      "controller_tick": 11772352,
+      "elapsed_at_controller_sample_ms": 10241,
+      "ready_at_sample": 1,
+      "sample_t": 1221039.968,
+      "gpio_interval": [
+        1221039.546,
+        1221040.015
+      ]
+    },
+    {
+      "unit": 2,
+      "compressor": 1,
+      "phase": "cooling1 original room16C target four compressor GPIO ON",
+      "at": "2026-12-02T16:39:18.311+08:00",
+      "controller": "indoor",
+      "arrival_tick": 12461287,
+      "controller_tick": 12484379,
+      "elapsed_at_controller_sample_ms": 23092,
+      "ready_at_sample": 1,
+      "sample_t": 1219632.125,
+      "gpio_interval": [
+        1219631.906,
+        1219632.375
+      ]
+    },
+    {
+      "unit": 2,
+      "compressor": 1,
+      "phase": "cooling2 restart with minimumOFF120 four compressor GPIO ON",
+      "at": "2026-12-02T16:46:17.839+08:00",
+      "controller": "indoor",
+      "arrival_tick": 12892707,
+      "controller_tick": 12903937,
+      "elapsed_at_controller_sample_ms": 11230,
+      "ready_at_sample": 1,
+      "sample_t": 1220051.656,
+      "gpio_interval": [
+        1220051.437,
+        1220051.906
+      ]
+    },
+    {
+      "unit": 2,
+      "compressor": 1,
+      "phase": "heating1 original31C target simulated room four compressor GPIO ON",
+      "at": "2026-12-02T16:58:18.898+08:00",
+      "controller": "outdoor",
+      "arrival_tick": 11438306,
+      "controller_tick": 11461273,
+      "elapsed_at_controller_sample_ms": 22967,
+      "ready_at_sample": 1,
+      "sample_t": 1220772.921,
+      "gpio_interval": [
+        1220772.5,
+        1220772.968
+      ]
+    },
+    {
+      "unit": 2,
+      "compressor": 1,
+      "phase": "heating2 restart with minimumOFF120 four compressor GPIO ON",
+      "at": "2026-12-02T17:05:55.442+08:00",
+      "controller": "outdoor",
+      "arrival_tick": 11907688,
+      "controller_tick": 11917841,
+      "elapsed_at_controller_sample_ms": 10153,
+      "ready_at_sample": 1,
+      "sample_t": 1221229.468,
+      "gpio_interval": [
+        1221229.046,
+        1221229.5
+      ]
+    },
+    {
+      "unit": 2,
+      "compressor": 2,
+      "phase": "cooling1 original room16C target four compressor GPIO ON",
+      "at": "2026-12-02T16:38:47.449+08:00",
+      "controller": "indoor",
+      "arrival_tick": 12429923,
+      "controller_tick": 12453514,
+      "elapsed_at_controller_sample_ms": 23591,
+      "ready_at_sample": 1,
+      "sample_t": 1219601.265,
+      "gpio_interval": [
+        1219601.046,
+        1219601.515
+      ]
+    },
+    {
+      "unit": 2,
+      "compressor": 2,
+      "phase": "cooling2 restart with minimumOFF120 four compressor GPIO ON",
+      "at": "2026-12-02T16:46:51.795+08:00",
+      "controller": "indoor",
+      "arrival_tick": 12927324,
+      "controller_tick": 12937897,
+      "elapsed_at_controller_sample_ms": 10573,
+      "ready_at_sample": 1,
+      "sample_t": 1220085.609,
+      "gpio_interval": [
+        1220085.39,
+        1220085.859
+      ]
+    },
+    {
+      "unit": 2,
+      "compressor": 2,
+      "phase": "heating1 original31C target simulated room four compressor GPIO ON",
+      "at": "2026-12-02T16:58:50.110+08:00",
+      "controller": "outdoor",
+      "arrival_tick": 11469657,
+      "controller_tick": 11492486,
+      "elapsed_at_controller_sample_ms": 22829,
+      "ready_at_sample": 1,
+      "sample_t": 1220804.14,
+      "gpio_interval": [
+        1220803.703,
+        1220804.171
+      ]
+    },
+    {
+      "unit": 2,
+      "compressor": 2,
+      "phase": "heating2 restart with minimumOFF120 four compressor GPIO ON",
+      "at": "2026-12-02T17:06:46.367+08:00",
+      "controller": "outdoor",
+      "arrival_tick": 11958531,
+      "controller_tick": 11968769,
+      "elapsed_at_controller_sample_ms": 10238,
+      "ready_at_sample": 1,
+      "sample_t": 1221280.39,
+      "gpio_interval": [
+        1221279.968,
+        1221280.437
+      ]
+    }
+  ],
+  "suspect_samples": [
+    {
+      "at": "2026-12-02T16:38:23.653+08:00",
+      "phase": "cooling1 original room16C target four compressor GPIO ON",
+      "indoor": {
+        "620": 1
+      },
+      "outdoor": {
+        "1": {},
+        "2": {}
+      },
+      "alarm": 0
+    },
+    {
+      "at": "2026-12-02T16:44:22.761+08:00",
+      "phase": "cooling2 restart with minimumOFF120 four compressor GPIO ON",
+      "indoor": {
+        "619": 1
+      },
+      "outdoor": {
+        "1": {},
+        "2": {}
+      },
+      "alarm": 0
+    },
+    {
+      "at": "2026-12-02T16:58:38.645+08:00",
+      "phase": "heating1 original31C target simulated room four compressor GPIO ON",
+      "indoor": {
+        "619": 1
+      },
+      "outdoor": {
+        "1": {},
+        "2": {}
+      },
+      "alarm": 0
+    },
+    {
+      "at": "2026-12-02T17:02:28.774+08:00",
+      "phase": "heating2 restart with minimumOFF120 four compressor GPIO ON",
+      "indoor": {
+        "619": 1
+      },
+      "outdoor": {
+        "1": {},
+        "2": {}
+      },
+      "alarm": 0
+    },
+    {
+      "at": "2026-12-02T17:04:32.375+08:00",
+      "phase": "heating2 restart with minimumOFF120 four compressor GPIO ON",
+      "indoor": {
+        "619": 1
+      },
+      "outdoor": {
+        "1": {},
+        "2": {}
+      },
+      "alarm": 0
+    },
+    {
+      "at": "2026-12-02T17:04:45.591+08:00",
+      "phase": "heating2 restart with minimumOFF120 four compressor GPIO ON",
+      "indoor": {
+        "619": 1
+      },
+      "outdoor": {
+        "1": {},
+        "2": {}
+      },
+      "alarm": 0
+    },
+    {
+      "at": "2026-12-02T17:07:45.255+08:00",
+      "phase": "heating2 restart with minimumOFF120 continuous loaded observation",
+      "indoor": {
+        "619": 1
+      },
+      "outdoor": {
+        "1": {},
+        "2": {}
+      },
+      "alarm": 0
+    }
+  ],
+  "changes": [
+    {
+      "at": "2026-12-02T16:37:02.728+08:00",
+      "t": 1219496.75,
+      "address": 398,
+      "before": 0,
+      "value": 1,
+      "sent": true
+    },
+    {
+      "at": "2026-12-02T16:40:23.495+08:00",
+      "t": 1219697.515,
+      "address": 2534,
+      "before": 0,
+      "value": 78,
+      "sent": true,
+      "target_verified": true
+    },
+    {
+      "at": "2026-12-02T16:40:23.941+08:00",
+      "t": 1219697.968,
+      "address": 2550,
+      "before": 0,
+      "value": 75,
+      "sent": true,
+      "target_verified": true
+    },
+    {
+      "at": "2026-12-02T16:41:29.546+08:00",
+      "t": 1219763.578,
+      "address": 495,
+      "before": 0,
+      "value": 65436,
+      "readback_verified": true
+    },
+    {
+      "at": "2026-12-02T16:41:29.571+08:00",
+      "t": 1219763.593,
+      "address": 160,
+      "before": 160,
+      "value": 320,
+      "sent": true
+    },
+    {
+      "at": "2026-12-02T16:43:30.042+08:00",
+      "t": 1219884.062,
+      "address": 160,
+      "before": 320,
+      "value": 160,
+      "sent": true
+    },
+    {
+      "at": "2026-12-02T16:43:30.073+08:00",
+      "t": 1219884.093,
+      "address": 495,
+      "before": 65436,
+      "value": 0,
+      "readback_verified": true
+    },
+    {
+      "at": "2026-12-02T16:47:57.199+08:00",
+      "t": 1220151.218,
+      "address": 398,
+      "before": 1,
+      "value": 0,
+      "sent": true
+    },
+    {
+      "at": "2026-12-02T16:51:30.746+08:00",
+      "t": 1220364.765,
+      "address": 236,
+      "before": 0,
+      "value": 1,
+      "sent": true
+    },
+    {
+      "at": "2026-12-02T16:51:30.784+08:00",
+      "t": 1220364.812,
+      "address": 495,
+      "before": 0,
+      "value": 65436,
+      "readback_verified": true
+    },
+    {
+      "at": "2026-12-02T16:51:30.844+08:00",
+      "t": 1220364.875,
+      "address": 2534,
+      "before": 78,
+      "value": 65514,
+      "sent": true,
+      "target_verified": true
+    },
+    {
+      "at": "2026-12-02T16:51:31.321+08:00",
+      "t": 1220365.343,
+      "address": 2550,
+      "before": 75,
+      "value": 65511,
+      "sent": true,
+      "target_verified": true
+    },
+    {
+      "at": "2026-12-02T16:56:31.932+08:00",
+      "t": 1220665.953,
+      "address": 398,
+      "before": 0,
+      "value": 1,
+      "sent": true
+    },
+    {
+      "at": "2026-12-02T17:00:24.996+08:00",
+      "t": 1220899.015,
+      "address": 495,
+      "before": 65436,
+      "value": 0,
+      "readback_verified": true
+    },
+    {
+      "at": "2026-12-02T17:00:25.050+08:00",
+      "t": 1220899.078,
+      "address": 161,
+      "before": 310,
+      "value": 150,
+      "sent": true
+    },
+    {
+      "at": "2026-12-02T17:02:22.483+08:00",
+      "t": 1221016.515,
+      "address": 161,
+      "before": 150,
+      "value": 310,
+      "sent": true
+    },
+    {
+      "at": "2026-12-02T17:02:22.544+08:00",
+      "t": 1221016.578,
+      "address": 495,
+      "before": 0,
+      "value": 65436,
+      "readback_verified": true
+    },
+    {
+      "at": "2026-12-02T17:08:21.321+08:00",
+      "t": 1221375.343,
+      "address": 398,
+      "before": 1,
+      "value": 0,
+      "sent": true
+    },
+    {
+      "at": "2026-12-02T17:12:18.004+08:00",
+      "t": 1221612.031,
+      "address": 495,
+      "before": 65436,
+      "value": 0,
+      "readback_verified": true
+    },
+    {
+      "at": "2026-12-02T17:12:18.067+08:00",
+      "t": 1221612.093,
+      "address": 2550,
+      "before": 65511,
+      "value": 0,
+      "sent": true,
+      "target_verified": true
+    },
+    {
+      "at": "2026-12-02T17:12:18.675+08:00",
+      "t": 1221612.703,
+      "address": 2534,
+      "before": 65514,
+      "value": 0,
+      "sent": true,
+      "target_verified": true
+    },
+    {
+      "at": "2026-12-02T17:12:19.074+08:00",
+      "t": 1221613.093,
+      "address": 236,
+      "before": 1,
+      "value": 0,
+      "sent": true
+    }
+  ],
+  "checks": {
+    "four_starts_per_sequence": true,
+    "no_compressor_run_confirmed_below180": true,
+    "no_compressor_stop_confirmed_below120": true,
+    "no_loading_interval_confirmed_below30": true,
+    "no_unloading_interval_confirmed_below30": true,
+    "cooling_fourway_all_off": true,
+    "normal_gate_and_production_throughout": true,
+    "two_boards_online_in_capture": true,
+    "original_settings_restored": true,
+    "fan_run_stop_not_confirmed_below30": true,
+    "fan_actions_not_confirmed_below15": true,
+    "fourway_stop_matches_configured_hold0": true,
+    "no_confirmed_fan_handover_defect": false,
+    "fourway_delay_full30s": false,
+    "stable_actual_count119_matches_gpio": false
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "status": "confirmed_not_fixed",
+      "title": "Ⅰ型双定频风机预启动交接后不必要停开",
+      "board_times": [
+        "16:43:50.766 ON",
+        "16:44:21.087 OFF",
+        "16:44:50.991 ON"
+      ],
+      "source": "OutdoorFanTypeI handover requires positive debounce counter before firstuc1s pulse",
+      "evidence": "已确认异常_双定频风机交接.md"
+    },
+    {
+      "id": "F03",
+      "status": "confirmed_not_fixed",
+      "title": "四通阀启动得电延时按整秒脉冲累计，实际可不足设定30秒",
+      "source": "ModuleCompAction FourDelayTime += uc1s then >= FourWayValveDelaySet",
+      "board_delays": [
+        {
+          "unit": 1,
+          "compressor": 1,
+          "phase": "heating1 original31C target simulated room four compressor GPIO ON",
+          "compressor_on": "2026-12-02T16:57:47.542+08:00",
+          "valve_on": "2026-12-02T16:58:16.954+08:00",
+          "observed_s": 29.406,
+          "lower_s": 28.937,
+          "upper_s": 29.875
+        },
+        {
+          "unit": 1,
+          "compressor": 1,
+          "phase": "heating2 restart with minimumOFF120 four compressor GPIO ON",
+          "compressor_on": "2026-12-02T17:04:16.546+08:00",
+          "valve_on": "2026-12-02T17:04:46.282+08:00",
+          "observed_s": 29.734,
+          "lower_s": 29.25,
+          "upper_s": 30.203
+        },
+        {
+          "unit": 1,
+          "compressor": 2,
+          "phase": "heating1 original31C target simulated room four compressor GPIO ON",
+          "compressor_on": "2026-12-02T16:57:15.377+08:00",
+          "valve_on": "2026-12-02T16:57:44.733+08:00",
+          "observed_s": 29.359,
+          "lower_s": 28.891,
+          "upper_s": 29.812
+        },
+        {
+          "unit": 1,
+          "compressor": 2,
+          "phase": "heating2 restart with minimumOFF120 four compressor GPIO ON",
+          "compressor_on": "2026-12-02T17:02:45.941+08:00",
+          "valve_on": "2026-12-02T17:03:15.155+08:00",
+          "observed_s": 29.203,
+          "lower_s": 28.735,
+          "upper_s": 29.672
+        },
+        {
+          "unit": 2,
+          "compressor": 1,
+          "phase": "heating1 original31C target simulated room four compressor GPIO ON",
+          "compressor_on": "2026-12-02T16:58:18.898+08:00",
+          "valve_on": "2026-12-02T16:58:48.715+08:00",
+          "observed_s": 29.813,
+          "lower_s": 29.344,
+          "upper_s": 30.281
+        },
+        {
+          "unit": 2,
+          "compressor": 1,
+          "phase": "heating2 restart with minimumOFF120 four compressor GPIO ON",
+          "compressor_on": "2026-12-02T17:05:55.442+08:00",
+          "valve_on": "2026-12-02T17:06:25.135+08:00",
+          "observed_s": 29.703,
+          "lower_s": 29.234,
+          "upper_s": 30.157
+        },
+        {
+          "unit": 2,
+          "compressor": 2,
+          "phase": "heating1 original31C target simulated room fourway energized for all four systems",
+          "compressor_on": "2026-12-02T16:58:50.110+08:00",
+          "valve_on": "2026-12-02T16:59:19.750+08:00",
+          "observed_s": 29.641,
+          "lower_s": 29.172,
+          "upper_s": 30.109
+        },
+        {
+          "unit": 2,
+          "compressor": 2,
+          "phase": "heating2 restart with minimumOFF120 fourway energized for all four systems",
+          "compressor_on": "2026-12-02T17:06:46.367+08:00",
+          "valve_on": "2026-12-02T17:07:16.247+08:00",
+          "observed_s": 29.875,
+          "lower_s": 29.406,
+          "upper_s": 30.344
+        }
+      ],
+      "evidence": "四通阀启动延时ARM五组对照.json"
+    },
+    {
+      "id": "F02",
+      "status": "confirmed_not_fixed",
+      "title": "119实际台数短时与GPIO不一致",
+      "count": 231,
+      "source": "persistent parameter max119 remains2; storage validation rolls back count3/4 to saved shadow",
+      "note": "排除压机边沿前后5秒；实际GPIO没有对应停机。不把显示跳变当作压机实际停机，也不宣称接口完全通过。"
+    }
+  ],
+  "stable_count_mismatches": [
+    {
+      "at": "2026-12-02T16:38:54.183+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 6.688000000081956,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          0,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:39:00.275+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 12.781000000191852,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          0,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:39:00.742+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 13.25,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          0,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:39:01.678+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 14.188000000081956,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          0,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:39:02.145+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 14.656000000191852,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          0,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:39:03.545+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 14.797000000020489,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          0,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:39:07.746+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 10.610000000102445,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          0,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:39:10.556+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 7.797000000020489,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          0,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:39:12.892+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 5.453999999910593,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          0,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:39:26.275+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 7.921000000089407,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:39:30.939+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 12.593000000109896,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:39:33.263+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 14.921000000089407,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:39:34.653+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 16.296000000089407,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:39:38.835+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 20.483999999938533,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:39:39.299+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 20.95299999997951,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:39:42.551+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 24.20299999997951,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:39:43.018+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 24.671000000089407,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:39:46.268+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 27.921000000089407,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:39:50.940+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 32.593000000109896,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:39:51.876+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 33.53099999995902,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:39:54.676+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 36.32799999997951,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:39:57.463+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 39.10899999993853,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:40:03.057+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 44.70299999997951,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:40:03.991+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 45.639999999897555,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:40:05.384+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 47.03099999995902,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:40:05.859+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 47.514999999897555,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:40:06.325+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 47.968000000109896,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:40:06.790+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 48.436999999918044,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:40:11.915+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 53.561999999918044,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:40:17.036+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 58.686999999918044,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:40:17.500+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 59.15599999995902,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:40:24.490+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 66.13999999989755,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:40:26.222+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 67.875,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:40:28.092+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 66.73399999993853,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:40:30.434+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 64.40599999995902,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:40:32.772+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 62.062999999849126,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:40:33.713+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 61.125,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:40:36.960+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 57.875,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:40:43.497+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 51.32799999997951,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:40:45.377+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 49.45299999997951,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:40:48.635+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 46.20299999997951,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:40:51.436+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 43.39099999982864,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:40:52.844+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 41.98399999993853,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:40:54.108+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 40.71900000004098,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:40:54.574+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 40.26599999982864,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:40:56.428+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 38.40599999995902,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:40:56.902+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 37.937999999849126,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:41:02.025+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 32.812999999849126,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:41:07.647+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 27.187999999849126,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:41:13.269+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 21.562999999849126,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:41:15.148+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 19.687999999849126,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:41:16.540+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 18.29700000002049,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:41:19.817+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 15.015999999828637,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:41:21.703+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 13.125,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:41:23.116+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 11.719000000040978,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:41:27.817+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 7.015999999828637,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:41:29.221+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 5.608999999938533,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:41:40.180+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 5.344000000040978,
+      "outdoor_status": {
+        "1": [
+          0,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:41:42.974+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 8.141000000061467,
+      "outdoor_status": {
+        "1": [
+          0,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:41:43.901+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 9.062000000150874,
+      "outdoor_status": {
+        "1": [
+          0,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:41:48.080+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 13.25,
+      "outdoor_status": {
+        "1": [
+          0,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:41:49.472+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 14.641000000061467,
+      "outdoor_status": {
+        "1": [
+          0,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:41:49.934+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 15.094000000040978,
+      "outdoor_status": {
+        "1": [
+          0,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:41:50.862+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 14.641000000061467,
+      "outdoor_status": {
+        "1": [
+          0,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:41:55.516+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 9.984999999869615,
+      "outdoor_status": {
+        "1": [
+          0,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:41:58.772+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 6.734999999869615,
+      "outdoor_status": {
+        "1": [
+          0,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:46:25.132+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 7.25,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          0
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:46:28.449+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 10.562000000150874,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          0
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:46:28.919+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 11.047000000020489,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          0
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:46:29.390+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 11.515000000130385,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          0
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:46:33.625+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 15.75,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          0
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:46:34.094+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 16.219000000040978,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          0
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:46:35.505+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 16.32799999997951,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          0
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:46:36.455+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 15.375,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          0
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:46:39.277+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 12.562999999849126,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          0
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:46:40.685+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 11.140999999828637,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          0
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:46:43.044+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 8.797000000020489,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          0
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:46:43.991+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 7.844000000040978,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          0
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:46:46.350+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 5.483999999938533,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          0
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:46:58.473+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 6.641000000061467,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:46:59.877+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 8.047000000020489,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:47:03.657+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 11.827999999979511,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:47:13.981+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 22.141000000061467,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:47:18.729+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 26.891000000061467,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:47:24.029+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 32.20299999997951,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:47:25.472+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 32.468000000109896,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:47:26.475+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 31.468000000109896,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:47:27.470+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 30.468000000109896,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:47:28.935+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 29.0,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:47:29.905+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 28.031000000191852,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:47:32.348+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 25.593000000109896,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:47:34.235+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 23.70300000021234,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:47:37.046+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 20.890000000130385,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:47:37.985+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 19.95300000021234,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:47:44.126+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 13.812000000150874,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:47:52.612+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 5.3280000002123415,
+      "outdoor_status": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:48:03.359+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 5.4219999997876585,
+      "outdoor_status": {
+        "1": [
+          0,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:48:03.829+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 5.890999999828637,
+      "outdoor_status": {
+        "1": [
+          0,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:48:04.297+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 6.359999999869615,
+      "outdoor_status": {
+        "1": [
+          0,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:48:05.696+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 7.75,
+      "outdoor_status": {
+        "1": [
+          0,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:48:07.101+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 9.156999999890104,
+      "outdoor_status": {
+        "1": [
+          0,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:48:08.040+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 10.093999999808148,
+      "outdoor_status": {
+        "1": [
+          0,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:48:09.931+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 11.984999999869615,
+      "outdoor_status": {
+        "1": [
+          0,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:48:14.178+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 14.890000000130385,
+      "outdoor_status": {
+        "1": [
+          0,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:48:14.648+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 14.422000000020489,
+      "outdoor_status": {
+        "1": [
+          0,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:48:15.586+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 13.484000000171363,
+      "outdoor_status": {
+        "1": [
+          0,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:48:16.525+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 12.547000000020489,
+      "outdoor_status": {
+        "1": [
+          0,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:48:17.478+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 11.593000000109896,
+      "outdoor_status": {
+        "1": [
+          0,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:48:17.948+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 11.125,
+      "outdoor_status": {
+        "1": [
+          0,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:48:23.651+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 5.422000000020489,
+      "outdoor_status": {
+        "1": [
+          0,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:58:26.103+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 7.156999999890104,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          0
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:58:33.070+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 14.125,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          0
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:58:34.462+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 15.515999999828637,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          0
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:58:35.391+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 14.75,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          0
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:58:35.854+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 14.296000000089407,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          0
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:58:36.782+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 13.359000000171363,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          0
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:58:43.310+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 6.827999999979511,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          0
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:59:03.662+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 13.515999999828637,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:59:04.591+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 14.437999999849126,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:59:05.055+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 14.906999999890104,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:59:05.518+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 15.375,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:59:10.630+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 20.484999999869615,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:59:12.970+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 22.828999999910593,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:59:14.830+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 24.687999999849126,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:59:17.621+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 27.468999999808148,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:59:18.550+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 28.406999999890104,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:59:19.813+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 29.67200000002049,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:59:22.604+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 32.45399999991059,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:59:23.533+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 33.39099999982864,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:59:24.465+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 34.312999999849126,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:59:25.393+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 35.25,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:59:26.318+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 36.17200000002049,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:59:27.711+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 37.562999999849126,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:59:32.352+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 42.20399999991059,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:59:35.141+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 45.0,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:59:41.199+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 46.51599999982864,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:59:43.057+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 44.65599999995902,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:59:48.657+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 39.04700000002049,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:59:52.455+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 35.25,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:59:52.941+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 34.76599999982864,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:59:54.400+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 33.312999999849126,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T16:59:58.664+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 29.04700000002049,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:00:08.649+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 19.062999999849126,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:00:10.541+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 17.17200000002049,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:00:12.419+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 15.280999999959022,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:00:14.763+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 12.937999999849126,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:00:33.500+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 5.797000000020489,
+      "outdoor_status": {
+        "1": [
+          3,
+          0
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:00:37.305+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 9.594000000040978,
+      "outdoor_status": {
+        "1": [
+          3,
+          0
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:00:38.249+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 10.547000000020489,
+      "outdoor_status": {
+        "1": [
+          3,
+          0
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:00:38.718+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 11.016000000061467,
+      "outdoor_status": {
+        "1": [
+          3,
+          0
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:00:39.185+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 11.484000000171363,
+      "outdoor_status": {
+        "1": [
+          3,
+          0
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:00:44.808+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 14.375,
+      "outdoor_status": {
+        "1": [
+          3,
+          0
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:00:45.745+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 13.438000000081956,
+      "outdoor_status": {
+        "1": [
+          3,
+          0
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:00:51.839+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 7.344000000040978,
+      "outdoor_status": {
+        "1": [
+          3,
+          0
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:00:52.783+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 6.391000000061467,
+      "outdoor_status": {
+        "1": [
+          3,
+          0
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:00:53.257+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 5.922000000020489,
+      "outdoor_status": {
+        "1": [
+          3,
+          0
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:00:53.733+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 5.438000000081956,
+      "outdoor_status": {
+        "1": [
+          3,
+          0
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:06:03.169+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 7.702999999979511,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          0
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:06:05.980+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 10.5,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          0
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:06:07.384+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 11.905999999959022,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          0
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:06:09.255+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 13.780999999959022,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          0
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:06:14.404+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 18.936999999918044,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          0
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:06:19.594+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 24.125,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          0
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:06:20.074+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 24.593000000109896,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          0
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:06:22.005+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 24.405999999959022,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          0
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:06:23.918+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 22.5,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          0
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:06:24.386+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 22.030999999959022,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          0
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:06:24.856+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 21.54700000002049,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          0
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:06:26.271+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 20.140999999828637,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          0
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:06:28.159+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 18.25,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          0
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:06:28.629+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 17.780999999959022,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          0
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:06:31.925+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 14.483999999938533,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          0
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:06:34.274+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 12.140999999828637,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          0
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:06:35.679+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 10.733999999938533,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          0
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:06:36.625+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 9.780999999959022,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          0
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:06:37.098+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 9.311999999918044,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          0
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:06:51.718+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 5.313000000081956,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:06:53.138+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 6.734000000171363,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:06:55.039+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 8.625,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:06:56.946+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 10.531000000191852,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:07:00.273+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 13.859000000171363,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:07:02.178+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 15.766000000061467,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:07:02.652+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 16.234000000171363,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:07:06.457+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 20.04700000002049,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:07:06.933+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 20.516000000061467,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:07:14.072+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 27.656000000191852,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:07:16.801+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 30.391000000061467,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:07:22.941+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 36.53100000019185,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:07:24.369+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 37.95299999997951,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:07:32.436+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 46.03100000019185,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:07:40.535+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 54.125,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:07:44.785+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 58.375,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:07:48.578+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 62.17200000002049,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:07:50.937+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 62.187999999849126,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:07:55.640+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 57.484999999869615,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:07:56.114+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 57.01600000006147,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:07:57.054+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 56.07799999997951,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:07:58.932+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 54.20299999997951,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:08:01.762+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 51.375,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:08:02.726+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 50.40599999995902,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:08:03.195+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 49.937999999849126,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:08:05.071+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 48.062999999849126,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:08:08.350+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 44.78099999995902,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:08:09.285+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 43.84400000004098,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:08:12.554+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 40.57799999997951,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:08:14.422+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 38.70299999997951,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:08:20.036+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 33.09400000004098,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:08:20.507+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 32.625,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:08:21.395+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 31.734999999869615,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:08:22.336+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 30.79700000002049,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:08:23.748+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 29.375,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:08:24.216+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 28.905999999959022,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:08:27.482+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 25.641000000061467,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:08:33.128+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 20.0,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:08:35.477+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 17.655999999959022,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:08:36.891+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 16.234999999869615,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:08:37.833+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 15.297000000020489,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:08:39.709+08:00",
+      "gpio_count": 4,
+      "count119": 2,
+      "seconds_from_nearest_edge": 13.422000000020489,
+      "outdoor_status": {
+        "1": [
+          3,
+          3
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:08:59.026+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 5.890000000130385,
+      "outdoor_status": {
+        "1": [
+          3,
+          0
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:08:59.961+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 6.827999999979511,
+      "outdoor_status": {
+        "1": [
+          3,
+          0
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:09:01.362+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 8.233999999938533,
+      "outdoor_status": {
+        "1": [
+          3,
+          0
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:09:01.829+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 8.702999999979511,
+      "outdoor_status": {
+        "1": [
+          3,
+          0
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:09:05.568+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 12.437000000150874,
+      "outdoor_status": {
+        "1": [
+          3,
+          0
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:09:06.034+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 12.905999999959022,
+      "outdoor_status": {
+        "1": [
+          3,
+          0
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:09:09.779+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 14.297000000020489,
+      "outdoor_status": {
+        "1": [
+          3,
+          0
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:09:10.247+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 13.844000000040978,
+      "outdoor_status": {
+        "1": [
+          3,
+          0
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:09:10.714+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 13.375,
+      "outdoor_status": {
+        "1": [
+          3,
+          0
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:09:11.650+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 12.437999999849126,
+      "outdoor_status": {
+        "1": [
+          3,
+          0
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:09:13.057+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 11.030999999959022,
+      "outdoor_status": {
+        "1": [
+          3,
+          0
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:09:13.523+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 10.562999999849126,
+      "outdoor_status": {
+        "1": [
+          3,
+          0
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-12-02T17:09:14.926+08:00",
+      "gpio_count": 3,
+      "count119": 2,
+      "seconds_from_nearest_edge": 9.155999999959022,
+      "outdoor_status": {
+        "1": [
+          3,
+          0
+        ],
+        "2": [
+          3,
+          3
+        ]
+      },
+      "comm_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "passed": false
+}

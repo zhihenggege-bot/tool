@@ -1,0 +1,58 @@
+{
+  "passed": true,
+  "report": "板上复测_1796174642241125300.json",
+  "restored": true,
+  "group_counts": {
+    "positive_fraction_N0": 5,
+    "negative_cancel": 5,
+    "Z0_cancel": 5,
+    "running": 1
+  },
+  "streams": {
+    "330": {
+      "unit": 0,
+      "samples": 1921,
+      "start": "2026-12-02T09:24:08.132+08:00",
+      "end": "2026-12-02T09:37:08.362+08:00"
+    },
+    "316_WJ1": {
+      "unit": 2,
+      "samples": 3748,
+      "start": "2026-12-02T09:24:11.678+08:00",
+      "end": "2026-12-02T09:37:07.130+08:00"
+    },
+    "316_WJ2": {
+      "unit": 1,
+      "samples": 3726,
+      "start": "2026-12-02T09:24:15.487+08:00",
+      "end": "2026-12-02T09:37:05.761+08:00"
+    }
+  },
+  "actual_start": {
+    "at": "2026-12-02T09:32:22.784+08:00",
+    "previous_at": "2026-12-02T09:32:22.569+08:00",
+    "t": 1194016.812,
+    "unit": 1,
+    "channel": 0,
+    "output": "Y00",
+    "before": 0,
+    "after": 1,
+    "sample_interval_s": 0.21899999980814755
+  },
+  "actual_stop": {
+    "at": "2026-12-02T09:35:23.679+08:00",
+    "previous_at": "2026-12-02T09:35:23.461+08:00",
+    "t": 1194197.703,
+    "unit": 1,
+    "channel": 0,
+    "output": "Y00",
+    "before": 1,
+    "after": 0,
+    "sample_interval_s": 0.2190000000409782
+  },
+  "actual_run_seconds": 180.89100000006147,
+  "duration_uncertainty_s": 0.43799999984912574,
+  "fourway_outputs_remained_off": true,
+  "old_failure_evidence": "测试证据/PID零需求板测_V1086_20261202/板上复测_1796174001014759200.json",
+  "physical_scope": "GPIO latches / software feedback; physical room NTC, simulated316 ADC pressure, isolated loads"
+}

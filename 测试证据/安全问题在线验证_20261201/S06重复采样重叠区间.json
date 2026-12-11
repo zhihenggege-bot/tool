@@ -1,0 +1,22 @@
+{
+  "intervals": [
+    {
+      "unit": 2,
+      "first_at": "2026-12-01T09:33:39.006+08:00",
+      "last_at": "2026-12-01T09:33:42.060+08:00",
+      "first_t": 1107693.031,
+      "last_t": 1107696.093,
+      "samples": 16
+    },
+    {
+      "unit": 1,
+      "first_at": "2026-12-01T09:33:32.699+08:00",
+      "last_at": "2026-12-01T09:33:49.979+08:00",
+      "first_t": 1107686.718,
+      "last_t": 1107704.0,
+      "samples": 86
+    }
+  ],
+  "conservative_common_observation_seconds": 3.0620000001508743,
+  "note": "Intersection of repeated active-defrost samples with both compressor GPIO on, within the controlled communication-fault window; sample endpoints, not mechanical-load timing."
+}

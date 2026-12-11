@@ -1,0 +1,338 @@
+{
+  "passed": true,
+  "production": "330 V10.85; two316 V12.60 unchanged",
+  "cases": [
+    {
+      "channel": 15,
+      "repeat": 1,
+      "fan_on": "2026-12-01T16:10:07.363+08:00",
+      "alarm_first_observed": "2026-12-01T16:11:36.377+08:00",
+      "fan_to_alarm_ms": 89239,
+      "continuous_bad_to_alarm_ms": 10195,
+      "fans_off_Y05_on": "2026-12-01T16:11:36.446+08:00",
+      "reset_cleared": "2026-12-01T16:11:40.760+08:00",
+      "source": "在线极性验证_1796112579611282500.json",
+      "outdoor_capture": "live316GPIO",
+      "passed": true
+    },
+    {
+      "channel": 15,
+      "repeat": 2,
+      "fan_on": "2026-12-01T16:11:51.169+08:00",
+      "alarm_first_observed": "2026-12-01T16:13:00.990+08:00",
+      "fan_to_alarm_ms": 70032,
+      "continuous_bad_to_alarm_ms": 10032,
+      "fans_off_Y05_on": "2026-12-01T16:13:01.049+08:00",
+      "reset_cleared": "2026-12-01T16:13:05.346+08:00",
+      "source": "在线极性验证_1796112579611282500.json",
+      "outdoor_capture": "live316GPIO",
+      "passed": true
+    },
+    {
+      "channel": 14,
+      "repeat": 1,
+      "fan_on": "2026-12-01T16:13:15.723+08:00",
+      "alarm_first_observed": "2026-12-01T16:14:44.654+08:00",
+      "fan_to_alarm_ms": 89097,
+      "continuous_bad_to_alarm_ms": 10191,
+      "fans_off_Y05_on": "2026-12-01T16:14:44.718+08:00",
+      "reset_cleared": "2026-12-01T16:14:49.028+08:00",
+      "source": "在线极性验证_1796112579611282500.json",
+      "outdoor_capture": "live316GPIO",
+      "passed": true
+    },
+    {
+      "channel": 14,
+      "repeat": 2,
+      "fan_on": "2026-12-01T16:17:43.460+08:00",
+      "alarm_first_observed": "2026-12-01T16:18:53.442+08:00",
+      "fan_to_alarm_ms": 70187,
+      "continuous_bad_to_alarm_ms": 10187,
+      "fans_off_Y05_on": "2026-12-01T16:18:53.504+08:00",
+      "reset_cleared": "2026-12-01T16:18:57.611+08:00",
+      "source": "在线极性验证_1796113036284073400.json",
+      "outdoor_capture": "Modbus software feedback",
+      "passed": true
+    }
+  ],
+  "gui_button_actions": 4,
+  "samples": 1988,
+  "prior_failed_attempts": [
+    {
+      "file": "在线极性验证_1796112436659193900.json",
+      "error": "Traceback (most recent call last):\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\board_pressure_polarity_v1085_20261201.py\", line 214, in main\n    for repeat in (1,2):b.run_case(ch,repeat)\n                        ^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\board_pressure_polarity_v1085_20261201.py\", line 136, in run_case\n    ready=self.wait('normal continuous10s startup qualification',lambda z:z['parameters']['709']==2,25)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\board_pressure_polarity_v1085_20261201.py\", line 101, in wait\n    assert time.monotonic()<deadline,(label,'timeout',z)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('normal continuous10s startup qualification', 'timeout', {'at': '2026-12-01T16:08:12.745+08:00', 't': 1131366.765, 'parameters': {'386': 2, '387': 1, '388': 2, '389': 1, '390': 1, '391': 1, '392': 1, '393': 1, '394': 1, '395': 0, '396': 0, '397': 0, '398': 1, '399': 0, '594': 0, '595': 0, '596': 0, '597': 0, '598': 0, '599': 0, '600': 0, '601': 0, '602': 0, '603': 0, '604': 0, '605': 0, '606': 0, '607': 0, '608': 0, '609': 0, '610': 0, '611': 0, '612': 0, '613': 0, '614': 0, '615': 0, '616': 0, '617': 0, '618': 0, '619': 0, '620': 0, '621': 0, '622': 0, '623': 0, '624': 0, '625': 0, '626': 0, '627': 0, '628': 0, '629': 0, '630': 0, '631': 0, '632': 0, '633': 0, '634': 0, '635': 0, '636': 0, '637': 0, '638': 0, '639': 0, '640': 0, '641': 0, '642': 0, '643': 0, '644': 0, '645': 0, '646': 0, '647': 0, '700': 4, '701': 0, '702': 0, '703': 0, '704': 4, '705': 0, '706': 0, '707': 0, '708': 0, '709': 1, '710': 0, '711': 160, '712': 202, '713': 0, '714': 0, '819': 0, '861': 0, '888': 10, '889': 10, '890': 0, '891': 0, '892': 0, '893': 0, '894': 1, '895': 0, '909': 0, '910': 0, '911': 0, '912': 0, '913': 0, '1362': 0, '1363': 0}, 'timers': {'supply': {'activeAt': 135531, 'normalAt': 138978, 'badAt': 0, 'active': 1, 'normal': 1, 'bad': 0}, 'returning': {'activeAt': 0, 'normalAt': 0, 'badAt': 0, 'active': 0, 'normal': 0, 'bad': 0}}, 'input': [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1], 'output': [0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], 'X14': 0, 'X15': 0, 'tick': 164109, 'outdoor_gpio': {'316_WJ1': [0, 0, 0, 0, 0, 0, 0, 0], '316_WJ2': [0, 0, 0, 0, 0, 0, 0, 0]}, 'finished_at': '2026-12-01T16:08:12.797+08:00', 'capture_seconds': 0.06300000008195639})\n",
+      "restored": true,
+      "cleanup_error": null
+    },
+    {
+      "file": "在线极性验证_1796112579611282500.json",
+      "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pyocd\\probe\\stlink\\usb.py\", line 245, in transfer\n    count = self._ep_out.write(paddedCmd, timeout)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\usb\\core.py\", line 416, in write\n    return self.device.write(self, data, timeout)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\usb\\core.py\", line 1003, in write\n    return fn(\n           ^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\usb\\backend\\libusb1.py\", line 841, in bulk_write\n    return self.__write(self.lib.libusb_bulk_transfer,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\usb\\backend\\libusb1.py\", line 942, in __write\n    _check(retval)\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\usb\\backend\\libusb1.py\", line 604, in _check\n    raise USBError(_strerror(ret), ret, _libusb_errno[ret])\nusb.core.USBError: [Errno 5] Input/Output Error\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\board_pressure_polarity_v1085_20261201.py\", line 214, in main\n    for repeat in (1,2):b.run_case(ch,repeat)\n                        ^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\board_pressure_polarity_v1085_20261201.py\", line 136, in run_case\n    ready=self.wait('normal continuous10s startup qualification',lambda z:z['parameters']['709']==2,25)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\board_pressure_polarity_v1085_20261201.py\", line 98, in wait\n    z=self.sample()\n      ^^^^^^^^^^^^^\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\board_pressure_polarity_v1085_20261201.py\", line 75, in sample\n    pb=target.read32(0x40010c0c);pd=target.read32(0x4001140c)\n       ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pyocd\\core\\memory_interface.py\", line 116, in read32\n    return self.read_memory(addr, 32, now)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pyocd\\core\\soc_target.py\", line 232, in read_memory\n    return self.selected_core_or_raise.read_memory(addr, transfer_size, now)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pyocd\\coresight\\cortex_m.py\", line 620, in read_memory\n    result = self.ap.read_memory(addr, transfer_size, now)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pyocd\\utility\\concurrency.py\", line 29, in _locking\n    return func(self, *args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pyocd\\coresight\\ap.py\", line 1319, in _accelerated_read_memory\n    return self._accelerated_memory_interface.read_memory(addr, transfer_size, now,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pyocd\\probe\\stlink_probe.py\", line 308, in read_memory\n    result = conversion.byte_list_to_u32le_list(self._link.read_mem32(addr, 4, self._apsel, csw))[0]\n                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pyocd\\probe\\stlink\\stlink.py\", line 489, in read_mem32\n    return self._read_mem(addr, size, Commands.JTAG_READMEM_32BIT, self.MAXIMUM_TRANSFER_SIZE, apsel, csw)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pyocd\\probe\\stlink\\stlink.py\", line 420, in _read_mem\n    result += self._device.transfer(cmd, readSize=thisTransferSize)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pyocd\\probe\\stlink\\usb.py\", line 270, in transfer\n    raise exceptions.ProbeError(\"USB Error: %s\" % exc) from exc\npyocd.core.exceptions.ProbeError: USB Error: [Errno 5] Input/Output Error\n",
+      "restored": false,
+      "cleanup_error": "Traceback (most recent call last):\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pyocd\\probe\\stlink\\usb.py\", line 245, in transfer\n    count = self._ep_out.write(paddedCmd, timeout)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\usb\\core.py\", line 416, in write\n    return self.device.write(self, data, timeout)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\usb\\core.py\", line 1003, in write\n    return fn(\n           ^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\usb\\backend\\libusb1.py\", line 841, in bulk_write\n    return self.__write(self.lib.libusb_bulk_transfer,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\usb\\backend\\libusb1.py\", line 942, in __write\n    _check(retval)\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\usb\\backend\\libusb1.py\", line 604, in _check\n    raise USBError(_strerror(ret), ret, _libusb_errno[ret])\nusb.core.USBError: [Errno 5] Input/Output Error\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\board_pressure_polarity_v1085_20261201.py\", line 214, in main\n    for repeat in (1,2):b.run_case(ch,repeat)\n                        ^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\board_pressure_polarity_v1085_20261201.py\", line 136, in run_case\n    ready=self.wait('normal continuous10s startup qualification',lambda z:z['parameters']['709']==2,25)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\board_pressure_polarity_v1085_20261201.py\", line 98, in wait\n    z=self.sample()\n      ^^^^^^^^^^^^^\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\board_pressure_polarity_v1085_20261201.py\", line 75, in sample\n    pb=target.read32(0x40010c0c);pd=target.read32(0x4001140c)\n       ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pyocd\\core\\memory_interface.py\", line 116, in read32\n    return self.read_memory(addr, 32, now)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pyocd\\core\\soc_target.py\", line 232, in read_memory\n    return self.selected_core_or_raise.read_memory(addr, transfer_size, now)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pyocd\\coresight\\cortex_m.py\", line 620, in read_memory\n    result = self.ap.read_memory(addr, transfer_size, now)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pyocd\\utility\\concurrency.py\", line 29, in _locking\n    return func(self, *args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pyocd\\coresight\\ap.py\", line 1319, in _accelerated_read_memory\n    return self._accelerated_memory_interface.read_memory(addr, transfer_size, now,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pyocd\\probe\\stlink_probe.py\", line 308, in read_memory\n    result = conversion.byte_list_to_u32le_list(self._link.read_mem32(addr, 4, self._apsel, csw))[0]\n                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pyocd\\probe\\stlink\\stlink.py\", line 489, in read_mem32\n    return self._read_mem(addr, size, Commands.JTAG_READMEM_32BIT, self.MAXIMUM_TRANSFER_SIZE, apsel, csw)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pyocd\\probe\\stlink\\stlink.py\", line 420, in _read_mem\n    result += self._device.transfer(cmd, readSize=thisTransferSize)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pyocd\\probe\\stlink\\usb.py\", line 270, in transfer\n    raise exceptions.ProbeError(\"USB Error: %s\" % exc) from exc\npyocd.core.exceptions.ProbeError: USB Error: [Errno 5] Input/Output Error\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pyocd\\probe\\stlink\\usb.py\", line 245, in transfer\n    count = self._ep_out.write(paddedCmd, timeout)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\usb\\core.py\", line 416, in write\n    return self.device.write(self, data, timeout)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\usb\\core.py\", line 1003, in write\n    return fn(\n           ^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\usb\\backend\\libusb1.py\", line 841, in bulk_write\n    return self.__write(self.lib.libusb_bulk_transfer,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\usb\\backend\\libusb1.py\", line 942, in __write\n    _check(retval)\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\usb\\backend\\libusb1.py\", line 604, in _check\n    raise USBError(_strerror(ret), ret, _libusb_errno[ret])\nusb.core.USBError: [Errno 5] Input/Output Error\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\board_pressure_polarity_v1085_20261201.py\", line 183, in close\n    self.wait('final normal stop',lambda z:z['parameters']['709']==0 and not any(z['output'][i] for i in (3,6)),100)\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\board_pressure_polarity_v1085_20261201.py\", line 98, in wait\n    z=self.sample()\n      ^^^^^^^^^^^^^\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\board_pressure_polarity_v1085_20261201.py\", line 75, in sample\n    pb=target.read32(0x40010c0c);pd=target.read32(0x4001140c)\n       ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pyocd\\core\\memory_interface.py\", line 116, in read32\n    return self.read_memory(addr, 32, now)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pyocd\\core\\soc_target.py\", line 232, in read_memory\n    return self.selected_core_or_raise.read_memory(addr, transfer_size, now)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pyocd\\coresight\\cortex_m.py\", line 620, in read_memory\n    result = self.ap.read_memory(addr, transfer_size, now)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pyocd\\utility\\concurrency.py\", line 29, in _locking\n    return func(self, *args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pyocd\\coresight\\ap.py\", line 1319, in _accelerated_read_memory\n    return self._accelerated_memory_interface.read_memory(addr, transfer_size, now,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pyocd\\probe\\stlink_probe.py\", line 308, in read_memory\n    result = conversion.byte_list_to_u32le_list(self._link.read_mem32(addr, 4, self._apsel, csw))[0]\n                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pyocd\\probe\\stlink\\stlink.py\", line 489, in read_mem32\n    return self._read_mem(addr, size, Commands.JTAG_READMEM_32BIT, self.MAXIMUM_TRANSFER_SIZE, apsel, csw)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pyocd\\probe\\stlink\\stlink.py\", line 420, in _read_mem\n    result += self._device.transfer(cmd, readSize=thisTransferSize)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pyocd\\probe\\stlink\\usb.py\", line 270, in transfer\n    raise exceptions.ProbeError(\"USB Error: %s\" % exc) from exc\npyocd.core.exceptions.ProbeError: USB Error: [Errno 5] Input/Output Error\n"
+    }
+  ],
+  "final_restored": true,
+  "save_task_idle_shadow_matches": true,
+  "final_configuration": {
+    "386": 2,
+    "387": 1,
+    "388": 2,
+    "389": 1,
+    "390": 1,
+    "391": 1,
+    "392": 1,
+    "393": 1,
+    "394": 1,
+    "395": 0,
+    "396": 1,
+    "397": 1,
+    "398": 0,
+    "399": 0,
+    "594": 0,
+    "595": 0,
+    "596": 0,
+    "597": 0,
+    "598": 0,
+    "599": 0,
+    "600": 0,
+    "601": 0,
+    "602": 0,
+    "603": 0,
+    "604": 0,
+    "605": 0,
+    "606": 0,
+    "607": 0,
+    "608": 0,
+    "609": 0,
+    "610": 0,
+    "611": 0,
+    "612": 0,
+    "613": 0,
+    "614": 0,
+    "615": 0,
+    "616": 0,
+    "617": 0,
+    "618": 0,
+    "619": 0,
+    "620": 0,
+    "621": 0,
+    "622": 0,
+    "623": 0,
+    "624": 0,
+    "625": 0,
+    "626": 0,
+    "627": 0,
+    "628": 0,
+    "629": 0,
+    "630": 0,
+    "631": 0,
+    "632": 0,
+    "633": 0,
+    "634": 0,
+    "635": 0,
+    "636": 0,
+    "637": 0,
+    "638": 0,
+    "639": 0,
+    "640": 0,
+    "641": 0,
+    "642": 0,
+    "643": 0,
+    "644": 0,
+    "645": 0,
+    "646": 0,
+    "647": 0,
+    "700": 0,
+    "701": 0,
+    "702": 0,
+    "703": 0,
+    "704": 4,
+    "705": 0,
+    "706": 0,
+    "707": 0,
+    "708": 0,
+    "709": 0,
+    "710": 0,
+    "711": 160,
+    "712": 202,
+    "713": 0,
+    "714": 0,
+    "819": 0,
+    "861": 0,
+    "888": 0,
+    "889": 0,
+    "890": 0,
+    "891": 0,
+    "892": 0,
+    "893": 0,
+    "894": 1,
+    "895": 0,
+    "909": 0,
+    "910": 0,
+    "911": 0,
+    "912": 0,
+    "913": 0,
+    "1362": 1,
+    "1363": 1
+  },
+  "USB_recovery": {
+    "started": "2026-12-01T16:16:23.096+08:00",
+    "failed_run": "在线极性验证_1796112579611282500.json",
+    "writes": [
+      [
+        386,
+        2
+      ],
+      [
+        397,
+        1
+      ],
+      [
+        396,
+        1
+      ],
+      [
+        330,
+        0
+      ],
+      [
+        328,
+        30
+      ],
+      [
+        132,
+        30
+      ],
+      [
+        236,
+        0
+      ]
+    ],
+    "after": {
+      "132": [
+        30
+      ],
+      "236": [
+        0
+      ],
+      "328": [
+        30,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "386": [
+        2,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "594": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "709": [
+        0,
+        0
+      ],
+      "819": [
+        0
+      ],
+      "861": [
+        0
+      ],
+      "912": [
+        0,
+        0
+      ],
+      "1300": [
+        0
+      ],
+      "1555": [
+        0,
+        0
+      ],
+      "1625": [
+        0,
+        0
+      ]
+    },
+    "passed": true,
+    "finished": "2026-12-01T16:16:23.269+08:00"
+  },
+  "limitations": [
+    "Same connected rawDI=1; HMI polarity reversal simulates fault/normal, not physical contact change",
+    "Ventilation: outdoor compressor/fan/four-way outputs OFF throughout, not running-compressor shutdown board acceptance",
+    "GPIO latch and software output only; no physical voltage/contact measurement",
+    "EEPROM shadow checked, no actual power cut"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "started": "2026-12-01T19:25:04.947+08:00",
+  "authorization": "既然确定是问题 那就开始吧；330 PID零需求与待启动撤销",
+  "passed": false,
+  "boards_changed": [
+    "330"
+  ],
+  "error": "Traceback (most recent call last):\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\deploy_pid_zero_v1086_20261201.py\", line 32, in main\n    c=d.client()\n      ^^^^^^^^^^\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\deploy_production_v1064_v1246_20261118.py\", line 47, in client\n    c=ModbusRtuClient();c.open('COM6',DEFAULT_BAUD);return c\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Companty\\WEll thinker\\F\\code\\psc330_monitor_tool\\psc330_monitor\\app.py\", line 203, in open\n    self._serial = serial.Serial(\n                   ^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\serial\\serialwin32.py\", line 33, in __init__\n    super(Serial, self).__init__(*args, **kwargs)\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\serial\\serialutil.py\", line 244, in __init__\n    self.open()\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\serial\\serialwin32.py\", line 64, in open\n    raise SerialException(\"could not open port {!r}: {!r}\".format(self.portstr, ctypes.WinError()))\nserial.serialutil.SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2)\n",
+  "finished": "2026-12-01T19:25:04.974+08:00"
+}

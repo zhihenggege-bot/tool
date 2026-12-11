@@ -1,0 +1,101 @@
+{
+  "capture_start": "2026-11-26T17:32:39.647+08:00",
+  "last_full_sample": "2026-11-26T17:37:39.366+08:00",
+  "stop_written": {
+    "at": "2026-11-26T17:33:37.466+08:00",
+    "t": 704491.5,
+    "address": 398,
+    "value": 0
+  },
+  "scope": "No repeat startup per user; partial startup, complete outdoorDOstop, indoorfinalstep unconfirmed due STLink AP error and COM6 unavailable",
+  "units": {
+    "1": {
+      "GPIO_edges": [
+        {
+          "at": "2026-11-26T17:34:36.090+08:00",
+          "t": 704550.109,
+          "DO": "Y00",
+          "value": 0,
+          "after_stop_seconds": 58.60900000005495
+        },
+        {
+          "at": "2026-11-26T17:35:08.463+08:00",
+          "t": 704582.484,
+          "DO": "Y01",
+          "value": 0,
+          "after_stop_seconds": 90.98400000005495
+        },
+        {
+          "at": "2026-11-26T17:35:22.433+08:00",
+          "t": 704596.453,
+          "DO": "Y03",
+          "value": 0,
+          "after_stop_seconds": 104.95299999997951
+        }
+      ],
+      "compressor_stop_gap_s": 32.375,
+      "last_comp_to_fan_off_s": 13.968999999924563,
+      "fourway_always_off": true,
+      "nonzero_protection_samples": 0
+    },
+    "4": {
+      "GPIO_edges": [
+        {
+          "at": "2026-11-26T17:33:11.902+08:00",
+          "t": 704465.921,
+          "DO": "Y01",
+          "value": 1,
+          "after_stop_seconds": -25.57900000002701
+        },
+        {
+          "at": "2026-11-26T17:35:43.233+08:00",
+          "t": 704617.265,
+          "DO": "Y00",
+          "value": 0,
+          "after_stop_seconds": 125.76500000001397
+        },
+        {
+          "at": "2026-11-26T17:36:16.839+08:00",
+          "t": 704650.859,
+          "DO": "Y01",
+          "value": 0,
+          "after_stop_seconds": 159.35900000005495
+        },
+        {
+          "at": "2026-11-26T17:36:31.510+08:00",
+          "t": 704665.531,
+          "DO": "Y03",
+          "value": 0,
+          "after_stop_seconds": 174.03099999995902
+        }
+      ],
+      "compressor_stop_gap_s": 33.59400000004098,
+      "last_comp_to_fan_off_s": 14.671999999904074,
+      "fourway_always_off": true,
+      "nonzero_protection_samples": 0
+    }
+  },
+  "indoor_events": [
+    {
+      "at": "2026-11-26T17:33:37.538+08:00",
+      "t": 704491.562,
+      "step": 3,
+      "supplyAO": 1000,
+      "returnAO": 1000
+    },
+    {
+      "at": "2026-11-26T17:37:09.319+08:00",
+      "t": 704703.343,
+      "step": 4,
+      "supplyAO": 0,
+      "returnAO": 1000
+    },
+    {
+      "at": "2026-11-26T17:37:39.242+08:00",
+      "t": 704733.265,
+      "step": 4,
+      "supplyAO": 0,
+      "returnAO": 0
+    }
+  ]
+}

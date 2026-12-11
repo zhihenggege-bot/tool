@@ -1,0 +1,21 @@
+{
+  "hardware_access": false,
+  "image": ".codex-tmp\\pid_deadband_v1087_20261202\\PRODUCTION\\PSC330_V10.87_PRODUCTION.axf",
+  "case": {
+    "N_after": 997,
+    "total_compressors": 4,
+    "positive_delta_target": 4,
+    "negative_delta_target": 3
+  },
+  "formula": {
+    "error10_current": 66,
+    "error10_previous": 70,
+    "kp": 5,
+    "BX": 1,
+    "T": 5,
+    "Ti": 100,
+    "Td": 0,
+    "delta_per_mille": -3.5
+  },
+  "note": "Captured record10:22:50 already follows the actual shutdown; it proves the same reduction rule recurring, not the uncaptured earlier edge."
+}

@@ -1,0 +1,104 @@
+{
+  "at": "2026-12-02T10:50:51.018+08:00",
+  "read_only": true,
+  "boards": [
+    {
+      "label": "330",
+      "minimum_stop_run42_43": [
+        120,
+        180
+      ],
+      "profile1299": [
+        0
+      ],
+      "unit": 0,
+      "CompMinStopCount": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "CompMinRunCount": [
+        0,
+        0,
+        1426,
+        559,
+        3380,
+        3441,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stop_floor": 120
+    },
+    {
+      "label": "316_WJ1",
+      "minimum_stop_run42_43": [
+        120,
+        180
+      ],
+      "profile1299": [
+        0
+      ],
+      "unit": 2,
+      "CompStopTime": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "CompRunTime": [
+        3379,
+        3440,
+        0,
+        0,
+        0
+      ],
+      "stop_floor": 120
+    },
+    {
+      "label": "316_WJ2",
+      "minimum_stop_run42_43": [
+        120,
+        180
+      ],
+      "profile1299": [
+        0
+      ],
+      "unit": 1,
+      "CompStopTime": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "CompRunTime": [
+        1427,
+        561,
+        0,
+        0,
+        0
+      ],
+      "stop_floor": 120
+    }
+  ],
+  "conclusion": "All three boards production timing, minimum stop120s, minimum run180s. User deferred PID hysteresis and unload confirmation; no firmware or parameter writes in this check.",
+  "captured_recovery_evidence": {
+    "unit": 1,
+    "compressor": 2,
+    "request_reissued": "2026-12-02T10:23:51.145+08:00",
+    "indoor_observed_stop_seconds_at_request": 120,
+    "GPIO_restart": "2026-12-02T10:24:09.057+08:00",
+    "additional_preparation_seconds": 17.912,
+    "original_GPIO_stop_edge_captured": false
+  }
+}

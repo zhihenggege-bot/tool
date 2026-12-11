@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "builds": [
+    {
+      "build": ".codex-tmp/pid_zero_v1086_20261201",
+      "changed": [
+        "PSC330RK-V10-内机/User/UserHead/User.h",
+        "PSC330RK-V10-内机/User/UserSrc/CompAction.c",
+        "PSC330RK-V10-内机/User/UserSrc/NergryAdjust.c"
+      ]
+    },
+    {
+      "build": ".codex-tmp/pid_deadband_v1087_20261202",
+      "changed": [
+        "PSC330RK-V10-内机/User/UserHead/User.h",
+        "PSC330RK-V10-内机/User/UserSrc/CompAction.c",
+        "PSC330RK-V10-内机/User/UserSrc/NergryAdjust.c"
+      ]
+    }
+  ],
+  "current_inventory_matches": true
+}

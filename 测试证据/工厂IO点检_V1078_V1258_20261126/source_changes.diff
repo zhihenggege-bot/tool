@@ -1,0 +1,195 @@
+--- PSC316RK-V12-外机/WELLTHINKER/User/UserAction.c before
++++ PSC316RK-V12-外机/WELLTHINKER/User/UserAction.c after
+@@ -2031,28 +2031,68 @@
+ 	if(Fan1Y03 == 0)	DA0ValueDisp = 0;
+ 	}
+ 
++/* Factory cabinet inspection ONLY: all power loads must be disconnected.
++   The master grants a stopped-unit session; no process fault is bypassed
++   outside that explicit session. Repeated frames refresh the link lease,
++   never the 300s session. Loss/expiry needs an explicit gate0 before rearm. */
++static unsigned char FactoryIOActive=0, FactoryIOBlocked=0;
++static uint64_t FactoryIOStartedAt=0, FactoryIOFrameAt=0;
++
++static void OutdoorFactoryIOClear(void)
++{
++    unsigned int i;
++    HandDebug=0;
++    for(i=0;i<8;i++){Parameter[HandD+2+i]=0;output[i]=0;}
++    DA0value=0; DA1value=0;
++    DA0ValueDisp=0; DA1ValueDisp=0;
++    FactoryIOActive=0;
++}
++
++void OutdoorFactoryIOFrameWritten(unsigned short addr,unsigned short count)
++{
++    unsigned long end=(unsigned long)addr+count;
++    if(addr>=HandD+10 || end<=HandD)return;
++    if(addr<=HandD && end>HandD)
++    {
++        if(HandDebug!=1)
++        {
++            if(FactoryIOActive || FactoryIOBlocked)OutdoorFactoryIOClear();
++            FactoryIOBlocked=0;
++            return;
++        }
++        if(!FactoryIOActive)
++        {
++            if(FactoryIOBlocked || Comp[0] || Comp[1] || Y00 || Y01)
++            {
++                FactoryIOBlocked=1;OutdoorFactoryIOClear();return;
++            }
++            FactoryIOActive=1;FactoryIOStartedAt=Systick_1ms;
++        }
++    }
++    if(FactoryIOActive)FactoryIOFrameAt=Systick_1ms;
++}
++
+ void HandDebugY02Ctrl(void)
+ {
+-	
+-	if(HandDebug==1)
+-	{
+-		if(HandDebugY00){Comp1Y05 = 1;}
+-		else	{Comp1Y05 = 0;	}		
+-		if(HandDebugY01){Comp2Y06 = 1;}
+-		else	{Comp2Y06 = 0;	}
+-		if(HandDebugY02){Fan1Y03 = 1;}
+-		else	{Fan1Y03 = 0;	}
+-		if(HandDebugY03){Fan3Y07 = 1;}
+-		else	{Fan3Y07 = 0;	}
+-		if(HandDebugY04){Four1Y02 = 1;}
+-		else	{Four1Y02 = 0;	}
+-		if(HandDebugY05){Four2Y03 = 1;}
+-		else	{Four2Y03 = 0;	}
+-		if(HandDebugY06){Under1Y13 = 1;}
+-		else	{Under1Y13 = 0;	}
+-		if(HandDebugY07){Fan2HighY04 = 1;}
+-		else	{Fan2HighY04 = 0;	}
+-	}
++    unsigned int i;
++    if(HandDebug!=1)
++    {
++        if(FactoryIOActive)OutdoorFactoryIOClear();
++        return;
++    }
++    if(!FactoryIOActive || Systick_1ms-FactoryIOStartedAt>=300000U ||
++       Systick_1ms-FactoryIOFrameAt>=10000U)
++    {
++        FactoryIOBlocked=1;OutdoorFactoryIOClear();return;
++    }
++    for(i=0;i<8;i++)output[i]=(Parameter[HandD+2+i]==1) ? 1 : 0;
++    /* No analog drive or automatic fan-speed command is granted by DO test. */
++    DA0value=0; DA1value=0;
++    DA0ValueDisp=0; DA1ValueDisp=0;
++    /* Preserve electrical low/high contactor exclusion. High wins. All
++       other physical relays remain individually inspectable, even unused. */
++    if(OutdoorFanTypeSet==0 && Y07)Y02=0;
++    if(OutdoorFanTypeSet==3 && Y07)Y03=0;
+ }
+ 
+ //**************************************************************************
+@@ -2367,6 +2407,14 @@
+ 	unsigned char Fan2On=0;
+ 	unsigned char FanReady=0;
+ 
++    /* V12.58: explicit factory DO session owns final outputs only. */
++    if(HandDebug==1)
++    {
++        OutdoorFourWayHoldReset();
++        HandDebugY02Ctrl();
++        return;
++    }
++
+ 	if(OutdoorDisableSet
+ 		|| !OutdoorFanConfigurationValid()
+ 		|| !OutdoorPressureConfigurationValid())
+--- PSC316RK-V12-外机/WELLTHINKER/User/User.h before
++++ PSC316RK-V12-外机/WELLTHINKER/User/User.h after
+@@ -33,10 +33,10 @@
+ #define PSC316_VERSION_MODEL 316
+ #define PSC316_VERSION_MAJOR 12
+ #define PSC316_BUS_BAUD               19200
+-#define PSC316_VERSION_MINOR 57
++#define PSC316_VERSION_MINOR 58
+ #define PSC316_VERSION_YEAR 2026
+ #define PSC316_VERSION_MONTH 11
+-#define PSC316_VERSION_DAY 25
++#define PSC316_VERSION_DAY 26
+ #define  ParameterSaveSize	   500       //锟斤拷锟斤拷锟睫改ｏ拷锟斤拷锟斤拷删锟斤拷锟斤拷锟斤拷锟�500锟斤拷锟斤拷锟界保锟斤拷锟斤拷锟斤拷锟阶拷獠灰拷锟斤拷锟斤拷薷锟�
+ #define  ModuleNumMaxSet       8 		 //系统锟缴斤拷锟斤拷锟斤拷锟侥ｏ拷锟斤拷锟�		
+ 
+@@ -994,6 +994,7 @@
+ void IoOutAction(void);
+ void OutdoorUnitAction(void);
+ void OutdoorProtectOutputLimit(void);
++void OutdoorFactoryIOFrameWritten(unsigned short addr,unsigned short count);
+ extern unsigned char AmbientLockout;
+ extern unsigned char AmbientWaitActive;
+ extern unsigned char OutdoorFanStage;
+--- PSC316RK-V12-外机/WELLTHINKER/modbus/modbus.c before
++++ PSC316RK-V12-外机/WELLTHINKER/modbus/modbus.c after
+@@ -112,6 +112,7 @@
+     {
+         a=addr+i;
+         v=b[1]==6 ? (signed short)((b[4]<<8)|b[5]) : (signed short)((b[7+2*i]<<8)|b[8+2*i]);
++        if(a>=1300 && a<=1309 && v!=0 && v!=1)return 0;
+         if(a==1412 && (v<0 || v>3))return 0;
+         if(a==1413 && v!=27153)return 0;
+         if(a==1297)
+@@ -132,6 +133,7 @@
+ static void SyncRS485AddrAfterWrite(unsigned short Addr, unsigned short Num)
+ {
+ 	OutdoorCompPrepareFrameWritten(Addr,Num);
++	OutdoorFactoryIOFrameWritten(Addr,Num);
+ 	if((Addr <= (RS485_ADDR_BASE+3)) && ((Addr+Num) > RS485_ADDR_BASE))
+ 	{
+ 		SyncRS485AddressParamsFromPublic();
+--- PSC330RK-V10-内机/User/UserSrc/UserAction.c before
++++ PSC330RK-V10-内机/User/UserSrc/UserAction.c after
+@@ -2667,7 +2667,9 @@
+ 		for(i=0;i<8;i++)Parameter[Manual+1+2*i] = 0;
+ 	}
+ 	
+-	if((HandDebug==1)&&(SysStep==0)&&(SysErrStatus==0)&&(SystemComunicateErr==0)&&(COMP1ComunicateErr==0)&&(COMP2ComunicateErr==0)&&(COMP3ComunicateErr==0)&&(COMP4ComunicateErr==0))
++	/* Factory cabinet DO inspection: faults remain reported but are not
++	   process interlocks here. Power loads MUST be disconnected. */
++	if((HandDebug==1)&&(SysStep==0))
+ 	{
+ 		handCount += uc1s;
+ 		if(handCount >= 300)
+@@ -2687,6 +2689,7 @@
+ 	else
+ 	{
+ 		handCount = 0;
++		HandDebug = 0;
+ 		IndoorClearHandDebugOutputs();
+ 	}
+ }
+--- PSC330RK-V10-内机/User/UserSrc/user.c before
++++ PSC330RK-V10-内机/User/UserSrc/user.c after
+@@ -604,8 +604,8 @@
+ 	IndoorEnforceConfiguredOutputDisable();
+ DispAction();		  //閿熸枻鎷烽敓绲嶦LL500閿熸枻鎷风ず閿熸枻鎷烽敓鏂ゆ嫹
+ 	IoOutAction();		  //閿熸枻鎷烽敓鏂ゆ嫹閿熸枻鎷烽敓?
++	IndoorEnforceConfiguredOutputDisable();
+ 	HandDebugY02Ctrl(); //閿熻璁规嫹妯″紡
+-	IndoorEnforceConfiguredOutputDisable();
+ 	IndoorSyncFinalAOStatus();
+ 	
+ }
+--- PSC330RK-V10-内机/User/UserHead/User.h before
++++ PSC330RK-V10-内机/User/UserHead/User.h after
+@@ -1660,10 +1660,10 @@
+ #define PSC330_VERSION_MODEL        330
+ #define PSC330_VERSION_MAJOR        10
+ #define PSC316_BUS_BAUD               19200
+-#define PSC330_VERSION_MINOR        77
++#define PSC330_VERSION_MINOR        78
+ #define PSC330_VERSION_YEAR         2026
+ #define PSC330_VERSION_MONTH        11
+-#define PSC330_VERSION_DAY          25
++#define PSC330_VERSION_DAY          26
+ #define PSC316_HMI_DIAG_OFFSET   42
+ #define PSC316_HMI_UNIT_NUM      4
+ 

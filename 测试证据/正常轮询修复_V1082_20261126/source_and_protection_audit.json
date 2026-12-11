@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "scope": "actualARM production timing boundary tests, with editable timer settings30s; runtime floors still120/180",
+  "profile_marker_1299": 0,
+  "tests": [
+    {
+      "load_at": 119,
+      "allowed": 0
+    },
+    {
+      "load_at": 120,
+      "allowed": 1
+    },
+    {
+      "unload_at": 179,
+      "allowed": 0
+    },
+    {
+      "unload_at": 180,
+      "allowed": 1
+    }
+  ],
+  "artifacts": {
+    "PSC330_V10.82_PRODUCTION.axf": "239218c128762bede2191f9ef042bc0804ee28cb59aab5df1bae7df7ad1a060a",
+    "PSC330_V10.82_PRODUCTION.hex": "7a99a5aff50d60a61e21b0e724904193f4b70faf73fd5f5c47f47897d47536f5",
+    "PSC316_V12.58_PRODUCTION.hex": "49b3f4770929a6fe54e8f74d5c665b64e2800bf3cf9e8ec9015d78e41dd665d7",
+    "PSC316_V12.58_PRODUCTION.axf": "491a5f1c5d9e23a0505d5d4b0127038777dad0cfcfac9926e53a0c8468edee72"
+  },
+  "changed_sources": [
+    "PSC330RK-V10-\u5185\u673a/User/UserHead/User.h",
+    "PSC330RK-V10-\u5185\u673a/User/UserSrc/modulecontrol.c"
+  ],
+  "unchanged_outdoor_hex": true
+}

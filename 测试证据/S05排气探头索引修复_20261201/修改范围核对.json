@@ -1,0 +1,16 @@
+{
+  "scope": "S05 only",
+  "review_baseline_files": 91,
+  "full_manifest_files": 90,
+  "changed_sources": {
+    "PSC316RK-V12-外机/WELLTHINKER/User/ErrorCheck.c": {
+      "before": "117fd8199e42a90b336db4f61c219013ca9e76e31c608514237d7a72f89193b7",
+      "after": "8a061680459ef4cc60bb0f36205ebb618abf1a63779af47c0617cd2af4281fbf"
+    }
+  },
+  "only_two_index_edits": true,
+  "embedded_version_unchanged": true,
+  "flashed": false,
+  "hardware_access": false,
+  "other_safety_findings_unchanged": true
+}

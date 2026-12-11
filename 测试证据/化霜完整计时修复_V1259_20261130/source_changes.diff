@@ -1,0 +1,221 @@
+--- PSC316RK-V12-外机/WELLTHINKER/User/User.h V12.58
++++ PSC316RK-V12-外机/WELLTHINKER/User/User.h V12.59
+@@ -33,10 +33,10 @@
+ #define PSC316_VERSION_MODEL 316
+ #define PSC316_VERSION_MAJOR 12
+ #define PSC316_BUS_BAUD               19200
+-#define PSC316_VERSION_MINOR 58
++#define PSC316_VERSION_MINOR 59
+ #define PSC316_VERSION_YEAR 2026
+ #define PSC316_VERSION_MONTH 11
+-#define PSC316_VERSION_DAY 26
++#define PSC316_VERSION_DAY 30
+ #define  ParameterSaveSize	   500       //锟斤拷锟斤拷锟睫改ｏ拷锟斤拷锟斤拷删锟斤拷锟斤拷锟斤拷锟�500锟斤拷锟斤拷锟界保锟斤拷锟斤拷锟斤拷锟阶拷獠灰拷锟斤拷锟斤拷薷锟�
+ #define  ModuleNumMaxSet       8 		 //系统锟缴斤拷锟斤拷锟斤拷锟侥ｏ拷锟斤拷锟�		
+ 
+--- PSC316RK-V12-外机/WELLTHINKER/User/DefAction.c V12.58
++++ PSC316RK-V12-外机/WELLTHINKER/User/DefAction.c V12.59
+@@ -32,6 +32,14 @@
+ static unsigned char PSC316DefrostStarted[2]={0,0};
+ static unsigned int PSC316DefrostRunTime[2]={0,0};
+ static unsigned int PSC316DefrostFirstStartAt=0xffff;
++/* V12.59: complete elapsed milliseconds, independent of global uc1s phase.
++   Accumulate only each participant's observed physical compressor output ON.
++   A paused/stopped output cannot consume its defrost duration. */
++static uint64_t PSC316DefrostActiveTick=0;
++static uint64_t PSC316DefrostFirstStartTick=0;
++static uint64_t PSC316DefrostRunTick[2]={0,0};
++static uint32_t PSC316DefrostRunMs[2]={0,0};
++static unsigned char PSC316DefrostRunTiming[2]={0,0};
+ static unsigned char PSC316DefrostTimedMode=0;
+ /* A cancelled cycle requires the old indoor permit to be withdrawn. */
+ static unsigned char PSC316DefrostRearmRequired=0;
+@@ -189,6 +197,9 @@
+ {
+ 	static unsigned int NormalEnvLowCount=0;
+ 	static unsigned int FinLowCount[5]={0};
++    /* Full condition holds; first global second pulse is not a full second. */
++    static uint64_t NormalEnvLowTick=0,FinLowTick[2]={0,0};
++    static unsigned char NormalEnvLowTiming=0,FinLowTiming[2]={0,0};
+ 	unsigned int i=0;
+ 	unsigned int GapNeed=0;
+ 	unsigned char AnyCompRun=0;
+@@ -205,16 +216,17 @@
+ 	/* Only NORMAL defrost has the fixed 10 C / 60 s ambient hold. */
+ 	if(UrgencyStop || PSC316DefrostRearmRequired)
+ 	{
+-		NormalEnvLowCount=0;
+-		for(i=0;i<2;i++) FinLowCount[i]=0;
++        NormalEnvLowCount=0;NormalEnvLowTiming=0;
++        for(i=0;i<2;i++){FinLowCount[i]=0;FinLowTiming[i]=0;}
+ 		return;
+ 	}
+ 	if((UserWorkModeSet==1) && !UnitTimedDefrostMode && (EnviTempAI0Disp < 100))
+ 	{
+-		NormalEnvLowCount += uc1s;
+-		if(NormalEnvLowCount >= 60) NormalEnvLowCount = 60;
+-	}
+-	else NormalEnvLowCount = 0;
++        if(!NormalEnvLowTiming){NormalEnvLowTick=Systick_1ms;NormalEnvLowTiming=1;}
++        if(Systick_1ms-NormalEnvLowTick>=60000U)NormalEnvLowCount=60;
++        else NormalEnvLowCount=(unsigned int)((Systick_1ms-NormalEnvLowTick)/1000U);
++    }
++    else {NormalEnvLowCount=0;NormalEnvLowTiming=0;}
+ 
+ 	for(i=0;i<2;i++)
+ 	{
+@@ -222,10 +234,11 @@
+ 		TimerDefrostMode[i] = UnitTimedDefrostMode;
+ 		if(FinTemp[i] < DefrostFinTempStartSet)
+ 		{
+-			FinLowCount[i] += uc1s;
+-			if(FinLowCount[i] >= 30) FinLowCount[i] = 30;
+-		}
+-		else FinLowCount[i] = 0;
++            if(!FinLowTiming[i]){FinLowTick[i]=Systick_1ms;FinLowTiming[i]=1;}
++            if(Systick_1ms-FinLowTick[i]>=30000U)FinLowCount[i]=30;
++            else FinLowCount[i]=(unsigned int)((Systick_1ms-FinLowTick[i])/1000U);
++        }
++        else {FinLowCount[i]=0;FinLowTiming[i]=0;}
+ 
+ 		GapNeed = PSC316DefrostGapNeed();
+ 		if(TimerDefrostMode[i]) GapNeed = DefrostEnvIntervalSet*60;
+@@ -893,7 +906,7 @@
+ 		PSC316DefrostStateTime=0;
+ 		PSC316DefrostRecoveryTiming=0;
+ 		PSC316DefrostTimedMode=0;
+-		PSC316DefrostFirstStartAt=0xffff;
++		PSC316DefrostFirstStartAt=0xffff;PSC316DefrostFirstStartTick=0;
+ 		for(i=0;i<2;i++)
+ 		{
+ 			UnitWriteStatus[BoardAddressSet].DefrostSignal[i]=0;
+@@ -904,6 +917,7 @@
+ 			PSC316DefrostEnded[i]=0;
+ 			PSC316DefrostStarted[i]=0;
+ 			PSC316DefrostRunTime[i]=0;
++            PSC316DefrostRunTick[i]=0;PSC316DefrostRunMs[i]=0;PSC316DefrostRunTiming[i]=0;
+ 		}
+ 		return;
+ 	}
+@@ -921,15 +935,17 @@
+ 			return;
+ 		}
+ 		PSC316DefrostState=1;
++        PSC316DefrostActiveTick=Systick_1ms;
+ 		PSC316DefrostStateTime=0;
+ 		PSC316DefrostRecoveryTiming=0;
+ 		PSC316DefrostTimedMode=(((DefComp0[0]!=0)&&TimerDefrostMode[0])
+ 			||((DefComp0[1]!=0)&&TimerDefrostMode[1])) ? 1 : 0;
+-		PSC316DefrostFirstStartAt=0xffff;
++		PSC316DefrostFirstStartAt=0xffff;PSC316DefrostFirstStartTick=0;
+ 		for(i=0;i<2;i++)
+ 		{
+ 			PSC316DefrostEnded[i]=PSC316DefrostEligible[i] ? 0 : 1;
+ 			PSC316DefrostRunTime[i]=0;
++            PSC316DefrostRunTick[i]=0;PSC316DefrostRunMs[i]=0;PSC316DefrostRunTiming[i]=0;
+ 			ActualRun[i]=(i==0) ? (Comp1Y05 ? 1 : 0) : (Comp2Y06 ? 1 : 0);
+ 			PSC316DefrostStarted[i]=(PSC316DefrostEligible[i] && ActualRun[i]) ? 1 : 0;
+ 			if(PSC316DefrostEligible[i])
+@@ -937,7 +953,13 @@
+ 				SysHaveDef[i]=1;
+ 				UnitWriteStatus[BoardAddressSet].DefrostSignal[i]=1;
+ 				UnitReadStatus[BoardAddressSet].CompWorkMode[i]=2;
+-				if(PSC316DefrostStarted[i]) PSC316DefrostFirstStartAt=0;
++				if(PSC316DefrostStarted[i])
++                {
++                    PSC316DefrostFirstStartAt=0;
++                    PSC316DefrostFirstStartTick=Systick_1ms;
++                    PSC316DefrostRunTick[i]=Systick_1ms;
++                    PSC316DefrostRunTiming[i]=1;
++                }
+ 			}
+ 			else
+ 			{
+@@ -951,7 +973,7 @@
+ 
+ 	if(PSC316DefrostState==1)
+ 	{
+-		PSC316DefrostStateTime+=uc1s;
++		PSC316DefrostStateTime=(unsigned int)((Systick_1ms-PSC316DefrostActiveTick)/1000U);
+ 		if(PSC316DefrostStateTime>20000) PSC316DefrostStateTime=20000;
+ 		if(PSC316DefrostTimedMode) MaxDefrostTime=PSC316TimedDefrostSeconds();
+ 		else MaxDefrostTime=(EnviTempAI0Disp>0) ? (DefrostTimeAbove0Set*60) : (DefrostTimeBelow0Set*60);
+@@ -975,15 +997,26 @@
+ 				SysHaveDef[i]=1;
+ 				UnitWriteStatus[BoardAddressSet].DefrostSignal[i]=1;
+ 				UnitReadStatus[BoardAddressSet].CompWorkMode[i]=2;
+-				if(ActualRun[i])
+-				{
+-					PSC316DefrostStarted[i]=1;
+-					PSC316DefrostRunTime[i]+=uc1s;
+-					if(PSC316DefrostRunTime[i]>20000) PSC316DefrostRunTime[i]=20000;
+-					AnyStarted=1;
+-					if(PSC316DefrostFirstStartAt==0xffff)
+-						PSC316DefrostFirstStartAt=PSC316DefrostStateTime;
+-				}
++                if(ActualRun[i] && !PSC316DefrostEnded[i])
++                {
++                    PSC316DefrostStarted[i]=1;
++                    if(PSC316DefrostRunTiming[i])
++                    {
++                        uint64_t delta=Systick_1ms-PSC316DefrostRunTick[i];
++                        if(delta > 20000000U-PSC316DefrostRunMs[i])PSC316DefrostRunMs[i]=20000000U;
++                        else PSC316DefrostRunMs[i]+=(uint32_t)delta;
++                    }
++                    PSC316DefrostRunTick[i]=Systick_1ms;
++                    PSC316DefrostRunTiming[i]=1;
++                    PSC316DefrostRunTime[i]=PSC316DefrostRunMs[i]/1000U;
++                    AnyStarted=1;
++                    if(PSC316DefrostFirstStartAt==0xffff)
++                    {
++                        PSC316DefrostFirstStartAt=PSC316DefrostStateTime;
++                        PSC316DefrostFirstStartTick=Systick_1ms;
++                    }
++                }
++                else PSC316DefrostRunTiming[i]=0;
+ 			}
+ 			else
+ 			{
+@@ -1001,7 +1034,7 @@
+ 				if((!AnyStarted && !StartIssued)
+ 					||(AnyStarted && !StartIssued
+ 					&& (PSC316DefrostFirstStartAt!=0xffff)
+-					&& (PSC316DefrostStateTime>=PSC316DefrostFirstStartAt+30)))
++					&& (Systick_1ms-PSC316DefrostFirstStartTick>=30000U)))
+ 				{
+ 					Comp[i]=1;
+ 					StartIssued=1;
+@@ -1098,7 +1131,7 @@
+ 			PSC316DefrostStateTime=0;
+ 		PSC316DefrostRecoveryTiming=0;
+ 			PSC316DefrostTimedMode=0;
+-			PSC316DefrostFirstStartAt=0xffff;
++			PSC316DefrostFirstStartAt=0xffff;PSC316DefrostFirstStartTick=0;
+ 			for(i=0;i<2;i++)
+ 			{
+ 				SysHaveDef[i]=0;
+@@ -1109,6 +1142,7 @@
+ 				PSC316DefrostEnded[i]=0;
+ 				PSC316DefrostStarted[i]=0;
+ 				PSC316DefrostRunTime[i]=0;
++            PSC316DefrostRunTick[i]=0;PSC316DefrostRunMs[i]=0;PSC316DefrostRunTiming[i]=0;
+ 				DefComp0[i]=0;
+ 				DefGapCount[i]=0;
+ 			}
+@@ -1241,7 +1275,7 @@
+ 		PSC316DefrostStateTime=0;
+ 		PSC316DefrostRecoveryTiming=0;
+ 		PSC316DefrostTimedMode=0;
+-		PSC316DefrostFirstStartAt=0xffff;
++		PSC316DefrostFirstStartAt=0xffff;PSC316DefrostFirstStartTick=0;
+ 		for(i=0;i<2;i++)
+ 		{
+ 			Comp[i]=0; Fan[i]=0; Four[i]=0;
+@@ -1254,6 +1288,7 @@
+ 			PSC316DefrostEnded[i]=0;
+ 			PSC316DefrostStarted[i]=0;
+ 			PSC316DefrostRunTime[i]=0;
++            PSC316DefrostRunTick[i]=0;PSC316DefrostRunMs[i]=0;PSC316DefrostRunTiming[i]=0;
+ 			TimerDefrostMode[i]=0;
+ 			HandDefFlag[i]=0; HandEndDefFlag[i]=0;
+ 			DefRunCount[i]=0; DefStopCount[i]=0;

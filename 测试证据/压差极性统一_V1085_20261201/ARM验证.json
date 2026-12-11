@@ -1,0 +1,1471 @@
+{
+  "scope": "Execute production ARM pressure/DI paths in isolated RAM; no board access.",
+  "image": ".codex-tmp\\pressure_polarity_v1085_20261201\\PRODUCTION\\PSC330_V10.85_PRODUCTION.axf",
+  "checks": [
+    {
+      "name": "DI polarity matches X13",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "polarity": 0,
+      "raw": 0,
+      "channel": "13"
+    },
+    {
+      "name": "filtered DI is triggered input",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "polarity": 0,
+      "raw": 0,
+      "channel": "13"
+    },
+    {
+      "name": "DI polarity matches X13",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "polarity": 0,
+      "raw": 0,
+      "channel": "14"
+    },
+    {
+      "name": "filtered DI is triggered input",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "polarity": 0,
+      "raw": 0,
+      "channel": "14"
+    },
+    {
+      "name": "DI polarity matches X13",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "polarity": 0,
+      "raw": 0,
+      "channel": "15"
+    },
+    {
+      "name": "filtered DI is triggered input",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "polarity": 0,
+      "raw": 0,
+      "channel": "15"
+    },
+    {
+      "name": "X14 diagnostic input",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "polarity": 0,
+      "raw": 0
+    },
+    {
+      "name": "X15 diagnostic input",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "polarity": 0,
+      "raw": 0
+    },
+    {
+      "name": "DI polarity matches X13",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "polarity": 0,
+      "raw": 1,
+      "channel": "13"
+    },
+    {
+      "name": "filtered DI is triggered input",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "polarity": 0,
+      "raw": 1,
+      "channel": "13"
+    },
+    {
+      "name": "DI polarity matches X13",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "polarity": 0,
+      "raw": 1,
+      "channel": "14"
+    },
+    {
+      "name": "filtered DI is triggered input",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "polarity": 0,
+      "raw": 1,
+      "channel": "14"
+    },
+    {
+      "name": "DI polarity matches X13",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "polarity": 0,
+      "raw": 1,
+      "channel": "15"
+    },
+    {
+      "name": "filtered DI is triggered input",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "polarity": 0,
+      "raw": 1,
+      "channel": "15"
+    },
+    {
+      "name": "X14 diagnostic input",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "polarity": 0,
+      "raw": 1
+    },
+    {
+      "name": "X15 diagnostic input",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "polarity": 0,
+      "raw": 1
+    },
+    {
+      "name": "DI polarity matches X13",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "polarity": 1,
+      "raw": 0,
+      "channel": "13"
+    },
+    {
+      "name": "filtered DI is triggered input",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "polarity": 1,
+      "raw": 0,
+      "channel": "13"
+    },
+    {
+      "name": "DI polarity matches X13",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "polarity": 1,
+      "raw": 0,
+      "channel": "14"
+    },
+    {
+      "name": "filtered DI is triggered input",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "polarity": 1,
+      "raw": 0,
+      "channel": "14"
+    },
+    {
+      "name": "DI polarity matches X13",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "polarity": 1,
+      "raw": 0,
+      "channel": "15"
+    },
+    {
+      "name": "filtered DI is triggered input",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "polarity": 1,
+      "raw": 0,
+      "channel": "15"
+    },
+    {
+      "name": "X14 diagnostic input",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "polarity": 1,
+      "raw": 0
+    },
+    {
+      "name": "X15 diagnostic input",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "polarity": 1,
+      "raw": 0
+    },
+    {
+      "name": "DI polarity matches X13",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "polarity": 1,
+      "raw": 1,
+      "channel": "13"
+    },
+    {
+      "name": "filtered DI is triggered input",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "polarity": 1,
+      "raw": 1,
+      "channel": "13"
+    },
+    {
+      "name": "DI polarity matches X13",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "polarity": 1,
+      "raw": 1,
+      "channel": "14"
+    },
+    {
+      "name": "filtered DI is triggered input",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "polarity": 1,
+      "raw": 1,
+      "channel": "14"
+    },
+    {
+      "name": "DI polarity matches X13",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "polarity": 1,
+      "raw": 1,
+      "channel": "15"
+    },
+    {
+      "name": "filtered DI is triggered input",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "polarity": 1,
+      "raw": 1,
+      "channel": "15"
+    },
+    {
+      "name": "X14 diagnostic input",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "polarity": 1,
+      "raw": 1
+    },
+    {
+      "name": "X15 diagnostic input",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "polarity": 1,
+      "raw": 1
+    },
+    {
+      "name": "normal qualification starts at zero",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 14,
+      "polarity": 0,
+      "mode": 1
+    },
+    {
+      "name": "normal qualification not complete at9999ms",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 14
+    },
+    {
+      "name": "normal qualification complete at10000ms",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 14
+    },
+    {
+      "name": "normal confirmation display",
+      "actual": 10,
+      "expected": 10,
+      "passed": true,
+      "channel": 14
+    },
+    {
+      "name": "bad input before60s does not alarm",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 14
+    },
+    {
+      "name": "fault requires full10s after60s",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 14
+    },
+    {
+      "name": "fault trips at full70s",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 14,
+      "polarity": 0,
+      "mode": 1
+    },
+    {
+      "name": "correct fault code",
+      "actual": 4,
+      "expected": 4,
+      "passed": true,
+      "channel": 14
+    },
+    {
+      "name": "healthy signal without reset stays latched",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 14
+    },
+    {
+      "name": "healthy signal plus reset clears fault",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 14
+    },
+    {
+      "name": "normal qualification starts at zero",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 14,
+      "polarity": 0,
+      "mode": 2
+    },
+    {
+      "name": "normal qualification not complete at9999ms",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 14
+    },
+    {
+      "name": "normal qualification complete at10000ms",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 14
+    },
+    {
+      "name": "normal confirmation display",
+      "actual": 10,
+      "expected": 10,
+      "passed": true,
+      "channel": 14
+    },
+    {
+      "name": "bad input before60s does not alarm",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 14
+    },
+    {
+      "name": "fault requires full10s after60s",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 14
+    },
+    {
+      "name": "fault trips at full70s",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 14,
+      "polarity": 0,
+      "mode": 2
+    },
+    {
+      "name": "correct fault code",
+      "actual": 4,
+      "expected": 4,
+      "passed": true,
+      "channel": 14
+    },
+    {
+      "name": "healthy signal without reset stays latched",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 14
+    },
+    {
+      "name": "healthy signal plus reset clears fault",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 14
+    },
+    {
+      "name": "normal qualification starts at zero",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 15,
+      "polarity": 0,
+      "mode": 1
+    },
+    {
+      "name": "normal qualification not complete at9999ms",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "normal qualification complete at10000ms",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "normal confirmation display",
+      "actual": 10,
+      "expected": 10,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "bad input before60s does not alarm",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "fault requires full10s after60s",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "fault trips at full70s",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 15,
+      "polarity": 0,
+      "mode": 1
+    },
+    {
+      "name": "correct fault code",
+      "actual": 3,
+      "expected": 3,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "healthy signal without reset stays latched",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "healthy signal plus reset clears fault",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "normal qualification starts at zero",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 15,
+      "polarity": 0,
+      "mode": 2
+    },
+    {
+      "name": "normal qualification not complete at9999ms",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "normal qualification complete at10000ms",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "normal confirmation display",
+      "actual": 10,
+      "expected": 10,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "bad input before60s does not alarm",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "fault requires full10s after60s",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "fault trips at full70s",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 15,
+      "polarity": 0,
+      "mode": 2
+    },
+    {
+      "name": "correct fault code",
+      "actual": 3,
+      "expected": 3,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "healthy signal without reset stays latched",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "healthy signal plus reset clears fault",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "normal qualification starts at zero",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 15,
+      "polarity": 0,
+      "mode": 3
+    },
+    {
+      "name": "normal qualification not complete at9999ms",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "normal qualification complete at10000ms",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "normal confirmation display",
+      "actual": 10,
+      "expected": 10,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "bad input before60s does not alarm",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "fault requires full10s after60s",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "fault trips at full70s",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 15,
+      "polarity": 0,
+      "mode": 3
+    },
+    {
+      "name": "correct fault code",
+      "actual": 3,
+      "expected": 3,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "healthy signal without reset stays latched",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "healthy signal plus reset clears fault",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "normal qualification starts at zero",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 14,
+      "polarity": 1,
+      "mode": 1
+    },
+    {
+      "name": "normal qualification not complete at9999ms",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 14
+    },
+    {
+      "name": "normal qualification complete at10000ms",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 14
+    },
+    {
+      "name": "normal confirmation display",
+      "actual": 10,
+      "expected": 10,
+      "passed": true,
+      "channel": 14
+    },
+    {
+      "name": "bad input before60s does not alarm",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 14
+    },
+    {
+      "name": "fault requires full10s after60s",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 14
+    },
+    {
+      "name": "fault trips at full70s",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 14,
+      "polarity": 1,
+      "mode": 1
+    },
+    {
+      "name": "correct fault code",
+      "actual": 4,
+      "expected": 4,
+      "passed": true,
+      "channel": 14
+    },
+    {
+      "name": "healthy signal without reset stays latched",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 14
+    },
+    {
+      "name": "healthy signal plus reset clears fault",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 14
+    },
+    {
+      "name": "normal qualification starts at zero",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 14,
+      "polarity": 1,
+      "mode": 2
+    },
+    {
+      "name": "normal qualification not complete at9999ms",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 14
+    },
+    {
+      "name": "normal qualification complete at10000ms",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 14
+    },
+    {
+      "name": "normal confirmation display",
+      "actual": 10,
+      "expected": 10,
+      "passed": true,
+      "channel": 14
+    },
+    {
+      "name": "bad input before60s does not alarm",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 14
+    },
+    {
+      "name": "fault requires full10s after60s",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 14
+    },
+    {
+      "name": "fault trips at full70s",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 14,
+      "polarity": 1,
+      "mode": 2
+    },
+    {
+      "name": "correct fault code",
+      "actual": 4,
+      "expected": 4,
+      "passed": true,
+      "channel": 14
+    },
+    {
+      "name": "healthy signal without reset stays latched",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 14
+    },
+    {
+      "name": "healthy signal plus reset clears fault",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 14
+    },
+    {
+      "name": "normal qualification starts at zero",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 15,
+      "polarity": 1,
+      "mode": 1
+    },
+    {
+      "name": "normal qualification not complete at9999ms",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "normal qualification complete at10000ms",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "normal confirmation display",
+      "actual": 10,
+      "expected": 10,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "bad input before60s does not alarm",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "fault requires full10s after60s",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "fault trips at full70s",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 15,
+      "polarity": 1,
+      "mode": 1
+    },
+    {
+      "name": "correct fault code",
+      "actual": 3,
+      "expected": 3,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "healthy signal without reset stays latched",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "healthy signal plus reset clears fault",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "normal qualification starts at zero",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 15,
+      "polarity": 1,
+      "mode": 2
+    },
+    {
+      "name": "normal qualification not complete at9999ms",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "normal qualification complete at10000ms",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "normal confirmation display",
+      "actual": 10,
+      "expected": 10,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "bad input before60s does not alarm",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "fault requires full10s after60s",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "fault trips at full70s",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 15,
+      "polarity": 1,
+      "mode": 2
+    },
+    {
+      "name": "correct fault code",
+      "actual": 3,
+      "expected": 3,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "healthy signal without reset stays latched",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "healthy signal plus reset clears fault",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "normal qualification starts at zero",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 15,
+      "polarity": 1,
+      "mode": 3
+    },
+    {
+      "name": "normal qualification not complete at9999ms",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "normal qualification complete at10000ms",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "normal confirmation display",
+      "actual": 10,
+      "expected": 10,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "bad input before60s does not alarm",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "fault requires full10s after60s",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "fault trips at full70s",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 15,
+      "polarity": 1,
+      "mode": 3
+    },
+    {
+      "name": "correct fault code",
+      "actual": 3,
+      "expected": 3,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "healthy signal without reset stays latched",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "healthy signal plus reset clears fault",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "fault removes startup permission",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 14
+    },
+    {
+      "name": "qualification interruption restarts10s",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 14
+    },
+    {
+      "name": "qualification full10s after recovery",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 14
+    },
+    {
+      "name": "9999ms running fault no alarm",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 14
+    },
+    {
+      "name": "healthy interruption clears fault timer",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 14
+    },
+    {
+      "name": "new continuous10s trips",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 14
+    },
+    {
+      "name": "fault removes startup permission",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "qualification interruption restarts10s",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "qualification full10s after recovery",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "9999ms running fault no alarm",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "healthy interruption clears fault timer",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "new continuous10s trips",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "fault removes startup permission",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 14
+    },
+    {
+      "name": "qualification interruption restarts10s",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 14
+    },
+    {
+      "name": "qualification full10s after recovery",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 14
+    },
+    {
+      "name": "9999ms running fault no alarm",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 14
+    },
+    {
+      "name": "healthy interruption clears fault timer",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 14
+    },
+    {
+      "name": "new continuous10s trips",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 14
+    },
+    {
+      "name": "fault removes startup permission",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "qualification interruption restarts10s",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "qualification full10s after recovery",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "9999ms running fault no alarm",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "healthy interruption clears fault timer",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "new continuous10s trips",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "386 channel selection",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "fitted": 0,
+      "channel": 14
+    },
+    {
+      "name": "386 channel selection",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "fitted": 0,
+      "channel": 15
+    },
+    {
+      "name": "386 channel selection",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "fitted": 1,
+      "channel": 14
+    },
+    {
+      "name": "386 channel selection",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "fitted": 1,
+      "channel": 15
+    },
+    {
+      "name": "386 channel selection",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "fitted": 2,
+      "channel": 14
+    },
+    {
+      "name": "386 channel selection",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "fitted": 2,
+      "channel": 15
+    },
+    {
+      "name": "386 channel selection",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "fitted": 3,
+      "channel": 14
+    },
+    {
+      "name": "386 channel selection",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "fitted": 3,
+      "channel": 15
+    },
+    {
+      "name": "absent return fan skips return pressure",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "fitted": 1
+    },
+    {
+      "name": "absent return fan skips return pressure",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "fitted": 3
+    },
+    {
+      "name": "both pressure channels qualify supply first",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "supply ready then return confirmation starts",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "return needs its complete10s",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "both qualify after20s",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "fan output OFF does not detect pressure",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 14
+    },
+    {
+      "name": "stopped unit does not create pressure alarm",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true,
+      "channel": 14
+    },
+    {
+      "name": "fan output OFF does not detect pressure",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "stopped unit does not create pressure alarm",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "pressure fault enters system stop",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 14
+    },
+    {
+      "name": "all outdoor compressor commands withdrawn",
+      "actual": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "channel": 14
+    },
+    {
+      "name": "indoor fans stop",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true,
+      "channel": 14
+    },
+    {
+      "name": "unit stopped",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 14
+    },
+    {
+      "name": "pressure alarm enters aggregate alarm",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 14
+    },
+    {
+      "name": "Y05 software alarm output",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 14
+    },
+    {
+      "name": "pressure fault enters system stop",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "all outdoor compressor commands withdrawn",
+      "actual": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "indoor fans stop",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "unit stopped",
+      "actual": 0,
+      "expected": 0,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "pressure alarm enters aggregate alarm",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 15
+    },
+    {
+      "name": "Y05 software alarm output",
+      "actual": 1,
+      "expected": 1,
+      "passed": true,
+      "channel": 15
+    }
+  ],
+  "passed": true,
+  "hardware_tested": false,
+  "total": 186
+}

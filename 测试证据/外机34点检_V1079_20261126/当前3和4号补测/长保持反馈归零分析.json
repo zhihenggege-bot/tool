@@ -1,0 +1,7424 @@
+{
+  "samples": 2726,
+  "GPIOon_masterIOzero_samples": 338,
+  "communication_fault_samples": 95,
+  "mismatches": [
+    {
+      "at": "2026-11-26T11:26:38.177+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 3.95
+    },
+    {
+      "at": "2026-11-26T11:26:38.287+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.061
+    },
+    {
+      "at": "2026-11-26T11:26:38.397+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.17
+    },
+    {
+      "at": "2026-11-26T11:26:38.505+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.277
+    },
+    {
+      "at": "2026-11-26T11:26:38.612+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.385
+    },
+    {
+      "at": "2026-11-26T11:26:38.720+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.493
+    },
+    {
+      "at": "2026-11-26T11:26:38.828+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.6
+    },
+    {
+      "at": "2026-11-26T11:26:38.935+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.708
+    },
+    {
+      "at": "2026-11-26T11:26:39.042+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.815
+    },
+    {
+      "at": "2026-11-26T11:26:39.149+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.921
+    },
+    {
+      "at": "2026-11-26T11:26:39.256+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.028
+    },
+    {
+      "at": "2026-11-26T11:26:39.363+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.136
+    },
+    {
+      "at": "2026-11-26T11:26:39.471+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.245
+    },
+    {
+      "at": "2026-11-26T11:26:39.581+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.355
+    },
+    {
+      "at": "2026-11-26T11:26:39.691+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.464
+    },
+    {
+      "at": "2026-11-26T11:26:39.798+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.571
+    },
+    {
+      "at": "2026-11-26T11:26:39.907+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.68
+    },
+    {
+      "at": "2026-11-26T11:26:40.017+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 4.765
+    },
+    {
+      "at": "2026-11-26T11:26:40.017+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.791
+    },
+    {
+      "at": "2026-11-26T11:26:40.129+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 4.876
+    },
+    {
+      "at": "2026-11-26T11:26:40.129+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 0.057
+    },
+    {
+      "at": "2026-11-26T11:26:40.235+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 4.983
+    },
+    {
+      "at": "2026-11-26T11:26:55.693+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 3.9
+    },
+    {
+      "at": "2026-11-26T11:26:55.805+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.013
+    },
+    {
+      "at": "2026-11-26T11:26:55.918+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.126
+    },
+    {
+      "at": "2026-11-26T11:26:56.028+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.235
+    },
+    {
+      "at": "2026-11-26T11:26:56.137+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.343
+    },
+    {
+      "at": "2026-11-26T11:26:56.244+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.45
+    },
+    {
+      "at": "2026-11-26T11:26:56.351+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.557
+    },
+    {
+      "at": "2026-11-26T11:26:56.458+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.664
+    },
+    {
+      "at": "2026-11-26T11:26:56.565+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.77
+    },
+    {
+      "at": "2026-11-26T11:26:56.672+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.879
+    },
+    {
+      "at": "2026-11-26T11:26:56.780+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.986
+    },
+    {
+      "at": "2026-11-26T11:26:56.888+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.094
+    },
+    {
+      "at": "2026-11-26T11:26:56.995+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.203
+    },
+    {
+      "at": "2026-11-26T11:26:57.105+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.312
+    },
+    {
+      "at": "2026-11-26T11:26:57.214+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.421
+    },
+    {
+      "at": "2026-11-26T11:26:57.322+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.53
+    },
+    {
+      "at": "2026-11-26T11:26:57.431+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.638
+    },
+    {
+      "at": "2026-11-26T11:26:57.539+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.745
+    },
+    {
+      "at": "2026-11-26T11:26:57.646+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.819
+    },
+    {
+      "at": "2026-11-26T11:26:57.646+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 0.068
+    },
+    {
+      "at": "2026-11-26T11:26:57.758+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 0.017
+    },
+    {
+      "at": "2026-11-26T11:27:13.269+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 3.917
+    },
+    {
+      "at": "2026-11-26T11:27:13.382+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.03
+    },
+    {
+      "at": "2026-11-26T11:27:13.490+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.136
+    },
+    {
+      "at": "2026-11-26T11:27:13.596+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.242
+    },
+    {
+      "at": "2026-11-26T11:27:13.702+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.35
+    },
+    {
+      "at": "2026-11-26T11:27:13.810+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.456
+    },
+    {
+      "at": "2026-11-26T11:27:13.916+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.563
+    },
+    {
+      "at": "2026-11-26T11:27:14.023+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.671
+    },
+    {
+      "at": "2026-11-26T11:27:14.131+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.778
+    },
+    {
+      "at": "2026-11-26T11:27:14.239+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.886
+    },
+    {
+      "at": "2026-11-26T11:27:14.346+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.993
+    },
+    {
+      "at": "2026-11-26T11:27:14.453+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.102
+    },
+    {
+      "at": "2026-11-26T11:27:14.564+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.212
+    },
+    {
+      "at": "2026-11-26T11:27:14.674+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.323
+    },
+    {
+      "at": "2026-11-26T11:27:14.784+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.432
+    },
+    {
+      "at": "2026-11-26T11:27:14.893+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.541
+    },
+    {
+      "at": "2026-11-26T11:27:15.002+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.652
+    },
+    {
+      "at": "2026-11-26T11:27:15.115+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 4.734
+    },
+    {
+      "at": "2026-11-26T11:27:15.115+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": -0.006
+    },
+    {
+      "at": "2026-11-26T11:27:15.227+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.846
+    },
+    {
+      "at": "2026-11-26T11:27:15.339+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 0.051
+    },
+    {
+      "at": "2026-11-26T11:27:30.869+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 3.977
+    },
+    {
+      "at": "2026-11-26T11:27:30.981+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.087
+    },
+    {
+      "at": "2026-11-26T11:27:31.088+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.198
+    },
+    {
+      "at": "2026-11-26T11:27:31.201+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.309
+    },
+    {
+      "at": "2026-11-26T11:27:31.309+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.417
+    },
+    {
+      "at": "2026-11-26T11:27:31.418+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.525
+    },
+    {
+      "at": "2026-11-26T11:27:31.528+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.637
+    },
+    {
+      "at": "2026-11-26T11:27:31.639+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.749
+    },
+    {
+      "at": "2026-11-26T11:27:31.750+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.859
+    },
+    {
+      "at": "2026-11-26T11:27:31.860+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.971
+    },
+    {
+      "at": "2026-11-26T11:27:31.974+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.081
+    },
+    {
+      "at": "2026-11-26T11:27:32.081+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.192
+    },
+    {
+      "at": "2026-11-26T11:27:32.193+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.299
+    },
+    {
+      "at": "2026-11-26T11:27:32.300+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.406
+    },
+    {
+      "at": "2026-11-26T11:27:32.406+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.514
+    },
+    {
+      "at": "2026-11-26T11:27:32.515+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.623
+    },
+    {
+      "at": "2026-11-26T11:27:32.627+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.733
+    },
+    {
+      "at": "2026-11-26T11:27:32.733+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 4.813
+    },
+    {
+      "at": "2026-11-26T11:27:32.733+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.839
+    },
+    {
+      "at": "2026-11-26T11:27:32.842+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 4.922
+    },
+    {
+      "at": "2026-11-26T11:27:32.953+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 0.041
+    },
+    {
+      "at": "2026-11-26T11:27:48.407+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 3.939
+    },
+    {
+      "at": "2026-11-26T11:27:48.519+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 4.051
+    },
+    {
+      "at": "2026-11-26T11:27:48.627+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 4.174
+    },
+    {
+      "at": "2026-11-26T11:27:48.749+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 4.282
+    },
+    {
+      "at": "2026-11-26T11:27:48.857+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 4.389
+    },
+    {
+      "at": "2026-11-26T11:27:48.964+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 4.497
+    },
+    {
+      "at": "2026-11-26T11:27:49.072+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 4.603
+    },
+    {
+      "at": "2026-11-26T11:27:49.180+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 4.712
+    },
+    {
+      "at": "2026-11-26T11:27:49.287+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 4.818
+    },
+    {
+      "at": "2026-11-26T11:27:49.393+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 4.925
+    },
+    {
+      "at": "2026-11-26T11:27:49.500+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 5.031
+    },
+    {
+      "at": "2026-11-26T11:27:49.607+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 5.14
+    },
+    {
+      "at": "2026-11-26T11:27:49.715+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 5.247
+    },
+    {
+      "at": "2026-11-26T11:27:49.823+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 5.356
+    },
+    {
+      "at": "2026-11-26T11:27:49.931+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 5.463
+    },
+    {
+      "at": "2026-11-26T11:27:50.039+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 5.571
+    },
+    {
+      "at": "2026-11-26T11:27:50.146+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 5.678
+    },
+    {
+      "at": "2026-11-26T11:27:50.254+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 5.786
+    },
+    {
+      "at": "2026-11-26T11:27:50.360+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 4.863
+    },
+    {
+      "at": "2026-11-26T11:27:50.360+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 5.892
+    },
+    {
+      "at": "2026-11-26T11:27:50.470+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 4.973
+    },
+    {
+      "at": "2026-11-26T11:27:50.582+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 0.035
+    },
+    {
+      "at": "2026-11-26T11:28:06.131+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.002
+    },
+    {
+      "at": "2026-11-26T11:28:06.247+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.118
+    },
+    {
+      "at": "2026-11-26T11:28:06.359+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.226
+    },
+    {
+      "at": "2026-11-26T11:28:06.465+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.333
+    },
+    {
+      "at": "2026-11-26T11:28:06.571+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.439
+    },
+    {
+      "at": "2026-11-26T11:28:06.678+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.545
+    },
+    {
+      "at": "2026-11-26T11:28:06.785+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.652
+    },
+    {
+      "at": "2026-11-26T11:28:06.891+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.759
+    },
+    {
+      "at": "2026-11-26T11:28:06.998+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.866
+    },
+    {
+      "at": "2026-11-26T11:28:07.105+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.972
+    },
+    {
+      "at": "2026-11-26T11:28:07.211+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.078
+    },
+    {
+      "at": "2026-11-26T11:28:07.317+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.185
+    },
+    {
+      "at": "2026-11-26T11:28:07.425+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.297
+    },
+    {
+      "at": "2026-11-26T11:28:07.536+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.403
+    },
+    {
+      "at": "2026-11-26T11:28:07.641+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.509
+    },
+    {
+      "at": "2026-11-26T11:28:07.747+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.615
+    },
+    {
+      "at": "2026-11-26T11:28:07.854+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.722
+    },
+    {
+      "at": "2026-11-26T11:28:07.962+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 4.805
+    },
+    {
+      "at": "2026-11-26T11:28:07.962+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.829
+    },
+    {
+      "at": "2026-11-26T11:28:08.072+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.914
+    },
+    {
+      "at": "2026-11-26T11:28:08.182+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.025
+    },
+    {
+      "at": "2026-11-26T11:28:08.288+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.131
+    },
+    {
+      "at": "2026-11-26T11:28:08.394+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.237
+    },
+    {
+      "at": "2026-11-26T11:28:08.501+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.344
+    },
+    {
+      "at": "2026-11-26T11:28:08.606+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.449
+    },
+    {
+      "at": "2026-11-26T11:28:08.712+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.554
+    },
+    {
+      "at": "2026-11-26T11:28:08.818+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.661
+    },
+    {
+      "at": "2026-11-26T11:28:08.925+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.768
+    },
+    {
+      "at": "2026-11-26T11:28:09.030+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 0.037
+    },
+    {
+      "at": "2026-11-26T11:28:25.369+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 3.958
+    },
+    {
+      "at": "2026-11-26T11:28:25.481+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.07
+    },
+    {
+      "at": "2026-11-26T11:28:25.587+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.177
+    },
+    {
+      "at": "2026-11-26T11:28:25.696+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.286
+    },
+    {
+      "at": "2026-11-26T11:28:25.804+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.395
+    },
+    {
+      "at": "2026-11-26T11:28:25.914+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.504
+    },
+    {
+      "at": "2026-11-26T11:28:26.022+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.611
+    },
+    {
+      "at": "2026-11-26T11:28:26.130+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.719
+    },
+    {
+      "at": "2026-11-26T11:28:26.237+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.826
+    },
+    {
+      "at": "2026-11-26T11:28:26.346+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.935
+    },
+    {
+      "at": "2026-11-26T11:28:26.454+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.048
+    },
+    {
+      "at": "2026-11-26T11:28:26.570+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.161
+    },
+    {
+      "at": "2026-11-26T11:28:26.680+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.272
+    },
+    {
+      "at": "2026-11-26T11:28:26.792+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.384
+    },
+    {
+      "at": "2026-11-26T11:28:26.904+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.497
+    },
+    {
+      "at": "2026-11-26T11:28:27.016+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.607
+    },
+    {
+      "at": "2026-11-26T11:28:27.126+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.718
+    },
+    {
+      "at": "2026-11-26T11:28:27.237+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 4.792
+    },
+    {
+      "at": "2026-11-26T11:28:27.237+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.827
+    },
+    {
+      "at": "2026-11-26T11:28:42.901+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 3.94
+    },
+    {
+      "at": "2026-11-26T11:28:43.015+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 4.054
+    },
+    {
+      "at": "2026-11-26T11:28:43.122+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 4.161
+    },
+    {
+      "at": "2026-11-26T11:28:43.229+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 4.268
+    },
+    {
+      "at": "2026-11-26T11:28:43.336+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 4.375
+    },
+    {
+      "at": "2026-11-26T11:28:43.442+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 4.481
+    },
+    {
+      "at": "2026-11-26T11:28:43.549+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 4.588
+    },
+    {
+      "at": "2026-11-26T11:28:43.656+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 4.695
+    },
+    {
+      "at": "2026-11-26T11:28:43.763+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 4.802
+    },
+    {
+      "at": "2026-11-26T11:28:43.870+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 4.908
+    },
+    {
+      "at": "2026-11-26T11:28:43.976+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 5.014
+    },
+    {
+      "at": "2026-11-26T11:28:44.082+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 5.121
+    },
+    {
+      "at": "2026-11-26T11:28:44.189+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 5.228
+    },
+    {
+      "at": "2026-11-26T11:28:44.296+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 5.336
+    },
+    {
+      "at": "2026-11-26T11:28:44.404+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 5.443
+    },
+    {
+      "at": "2026-11-26T11:28:44.511+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 5.55
+    },
+    {
+      "at": "2026-11-26T11:28:44.618+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 5.657
+    },
+    {
+      "at": "2026-11-26T11:28:44.724+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 5.763
+    },
+    {
+      "at": "2026-11-26T11:28:44.832+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 4.838
+    },
+    {
+      "at": "2026-11-26T11:28:44.832+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 5.871
+    },
+    {
+      "at": "2026-11-26T11:28:44.946+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.952
+    },
+    {
+      "at": "2026-11-26T11:28:44.946+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 0.077
+    },
+    {
+      "at": "2026-11-26T11:28:45.058+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 0.028
+    },
+    {
+      "at": "2026-11-26T11:29:00.600+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 4.006
+    },
+    {
+      "at": "2026-11-26T11:29:00.713+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 4.119
+    },
+    {
+      "at": "2026-11-26T11:29:00.821+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 4.226
+    },
+    {
+      "at": "2026-11-26T11:29:00.928+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 4.334
+    },
+    {
+      "at": "2026-11-26T11:29:01.035+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 4.441
+    },
+    {
+      "at": "2026-11-26T11:29:01.142+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 4.548
+    },
+    {
+      "at": "2026-11-26T11:29:01.250+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 4.655
+    },
+    {
+      "at": "2026-11-26T11:29:01.356+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 4.762
+    },
+    {
+      "at": "2026-11-26T11:29:01.464+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 4.87
+    },
+    {
+      "at": "2026-11-26T11:29:01.572+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 4.978
+    },
+    {
+      "at": "2026-11-26T11:29:01.681+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 5.087
+    },
+    {
+      "at": "2026-11-26T11:29:01.787+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 5.193
+    },
+    {
+      "at": "2026-11-26T11:29:01.895+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 5.3
+    },
+    {
+      "at": "2026-11-26T11:29:02.001+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 5.407
+    },
+    {
+      "at": "2026-11-26T11:29:02.109+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 5.515
+    },
+    {
+      "at": "2026-11-26T11:29:02.217+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 5.622
+    },
+    {
+      "at": "2026-11-26T11:29:02.323+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 5.729
+    },
+    {
+      "at": "2026-11-26T11:29:02.430+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 5.836
+    },
+    {
+      "at": "2026-11-26T11:29:02.537+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.917
+    },
+    {
+      "at": "2026-11-26T11:29:02.537+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": -0.002
+    },
+    {
+      "at": "2026-11-26T11:29:02.652+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.033
+    },
+    {
+      "at": "2026-11-26T11:29:02.765+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 0.062
+    },
+    {
+      "at": "2026-11-26T11:29:18.205+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 3.907
+    },
+    {
+      "at": "2026-11-26T11:29:18.320+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.022
+    },
+    {
+      "at": "2026-11-26T11:29:18.432+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.134
+    },
+    {
+      "at": "2026-11-26T11:29:18.539+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.242
+    },
+    {
+      "at": "2026-11-26T11:29:18.646+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.35
+    },
+    {
+      "at": "2026-11-26T11:29:18.754+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.456
+    },
+    {
+      "at": "2026-11-26T11:29:18.860+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.564
+    },
+    {
+      "at": "2026-11-26T11:29:18.967+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.67
+    },
+    {
+      "at": "2026-11-26T11:29:19.074+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.777
+    },
+    {
+      "at": "2026-11-26T11:29:19.181+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.884
+    },
+    {
+      "at": "2026-11-26T11:29:19.287+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.99
+    },
+    {
+      "at": "2026-11-26T11:29:19.394+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.096
+    },
+    {
+      "at": "2026-11-26T11:29:19.500+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.203
+    },
+    {
+      "at": "2026-11-26T11:29:19.607+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.309
+    },
+    {
+      "at": "2026-11-26T11:29:19.713+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.416
+    },
+    {
+      "at": "2026-11-26T11:29:19.820+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.523
+    },
+    {
+      "at": "2026-11-26T11:29:19.927+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.632
+    },
+    {
+      "at": "2026-11-26T11:29:20.036+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.74
+    },
+    {
+      "at": "2026-11-26T11:29:20.146+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 4.832
+    },
+    {
+      "at": "2026-11-26T11:29:20.146+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.85
+    },
+    {
+      "at": "2026-11-26T11:29:20.262+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 4.948
+    },
+    {
+      "at": "2026-11-26T11:29:20.262+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 0.077
+    },
+    {
+      "at": "2026-11-26T11:29:20.370+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 0.016
+    },
+    {
+      "at": "2026-11-26T11:29:37.773+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 4.804
+    },
+    {
+      "at": "2026-11-26T11:29:37.894+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.923
+    },
+    {
+      "at": "2026-11-26T11:29:38.008+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 0.068
+    },
+    {
+      "at": "2026-11-26T11:29:53.468+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 3.974
+    },
+    {
+      "at": "2026-11-26T11:29:53.582+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.088
+    },
+    {
+      "at": "2026-11-26T11:29:53.695+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.202
+    },
+    {
+      "at": "2026-11-26T11:29:53.804+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.31
+    },
+    {
+      "at": "2026-11-26T11:29:53.912+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.42
+    },
+    {
+      "at": "2026-11-26T11:29:54.022+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.528
+    },
+    {
+      "at": "2026-11-26T11:29:54.129+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.635
+    },
+    {
+      "at": "2026-11-26T11:29:54.236+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.741
+    },
+    {
+      "at": "2026-11-26T11:29:54.343+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.848
+    },
+    {
+      "at": "2026-11-26T11:29:54.449+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.954
+    },
+    {
+      "at": "2026-11-26T11:29:54.556+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.062
+    },
+    {
+      "at": "2026-11-26T11:29:54.663+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.17
+    },
+    {
+      "at": "2026-11-26T11:29:54.771+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.276
+    },
+    {
+      "at": "2026-11-26T11:29:54.878+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.383
+    },
+    {
+      "at": "2026-11-26T11:29:54.984+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.49
+    },
+    {
+      "at": "2026-11-26T11:29:55.092+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.598
+    },
+    {
+      "at": "2026-11-26T11:29:55.200+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.705
+    },
+    {
+      "at": "2026-11-26T11:29:55.307+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.813
+    },
+    {
+      "at": "2026-11-26T11:29:55.415+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.889
+    },
+    {
+      "at": "2026-11-26T11:29:55.415+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 0.042
+    },
+    {
+      "at": "2026-11-26T11:29:55.530+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.004
+    },
+    {
+      "at": "2026-11-26T11:30:11.031+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 3.943
+    },
+    {
+      "at": "2026-11-26T11:30:11.148+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.06
+    },
+    {
+      "at": "2026-11-26T11:30:11.263+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.175
+    },
+    {
+      "at": "2026-11-26T11:30:11.370+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.281
+    },
+    {
+      "at": "2026-11-26T11:30:11.477+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.388
+    },
+    {
+      "at": "2026-11-26T11:30:11.584+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.495
+    },
+    {
+      "at": "2026-11-26T11:30:11.690+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.602
+    },
+    {
+      "at": "2026-11-26T11:30:11.797+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.709
+    },
+    {
+      "at": "2026-11-26T11:30:11.907+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.82
+    },
+    {
+      "at": "2026-11-26T11:30:12.015+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.926
+    },
+    {
+      "at": "2026-11-26T11:30:12.122+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.034
+    },
+    {
+      "at": "2026-11-26T11:30:12.230+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.141
+    },
+    {
+      "at": "2026-11-26T11:30:12.336+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.247
+    },
+    {
+      "at": "2026-11-26T11:30:12.443+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.355
+    },
+    {
+      "at": "2026-11-26T11:30:12.550+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.462
+    },
+    {
+      "at": "2026-11-26T11:30:12.658+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.57
+    },
+    {
+      "at": "2026-11-26T11:30:12.764+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.676
+    },
+    {
+      "at": "2026-11-26T11:30:12.871+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.783
+    },
+    {
+      "at": "2026-11-26T11:30:12.978+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.851
+    },
+    {
+      "at": "2026-11-26T11:30:12.978+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 0.03
+    },
+    {
+      "at": "2026-11-26T11:30:13.097+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.97
+    },
+    {
+      "at": "2026-11-26T11:30:28.651+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 3.98
+    },
+    {
+      "at": "2026-11-26T11:30:28.767+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 4.096
+    },
+    {
+      "at": "2026-11-26T11:30:28.875+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 4.204
+    },
+    {
+      "at": "2026-11-26T11:30:28.981+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 4.311
+    },
+    {
+      "at": "2026-11-26T11:30:29.089+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 4.419
+    },
+    {
+      "at": "2026-11-26T11:30:29.196+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 4.529
+    },
+    {
+      "at": "2026-11-26T11:30:29.309+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 4.642
+    },
+    {
+      "at": "2026-11-26T11:30:29.421+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 4.753
+    },
+    {
+      "at": "2026-11-26T11:30:29.532+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 4.863
+    },
+    {
+      "at": "2026-11-26T11:30:29.642+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 4.971
+    },
+    {
+      "at": "2026-11-26T11:30:29.749+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 5.078
+    },
+    {
+      "at": "2026-11-26T11:30:29.856+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 5.186
+    },
+    {
+      "at": "2026-11-26T11:30:29.964+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 5.295
+    },
+    {
+      "at": "2026-11-26T11:30:30.073+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 5.404
+    },
+    {
+      "at": "2026-11-26T11:30:30.182+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 5.511
+    },
+    {
+      "at": "2026-11-26T11:30:30.288+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 5.618
+    },
+    {
+      "at": "2026-11-26T11:30:30.396+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 5.725
+    },
+    {
+      "at": "2026-11-26T11:30:30.503+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 5.835
+    },
+    {
+      "at": "2026-11-26T11:30:30.614+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.919
+    },
+    {
+      "at": "2026-11-26T11:30:30.733+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 0.048
+    },
+    {
+      "at": "2026-11-26T11:30:46.239+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 3.994
+    },
+    {
+      "at": "2026-11-26T11:30:46.357+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.112
+    },
+    {
+      "at": "2026-11-26T11:30:46.463+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.218
+    },
+    {
+      "at": "2026-11-26T11:30:46.570+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.325
+    },
+    {
+      "at": "2026-11-26T11:30:46.676+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.432
+    },
+    {
+      "at": "2026-11-26T11:30:46.784+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.539
+    },
+    {
+      "at": "2026-11-26T11:30:46.890+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.645
+    },
+    {
+      "at": "2026-11-26T11:30:46.997+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.752
+    },
+    {
+      "at": "2026-11-26T11:30:47.104+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.858
+    },
+    {
+      "at": "2026-11-26T11:30:47.209+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.965
+    },
+    {
+      "at": "2026-11-26T11:30:47.316+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.072
+    },
+    {
+      "at": "2026-11-26T11:30:47.423+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.178
+    },
+    {
+      "at": "2026-11-26T11:30:47.529+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.285
+    },
+    {
+      "at": "2026-11-26T11:30:47.636+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.39
+    },
+    {
+      "at": "2026-11-26T11:30:47.741+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.496
+    },
+    {
+      "at": "2026-11-26T11:30:47.847+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.602
+    },
+    {
+      "at": "2026-11-26T11:30:47.954+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.712
+    },
+    {
+      "at": "2026-11-26T11:30:48.065+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.788
+    },
+    {
+      "at": "2026-11-26T11:30:48.065+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 0.028
+    },
+    {
+      "at": "2026-11-26T11:30:48.189+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.913
+    },
+    {
+      "at": "2026-11-26T11:30:48.307+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.03
+    },
+    {
+      "at": "2026-11-26T11:30:48.414+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.137
+    },
+    {
+      "at": "2026-11-26T11:30:48.519+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.242
+    },
+    {
+      "at": "2026-11-26T11:30:48.626+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.35
+    },
+    {
+      "at": "2026-11-26T11:30:48.732+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.455
+    },
+    {
+      "at": "2026-11-26T11:30:48.838+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.56
+    },
+    {
+      "at": "2026-11-26T11:30:48.943+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.666
+    },
+    {
+      "at": "2026-11-26T11:30:49.050+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.773
+    },
+    {
+      "at": "2026-11-26T11:31:05.436+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 3.963
+    },
+    {
+      "at": "2026-11-26T11:31:05.551+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.078
+    },
+    {
+      "at": "2026-11-26T11:31:05.657+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.184
+    },
+    {
+      "at": "2026-11-26T11:31:05.763+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.289
+    },
+    {
+      "at": "2026-11-26T11:31:05.868+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.395
+    },
+    {
+      "at": "2026-11-26T11:31:05.973+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.5
+    },
+    {
+      "at": "2026-11-26T11:31:06.079+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.606
+    },
+    {
+      "at": "2026-11-26T11:31:06.185+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.712
+    },
+    {
+      "at": "2026-11-26T11:31:06.291+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.818
+    },
+    {
+      "at": "2026-11-26T11:31:06.397+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 4.924
+    },
+    {
+      "at": "2026-11-26T11:31:06.503+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.029
+    },
+    {
+      "at": "2026-11-26T11:31:06.608+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.134
+    },
+    {
+      "at": "2026-11-26T11:31:06.712+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.24
+    },
+    {
+      "at": "2026-11-26T11:31:06.819+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.346
+    },
+    {
+      "at": "2026-11-26T11:31:06.925+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.453
+    },
+    {
+      "at": "2026-11-26T11:31:07.031+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.558
+    },
+    {
+      "at": "2026-11-26T11:31:07.136+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.662
+    },
+    {
+      "at": "2026-11-26T11:31:07.242+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 5.77
+    },
+    {
+      "at": "2026-11-26T11:31:07.349+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 4.853
+    },
+    {
+      "at": "2026-11-26T11:31:07.349+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sourceIO1470": 4351,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 0.012
+    },
+    {
+      "at": "2026-11-26T11:31:07.466+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 1,
+      "lastframe_age_s": 4.97
+    },
+    {
+      "at": "2026-11-26T11:31:07.583+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sourceIO1470": 8447,
+      "masterIO": 0,
+      "master_comm_flag": 0,
+      "lastframe_age_s": 0.073
+    }
+  ],
+  "comm_faults": [
+    {
+      "at": "2026-11-26T11:26:40.017+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:26:40.129+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:26:40.235+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:26:55.693+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:27:15.115+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:27:32.733+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:27:32.842+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:27:48.407+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:27:48.519+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:27:48.627+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:27:48.749+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:27:48.857+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:27:48.964+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:27:49.072+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:27:49.180+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:27:49.287+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:27:49.393+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:27:49.500+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:27:49.607+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:27:49.715+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:27:49.823+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:27:49.931+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:27:50.039+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:27:50.146+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:27:50.254+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:27:50.360+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:27:50.360+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:27:50.470+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:28:07.962+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:28:27.237+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:28:42.901+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:28:43.015+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:28:43.122+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:28:43.229+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:28:43.336+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:28:43.442+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:28:43.549+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:28:43.656+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:28:43.763+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:28:43.870+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:28:43.976+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:28:44.082+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:28:44.189+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:28:44.296+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:28:44.404+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:28:44.511+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:28:44.618+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:28:44.724+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:28:44.832+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:28:44.832+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:29:00.600+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:29:00.713+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:29:00.821+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:29:00.928+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:29:01.035+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:29:01.142+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:29:01.250+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:29:01.356+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:29:01.464+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:29:01.572+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:29:01.681+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:29:01.787+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:29:01.895+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:29:02.001+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:29:02.109+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:29:02.217+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:29:02.323+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:29:02.430+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:29:02.537+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:29:18.205+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:29:20.146+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:29:20.262+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:29:37.773+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:29:53.468+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:30:11.031+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:30:28.651+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:30:28.767+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:30:28.875+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:30:28.981+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:30:29.089+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:30:29.196+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:30:29.309+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:30:29.421+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:30:29.532+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:30:29.642+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:30:29.749+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:30:29.856+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:30:29.964+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:30:30.073+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:30:30.182+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:30:30.288+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:30:30.396+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:30:30.503+08:00",
+      "unit": 3,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:31:07.349+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "at": "2026-11-26T11:31:07.466+08:00",
+      "unit": 4,
+      "GPIO": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "mechanism": "LiveGPIO and3161470 stayon while330IOzero; currentfourconfigured/twoonlinestation3/4 scheduler givesseveral-second responsegaps. Existing3303s offlinecheck clearsUnitReadStatus.InStatus1. ARM reproduces clearcache andonlinebeforefreshIO. Notacompressorphysicalstop."
+}

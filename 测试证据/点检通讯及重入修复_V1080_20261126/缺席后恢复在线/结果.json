@@ -1,0 +1,1614 @@
+{
+  "passed": true,
+  "started": "2026-11-26T13:35:30.992+08:00",
+  "checks": [
+    {
+      "name": "gate0 normal scheduler restored live3/4",
+      "passed": true,
+      "observed": {
+        "at": "2026-11-26T13:35:37.119+08:00",
+        "t": 690211.14,
+        "label": "gate0 normal scheduler restored live3/4",
+        "boards": [
+          {
+            "board": "330",
+            "gate": 0,
+            "comm": [
+              0,
+              0
+            ],
+            "release": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "ack": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "owned": 0,
+            "IO": [
+              0,
+              0
+            ],
+            "valid": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "count": 4,
+            "state": 0,
+            "bus": [
+              2,
+              16,
+              0
+            ],
+            "bus_addr": 1400
+          },
+          {
+            "board": "316_WJ1",
+            "gate": 0,
+            "station": 4,
+            "GPIO": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "blocked": 0
+          },
+          {
+            "board": "316_WJ2",
+            "gate": 0,
+            "station": 3,
+            "GPIO": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "blocked": 0
+          }
+        ]
+      }
+    },
+    {
+      "name": "gate0 normal scheduler restored live3/4",
+      "passed": true,
+      "observed": {
+        "at": "2026-11-26T13:35:37.144+08:00",
+        "t": 690211.171,
+        "label": "gate0 normal scheduler restored live3/4",
+        "boards": [
+          {
+            "board": "330",
+            "gate": 0,
+            "comm": [
+              0,
+              0
+            ],
+            "release": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "ack": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "owned": 0,
+            "IO": [
+              0,
+              0
+            ],
+            "valid": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "count": 4,
+            "state": 0,
+            "bus": [
+              2,
+              16,
+              0
+            ],
+            "bus_addr": 1400
+          },
+          {
+            "board": "316_WJ1",
+            "gate": 0,
+            "station": 4,
+            "GPIO": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "blocked": 0
+          },
+          {
+            "board": "316_WJ2",
+            "gate": 0,
+            "station": 3,
+            "GPIO": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "blocked": 0
+          }
+        ]
+      }
+    },
+    {
+      "name": "station3 absent gate0: station4 ON",
+      "passed": true,
+      "observed": {
+        "at": "2026-11-26T13:35:40.030+08:00",
+        "t": 690214.062,
+        "label": "station3 absent gate0: station4 ON",
+        "boards": [
+          {
+            "board": "330",
+            "gate": 1,
+            "comm": [
+              1,
+              0
+            ],
+            "release": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "ack": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "owned": 1,
+            "IO": [
+              0,
+              0
+            ],
+            "valid": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "count": 4,
+            "state": 0,
+            "bus": [
+              4,
+              16,
+              0
+            ],
+            "bus_addr": 1300
+          },
+          {
+            "board": "316_WJ1",
+            "gate": 1,
+            "station": 4,
+            "GPIO": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            "blocked": 0
+          },
+          {
+            "board": "316_WJ2",
+            "gate": 0,
+            "station": 3,
+            "GPIO": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "blocked": 0
+          }
+        ]
+      }
+    },
+    {
+      "name": "true absence sets3 offline while4 stayshealthy",
+      "passed": true,
+      "observed": {
+        "at": "2026-11-26T13:35:48.097+08:00",
+        "t": 690222.125,
+        "label": "true absence sets3 offline while4 stayshealthy",
+        "boards": [
+          {
+            "board": "330",
+            "gate": 1,
+            "comm": [
+              1,
+              0
+            ],
+            "release": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "ack": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "owned": 1,
+            "IO": [
+              0,
+              8447
+            ],
+            "valid": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "count": 4,
+            "state": 0,
+            "bus": [
+              4,
+              3,
+              4
+            ],
+            "bus_addr": 1470
+          },
+          {
+            "board": "316_WJ1",
+            "gate": 1,
+            "station": 4,
+            "GPIO": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            "blocked": 0
+          },
+          {
+            "board": "316_WJ2",
+            "gate": 0,
+            "station": 3,
+            "GPIO": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "blocked": 0
+          }
+        ]
+      }
+    },
+    {
+      "name": "missing3 exit remains pending but normal scheduling resumes",
+      "passed": true,
+      "observed": {
+        "at": "2026-11-26T13:35:49.166+08:00",
+        "t": 690223.187,
+        "label": "missing3 exit remains pending but normal scheduling resumes",
+        "boards": [
+          {
+            "board": "330",
+            "gate": 0,
+            "comm": [
+              1,
+              0
+            ],
+            "release": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "ack": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "owned": 0,
+            "IO": [
+              0,
+              8447
+            ],
+            "valid": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "count": 4,
+            "state": 0,
+            "bus": [
+              1,
+              16,
+              0
+            ],
+            "bus_addr": 1400
+          },
+          {
+            "board": "316_WJ1",
+            "gate": 0,
+            "station": 4,
+            "GPIO": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "blocked": 0
+          },
+          {
+            "board": "316_WJ2",
+            "gate": 0,
+            "station": 3,
+            "GPIO": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "blocked": 0
+          }
+        ]
+      }
+    },
+    {
+      "name": "returned3 receives retainedzero, staysnormal allGPIOoff",
+      "passed": true,
+      "observed": {
+        "at": "2026-11-26T13:35:57.149+08:00",
+        "t": 690231.171,
+        "label": "returned3 receives retainedzero, staysnormal allGPIOoff",
+        "boards": [
+          {
+            "board": "330",
+            "gate": 0,
+            "comm": [
+              0,
+              1
+            ],
+            "release": [
+              1,
+              1,
+              0,
+              0
+            ],
+            "ack": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "owned": 0,
+            "IO": [
+              0,
+              0
+            ],
+            "valid": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "count": 4,
+            "state": 0,
+            "bus": [
+              3,
+              3,
+              0
+            ],
+            "bus_addr": 1300
+          },
+          {
+            "board": "316_WJ1",
+            "gate": 0,
+            "station": 4,
+            "GPIO": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "blocked": 0
+          },
+          {
+            "board": "316_WJ2",
+            "gate": 0,
+            "station": 3,
+            "GPIO": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "blocked": 0
+          }
+        ]
+      }
+    },
+    {
+      "name": "gate0 normal scheduler restored live3/4",
+      "passed": true,
+      "observed": {
+        "at": "2026-11-26T13:36:05.211+08:00",
+        "t": 690239.234,
+        "label": "gate0 normal scheduler restored live3/4",
+        "boards": [
+          {
+            "board": "330",
+            "gate": 0,
+            "comm": [
+              0,
+              0
+            ],
+            "release": [
+              1,
+              1,
+              0,
+              0
+            ],
+            "ack": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "owned": 0,
+            "IO": [
+              255,
+              0
+            ],
+            "valid": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "count": 4,
+            "state": 0,
+            "bus": [
+              2,
+              16,
+              0
+            ],
+            "bus_addr": 1400
+          },
+          {
+            "board": "316_WJ1",
+            "gate": 0,
+            "station": 4,
+            "GPIO": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "blocked": 0
+          },
+          {
+            "board": "316_WJ2",
+            "gate": 0,
+            "station": 3,
+            "GPIO": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "blocked": 0
+          }
+        ]
+      }
+    },
+    {
+      "name": "gate0 normal scheduler restored live3/4",
+      "passed": true,
+      "observed": {
+        "at": "2026-11-26T13:36:05.234+08:00",
+        "t": 690239.265,
+        "label": "gate0 normal scheduler restored live3/4",
+        "boards": [
+          {
+            "board": "330",
+            "gate": 0,
+            "comm": [
+              0,
+              0
+            ],
+            "release": [
+              1,
+              1,
+              0,
+              0
+            ],
+            "ack": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "owned": 0,
+            "IO": [
+              255,
+              0
+            ],
+            "valid": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "count": 4,
+            "state": 0,
+            "bus": [
+              2,
+              16,
+              0
+            ],
+            "bus_addr": 1400
+          },
+          {
+            "board": "316_WJ1",
+            "gate": 0,
+            "station": 4,
+            "GPIO": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "blocked": 0
+          },
+          {
+            "board": "316_WJ2",
+            "gate": 0,
+            "station": 3,
+            "GPIO": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "blocked": 0
+          }
+        ]
+      }
+    },
+    {
+      "name": "station3 absent gate1: station4 ON",
+      "passed": true,
+      "observed": {
+        "at": "2026-11-26T13:36:08.227+08:00",
+        "t": 690242.25,
+        "label": "station3 absent gate1: station4 ON",
+        "boards": [
+          {
+            "board": "330",
+            "gate": 1,
+            "comm": [
+              1,
+              0
+            ],
+            "release": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "ack": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "owned": 1,
+            "IO": [
+              0,
+              0
+            ],
+            "valid": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "count": 4,
+            "state": 0,
+            "bus": [
+              4,
+              3,
+              4
+            ],
+            "bus_addr": 1470
+          },
+          {
+            "board": "316_WJ1",
+            "gate": 1,
+            "station": 4,
+            "GPIO": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            "blocked": 0
+          },
+          {
+            "board": "316_WJ2",
+            "gate": 0,
+            "station": 3,
+            "GPIO": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "blocked": 0
+          }
+        ]
+      }
+    },
+    {
+      "name": "true absence sets3 offline while4 stayshealthy",
+      "passed": true,
+      "observed": {
+        "at": "2026-11-26T13:36:16.269+08:00",
+        "t": 690250.296,
+        "label": "true absence sets3 offline while4 stayshealthy",
+        "boards": [
+          {
+            "board": "330",
+            "gate": 1,
+            "comm": [
+              1,
+              0
+            ],
+            "release": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "ack": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "owned": 1,
+            "IO": [
+              0,
+              8447
+            ],
+            "valid": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "count": 4,
+            "state": 0,
+            "bus": [
+              3,
+              16,
+              0
+            ],
+            "bus_addr": 1300
+          },
+          {
+            "board": "316_WJ1",
+            "gate": 1,
+            "station": 4,
+            "GPIO": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            "blocked": 0
+          },
+          {
+            "board": "316_WJ2",
+            "gate": 0,
+            "station": 3,
+            "GPIO": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "blocked": 0
+          }
+        ]
+      }
+    },
+    {
+      "name": "returned3 confirmszero before newgate1 command acts",
+      "passed": true,
+      "observed": {
+        "at": "2026-11-26T13:36:21.438+08:00",
+        "t": 690255.468,
+        "label": "returned3 confirmszero before newgate1 command acts",
+        "boards": [
+          {
+            "board": "330",
+            "gate": 1,
+            "comm": [
+              0,
+              0
+            ],
+            "release": [
+              1,
+              1,
+              0,
+              0
+            ],
+            "ack": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "owned": 1,
+            "IO": [
+              0,
+              8447
+            ],
+            "valid": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "count": 4,
+            "state": 0,
+            "bus": [
+              3,
+              16,
+              3
+            ],
+            "bus_addr": 1300
+          },
+          {
+            "board": "316_WJ1",
+            "gate": 1,
+            "station": 4,
+            "GPIO": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            "blocked": 0
+          },
+          {
+            "board": "316_WJ2",
+            "gate": 1,
+            "station": 3,
+            "GPIO": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "blocked": 0
+          }
+        ]
+      }
+    },
+    {
+      "name": "gate0 normal scheduler restored live3/4",
+      "passed": true,
+      "observed": {
+        "at": "2026-11-26T13:36:21.703+08:00",
+        "t": 690255.734,
+        "label": "gate0 normal scheduler restored live3/4",
+        "boards": [
+          {
+            "board": "330",
+            "gate": 0,
+            "comm": [
+              0,
+              0
+            ],
+            "release": [
+              1,
+              1,
+              0,
+              0
+            ],
+            "ack": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "owned": 0,
+            "IO": [
+              0,
+              8447
+            ],
+            "valid": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "count": 4,
+            "state": 0,
+            "bus": [
+              1,
+              16,
+              0
+            ],
+            "bus_addr": 1400
+          },
+          {
+            "board": "316_WJ1",
+            "gate": 0,
+            "station": 4,
+            "GPIO": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "blocked": 0
+          },
+          {
+            "board": "316_WJ2",
+            "gate": 0,
+            "station": 3,
+            "GPIO": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "blocked": 0
+          }
+        ]
+      }
+    },
+    {
+      "name": "gate0 normal scheduler restored live3/4",
+      "passed": true,
+      "observed": {
+        "at": "2026-11-26T13:36:21.728+08:00",
+        "t": 690255.75,
+        "label": "gate0 normal scheduler restored live3/4",
+        "boards": [
+          {
+            "board": "330",
+            "gate": 0,
+            "comm": [
+              0,
+              0
+            ],
+            "release": [
+              1,
+              1,
+              0,
+              0
+            ],
+            "ack": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "owned": 0,
+            "IO": [
+              0,
+              8447
+            ],
+            "valid": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "count": 4,
+            "state": 0,
+            "bus": [
+              1,
+              16,
+              0
+            ],
+            "bus_addr": 1400
+          },
+          {
+            "board": "316_WJ1",
+            "gate": 0,
+            "station": 4,
+            "GPIO": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "blocked": 0
+          },
+          {
+            "board": "316_WJ2",
+            "gate": 0,
+            "station": 3,
+            "GPIO": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "blocked": 0
+          }
+        ]
+      }
+    }
+  ],
+  "writes": [
+    {
+      "at": "2026-11-26T13:35:37.114+08:00",
+      "address": 1300,
+      "value": 0
+    },
+    {
+      "at": "2026-11-26T13:35:37.140+08:00",
+      "address": 1300,
+      "value": 0
+    },
+    {
+      "at": "2026-11-26T13:35:37.165+08:00",
+      "address": 1300,
+      "value": 1
+    },
+    {
+      "at": "2026-11-26T13:35:37.170+08:00",
+      "address": 2905,
+      "value": 1
+    },
+    {
+      "at": "2026-11-26T13:35:48.115+08:00",
+      "address": 1300,
+      "value": 0
+    },
+    {
+      "at": "2026-11-26T13:36:05.206+08:00",
+      "address": 1300,
+      "value": 0
+    },
+    {
+      "at": "2026-11-26T13:36:05.229+08:00",
+      "address": 1300,
+      "value": 0
+    },
+    {
+      "at": "2026-11-26T13:36:05.256+08:00",
+      "address": 1300,
+      "value": 1
+    },
+    {
+      "at": "2026-11-26T13:36:05.262+08:00",
+      "address": 2905,
+      "value": 1
+    },
+    {
+      "at": "2026-11-26T13:36:16.288+08:00",
+      "address": 2896,
+      "value": 1
+    },
+    {
+      "at": "2026-11-26T13:36:21.460+08:00",
+      "address": 1300,
+      "value": 0
+    },
+    {
+      "at": "2026-11-26T13:36:21.722+08:00",
+      "address": 1300,
+      "value": 0
+    }
+  ],
+  "scope": "pause station3 CPU with allGPIOoff, actual absent responses; no DIP/config/output/timer writes",
+  "baseline": {
+    "at": "2026-11-26T13:35:37.119+08:00",
+    "t": 690211.14,
+    "label": "gate0 normal scheduler restored live3/4",
+    "boards": [
+      {
+        "board": "330",
+        "gate": 0,
+        "comm": [
+          0,
+          0
+        ],
+        "release": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "ack": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "owned": 0,
+        "IO": [
+          0,
+          0
+        ],
+        "valid": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "count": 4,
+        "state": 0,
+        "bus": [
+          2,
+          16,
+          0
+        ],
+        "bus_addr": 1400
+      },
+      {
+        "board": "316_WJ1",
+        "gate": 0,
+        "station": 4,
+        "GPIO": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "blocked": 0
+      },
+      {
+        "board": "316_WJ2",
+        "gate": 0,
+        "station": 3,
+        "GPIO": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "blocked": 0
+      }
+    ]
+  },
+  "return_trials": [
+    {
+      "mastergate": 0,
+      "before": {
+        "at": "2026-11-26T13:35:49.184+08:00",
+        "t": 690223.203,
+        "label": "before unit3 returns with mastergate0",
+        "boards": [
+          {
+            "board": "330",
+            "gate": 0,
+            "comm": [
+              1,
+              0
+            ],
+            "release": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "ack": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "owned": 0,
+            "IO": [
+              0,
+              8447
+            ],
+            "valid": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "count": 4,
+            "state": 0,
+            "bus": [
+              1,
+              16,
+              0
+            ],
+            "bus_addr": 1400
+          },
+          {
+            "board": "316_WJ1",
+            "gate": 0,
+            "station": 4,
+            "GPIO": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "blocked": 0
+          },
+          {
+            "board": "316_WJ2",
+            "gate": 0,
+            "station": 3,
+            "GPIO": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "blocked": 0
+          }
+        ]
+      },
+      "after": {
+        "at": "2026-11-26T13:35:57.149+08:00",
+        "t": 690231.171,
+        "label": "returned3 receives retainedzero, staysnormal allGPIOoff",
+        "boards": [
+          {
+            "board": "330",
+            "gate": 0,
+            "comm": [
+              0,
+              1
+            ],
+            "release": [
+              1,
+              1,
+              0,
+              0
+            ],
+            "ack": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "owned": 0,
+            "IO": [
+              0,
+              0
+            ],
+            "valid": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "count": 4,
+            "state": 0,
+            "bus": [
+              3,
+              3,
+              0
+            ],
+            "bus_addr": 1300
+          },
+          {
+            "board": "316_WJ1",
+            "gate": 0,
+            "station": 4,
+            "GPIO": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "blocked": 0
+          },
+          {
+            "board": "316_WJ2",
+            "gate": 0,
+            "station": 3,
+            "GPIO": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "blocked": 0
+          }
+        ]
+      }
+    },
+    {
+      "mastergate": 1,
+      "before": {
+        "at": "2026-11-26T13:36:16.292+08:00",
+        "t": 690250.312,
+        "label": "before unit3 returns with mastergate1",
+        "boards": [
+          {
+            "board": "330",
+            "gate": 1,
+            "comm": [
+              1,
+              0
+            ],
+            "release": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "ack": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "owned": 1,
+            "IO": [
+              0,
+              8447
+            ],
+            "valid": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "count": 4,
+            "state": 0,
+            "bus": [
+              3,
+              16,
+              0
+            ],
+            "bus_addr": 1300
+          },
+          {
+            "board": "316_WJ1",
+            "gate": 1,
+            "station": 4,
+            "GPIO": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            "blocked": 0
+          },
+          {
+            "board": "316_WJ2",
+            "gate": 0,
+            "station": 3,
+            "GPIO": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "blocked": 0
+          }
+        ]
+      },
+      "after": {
+        "at": "2026-11-26T13:36:21.438+08:00",
+        "t": 690255.468,
+        "label": "returned3 confirmszero before newgate1 command acts",
+        "boards": [
+          {
+            "board": "330",
+            "gate": 1,
+            "comm": [
+              0,
+              0
+            ],
+            "release": [
+              1,
+              1,
+              0,
+              0
+            ],
+            "ack": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "owned": 1,
+            "IO": [
+              0,
+              8447
+            ],
+            "valid": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "count": 4,
+            "state": 0,
+            "bus": [
+              3,
+              16,
+              3
+            ],
+            "bus_addr": 1300
+          },
+          {
+            "board": "316_WJ1",
+            "gate": 1,
+            "station": 4,
+            "GPIO": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            "blocked": 0
+          },
+          {
+            "board": "316_WJ2",
+            "gate": 1,
+            "station": 3,
+            "GPIO": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "blocked": 0
+          }
+        ]
+      }
+    }
+  ],
+  "sequence_completed": true,
+  "final": {
+    "at": "2026-11-26T13:36:21.728+08:00",
+    "t": 690255.75,
+    "label": "gate0 normal scheduler restored live3/4",
+    "boards": [
+      {
+        "board": "330",
+        "gate": 0,
+        "comm": [
+          0,
+          0
+        ],
+        "release": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "ack": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "owned": 0,
+        "IO": [
+          0,
+          8447
+        ],
+        "valid": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "count": 4,
+        "state": 0,
+        "bus": [
+          1,
+          16,
+          0
+        ],
+        "bus_addr": 1400
+      },
+      {
+        "board": "316_WJ1",
+        "gate": 0,
+        "station": 4,
+        "GPIO": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "blocked": 0
+      },
+      {
+        "board": "316_WJ2",
+        "gate": 0,
+        "station": 3,
+        "GPIO": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "blocked": 0
+      }
+    ]
+  },
+  "restored": true,
+  "finished": "2026-11-26T13:36:21.761+08:00"
+}

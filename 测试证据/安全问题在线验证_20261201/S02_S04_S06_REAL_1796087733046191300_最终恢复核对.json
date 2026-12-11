@@ -1,0 +1,139 @@
+{
+  "at": "2026-12-01T09:26:48.260+08:00",
+  "source": "S02_S04_S06_REAL_1796087733046191300.json",
+  "writes": [
+    {
+      "address": 236,
+      "actual_before": 1,
+      "original": 0,
+      "after": 0
+    },
+    {
+      "address": 1399,
+      "actual_before": 3,
+      "original": 2,
+      "after": 2
+    },
+    {
+      "address": 1397,
+      "actual_before": 400,
+      "original": 300,
+      "after": 300
+    },
+    {
+      "address": 1396,
+      "actual_before": 16,
+      "original": 35,
+      "after": 35
+    },
+    {
+      "address": 1395,
+      "actual_before": 15,
+      "original": 30,
+      "after": 30
+    },
+    {
+      "address": 427,
+      "actual_before": 1,
+      "original": 100,
+      "after": 100
+    },
+    {
+      "address": 426,
+      "actual_before": 100,
+      "original": 5,
+      "after": 5
+    },
+    {
+      "address": 412,
+      "actual_before": 1,
+      "original": 5,
+      "after": 5
+    },
+    {
+      "address": 161,
+      "actual_before": 300,
+      "original": 310,
+      "after": 310
+    },
+    {
+      "address": 134,
+      "actual_before": 100,
+      "original": 60,
+      "after": 60
+    },
+    {
+      "address": 338,
+      "actual_before": 0,
+      "original": 2,
+      "after": 2
+    },
+    {
+      "address": 337,
+      "actual_before": 0,
+      "original": 1,
+      "after": 1
+    },
+    {
+      "address": 336,
+      "actual_before": 0,
+      "original": 1,
+      "after": 1
+    },
+    {
+      "address": 335,
+      "actual_before": 0,
+      "original": 2,
+      "after": 2
+    },
+    {
+      "address": 329,
+      "actual_before": 1,
+      "original": 2,
+      "after": 2
+    },
+    {
+      "address": 128,
+      "actual_before": 1,
+      "original": 0,
+      "after": 0
+    },
+    {
+      "address": 127,
+      "actual_before": 0,
+      "original": 1,
+      "after": 1
+    },
+    {
+      "address": 126,
+      "actual_before": 0,
+      "original": 1,
+      "after": 1
+    },
+    {
+      "address": 125,
+      "actual_before": 0,
+      "original": 1,
+      "after": 1
+    }
+  ],
+  "differences": {},
+  "restored": true,
+  "state": [
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    160,
+    188,
+    0,
+    0
+  ]
+}

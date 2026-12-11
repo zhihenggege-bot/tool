@@ -1,0 +1,3883 @@
+{
+  "passed": true,
+  "hardware_access": false,
+  "checks": [
+    {
+      "name": "316 factory107",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "type0/retained107=0/first real scan",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "type0/legacy repeated overwrite corrected",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "type0/retained107=1/first real scan",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "type0/legacy repeated overwrite corrected",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "type0/retained107=2/first real scan",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "type0/legacy repeated overwrite corrected",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "type0/retained107=99/first real scan",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "type0/legacy repeated overwrite corrected",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "type0/mask0/before5s",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask0/confirmed probes",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask0/system fault scope",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask0/healthy auto clear",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask1/before5s",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask1/confirmed probes",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask1/system fault scope",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask1/healthy auto clear",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask2/before5s",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask2/confirmed probes",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask2/system fault scope",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask2/healthy auto clear",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask3/before5s",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask3/confirmed probes",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask3/system fault scope",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask3/healthy auto clear",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask4/before5s",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask4/confirmed probes",
+      "actual": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask4/system fault scope",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask4/healthy auto clear",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask5/before5s",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask5/confirmed probes",
+      "actual": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask5/system fault scope",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask5/healthy auto clear",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask6/before5s",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask6/confirmed probes",
+      "actual": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask6/system fault scope",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask6/healthy auto clear",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask7/before5s",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask7/confirmed probes",
+      "actual": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask7/system fault scope",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask7/healthy auto clear",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask8/before5s",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask8/confirmed probes",
+      "actual": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask8/system fault scope",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask8/healthy auto clear",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask9/before5s",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask9/confirmed probes",
+      "actual": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask9/system fault scope",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask9/healthy auto clear",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask10/before5s",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask10/confirmed probes",
+      "actual": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask10/system fault scope",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask10/healthy auto clear",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask11/before5s",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask11/confirmed probes",
+      "actual": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask11/system fault scope",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask11/healthy auto clear",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask12/before5s",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask12/confirmed probes",
+      "actual": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "expected": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask12/system fault scope",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask12/healthy auto clear",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask13/before5s",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask13/confirmed probes",
+      "actual": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "expected": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask13/system fault scope",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask13/healthy auto clear",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask14/before5s",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask14/confirmed probes",
+      "actual": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "expected": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask14/system fault scope",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask14/healthy auto clear",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask15/before5s",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask15/confirmed probes",
+      "actual": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "expected": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask15/system fault scope",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/mask15/healthy auto clear",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/retained107=0/first real scan",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "type1/legacy repeated overwrite corrected",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "type1/retained107=1/first real scan",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "type1/legacy repeated overwrite corrected",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "type1/retained107=2/first real scan",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "type1/legacy repeated overwrite corrected",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "type1/retained107=99/first real scan",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "type1/legacy repeated overwrite corrected",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "type1/mask0/before5s",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask0/confirmed probes",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask0/system fault scope",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask0/healthy auto clear",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask1/before5s",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask1/confirmed probes",
+      "actual": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask1/system fault scope",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask1/healthy auto clear",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask2/before5s",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask2/confirmed probes",
+      "actual": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask2/system fault scope",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask2/healthy auto clear",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask3/before5s",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask3/confirmed probes",
+      "actual": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "expected": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask3/system fault scope",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask3/healthy auto clear",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask4/before5s",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask4/confirmed probes",
+      "actual": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask4/system fault scope",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask4/healthy auto clear",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask5/before5s",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask5/confirmed probes",
+      "actual": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask5/system fault scope",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask5/healthy auto clear",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask6/before5s",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask6/confirmed probes",
+      "actual": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "expected": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask6/system fault scope",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask6/healthy auto clear",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask7/before5s",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask7/confirmed probes",
+      "actual": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask7/system fault scope",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask7/healthy auto clear",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask8/before5s",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask8/confirmed probes",
+      "actual": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask8/system fault scope",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask8/healthy auto clear",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask9/before5s",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask9/confirmed probes",
+      "actual": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "expected": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask9/system fault scope",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask9/healthy auto clear",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask10/before5s",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask10/confirmed probes",
+      "actual": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask10/system fault scope",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask10/healthy auto clear",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask11/before5s",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask11/confirmed probes",
+      "actual": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "expected": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask11/system fault scope",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask11/healthy auto clear",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask12/before5s",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask12/confirmed probes",
+      "actual": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "expected": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask12/system fault scope",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask12/healthy auto clear",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask13/before5s",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask13/confirmed probes",
+      "actual": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask13/system fault scope",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask13/healthy auto clear",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask14/before5s",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask14/confirmed probes",
+      "actual": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "expected": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask14/system fault scope",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask14/healthy auto clear",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask15/before5s",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask15/confirmed probes",
+      "actual": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask15/system fault scope",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/mask15/healthy auto clear",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/retained107=0/first real scan",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "type2/legacy repeated overwrite corrected",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "type2/retained107=1/first real scan",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "type2/legacy repeated overwrite corrected",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "type2/retained107=2/first real scan",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "type2/legacy repeated overwrite corrected",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "type2/retained107=99/first real scan",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "type2/legacy repeated overwrite corrected",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "type2/mask0/before5s",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask0/confirmed probes",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask0/system fault scope",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask0/healthy auto clear",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask1/before5s",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask1/confirmed probes",
+      "actual": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask1/system fault scope",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask1/healthy auto clear",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask2/before5s",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask2/confirmed probes",
+      "actual": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask2/system fault scope",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask2/healthy auto clear",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask3/before5s",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask3/confirmed probes",
+      "actual": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "expected": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask3/system fault scope",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask3/healthy auto clear",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask4/before5s",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask4/confirmed probes",
+      "actual": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask4/system fault scope",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask4/healthy auto clear",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask5/before5s",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask5/confirmed probes",
+      "actual": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask5/system fault scope",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask5/healthy auto clear",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask6/before5s",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask6/confirmed probes",
+      "actual": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "expected": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask6/system fault scope",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask6/healthy auto clear",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask7/before5s",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask7/confirmed probes",
+      "actual": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask7/system fault scope",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask7/healthy auto clear",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask8/before5s",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask8/confirmed probes",
+      "actual": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask8/system fault scope",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask8/healthy auto clear",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask9/before5s",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask9/confirmed probes",
+      "actual": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "expected": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask9/system fault scope",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask9/healthy auto clear",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask10/before5s",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask10/confirmed probes",
+      "actual": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask10/system fault scope",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask10/healthy auto clear",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask11/before5s",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask11/confirmed probes",
+      "actual": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "expected": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask11/system fault scope",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask11/healthy auto clear",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask12/before5s",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask12/confirmed probes",
+      "actual": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "expected": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask12/system fault scope",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask12/healthy auto clear",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask13/before5s",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask13/confirmed probes",
+      "actual": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask13/system fault scope",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask13/healthy auto clear",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask14/before5s",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask14/confirmed probes",
+      "actual": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "expected": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask14/system fault scope",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask14/healthy auto clear",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask15/before5s",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask15/confirmed probes",
+      "actual": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask15/system fault scope",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/mask15/healthy auto clear",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/HP switch1/same-scan command drop",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/HP switch1/fault scope",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/HP switch2/same-scan command drop",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/HP switch2/fault scope",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/HP mechanical switches immediate",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/HP analog before2s",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/HP analog at2s",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/LP before5s",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/LP at5s",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type0/condensation source",
+      "actual": [
+        123,
+        234
+      ],
+      "expected": [
+        123,
+        234
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/HP switch1/same-scan command drop",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/HP switch1/fault scope",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/HP switch2/same-scan command drop",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/HP switch2/fault scope",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/HP mechanical switches immediate",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/HP analog before2s",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/HP analog at2s",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/LP before5s",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/LP at5s",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type1/condensation source",
+      "actual": [
+        238,
+        346
+      ],
+      "expected": [
+        238,
+        346
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/HP switch1/same-scan command drop",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/HP switch1/fault scope",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/HP switch2/same-scan command drop",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/HP switch2/fault scope",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/HP mechanical switches immediate",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/HP analog before2s",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/HP analog at2s",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/LP before5s",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/LP at5s",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "type2/condensation source",
+      "actual": [
+        238,
+        346
+      ],
+      "expected": [
+        238,
+        346
+      ],
+      "passed": true
+    },
+    {
+      "name": "II/III alarms before change",
+      "actual": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "change III toI clears only unfitted HP",
+      "actual": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "expected": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "transition ->type1",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "transition ->type2",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "transition ->type0",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "transition ->type2",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "transition ->type1",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "transition ->type0",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "330 factory107",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "330 shared0/unit1type0/107 display",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "330 shared0/unit1type1/107 display",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "330 shared0/unit1type2/107 display",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "330 shared0/unit1type0/107 display",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "330 shared1/unit1type0/107 display",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "330 shared1/unit1type1/107 display",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "330 shared1/unit1type2/107 display",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "330 shared1/unit1type0/107 display",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "broadcast 1/20 excludes107",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "broadcast 1/20 excludes107",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "broadcast 21/17 excludes107",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "broadcast 21/17 excludes107",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "broadcast 39/2 excludes107",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "broadcast 39/2 excludes107",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "broadcast 41/20 excludes107",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "broadcast 41/20 excludes107",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "broadcast 61/20 excludes107",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "broadcast 61/20 excludes107",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "broadcast 81/26 excludes107",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "broadcast 81/26 excludes107",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "broadcast 1020/40 excludes107",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "broadcast 1020/40 excludes107",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "broadcast 198/10 excludes107",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "broadcast 198/10 excludes107",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "broadcast 1298/1 excludes107",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "broadcast 1298/1 excludes107",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "broadcast 1297/1 excludes107",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "broadcast 1297/1 excludes107",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "broadcast 1/20 excludes107",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "broadcast 1/20 excludes107",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "broadcast 21/17 excludes107",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "broadcast 21/17 excludes107",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "broadcast 39/2 excludes107",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "broadcast 39/2 excludes107",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "broadcast 41/20 excludes107",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "broadcast 41/20 excludes107",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "broadcast 61/20 excludes107",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "broadcast 61/20 excludes107",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "broadcast 81/26 excludes107",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "broadcast 81/26 excludes107",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "broadcast 1020/40 excludes107",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "broadcast 1020/40 excludes107",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "broadcast 198/10 excludes107",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "broadcast 198/10 excludes107",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "broadcast 1298/1 excludes107",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "broadcast 1298/1 excludes107",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "broadcast 1297/1 excludes107",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "broadcast 1297/1 excludes107",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "broadcast 1/20 excludes107",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "broadcast 1/20 excludes107",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "broadcast 21/17 excludes107",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "broadcast 21/17 excludes107",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "broadcast 39/2 excludes107",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "broadcast 39/2 excludes107",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "broadcast 41/20 excludes107",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "broadcast 41/20 excludes107",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "broadcast 61/20 excludes107",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "broadcast 61/20 excludes107",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "broadcast 81/26 excludes107",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "broadcast 81/26 excludes107",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "master broadcast81 preserves81..106 only",
+      "actual": [
+        26
+      ],
+      "expected": [
+        26
+      ],
+      "passed": true
+    },
+    {
+      "name": "cooling ambient boundaries on new316",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "330 unchanged DI1/polarity0",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "330 unchanged DI1/polarity1",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "330 unchanged DI4/polarity0",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "330 unchanged DI4/polarity1",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "330 unchanged DI11/polarity0",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "330 unchanged DI11/polarity1",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    }
+  ],
+  "adjacent_ambient_checks": 111
+}

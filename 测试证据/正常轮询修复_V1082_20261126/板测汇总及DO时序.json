@@ -1,0 +1,122 @@
+{
+  "passed": true,
+  "normal_samples": 5043,
+  "normal_seconds": 744.5320000000065,
+  "false_comm_or_settings_samples": 0,
+  "units": {
+    "3": {
+      "max_observed_valid_response_gap_ms": 2093,
+      "max_observed_response_age_ms": 2045,
+      "compressor_start_gap_seconds": 32.311999999918044,
+      "compressor_stop_gap_seconds": 33.32799999997951,
+      "GPIO_edges": [
+        {
+          "at": "2026-11-26T17:17:38.065+08:00",
+          "t": 703532.093,
+          "after_start_seconds": 185.84299999999348,
+          "after_stop_seconds": null,
+          "output": "Y03",
+          "value": 1
+        },
+        {
+          "at": "2026-11-26T17:17:54.334+08:00",
+          "t": 703548.359,
+          "after_start_seconds": 202.10900000005495,
+          "after_stop_seconds": null,
+          "output": "Y00",
+          "value": 1
+        },
+        {
+          "at": "2026-11-26T17:18:26.640+08:00",
+          "t": 703580.671,
+          "after_start_seconds": 234.420999999973,
+          "after_stop_seconds": null,
+          "output": "Y01",
+          "value": 1
+        },
+        {
+          "at": "2026-11-26T17:20:56.807+08:00",
+          "t": 703730.828,
+          "after_start_seconds": 384.5779999999795,
+          "after_stop_seconds": 53.68799999996554,
+          "output": "Y00",
+          "value": 0
+        },
+        {
+          "at": "2026-11-26T17:21:30.127+08:00",
+          "t": 703764.156,
+          "after_start_seconds": 417.905999999959,
+          "after_stop_seconds": 87.01599999994505,
+          "output": "Y01",
+          "value": 0
+        },
+        {
+          "at": "2026-11-26T17:21:44.524+08:00",
+          "t": 703778.546,
+          "after_start_seconds": 432.295999999973,
+          "after_stop_seconds": 101.40599999995902,
+          "output": "Y03",
+          "value": 0
+        }
+      ],
+      "AO_edges": []
+    },
+    "4": {
+      "max_observed_valid_response_gap_ms": 2212,
+      "max_observed_response_age_ms": 2091,
+      "compressor_start_gap_seconds": 39.03100000007544,
+      "compressor_stop_gap_seconds": 35.90599999995902,
+      "GPIO_edges": [
+        {
+          "at": "2026-11-26T17:18:28.749+08:00",
+          "t": 703582.781,
+          "after_start_seconds": 236.53099999995902,
+          "after_stop_seconds": null,
+          "output": "Y03",
+          "value": 1
+        },
+        {
+          "at": "2026-11-26T17:18:58.550+08:00",
+          "t": 703612.578,
+          "after_start_seconds": 266.3279999999795,
+          "after_stop_seconds": null,
+          "output": "Y00",
+          "value": 1
+        },
+        {
+          "at": "2026-11-26T17:19:37.578+08:00",
+          "t": 703651.609,
+          "after_start_seconds": 305.35900000005495,
+          "after_stop_seconds": null,
+          "output": "Y01",
+          "value": 1
+        },
+        {
+          "at": "2026-11-26T17:22:02.213+08:00",
+          "t": 703796.234,
+          "after_start_seconds": 449.98400000005495,
+          "after_stop_seconds": 119.09400000004098,
+          "output": "Y00",
+          "value": 0
+        },
+        {
+          "at": "2026-11-26T17:22:38.114+08:00",
+          "t": 703832.14,
+          "after_start_seconds": 485.89000000001397,
+          "after_stop_seconds": 155.0,
+          "output": "Y01",
+          "value": 0
+        },
+        {
+          "at": "2026-11-26T17:22:52.217+08:00",
+          "t": 703846.25,
+          "after_start_seconds": 500.0,
+          "after_stop_seconds": 169.10999999998603,
+          "output": "Y03",
+          "value": 0
+        }
+      ],
+      "AO_edges": []
+    }
+  }
+}

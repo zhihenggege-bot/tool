@@ -1,0 +1,1291 @@
+{
+  "completed": true,
+  "source_unchanged": true,
+  "feedback": {
+    "samples": 1440,
+    "zero_samples": 172,
+    "actual_GPIO_drop_samples": 0,
+    "transitions": [
+      {
+        "unit": 3,
+        "at": "2026-11-26T13:02:15.284+08:00",
+        "sample_t": 688209.312,
+        "comm": 0,
+        "cache": 4351,
+        "HMI_IO": 4351,
+        "response_age_ms": 144,
+        "bus_unit": 4,
+        "bus_addr": 1470,
+        "GPIO": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "sourceIO1470": 4351,
+        "lease_age_ms": 231
+      },
+      {
+        "unit": 3,
+        "at": "2026-11-26T13:02:30.691+08:00",
+        "sample_t": 688224.718,
+        "comm": 1,
+        "cache": 0,
+        "HMI_IO": 0,
+        "response_age_ms": 3831,
+        "bus_unit": 1,
+        "bus_addr": 1470,
+        "GPIO": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "sourceIO1470": 4351,
+        "lease_age_ms": 3925
+      },
+      {
+        "unit": 3,
+        "at": "2026-11-26T13:02:32.714+08:00",
+        "sample_t": 688226.734,
+        "comm": 0,
+        "cache": 4351,
+        "HMI_IO": 0,
+        "response_age_ms": -2,
+        "bus_unit": 3,
+        "bus_addr": 1470,
+        "GPIO": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "sourceIO1470": 4351,
+        "lease_age_ms": 85
+      },
+      {
+        "unit": 3,
+        "at": "2026-11-26T13:02:32.785+08:00",
+        "sample_t": 688226.812,
+        "comm": 0,
+        "cache": 4351,
+        "HMI_IO": 4351,
+        "response_age_ms": 69,
+        "bus_unit": 4,
+        "bus_addr": 1300,
+        "GPIO": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "sourceIO1470": 4351,
+        "lease_age_ms": 155
+      },
+      {
+        "unit": 3,
+        "at": "2026-11-26T13:02:48.312+08:00",
+        "sample_t": 688242.343,
+        "comm": 1,
+        "cache": 0,
+        "HMI_IO": 0,
+        "response_age_ms": 3844,
+        "bus_unit": 1,
+        "bus_addr": 1470,
+        "GPIO": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "sourceIO1470": 4351,
+        "lease_age_ms": 3938
+      },
+      {
+        "unit": 3,
+        "at": "2026-11-26T13:02:50.328+08:00",
+        "sample_t": 688244.359,
+        "comm": 0,
+        "cache": 0,
+        "HMI_IO": 0,
+        "response_age_ms": 16,
+        "bus_unit": 3,
+        "bus_addr": 1300,
+        "GPIO": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "sourceIO1470": 4351,
+        "lease_age_ms": 51
+      },
+      {
+        "unit": 3,
+        "at": "2026-11-26T13:02:50.402+08:00",
+        "sample_t": 688244.421,
+        "comm": 0,
+        "cache": 4351,
+        "HMI_IO": 4351,
+        "response_age_ms": 30,
+        "bus_unit": 1,
+        "bus_addr": 1300,
+        "GPIO": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "sourceIO1470": 4351,
+        "lease_age_ms": 126
+      },
+      {
+        "unit": 3,
+        "at": "2026-11-26T13:03:07.694+08:00",
+        "sample_t": 688261.718,
+        "comm": 0,
+        "cache": 0,
+        "HMI_IO": 0,
+        "response_age_ms": 36,
+        "bus_unit": 2,
+        "bus_addr": 1300,
+        "GPIO": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "sourceIO1470": 4351,
+        "lease_age_ms": 3965
+      },
+      {
+        "unit": 3,
+        "at": "2026-11-26T13:03:09.633+08:00",
+        "sample_t": 688263.656,
+        "comm": 0,
+        "cache": 4351,
+        "HMI_IO": 4351,
+        "response_age_ms": 5,
+        "bus_unit": 3,
+        "bus_addr": 1300,
+        "GPIO": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "sourceIO1470": 4351,
+        "lease_age_ms": 11
+      },
+      {
+        "unit": 3,
+        "at": "2026-11-26T13:03:25.207+08:00",
+        "sample_t": 688279.234,
+        "comm": 0,
+        "cache": 0,
+        "HMI_IO": 0,
+        "response_age_ms": 11,
+        "bus_unit": 2,
+        "bus_addr": 1300,
+        "GPIO": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "sourceIO1470": 4351,
+        "lease_age_ms": 3918
+      },
+      {
+        "unit": 3,
+        "at": "2026-11-26T13:03:27.216+08:00",
+        "sample_t": 688281.25,
+        "comm": 0,
+        "cache": 4351,
+        "HMI_IO": 4351,
+        "response_age_ms": 51,
+        "bus_unit": 3,
+        "bus_addr": 1470,
+        "GPIO": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "sourceIO1470": 4351,
+        "lease_age_ms": 138
+      },
+      {
+        "unit": 3,
+        "at": "2026-11-26T13:03:42.697+08:00",
+        "sample_t": 688296.718,
+        "comm": 0,
+        "cache": 0,
+        "HMI_IO": 0,
+        "response_age_ms": 30,
+        "bus_unit": 2,
+        "bus_addr": 1300,
+        "GPIO": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "sourceIO1470": 4351,
+        "lease_age_ms": 3946
+      },
+      {
+        "unit": 3,
+        "at": "2026-11-26T13:03:44.705+08:00",
+        "sample_t": 688298.734,
+        "comm": 0,
+        "cache": 4351,
+        "HMI_IO": 4351,
+        "response_age_ms": 1,
+        "bus_unit": 3,
+        "bus_addr": 1470,
+        "GPIO": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "sourceIO1470": 4351,
+        "lease_age_ms": 96
+      },
+      {
+        "unit": 4,
+        "at": "2026-11-26T13:02:15.284+08:00",
+        "sample_t": 688209.312,
+        "comm": 0,
+        "cache": 0,
+        "HMI_IO": 0,
+        "response_age_ms": 49,
+        "bus_unit": 4,
+        "bus_addr": 1470,
+        "GPIO": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "sourceIO1470": 8447,
+        "lease_age_ms": 75
+      },
+      {
+        "unit": 4,
+        "at": "2026-11-26T13:02:15.353+08:00",
+        "sample_t": 688209.375,
+        "comm": 0,
+        "cache": 8447,
+        "HMI_IO": 8447,
+        "response_age_ms": 57,
+        "bus_unit": 21,
+        "bus_addr": 508,
+        "GPIO": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "sourceIO1470": 8447,
+        "lease_age_ms": 144
+      },
+      {
+        "unit": 4,
+        "at": "2026-11-26T13:02:32.643+08:00",
+        "sample_t": 688226.671,
+        "comm": 0,
+        "cache": 0,
+        "HMI_IO": 0,
+        "response_age_ms": 7,
+        "bus_unit": 3,
+        "bus_addr": 1300,
+        "GPIO": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "sourceIO1470": 8447,
+        "lease_age_ms": 4849
+      },
+      {
+        "unit": 4,
+        "at": "2026-11-26T13:02:32.926+08:00",
+        "sample_t": 688226.953,
+        "comm": 0,
+        "cache": 8447,
+        "HMI_IO": 8447,
+        "response_age_ms": 53,
+        "bus_unit": 21,
+        "bus_addr": 508,
+        "GPIO": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "sourceIO1470": 8447,
+        "lease_age_ms": 141
+      },
+      {
+        "unit": 4,
+        "at": "2026-11-26T13:02:50.255+08:00",
+        "sample_t": 688244.281,
+        "comm": 1,
+        "cache": 0,
+        "HMI_IO": 0,
+        "response_age_ms": 4772,
+        "bus_unit": 2,
+        "bus_addr": 1470,
+        "GPIO": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "sourceIO1470": 8447,
+        "lease_age_ms": 4857
+      },
+      {
+        "unit": 4,
+        "at": "2026-11-26T13:02:51.381+08:00",
+        "sample_t": 688245.406,
+        "comm": 0,
+        "cache": 0,
+        "HMI_IO": 0,
+        "response_age_ms": -4,
+        "bus_unit": 21,
+        "bus_addr": 508,
+        "GPIO": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "sourceIO1470": 8447,
+        "lease_age_ms": 81
+      },
+      {
+        "unit": 4,
+        "at": "2026-11-26T13:02:51.453+08:00",
+        "sample_t": 688245.484,
+        "comm": 0,
+        "cache": 8447,
+        "HMI_IO": 8447,
+        "response_age_ms": 68,
+        "bus_unit": 21,
+        "bus_addr": 508,
+        "GPIO": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "sourceIO1470": 8447,
+        "lease_age_ms": 153
+      },
+      {
+        "unit": 4,
+        "at": "2026-11-26T13:03:09.562+08:00",
+        "sample_t": 688263.593,
+        "comm": 0,
+        "cache": 0,
+        "HMI_IO": 0,
+        "response_age_ms": 17,
+        "bus_unit": 3,
+        "bus_addr": 1300,
+        "GPIO": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "sourceIO1470": 8447,
+        "lease_age_ms": 4805
+      },
+      {
+        "unit": 4,
+        "at": "2026-11-26T13:03:09.843+08:00",
+        "sample_t": 688263.875,
+        "comm": 0,
+        "cache": 8447,
+        "HMI_IO": 8447,
+        "response_age_ms": 63,
+        "bus_unit": 21,
+        "bus_addr": 508,
+        "GPIO": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "sourceIO1470": 8447,
+        "lease_age_ms": 146
+      },
+      {
+        "unit": 4,
+        "at": "2026-11-26T13:03:27.068+08:00",
+        "sample_t": 688281.093,
+        "comm": 1,
+        "cache": 0,
+        "HMI_IO": 0,
+        "response_age_ms": 4676,
+        "bus_unit": 4,
+        "bus_addr": 38,
+        "GPIO": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "sourceIO1470": 8447,
+        "lease_age_ms": 4762
+      },
+      {
+        "unit": 4,
+        "at": "2026-11-26T13:03:27.142+08:00",
+        "sample_t": 688281.171,
+        "comm": 0,
+        "cache": 0,
+        "HMI_IO": 0,
+        "response_age_ms": 60,
+        "bus_unit": 3,
+        "bus_addr": 1470,
+        "GPIO": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "sourceIO1470": 8447,
+        "lease_age_ms": 4836
+      },
+      {
+        "unit": 4,
+        "at": "2026-11-26T13:03:27.356+08:00",
+        "sample_t": 688281.39,
+        "comm": 0,
+        "cache": 8447,
+        "HMI_IO": 8447,
+        "response_age_ms": 37,
+        "bus_unit": 21,
+        "bus_addr": 508,
+        "GPIO": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "sourceIO1470": 8447,
+        "lease_age_ms": 122
+      },
+      {
+        "unit": 4,
+        "at": "2026-11-26T13:03:44.562+08:00",
+        "sample_t": 688298.593,
+        "comm": 1,
+        "cache": 0,
+        "HMI_IO": 0,
+        "response_age_ms": 4703,
+        "bus_unit": 2,
+        "bus_addr": 1470,
+        "GPIO": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "sourceIO1470": 8447,
+        "lease_age_ms": 4788
+      },
+      {
+        "unit": 4,
+        "at": "2026-11-26T13:03:44.844+08:00",
+        "sample_t": 688298.875,
+        "comm": 0,
+        "cache": 0,
+        "HMI_IO": 0,
+        "response_age_ms": 47,
+        "bus_unit": 4,
+        "bus_addr": 1470,
+        "GPIO": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "sourceIO1470": 8447,
+        "lease_age_ms": 72
+      },
+      {
+        "unit": 4,
+        "at": "2026-11-26T13:03:44.916+08:00",
+        "sample_t": 688298.937,
+        "comm": 0,
+        "cache": 8447,
+        "HMI_IO": 8447,
+        "response_age_ms": 61,
+        "bus_unit": 21,
+        "bus_addr": 508,
+        "GPIO": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "sourceIO1470": 8447,
+        "lease_age_ms": 144
+      }
+    ],
+    "episode": {
+      "fault": {
+        "unit": 3,
+        "at": "2026-11-26T13:02:48.312+08:00",
+        "sample_t": 688242.343,
+        "comm": 1,
+        "cache": 0,
+        "HMI_IO": 0,
+        "response_age_ms": 3844,
+        "bus_unit": 1,
+        "bus_addr": 1470,
+        "GPIO": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "sourceIO1470": 4351,
+        "lease_age_ms": 3938
+      },
+      "online_withzerocache": {
+        "unit": 3,
+        "at": "2026-11-26T13:02:50.328+08:00",
+        "sample_t": 688244.359,
+        "comm": 0,
+        "cache": 0,
+        "HMI_IO": 0,
+        "response_age_ms": 16,
+        "bus_unit": 3,
+        "bus_addr": 1300,
+        "GPIO": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "sourceIO1470": 4351,
+        "lease_age_ms": 51
+      },
+      "IOrecovered": {
+        "unit": 3,
+        "at": "2026-11-26T13:02:50.402+08:00",
+        "sample_t": 688244.421,
+        "comm": 0,
+        "cache": 4351,
+        "HMI_IO": 4351,
+        "response_age_ms": 30,
+        "bus_unit": 1,
+        "bus_addr": 1300,
+        "GPIO": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "sourceIO1470": 4351,
+        "lease_age_ms": 126
+      }
+    },
+    "buscontexts": [
+      {
+        "at": "2026-11-26T13:02:43.331+08:00",
+        "tick": 7728339,
+        "unit": 2,
+        "function": 3,
+        "address": 1470,
+        "count": 1
+      },
+      {
+        "at": "2026-11-26T13:02:43.470+08:00",
+        "tick": 7729281,
+        "unit": 21,
+        "function": 16,
+        "address": 500,
+        "count": 8
+      },
+      {
+        "at": "2026-11-26T13:02:44.385+08:00",
+        "tick": 7730219,
+        "unit": 3,
+        "function": 16,
+        "address": 1300,
+        "count": 10
+      },
+      {
+        "at": "2026-11-26T13:02:44.457+08:00",
+        "tick": 7730307,
+        "unit": 3,
+        "function": 3,
+        "address": 1400,
+        "count": 12
+      },
+      {
+        "at": "2026-11-26T13:02:45.439+08:00",
+        "tick": 7731236,
+        "unit": 4,
+        "function": 16,
+        "address": 1300,
+        "count": 10
+      },
+      {
+        "at": "2026-11-26T13:02:45.514+08:00",
+        "tick": 7731323,
+        "unit": 2,
+        "function": 16,
+        "address": 1400,
+        "count": 10
+      },
+      {
+        "at": "2026-11-26T13:02:46.440+08:00",
+        "tick": 7732246,
+        "unit": 1,
+        "function": 16,
+        "address": 1300,
+        "count": 10
+      },
+      {
+        "at": "2026-11-26T13:02:47.342+08:00",
+        "tick": 7733182,
+        "unit": 1,
+        "function": 3,
+        "address": 1470,
+        "count": 1
+      },
+      {
+        "at": "2026-11-26T13:02:48.384+08:00",
+        "tick": 7734185,
+        "unit": 2,
+        "function": 16,
+        "address": 1300,
+        "count": 10
+      },
+      {
+        "at": "2026-11-26T13:02:49.285+08:00",
+        "tick": 7735119,
+        "unit": 2,
+        "function": 3,
+        "address": 1470,
+        "count": 1
+      },
+      {
+        "at": "2026-11-26T13:02:50.328+08:00",
+        "tick": 7736123,
+        "unit": 3,
+        "function": 16,
+        "address": 1300,
+        "count": 10
+      },
+      {
+        "at": "2026-11-26T13:02:50.402+08:00",
+        "tick": 7736212,
+        "unit": 1,
+        "function": 16,
+        "address": 1300,
+        "count": 10
+      }
+    ]
+  },
+  "reentry": {
+    "before": {
+      "wasEnabled": 0,
+      "unit": 1,
+      "phase": 2,
+      "releaseLeft": 4,
+      "ModuleNum": 1
+    },
+    "after": {
+      "wasEnabled": 1,
+      "unit": 1,
+      "phase": 1,
+      "releaseLeft": 0,
+      "ModuleNum": 1
+    },
+    "finalblocked": [
+      [
+        4,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ]
+  },
+  "fullzero_control": {
+    "exit": {
+      "at": "2026-11-26T13:04:32.967+08:00",
+      "t": 688347.0,
+      "label": "completeexit",
+      "boards": [
+        {
+          "board": "330",
+          "gate": 0,
+          "tick": 7832538,
+          "command": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "IO": [
+            255,
+            255
+          ],
+          "cache": [
+            255,
+            255
+          ],
+          "comm": [
+            0,
+            0
+          ],
+          "last_response": [
+            0,
+            0,
+            7832482,
+            7832511
+          ],
+          "scheduler": {
+            "wasEnabled": 0,
+            "unit": 4,
+            "phase": 2,
+            "releaseLeft": 1,
+            "ModuleNum": 4
+          },
+          "bus": {
+            "PSC316BusActive": 0,
+            "PSC316BusUnit": 4,
+            "PSC316BusFunction": 16
+          },
+          "bus_addr": 1000,
+          "bus_count": 10,
+          "bus_tick": 7832549,
+          "uart_buffer": "040303e8000a45e80000000000000000000000000000000000000000000000000000000000000000",
+          "state": 0
+        },
+        {
+          "board": "316_WJ1",
+          "gate": 0,
+          "tick": 7849071,
+          "station": 4,
+          "GPIO": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "output": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "IO1470": 255,
+          "command": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "active": 0,
+          "blocked": 0,
+          "frame_at": 7807608,
+          "start_at": 7711305
+        },
+        {
+          "board": "316_WJ2",
+          "gate": 0,
+          "tick": 7849072,
+          "station": 3,
+          "GPIO": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "output": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "IO1470": 255,
+          "command": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "active": 0,
+          "blocked": 0,
+          "frame_at": 7807483,
+          "start_at": 7711150
+        }
+      ]
+    },
+    "rearmed": {
+      "at": "2026-11-26T13:04:39.701+08:00",
+      "t": 688353.734,
+      "label": "fullreleasebeforegate1 bothrearm",
+      "boards": [
+        {
+          "board": "330",
+          "gate": 1,
+          "tick": 7839273,
+          "command": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "IO": [
+            4351,
+            255
+          ],
+          "cache": [
+            4351,
+            255
+          ],
+          "comm": [
+            0,
+            0
+          ],
+          "last_response": [
+            0,
+            0,
+            7838318,
+            7839271
+          ],
+          "scheduler": {
+            "wasEnabled": 1,
+            "unit": 4,
+            "phase": 1,
+            "releaseLeft": 0,
+            "ModuleNum": 3
+          },
+          "bus": {
+            "PSC316BusActive": 0,
+            "PSC316BusUnit": 4,
+            "PSC316BusFunction": 16
+          },
+          "bus_addr": 1300,
+          "bus_count": 10,
+          "bus_tick": 7839242,
+          "uart_buffer": "04100514000a009301000000000000000000000000000100000000ce570000000000000000000000",
+          "state": 0
+        },
+        {
+          "board": "316_WJ1",
+          "gate": 1,
+          "tick": 7855805,
+          "station": 4,
+          "GPIO": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "output": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "IO1470": 8447,
+          "command": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "active": 1,
+          "blocked": 0,
+          "frame_at": 7855777,
+          "start_at": 7855777
+        },
+        {
+          "board": "316_WJ2",
+          "gate": 1,
+          "tick": 7855806,
+          "station": 3,
+          "GPIO": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "output": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "IO1470": 4351,
+          "command": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "active": 1,
+          "blocked": 0,
+          "frame_at": 7854758,
+          "start_at": 7854758
+        }
+      ]
+    }
+  },
+  "cleanup": {
+    "388": [
+      4
+    ],
+    "398": [
+      0
+    ],
+    "709": [
+      0
+    ],
+    "1300": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "2892": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "1319": [
+      1
+    ],
+    "1343": [
+      0,
+      0
+    ],
+    "1926": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      150,
+      180,
+      300,
+      150,
+      70,
+      50,
+      50,
+      30,
+      10,
+      30,
+      30,
+      60,
+      150,
+      20,
+      4,
+      5,
+      65516,
+      100,
+      30,
+      35,
+      300,
+      2,
+      2,
+      30,
+      1,
+      1,
+      0,
+      3,
+      50,
+      5,
+      1,
+      200,
+      20,
+      5,
+      100,
+      0,
+      20
+    ],
+    "1974": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      150,
+      180,
+      300,
+      150,
+      70,
+      50,
+      50,
+      30,
+      10,
+      30,
+      30,
+      60,
+      150,
+      20,
+      4,
+      5,
+      65516,
+      100,
+      30,
+      35,
+      300,
+      2,
+      2,
+      30,
+      2,
+      1,
+      0,
+      4,
+      50,
+      5,
+      1,
+      200,
+      20,
+      5,
+      100,
+      0,
+      20
+    ]
+  }
+}

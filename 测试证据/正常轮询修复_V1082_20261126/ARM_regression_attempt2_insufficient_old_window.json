@@ -1,0 +1,14 @@
+{
+  "passed": false,
+  "hardware": false,
+  "checks": [
+    {
+      "name": "V10.81 count4/live3,4 reproduces false offline",
+      "actual": false,
+      "expected": true,
+      "passed": false
+    }
+  ],
+  "scenarios": [],
+  "error": "Traceback (most recent call last):\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\test_normal_poll_v1082_20261126.py\", line 53, in main\n    ck('V10.81 count4/live3,4 reproduces false offline',any(h['comm'][2] or h['comm'][3] for h in old.history if h['t']>40000))\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\test_normal_poll_v1082_20261126.py\", line 11, in ck\n    assert actual==expected,checks[-1]\n           ^^^^^^^^^^^^^^^^\nAssertionError: {'name': 'V10.81 count4/live3,4 reproduces false offline', 'actual': False, 'expected': True, 'passed': False}\n"
+}

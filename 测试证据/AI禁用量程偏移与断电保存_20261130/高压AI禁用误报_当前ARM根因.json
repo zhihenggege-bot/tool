@@ -1,0 +1,122 @@
+{
+  "scope": "Current actual ARM execution, no hardware writes; records existing behavior, not a fix",
+  "cases": [
+    {
+      "type": 0,
+      "channel": 0,
+      "enabled": 0,
+      "raw": 1000,
+      "scaled": 9999,
+      "fault": 0,
+      "expected_current_behavior": 0
+    },
+    {
+      "type": 0,
+      "channel": 0,
+      "enabled": 1,
+      "raw": 1000,
+      "scaled": 600,
+      "fault": 0,
+      "expected_current_behavior": 0
+    },
+    {
+      "type": 0,
+      "channel": 1,
+      "enabled": 0,
+      "raw": 1000,
+      "scaled": 9999,
+      "fault": 0,
+      "expected_current_behavior": 0
+    },
+    {
+      "type": 0,
+      "channel": 1,
+      "enabled": 1,
+      "raw": 1000,
+      "scaled": 600,
+      "fault": 0,
+      "expected_current_behavior": 0
+    },
+    {
+      "type": 1,
+      "channel": 0,
+      "enabled": 0,
+      "raw": 1000,
+      "scaled": 9999,
+      "fault": 1,
+      "expected_current_behavior": 1,
+      "reset_while_disabled_keeps_fault": true,
+      "restored_valid_then_reset_clears": true
+    },
+    {
+      "type": 1,
+      "channel": 0,
+      "enabled": 1,
+      "raw": 1000,
+      "scaled": 600,
+      "fault": 0,
+      "expected_current_behavior": 0
+    },
+    {
+      "type": 1,
+      "channel": 1,
+      "enabled": 0,
+      "raw": 1000,
+      "scaled": 9999,
+      "fault": 1,
+      "expected_current_behavior": 1,
+      "reset_while_disabled_keeps_fault": true,
+      "restored_valid_then_reset_clears": true
+    },
+    {
+      "type": 1,
+      "channel": 1,
+      "enabled": 1,
+      "raw": 1000,
+      "scaled": 600,
+      "fault": 0,
+      "expected_current_behavior": 0
+    },
+    {
+      "type": 2,
+      "channel": 0,
+      "enabled": 0,
+      "raw": 1000,
+      "scaled": 9999,
+      "fault": 1,
+      "expected_current_behavior": 1,
+      "reset_while_disabled_keeps_fault": true,
+      "restored_valid_then_reset_clears": true
+    },
+    {
+      "type": 2,
+      "channel": 0,
+      "enabled": 1,
+      "raw": 1000,
+      "scaled": 600,
+      "fault": 0,
+      "expected_current_behavior": 0
+    },
+    {
+      "type": 2,
+      "channel": 1,
+      "enabled": 0,
+      "raw": 1000,
+      "scaled": 9999,
+      "fault": 1,
+      "expected_current_behavior": 1,
+      "reset_while_disabled_keeps_fault": true,
+      "restored_valid_then_reset_clears": true
+    },
+    {
+      "type": 2,
+      "channel": 1,
+      "enabled": 1,
+      "raw": 1000,
+      "scaled": 600,
+      "fault": 0,
+      "expected_current_behavior": 0
+    }
+  ],
+  "cause": "OutdoorScaleAiChannel disabled returns9999; CompErrAction tests PressSensor==1 && SensorStatus==0 && HighPressDisp>trip without rejecting disabled/invalid engineering value. ErrorReset applies same invalid high-value test."
+}

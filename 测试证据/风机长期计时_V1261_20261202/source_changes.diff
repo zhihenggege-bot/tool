@@ -1,0 +1,160 @@
+--- PSC316RK-V12-外机/WELLTHINKER/User/UserAction.c V12.60
++++ PSC316RK-V12-外机/WELLTHINKER/User/UserAction.c V12.61
+@@ -396,11 +396,11 @@
+    +14..15 s). The gates use these stamps; the counters stay for reporting.
+    StopTickValid=0 means "off since power-up", which is why the old code
+    could start at boot with OutdoorFanStopSeconds seeded to 300. */
+-static unsigned int  OutdoorFanRunTick[2]={0,0};
+-static unsigned int  OutdoorFanStopTick[2]={0,0};
++static uint64_t OutdoorFanRunTick[2]={0,0};
++static uint64_t OutdoorFanStopTick[2]={0,0};
+ static unsigned char OutdoorFanRunTickValid[2]={0,0};
+ static unsigned char OutdoorFanStopTickValid[2]={0,0};
+-static unsigned int  OutdoorFanChangeTick=0;
++static uint64_t OutdoorFanChangeTick=0;
+ static unsigned char OutdoorFanChangeTickValid=0;
+ static unsigned char OutdoorFanLastTick[2]={0,0};
+ static unsigned char OutdoorTypeIHighStage=0;
+@@ -583,6 +583,19 @@
+ 	}
+ }
+ 
++/* V12.61: preserve full system-clock width across long unchanged states.
++   Cortex-M3 reads uint64_t in two words; keep this snapshot atomic
++   against SysTick and restore the caller's interrupt mask exactly. */
++static uint64_t OutdoorFanNowMs(void)
++{
++    uint32_t mask = __get_PRIMASK();
++    uint64_t now;
++    __disable_irq();
++    now = Systick_1ms;
++    __set_PRIMASK(mask);
++    return now;
++}
++
+ static void OutdoorFanUpdateTimers(void)
+ {
+ 	unsigned char Fan1On,Fan2On;
+@@ -601,15 +614,15 @@
+ 			if(!Current[i])CompressorRuntimeRequestSave();
+ 			if(Current[i])
+ 			{
+-				OutdoorFanRunTick[i] = (unsigned int)Systick_1ms;
++				OutdoorFanRunTick[i] = OutdoorFanNowMs();
+ 				OutdoorFanRunTickValid[i] = 1;
+ 			}
+ 			else
+ 			{
+-				OutdoorFanStopTick[i] = (unsigned int)Systick_1ms;
++				OutdoorFanStopTick[i] = OutdoorFanNowMs();
+ 				OutdoorFanStopTickValid[i] = 1;
+ 			}
+-			OutdoorFanChangeTick = (unsigned int)Systick_1ms;
++			OutdoorFanChangeTick = OutdoorFanNowMs();
+ 			OutdoorFanChangeTickValid = 1;
+ 		}
+ 	}
+@@ -654,14 +667,14 @@
+ 	unsigned long need;
+ 	if(!OutdoorFanStopTickValid[i]) return 1;   /* off since power-up */
+ 	need = (FanMinStopTimeSet > 0) ? ((unsigned long)FanMinStopTimeSet * 1000UL) : 0UL;
+-	return (((unsigned int)Systick_1ms - OutdoorFanStopTick[i]) >= need) ? 1 : 0;
++	return ((OutdoorFanNowMs() - OutdoorFanStopTick[i]) >= need) ? 1 : 0;
+ }
+ static unsigned char OutdoorFanRunOk(unsigned char i)
+ {
+ 	unsigned long need;
+ 	if(!OutdoorFanRunTickValid[i]) return 0;
+ 	need = (FanMinRunTimeSet > 0) ? ((unsigned long)FanMinRunTimeSet * 1000UL) : 0UL;
+-	return (((unsigned int)Systick_1ms - OutdoorFanRunTick[i]) >= need) ? 1 : 0;
++	return ((OutdoorFanNowMs() - OutdoorFanRunTick[i]) >= need) ? 1 : 0;
+ }
+ static void OutdoorFanApplySequential(unsigned char DesiredFan1,unsigned char DesiredFan2,
+ 	unsigned char *Fan1On,unsigned char *Fan2On)
+@@ -674,7 +687,7 @@
+ 	if((CurrentFan1 == DesiredFan1) && (CurrentFan2 == DesiredFan2)) return;
+ 	/* [V12.31] 15 s between two fan ACTIONS, on real milliseconds. */
+ 	if(OutdoorFanChangeTickValid
+-		&& (((unsigned int)Systick_1ms - OutdoorFanChangeTick) < (unsigned long)PSC_OUTDOOR_FAN_ACTION_SECONDS * 1000UL)) return;
++		&& ((OutdoorFanNowMs() - OutdoorFanChangeTick) < (unsigned long)PSC_OUTDOOR_FAN_ACTION_SECONDS * 1000UL)) return;
+ 
+ 	/* V12.33: equivalent fixed-speed fans start shortest eligible first. */
+ 	if(DesiredFan1 && !CurrentFan1 && DesiredFan2 && !CurrentFan2)
+@@ -684,7 +697,7 @@
+ 			*Fan2On = 1;
+ 		else if(OutdoorFanStopOk(0))*Fan1On = 1;
+ 		else return;
+-		OutdoorFanChangeSeconds = 0; OutdoorFanChangeTick = (unsigned int)Systick_1ms; OutdoorFanChangeTickValid = 1;
++		OutdoorFanChangeSeconds = 0; OutdoorFanChangeTick = OutdoorFanNowMs(); OutdoorFanChangeTickValid = 1;
+ 		return;
+ 	}
+ 	/* Normal two-fixed-fan stop: longest eligible first, one action per 15 s. */
+@@ -694,7 +707,7 @@
+ 			*Fan2On = 0;
+ 		else if(OutdoorFanRunOk(0))*Fan1On = 0;
+ 		else return;
+-		OutdoorFanChangeSeconds = 0; OutdoorFanChangeTick = (unsigned int)Systick_1ms; OutdoorFanChangeTickValid = 1;
++		OutdoorFanChangeSeconds = 0; OutdoorFanChangeTick = OutdoorFanNowMs(); OutdoorFanChangeTickValid = 1;
+ 		return;
+ 	}
+ 	if(DesiredFan1 && !CurrentFan1)
+@@ -702,7 +715,7 @@
+ 		if(OutdoorFanStopOk(0))
+ 		{
+ 			*Fan1On = 1;
+-			OutdoorFanChangeSeconds = 0; OutdoorFanChangeTick = (unsigned int)Systick_1ms; OutdoorFanChangeTickValid = 1;
++			OutdoorFanChangeSeconds = 0; OutdoorFanChangeTick = OutdoorFanNowMs(); OutdoorFanChangeTickValid = 1;
+ 		}
+ 		return;
+ 	}
+@@ -711,7 +724,7 @@
+ 		if(OutdoorFanStopOk(1))
+ 		{
+ 			*Fan2On = 1;
+-			OutdoorFanChangeSeconds = 0; OutdoorFanChangeTick = (unsigned int)Systick_1ms; OutdoorFanChangeTickValid = 1;
++			OutdoorFanChangeSeconds = 0; OutdoorFanChangeTick = OutdoorFanNowMs(); OutdoorFanChangeTickValid = 1;
+ 		}
+ 		return;
+ 	}
+@@ -720,7 +733,7 @@
+ 		if(OutdoorFanRunOk(0))
+ 		{
+ 			*Fan1On = 0;
+-			OutdoorFanChangeSeconds = 0; OutdoorFanChangeTick = (unsigned int)Systick_1ms; OutdoorFanChangeTickValid = 1;
++			OutdoorFanChangeSeconds = 0; OutdoorFanChangeTick = OutdoorFanNowMs(); OutdoorFanChangeTickValid = 1;
+ 		}
+ 		return;
+ 	}
+@@ -729,7 +742,7 @@
+ 		if(OutdoorFanRunOk(1))
+ 		{
+ 			*Fan2On = 0;
+-			OutdoorFanChangeSeconds = 0; OutdoorFanChangeTick = (unsigned int)Systick_1ms; OutdoorFanChangeTickValid = 1;
++			OutdoorFanChangeSeconds = 0; OutdoorFanChangeTick = OutdoorFanNowMs(); OutdoorFanChangeTickValid = 1;
+ 		}
+ 	}
+ }
+@@ -1005,7 +1018,7 @@
+ 	else if(!CurrentFan1
+ 		&& (!OutdoorFanStopOk(0)
+ 		|| (OutdoorFanChangeTickValid
+-			&& (((unsigned int)Systick_1ms - OutdoorFanChangeTick)
++			&& ((OutdoorFanNowMs() - OutdoorFanChangeTick)
+ 				< (unsigned long)PSC_OUTDOOR_FAN_ACTION_SECONDS * 1000UL))))
+ 	{
+ 		Fan1On = 0;
+--- PSC316RK-V12-外机/WELLTHINKER/User/User.h V12.60
++++ PSC316RK-V12-外机/WELLTHINKER/User/User.h V12.61
+@@ -33,10 +33,10 @@
+ #define PSC316_VERSION_MODEL 316
+ #define PSC316_VERSION_MAJOR 12
+ #define PSC316_BUS_BAUD               19200
+-#define PSC316_VERSION_MINOR 60
++#define PSC316_VERSION_MINOR 61
+ #define PSC316_VERSION_YEAR 2026
+ #define PSC316_VERSION_MONTH 12
+-#define PSC316_VERSION_DAY 1
++#define PSC316_VERSION_DAY 2
+ #define  ParameterSaveSize	   500       //锟斤拷锟斤拷锟睫改ｏ拷锟斤拷锟斤拷删锟斤拷锟斤拷锟斤拷锟�500锟斤拷锟斤拷锟界保锟斤拷锟斤拷锟斤拷锟阶拷獠灰拷锟斤拷锟斤拷薷锟�
+ #define  ModuleNumMaxSet       8 		 //系统锟缴斤拷锟斤拷锟斤拷锟侥ｏ拷锟斤拷锟�		
+ 

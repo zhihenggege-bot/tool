@@ -1,0 +1,918 @@
+{
+  "passed": true,
+  "hardware_access": false,
+  "checks": [
+    {
+      "model": "330",
+      "port": 1,
+      "fn": 6,
+      "address": 107,
+      "n": 1,
+      "before": [
+        2,
+        0,
+        2
+      ],
+      "after": [
+        2,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "model": "330",
+      "port": 1,
+      "fn": 16,
+      "address": 107,
+      "n": 1,
+      "before": [
+        2,
+        0,
+        2
+      ],
+      "after": [
+        2,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "model": "330",
+      "port": 1,
+      "fn": 16,
+      "address": 106,
+      "n": 2,
+      "before": [
+        2,
+        0,
+        2
+      ],
+      "after": [
+        2,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "model": "330",
+      "port": 1,
+      "fn": 16,
+      "address": 105,
+      "n": 3,
+      "before": [
+        2,
+        0,
+        2
+      ],
+      "after": [
+        2,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "model": "330",
+      "port": 2,
+      "fn": 6,
+      "address": 107,
+      "n": 1,
+      "before": [
+        2,
+        0,
+        2
+      ],
+      "after": [
+        2,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "model": "330",
+      "port": 2,
+      "fn": 16,
+      "address": 107,
+      "n": 1,
+      "before": [
+        2,
+        0,
+        2
+      ],
+      "after": [
+        2,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "model": "330",
+      "port": 2,
+      "fn": 16,
+      "address": 106,
+      "n": 2,
+      "before": [
+        2,
+        0,
+        2
+      ],
+      "after": [
+        2,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "model": "330",
+      "port": 2,
+      "fn": 16,
+      "address": 105,
+      "n": 3,
+      "before": [
+        2,
+        0,
+        2
+      ],
+      "after": [
+        2,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "model": "330",
+      "port": 3,
+      "fn": 6,
+      "address": 107,
+      "n": 1,
+      "before": [
+        2,
+        0,
+        2
+      ],
+      "after": [
+        2,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "model": "330",
+      "port": 3,
+      "fn": 16,
+      "address": 107,
+      "n": 1,
+      "before": [
+        2,
+        0,
+        2
+      ],
+      "after": [
+        2,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "model": "330",
+      "port": 3,
+      "fn": 16,
+      "address": 106,
+      "n": 2,
+      "before": [
+        2,
+        0,
+        2
+      ],
+      "after": [
+        2,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "model": "330",
+      "port": 3,
+      "fn": 16,
+      "address": 105,
+      "n": 3,
+      "before": [
+        2,
+        0,
+        2
+      ],
+      "after": [
+        2,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "model": "330",
+      "port": 4,
+      "fn": 6,
+      "address": 107,
+      "n": 1,
+      "before": [
+        2,
+        0,
+        2
+      ],
+      "after": [
+        2,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "model": "330",
+      "port": 4,
+      "fn": 16,
+      "address": 107,
+      "n": 1,
+      "before": [
+        2,
+        0,
+        2
+      ],
+      "after": [
+        2,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "model": "330",
+      "port": 4,
+      "fn": 16,
+      "address": 106,
+      "n": 2,
+      "before": [
+        2,
+        0,
+        2
+      ],
+      "after": [
+        2,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "model": "330",
+      "port": 4,
+      "fn": 16,
+      "address": 105,
+      "n": 3,
+      "before": [
+        2,
+        0,
+        2
+      ],
+      "after": [
+        2,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "model": "330",
+      "port": 5,
+      "fn": 6,
+      "address": 107,
+      "n": 1,
+      "before": [
+        2,
+        0,
+        2
+      ],
+      "after": [
+        2,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "model": "330",
+      "port": 5,
+      "fn": 16,
+      "address": 107,
+      "n": 1,
+      "before": [
+        2,
+        0,
+        2
+      ],
+      "after": [
+        2,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "model": "330",
+      "port": 5,
+      "fn": 16,
+      "address": 106,
+      "n": 2,
+      "before": [
+        2,
+        0,
+        2
+      ],
+      "after": [
+        2,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "model": "330",
+      "port": 5,
+      "fn": 16,
+      "address": 105,
+      "n": 3,
+      "before": [
+        2,
+        0,
+        2
+      ],
+      "after": [
+        2,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "model": "330",
+      "port": 6,
+      "fn": 6,
+      "address": 107,
+      "n": 1,
+      "before": [
+        2,
+        0,
+        2
+      ],
+      "after": [
+        2,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "model": "330",
+      "port": 6,
+      "fn": 16,
+      "address": 107,
+      "n": 1,
+      "before": [
+        2,
+        0,
+        2
+      ],
+      "after": [
+        2,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "model": "330",
+      "port": 6,
+      "fn": 16,
+      "address": 106,
+      "n": 2,
+      "before": [
+        2,
+        0,
+        2
+      ],
+      "after": [
+        2,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "model": "330",
+      "port": 6,
+      "fn": 16,
+      "address": 105,
+      "n": 3,
+      "before": [
+        2,
+        0,
+        2
+      ],
+      "after": [
+        2,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "model": "330",
+      "range": [
+        106,
+        1
+      ],
+      "expected": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "model": "330",
+      "range": [
+        108,
+        1
+      ],
+      "expected": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "model": "330",
+      "range": [
+        81,
+        26
+      ],
+      "expected": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "model": "330",
+      "range": [
+        81,
+        27
+      ],
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "model": "330",
+      "range": [
+        107,
+        1
+      ],
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "model": "330",
+      "range": [
+        106,
+        2
+      ],
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "model": "316",
+      "port": 1,
+      "fn": 6,
+      "address": 107,
+      "n": 1,
+      "before": [
+        2,
+        0,
+        2
+      ],
+      "after": [
+        2,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "model": "316",
+      "port": 1,
+      "fn": 16,
+      "address": 107,
+      "n": 1,
+      "before": [
+        2,
+        0,
+        2
+      ],
+      "after": [
+        2,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "model": "316",
+      "port": 1,
+      "fn": 16,
+      "address": 106,
+      "n": 2,
+      "before": [
+        2,
+        0,
+        2
+      ],
+      "after": [
+        2,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "model": "316",
+      "port": 1,
+      "fn": 16,
+      "address": 105,
+      "n": 3,
+      "before": [
+        2,
+        0,
+        2
+      ],
+      "after": [
+        2,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "model": "316",
+      "port": 2,
+      "fn": 6,
+      "address": 107,
+      "n": 1,
+      "before": [
+        2,
+        0,
+        2
+      ],
+      "after": [
+        2,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "model": "316",
+      "port": 2,
+      "fn": 16,
+      "address": 107,
+      "n": 1,
+      "before": [
+        2,
+        0,
+        2
+      ],
+      "after": [
+        2,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "model": "316",
+      "port": 2,
+      "fn": 16,
+      "address": 106,
+      "n": 2,
+      "before": [
+        2,
+        0,
+        2
+      ],
+      "after": [
+        2,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "model": "316",
+      "port": 2,
+      "fn": 16,
+      "address": 105,
+      "n": 3,
+      "before": [
+        2,
+        0,
+        2
+      ],
+      "after": [
+        2,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "model": "316",
+      "port": 3,
+      "fn": 6,
+      "address": 107,
+      "n": 1,
+      "before": [
+        2,
+        0,
+        2
+      ],
+      "after": [
+        2,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "model": "316",
+      "port": 3,
+      "fn": 16,
+      "address": 107,
+      "n": 1,
+      "before": [
+        2,
+        0,
+        2
+      ],
+      "after": [
+        2,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "model": "316",
+      "port": 3,
+      "fn": 16,
+      "address": 106,
+      "n": 2,
+      "before": [
+        2,
+        0,
+        2
+      ],
+      "after": [
+        2,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "model": "316",
+      "port": 3,
+      "fn": 16,
+      "address": 105,
+      "n": 3,
+      "before": [
+        2,
+        0,
+        2
+      ],
+      "after": [
+        2,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "model": "316",
+      "port": 4,
+      "fn": 6,
+      "address": 107,
+      "n": 1,
+      "before": [
+        2,
+        0,
+        2
+      ],
+      "after": [
+        2,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "model": "316",
+      "port": 4,
+      "fn": 16,
+      "address": 107,
+      "n": 1,
+      "before": [
+        2,
+        0,
+        2
+      ],
+      "after": [
+        2,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "model": "316",
+      "port": 4,
+      "fn": 16,
+      "address": 106,
+      "n": 2,
+      "before": [
+        2,
+        0,
+        2
+      ],
+      "after": [
+        2,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "model": "316",
+      "port": 4,
+      "fn": 16,
+      "address": 105,
+      "n": 3,
+      "before": [
+        2,
+        0,
+        2
+      ],
+      "after": [
+        2,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "model": "316",
+      "port": 5,
+      "fn": 6,
+      "address": 107,
+      "n": 1,
+      "before": [
+        2,
+        0,
+        2
+      ],
+      "after": [
+        2,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "model": "316",
+      "port": 5,
+      "fn": 16,
+      "address": 107,
+      "n": 1,
+      "before": [
+        2,
+        0,
+        2
+      ],
+      "after": [
+        2,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "model": "316",
+      "port": 5,
+      "fn": 16,
+      "address": 106,
+      "n": 2,
+      "before": [
+        2,
+        0,
+        2
+      ],
+      "after": [
+        2,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "model": "316",
+      "port": 5,
+      "fn": 16,
+      "address": 105,
+      "n": 3,
+      "before": [
+        2,
+        0,
+        2
+      ],
+      "after": [
+        2,
+        0,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "model": "316",
+      "range": [
+        106,
+        1
+      ],
+      "expected": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "model": "316",
+      "range": [
+        108,
+        1
+      ],
+      "expected": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "model": "316",
+      "range": [
+        81,
+        26
+      ],
+      "expected": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "model": "316",
+      "range": [
+        81,
+        27
+      ],
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "model": "316",
+      "range": [
+        107,
+        1
+      ],
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "model": "316",
+      "range": [
+        106,
+        2
+      ],
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    }
+  ]
+}

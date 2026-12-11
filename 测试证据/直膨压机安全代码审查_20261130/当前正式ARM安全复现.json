@@ -1,0 +1,653 @@
+{
+  "actual_ARM_execution": true,
+  "hardware_access": false,
+  "images": {
+    "330": {
+      "path": ".codex-tmp\\defrost_clock_v1259_20261130\\PRODUCTION\\PSC330_V10.83_PRODUCTION.axf",
+      "sha256": "db5dd29308267bd77343e3aa1d4a987e154f080c63a0602bf6c78d617eb05357"
+    },
+    "316": {
+      "path": ".codex-tmp\\defrost_clock_v1259_20261130\\PRODUCTION\\PSC316_V12.59_PRODUCTION.axf",
+      "sha256": "8d9c90a5259cd213e98b5c7af2564d83540226b6d4cf9c319f48d0310e9003f4"
+    }
+  },
+  "ntc_matrix": [
+    {
+      "board": "316",
+      "channel": 3,
+      "intended_celsius": 25,
+      "raw_adc": 16222,
+      "reported_celsius": 25.0,
+      "sensor_fault": 0
+    },
+    {
+      "board": "316",
+      "channel": 3,
+      "intended_celsius": 100,
+      "raw_adc": 2668,
+      "reported_celsius": 100.0,
+      "sensor_fault": 0
+    },
+    {
+      "board": "316",
+      "channel": 3,
+      "intended_celsius": 110,
+      "raw_adc": 2087,
+      "reported_celsius": 110.0,
+      "sensor_fault": 0
+    },
+    {
+      "board": "316",
+      "channel": 3,
+      "intended_celsius": 120,
+      "raw_adc": 1643,
+      "reported_celsius": 120.0,
+      "sensor_fault": 0
+    },
+    {
+      "board": "316",
+      "channel": 3,
+      "intended_celsius": 125,
+      "raw_adc": 1462,
+      "reported_celsius": 125.0,
+      "sensor_fault": 0
+    },
+    {
+      "board": "316",
+      "channel": 3,
+      "intended_celsius": 127,
+      "raw_adc": 1396,
+      "reported_celsius": 127.0,
+      "sensor_fault": 0
+    },
+    {
+      "board": "316",
+      "channel": 3,
+      "intended_celsius": 128,
+      "raw_adc": 1365,
+      "reported_celsius": -128.0,
+      "sensor_fault": 0
+    },
+    {
+      "board": "316",
+      "channel": 3,
+      "intended_celsius": 130,
+      "raw_adc": 1304,
+      "reported_celsius": -126.0,
+      "sensor_fault": 0
+    },
+    {
+      "board": "316",
+      "channel": 3,
+      "intended_celsius": 135,
+      "raw_adc": 1167,
+      "reported_celsius": -121.0,
+      "sensor_fault": 0
+    },
+    {
+      "board": "316",
+      "channel": 3,
+      "intended_celsius": 140,
+      "raw_adc": 1047,
+      "reported_celsius": -116.0,
+      "sensor_fault": 0
+    },
+    {
+      "board": "316",
+      "channel": 3,
+      "intended_celsius": 145,
+      "raw_adc": 942,
+      "reported_celsius": -111.0,
+      "sensor_fault": 0
+    },
+    {
+      "board": "316",
+      "channel": 3,
+      "intended_celsius": 149,
+      "raw_adc": 868,
+      "reported_celsius": -107.0,
+      "sensor_fault": 0
+    },
+    {
+      "board": "330",
+      "channel": 4,
+      "intended_celsius": 25,
+      "raw_adc": 16222,
+      "reported_celsius": 25.0,
+      "sensor_fault": 0
+    },
+    {
+      "board": "330",
+      "channel": 4,
+      "intended_celsius": 100,
+      "raw_adc": 2668,
+      "reported_celsius": 100.0,
+      "sensor_fault": 0
+    },
+    {
+      "board": "330",
+      "channel": 4,
+      "intended_celsius": 110,
+      "raw_adc": 2087,
+      "reported_celsius": 110.0,
+      "sensor_fault": 0
+    },
+    {
+      "board": "330",
+      "channel": 4,
+      "intended_celsius": 120,
+      "raw_adc": 1643,
+      "reported_celsius": 120.0,
+      "sensor_fault": 0
+    },
+    {
+      "board": "330",
+      "channel": 4,
+      "intended_celsius": 125,
+      "raw_adc": 1462,
+      "reported_celsius": 125.0,
+      "sensor_fault": 0
+    },
+    {
+      "board": "330",
+      "channel": 4,
+      "intended_celsius": 127,
+      "raw_adc": 1396,
+      "reported_celsius": 127.0,
+      "sensor_fault": 0
+    },
+    {
+      "board": "330",
+      "channel": 4,
+      "intended_celsius": 128,
+      "raw_adc": 1365,
+      "reported_celsius": -128.0,
+      "sensor_fault": 0
+    },
+    {
+      "board": "330",
+      "channel": 4,
+      "intended_celsius": 130,
+      "raw_adc": 1304,
+      "reported_celsius": -126.0,
+      "sensor_fault": 0
+    },
+    {
+      "board": "330",
+      "channel": 4,
+      "intended_celsius": 135,
+      "raw_adc": 1167,
+      "reported_celsius": -121.0,
+      "sensor_fault": 0
+    },
+    {
+      "board": "330",
+      "channel": 4,
+      "intended_celsius": 140,
+      "raw_adc": 1047,
+      "reported_celsius": -116.0,
+      "sensor_fault": 0
+    },
+    {
+      "board": "330",
+      "channel": 4,
+      "intended_celsius": 145,
+      "raw_adc": 942,
+      "reported_celsius": -111.0,
+      "sensor_fault": 0
+    },
+    {
+      "board": "330",
+      "channel": 4,
+      "intended_celsius": 149,
+      "raw_adc": 868,
+      "reported_celsius": -107.0,
+      "sensor_fault": 0
+    }
+  ],
+  "exhaust_chain": [
+    {
+      "comp": 1,
+      "trace": [
+        {
+          "intended_celsius": 120,
+          "reported_celsius": 120.0,
+          "exhaust_high_alarm": 1,
+          "probe_fault": 0,
+          "comp_fault": 1,
+          "comp_command": 0
+        },
+        {
+          "intended_celsius": 135,
+          "reported_celsius": -121.0,
+          "exhaust_high_alarm": 0,
+          "probe_fault": 0,
+          "comp_fault": 0,
+          "comp_command": 0
+        }
+      ]
+    },
+    {
+      "comp": 2,
+      "trace": [
+        {
+          "intended_celsius": 120,
+          "reported_celsius": 120.0,
+          "exhaust_high_alarm": 1,
+          "probe_fault": 0,
+          "comp_fault": 1,
+          "comp_command": 0
+        },
+        {
+          "intended_celsius": 135,
+          "reported_celsius": -121.0,
+          "exhaust_high_alarm": 0,
+          "probe_fault": 0,
+          "comp_fault": 0,
+          "comp_command": 0
+        }
+      ]
+    }
+  ],
+  "defrost_short_stop": [
+    {
+      "comp": 1,
+      "stop_counter_seconds": 0,
+      "configured_min_stop_seconds": 120,
+      "comp_start_command": 1,
+      "defrost_state": 1
+    },
+    {
+      "comp": 1,
+      "stop_counter_seconds": 5,
+      "configured_min_stop_seconds": 120,
+      "comp_start_command": 1,
+      "defrost_state": 1
+    },
+    {
+      "comp": 1,
+      "stop_counter_seconds": 35,
+      "configured_min_stop_seconds": 120,
+      "comp_start_command": 1,
+      "defrost_state": 1
+    },
+    {
+      "comp": 1,
+      "stop_counter_seconds": 119,
+      "configured_min_stop_seconds": 120,
+      "comp_start_command": 1,
+      "defrost_state": 1
+    },
+    {
+      "comp": 1,
+      "stop_counter_seconds": 120,
+      "configured_min_stop_seconds": 120,
+      "comp_start_command": 1,
+      "defrost_state": 1
+    },
+    {
+      "comp": 1,
+      "stop_counter_seconds": 180,
+      "configured_min_stop_seconds": 120,
+      "comp_start_command": 1,
+      "defrost_state": 1
+    },
+    {
+      "comp": 2,
+      "stop_counter_seconds": 0,
+      "configured_min_stop_seconds": 120,
+      "comp_start_command": 1,
+      "defrost_state": 1
+    },
+    {
+      "comp": 2,
+      "stop_counter_seconds": 5,
+      "configured_min_stop_seconds": 120,
+      "comp_start_command": 1,
+      "defrost_state": 1
+    },
+    {
+      "comp": 2,
+      "stop_counter_seconds": 35,
+      "configured_min_stop_seconds": 120,
+      "comp_start_command": 1,
+      "defrost_state": 1
+    },
+    {
+      "comp": 2,
+      "stop_counter_seconds": 119,
+      "configured_min_stop_seconds": 120,
+      "comp_start_command": 1,
+      "defrost_state": 1
+    },
+    {
+      "comp": 2,
+      "stop_counter_seconds": 120,
+      "configured_min_stop_seconds": 120,
+      "comp_start_command": 1,
+      "defrost_state": 1
+    },
+    {
+      "comp": 2,
+      "stop_counter_seconds": 180,
+      "configured_min_stop_seconds": 120,
+      "comp_start_command": 1,
+      "defrost_state": 1
+    }
+  ],
+  "indoor_no_airflow": [
+    {
+      "case": "healthy_DO",
+      "step": 2,
+      "supply_DO": 1,
+      "supply_AO": 0,
+      "config_conflict": 0,
+      "comp_commands": [
+        1,
+        0
+      ]
+    },
+    {
+      "case": "DA7_conflict",
+      "step": 2,
+      "supply_DO": 0,
+      "supply_AO": 0,
+      "config_conflict": 4,
+      "comp_commands": [
+        1,
+        0
+      ]
+    },
+    {
+      "case": "manual_zero",
+      "step": 2,
+      "supply_DO": 1,
+      "supply_AO": 0,
+      "config_conflict": 0,
+      "comp_commands": [
+        1,
+        0
+      ]
+    },
+    {
+      "case": "fan_not_fitted",
+      "step": 2,
+      "supply_DO": 0,
+      "supply_AO": 0,
+      "config_conflict": 0,
+      "comp_commands": [
+        1,
+        0
+      ]
+    }
+  ],
+  "invalid_pressure_input": [
+    {
+      "comp": 1,
+      "channel_enabled": 1,
+      "raw_001mA": 450,
+      "configured_fault_below_001mA": 500,
+      "pressure_kpa": 9999,
+      "adc_sensor_fault": 0,
+      "probe_alarm": 0,
+      "low_pressure_alarm": 0,
+      "comp_fault": 0,
+      "eev_accepts_sensor": 1,
+      "derived_evap_celsius": 67.7
+    },
+    {
+      "comp": 2,
+      "channel_enabled": 1,
+      "raw_001mA": 450,
+      "configured_fault_below_001mA": 500,
+      "pressure_kpa": 9999,
+      "adc_sensor_fault": 0,
+      "probe_alarm": 0,
+      "low_pressure_alarm": 0,
+      "comp_fault": 0,
+      "eev_accepts_sensor": 1,
+      "derived_evap_celsius": 67.7
+    }
+  ],
+  "exhaust_wrong_sensor": [
+    {
+      "comp": 1,
+      "failed_sensor": "none",
+      "exhaust_celsius": 120,
+      "elapsed_test_seconds": 3,
+      "high_temperature_alarm": 1
+    },
+    {
+      "comp": 1,
+      "failed_sensor": "fin",
+      "exhaust_celsius": 120,
+      "elapsed_test_seconds": 3,
+      "high_temperature_alarm": 0
+    },
+    {
+      "comp": 1,
+      "failed_sensor": "exhaust",
+      "exhaust_celsius": 120,
+      "elapsed_test_seconds": 3,
+      "high_temperature_alarm": 1
+    },
+    {
+      "comp": 2,
+      "failed_sensor": "none",
+      "exhaust_celsius": 120,
+      "elapsed_test_seconds": 3,
+      "high_temperature_alarm": 1
+    },
+    {
+      "comp": 2,
+      "failed_sensor": "fin",
+      "exhaust_celsius": 120,
+      "elapsed_test_seconds": 3,
+      "high_temperature_alarm": 0
+    },
+    {
+      "comp": 2,
+      "failed_sensor": "exhaust",
+      "exhaust_celsius": 120,
+      "elapsed_test_seconds": 3,
+      "high_temperature_alarm": 1
+    }
+  ],
+  "eev_low_superheat_hold": [
+    {
+      "board": "316",
+      "superheat_celsius": -5,
+      "initial_hold_seconds": 90,
+      "observed_seconds": 60,
+      "all_targets_200": true,
+      "hold_phase": 2,
+      "hold_elapsed": 60
+    },
+    {
+      "board": "330",
+      "superheat_celsius": -5,
+      "initial_hold_seconds": 90,
+      "observed_seconds": 60,
+      "all_targets_200": true,
+      "hold_phase": 2,
+      "hold_elapsed": 60
+    }
+  ],
+  "defrost_stop_timeline": [
+    {
+      "comp": 1,
+      "minimum_stop_seconds": 120,
+      "trace": [
+        {
+          "ms_since_defrost": 0,
+          "stop_counter_seconds": 5,
+          "comp_DO": 0,
+          "fault": 0
+        },
+        {
+          "ms_since_defrost": 29000,
+          "stop_counter_seconds": 34,
+          "comp_DO": 0,
+          "fault": 0
+        },
+        {
+          "ms_since_defrost": 29900,
+          "stop_counter_seconds": 34,
+          "comp_DO": 0,
+          "fault": 0
+        },
+        {
+          "ms_since_defrost": 30000,
+          "stop_counter_seconds": 35,
+          "comp_DO": 1,
+          "fault": 0
+        }
+      ]
+    },
+    {
+      "comp": 2,
+      "minimum_stop_seconds": 120,
+      "trace": [
+        {
+          "ms_since_defrost": 0,
+          "stop_counter_seconds": 5,
+          "comp_DO": 0,
+          "fault": 0
+        },
+        {
+          "ms_since_defrost": 29000,
+          "stop_counter_seconds": 34,
+          "comp_DO": 0,
+          "fault": 0
+        },
+        {
+          "ms_since_defrost": 29900,
+          "stop_counter_seconds": 34,
+          "comp_DO": 0,
+          "fault": 0
+        },
+        {
+          "ms_since_defrost": 30000,
+          "stop_counter_seconds": 35,
+          "comp_DO": 1,
+          "fault": 0
+        }
+      ]
+    }
+  ],
+  "positive_controls": [
+    {
+      "case": "normal_start_minimum_off",
+      "stop_seconds": 35,
+      "command": 0,
+      "passed": true
+    },
+    {
+      "case": "normal_start_minimum_off",
+      "stop_seconds": 119,
+      "command": 0,
+      "passed": true
+    },
+    {
+      "case": "normal_start_minimum_off",
+      "stop_seconds": 120,
+      "command": 1,
+      "passed": true
+    },
+    {
+      "case": "HP_switch",
+      "comp_DO": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": "LP_analog",
+      "comp_DO": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": "communication",
+      "comp_DO": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "case": "emergency",
+      "comp_DO": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "case": "EEV_arrived_wait",
+      "board": "316",
+      "timeline": [
+        {
+          "ms": 0,
+          "ready": 0
+        },
+        {
+          "ms": 9999,
+          "ready": 0
+        },
+        {
+          "ms": 10000,
+          "ready": 1
+        }
+      ],
+      "passed": true
+    },
+    {
+      "case": "EEV_arrived_wait",
+      "board": "330",
+      "timeline": [
+        {
+          "ms": 0,
+          "ready": 0
+        },
+        {
+          "ms": 9999,
+          "ready": 0
+        },
+        {
+          "ms": 10000,
+          "ready": 1
+        }
+      ],
+      "passed": true
+    }
+  ],
+  "indoor_fan_conflict_frame": [
+    {
+      "case": "healthy",
+      "hand_debug": 0,
+      "supply_DO": 1,
+      "supply_AO": 0,
+      "conflict_word": 0,
+      "already_running_feedback": true,
+      "outgoing_frame_hex": "01 10 05 78 00 0a 14 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 cd 1d",
+      "comp1_on_word": 1,
+      "hardware_access": false
+    },
+    {
+      "case": "DA7_conflict",
+      "hand_debug": 0,
+      "supply_DO": 0,
+      "supply_AO": 0,
+      "conflict_word": 4,
+      "already_running_feedback": true,
+      "outgoing_frame_hex": "01 10 05 78 00 0a 14 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 cd 1d",
+      "comp1_on_word": 1,
+      "hardware_access": false
+    }
+  ],
+  "reproduction_validation": "Recorded unsafe behaviors reproduced; this is NOT a safety acceptance pass."
+}

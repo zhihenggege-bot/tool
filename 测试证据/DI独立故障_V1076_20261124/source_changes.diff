@@ -1,0 +1,47 @@
+--- PSC330RK-V10-内机/User/UserHead/User.h V10.75
++++ PSC330RK-V10-内机/User/UserHead/User.h V10.76
+@@ -1660,7 +1660,7 @@
+ #define PSC330_VERSION_MODEL        330
+ #define PSC330_VERSION_MAJOR        10
+ #define PSC316_BUS_BAUD               19200
+-#define PSC330_VERSION_MINOR        75
++#define PSC330_VERSION_MINOR        76
+ #define PSC330_VERSION_YEAR         2026
+ #define PSC330_VERSION_MONTH        11
+ #define PSC330_VERSION_DAY          24
+@@ -1714,6 +1714,10 @@
+ #define  R410A 		3	//R410A
+ 
+ /* Independent fault latches, runtime only (not EEPROM). */
++/* Per-DI confirmed faults: fixed addresses, independent of input polarity. */
++#define FireFaultLatchDisp Parameter[960]
++#define ValveLinkFaultLatchDisp Parameter[962]
++#define LeakFaultLatchDisp Parameter[964]
+ #define MainHeatFaultLatchDisp Parameter[966]
+ #define PreheatFaultLatchDisp Parameter[968]
+ #define ReturnFanFaultLatchDisp Parameter[958]
+--- PSC330RK-V10-内机/User/UserSrc/ErrorCheck.c V10.75
++++ PSC330RK-V10-内机/User/UserSrc/ErrorCheck.c V10.76
+@@ -162,6 +162,10 @@
+ 
+ 		EnviOFFfalg =0;
+ 		fireValveFlag=0;
++        /* Follow the aggregate latch reset exactly; active inputs reassert below. */
++        FireFaultLatchDisp=0;
++        ValveLinkFaultLatchDisp=0;
++        LeakFaultLatchDisp=0;
+         if(!HeatFaultX6)MainHeatFaultLatchDisp=0;
+         if(!PreHeatFaultX7)PreheatFaultLatchDisp=0;
+         if(!ReturnFanOverX12)ReturnFanFaultLatchDisp=0;
+@@ -413,6 +417,11 @@
+ 	IndoorSensorPartialStopFlag = sensorStopFault;
+ 
+ 	/* Fire, valve interlock and leak inputs already have a 3 s DI filter. */
++	/* Diagnostic latches consume the SAME polarity-adjusted, filtered inputs.
++	   They never participate in control: retain the existing aggregate path. */
++	if(FireAlarmX1)FireFaultLatchDisp=1;
++	if(ValveLinkX4)ValveLinkFaultLatchDisp=1;
++	if(LeakProtectX13)LeakFaultLatchDisp=1;
+ 	if(FireAlarmX1 || ValveLinkX4 || LeakProtectX13)fireValveFlag=1;
+ 	if(fireValveFlag)
+ 	{

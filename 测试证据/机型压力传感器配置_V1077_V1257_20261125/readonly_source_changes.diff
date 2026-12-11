@@ -1,0 +1,22 @@
+--- PSC330RK-V10-内机/User/modbus/modbus.c before RO
++++ PSC330RK-V10-内机/User/modbus/modbus.c after RO
+@@ -245,6 +245,7 @@
+ static uint8_t ModbusWriteOverlapsDiagnostics(uint16_t addr, uint16_t num)
+ {
+ 	uint32_t endAddr = (uint32_t)addr + (uint32_t)num;
++	if((uint32_t)addr <= 107U && endAddr > 107U)return 1; /* type-derived read-only */
+ 	if((num == 1) && (addr == PSC316_VERSION_COMMAND_ADDR))return 0;
+ 	return ((uint32_t)addr < PSC316_DIAG_HMI_END)
+ 		&& (endAddr > PSC316_RUNTIME_HMI_BASE);
+--- PSC316RK-V12-外机/WELLTHINKER/modbus/modbus.c before RO
++++ PSC316RK-V12-外机/WELLTHINKER/modbus/modbus.c after RO
+@@ -95,7 +95,8 @@
+ 
+ static unsigned char ModbusWriteOverlapsReadOnly(unsigned short Addr, unsigned short Num)
+ {
+-	return ModbusRangesOverlap(Addr, Num, PSC_TIMING_PROFILE_ADDR, 1)
++	return ModbusRangesOverlap(Addr, Num, 107, 1) /* type-derived read-only */
++		|| ModbusRangesOverlap(Addr, Num, PSC_TIMING_PROFILE_ADDR, 1)
+         || ModbusRangesOverlap(
+ 			Addr, Num, COMP_RUNTIME_MODBUS_BASE, COMP_RUNTIME_MODBUS_WORDS)
+ 		|| ModbusRangesOverlap(

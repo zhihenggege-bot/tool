@@ -1,0 +1,81 @@
+{
+  "confirmed_hardware": false,
+  "observations": [
+    {
+      "mode": 0,
+      "initial": [
+        [
+          300,
+          3
+        ],
+        [
+          300,
+          3
+        ]
+      ],
+      "deadband_N_target": [
+        300,
+        0
+      ],
+      "requests_before_scheduler": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "requests_after_scheduler": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scope": "ARM only; no hardware; a pending request injected in emulator fixture"
+    },
+    {
+      "mode": 1,
+      "initial": [
+        [
+          300,
+          3
+        ],
+        [
+          300,
+          3
+        ]
+      ],
+      "deadband_N_target": [
+        300,
+        0
+      ],
+      "requests_before_scheduler": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "requests_after_scheduler": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scope": "ARM only; no hardware; a pending request injected in emulator fixture"
+    }
+  ]
+}

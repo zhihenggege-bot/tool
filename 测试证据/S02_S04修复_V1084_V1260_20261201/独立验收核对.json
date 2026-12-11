@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "indoor_stopped_cases": 6,
+  "outdoor_running_pressure_cases": 4,
+  "indoor_running_stop_cases": 1,
+  "S02_supplement_cases": 2,
+  "S02_off_seconds": [
+    119.96900000004098,
+    119.32799999997951
+  ],
+  "S02_firmware_off_ms": [
+    121466,
+    120825
+  ],
+  "reconnects": [],
+  "samples": 3804,
+  "changed_firmware_sources": [
+    "PSC330RK-V10-内机/User/UserHead/User.h",
+    "PSC330RK-V10-内机/User/UserSrc/ErrorCheck.c",
+    "PSC330RK-V10-内机/User/UserSrc/UserAction.c",
+    "PSC316RK-V12-外机/WELLTHINKER/User/DefAction.c",
+    "PSC316RK-V12-外机/WELLTHINKER/User/eevCTRL.c",
+    "PSC316RK-V12-外机/WELLTHINKER/User/ErrorCheck.c",
+    "PSC316RK-V12-外机/WELLTHINKER/User/TempFilter.c",
+    "PSC316RK-V12-外机/WELLTHINKER/User/User.h",
+    "PSC316RK-V12-外机/WELLTHINKER/User/UserAction.c"
+  ],
+  "S06_unchanged": true,
+  "S05_retained": true,
+  "sources": [
+    "330_S04_1796096289143083600.json",
+    "S04_fixed_REAL_1796097116122836900.json",
+    "S02_fixed_REAL_1796097914632554700.json"
+  ],
+  "limitations": [
+    "GPIO latch and software EEV/AO only; isolated power loads",
+    "physical transmitter failure, voltages and cold circuit not exercised",
+    "real power-cut S07 not performed"
+  ]
+}

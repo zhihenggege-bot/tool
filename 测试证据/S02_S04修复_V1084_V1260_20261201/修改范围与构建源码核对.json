@@ -1,0 +1,18 @@
+{
+  "source_inventory_files": 90,
+  "changed": [
+    "PSC330RK-V10-内机/User/UserHead/User.h",
+    "PSC330RK-V10-内机/User/UserSrc/ErrorCheck.c",
+    "PSC330RK-V10-内机/User/UserSrc/UserAction.c",
+    "PSC316RK-V12-外机/WELLTHINKER/User/DefAction.c",
+    "PSC316RK-V12-外机/WELLTHINKER/User/eevCTRL.c",
+    "PSC316RK-V12-外机/WELLTHINKER/User/ErrorCheck.c",
+    "PSC316RK-V12-外机/WELLTHINKER/User/TempFilter.c",
+    "PSC316RK-V12-外机/WELLTHINKER/User/User.h",
+    "PSC316RK-V12-外机/WELLTHINKER/User/UserAction.c"
+  ],
+  "S06_authorization_code_unchanged": true,
+  "normal_comp_start_module_unchanged": true,
+  "all_sources_match_built_manifest": true,
+  "S05_index_lines_retained": true
+}

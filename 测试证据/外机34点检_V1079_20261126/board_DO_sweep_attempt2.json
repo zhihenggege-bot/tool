@@ -1,0 +1,1407 @@
+{
+  "started": "2026-11-26T10:11:16.840+08:00",
+  "passed": false,
+  "scope": "two existing316 temporarily station3/4; actual normal HMI commands through330; read-only GPIO/output observation; no fault/output/timer forcing",
+  "checks": [
+    {
+      "name": "baseline all outputs off",
+      "passed": true,
+      "observed": {
+        "at": "2026-11-26T10:11:23.485+08:00",
+        "t": 677959.39,
+        "label": "baseline all outputs off",
+        "boards": [
+          {
+            "board": "330",
+            "gate": 0,
+            "extended": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "state": 0,
+            "count": 2,
+            "feedback": [
+              255,
+              255,
+              0,
+              0
+            ],
+            "online": [
+              1,
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "board": "316_WJ1",
+            "gate": 0,
+            "station": 1,
+            "commands": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "GPIO": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "active": 0,
+            "blocked": 0,
+            "frame_at": 1008944,
+            "tick": 1699137
+          },
+          {
+            "board": "316_WJ2",
+            "gate": 0,
+            "station": 2,
+            "commands": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "GPIO": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "active": 0,
+            "blocked": 0,
+            "frame_at": 998178,
+            "tick": 1688193
+          }
+        ]
+      }
+    },
+    {
+      "name": "temporary3/4 online at330",
+      "passed": true,
+      "observed": {
+        "at": "2026-11-26T10:11:41.402+08:00",
+        "t": 677977.296,
+        "label": "temporary3/4 online at330",
+        "boards": [
+          {
+            "board": "330",
+            "gate": 0,
+            "extended": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "state": 0,
+            "count": 4,
+            "feedback": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "online": [
+              0,
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "board": "316_WJ1",
+            "gate": 0,
+            "station": 3,
+            "commands": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "GPIO": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "active": 0,
+            "blocked": 0,
+            "frame_at": 1008944,
+            "tick": 1717054
+          },
+          {
+            "board": "316_WJ2",
+            "gate": 0,
+            "station": 4,
+            "commands": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "GPIO": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "active": 0,
+            "blocked": 0,
+            "frame_at": 998178,
+            "tick": 1706110
+          }
+        ]
+      }
+    },
+    {
+      "name": "both316 granted factory sessions",
+      "passed": true,
+      "observed": {
+        "at": "2026-11-26T10:11:50.240+08:00",
+        "t": 677986.14,
+        "label": "both316 granted factory sessions",
+        "boards": [
+          {
+            "board": "330",
+            "gate": 1,
+            "extended": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "state": 0,
+            "count": 4,
+            "feedback": [
+              0,
+              0,
+              255,
+              255
+            ],
+            "online": [
+              0,
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "board": "316_WJ1",
+            "gate": 1,
+            "station": 3,
+            "commands": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "GPIO": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "active": 1,
+            "blocked": 0,
+            "frame_at": 1722350,
+            "tick": 1725894
+          },
+          {
+            "board": "316_WJ2",
+            "gate": 1,
+            "station": 4,
+            "commands": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "GPIO": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "active": 1,
+            "blocked": 0,
+            "frame_at": 1714422,
+            "tick": 1714950
+          }
+        ]
+      }
+    },
+    {
+      "name": "cleanup outputs off before station restore",
+      "passed": true,
+      "observed": {
+        "at": "2026-11-26T10:11:57.203+08:00",
+        "t": 677993.109,
+        "label": "cleanup outputs off before station restore",
+        "boards": [
+          {
+            "board": "330",
+            "gate": 0,
+            "extended": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "state": 0,
+            "count": 4,
+            "feedback": [
+              0,
+              0,
+              255,
+              255
+            ],
+            "online": [
+              0,
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "board": "316_WJ1",
+            "gate": 0,
+            "station": 3,
+            "commands": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "GPIO": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "active": 0,
+            "blocked": 1,
+            "frame_at": 1722350,
+            "tick": 1732857
+          },
+          {
+            "board": "316_WJ2",
+            "gate": 1,
+            "station": 4,
+            "commands": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "GPIO": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "active": 1,
+            "blocked": 0,
+            "frame_at": 1714422,
+            "tick": 1721913
+          }
+        ]
+      }
+    },
+    {
+      "name": "original1/2 online restored",
+      "passed": true,
+      "observed": {
+        "at": "2026-11-26T10:11:58.392+08:00",
+        "t": 677994.296,
+        "label": "original1/2 online restored",
+        "boards": [
+          {
+            "board": "330",
+            "gate": 0,
+            "extended": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "state": 0,
+            "count": 2,
+            "feedback": [
+              0,
+              0,
+              255,
+              255
+            ],
+            "online": [
+              1,
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "board": "316_WJ1",
+            "gate": 0,
+            "station": 1,
+            "commands": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "GPIO": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "active": 0,
+            "blocked": 1,
+            "frame_at": 1722350,
+            "tick": 1734047
+          },
+          {
+            "board": "316_WJ2",
+            "gate": 1,
+            "station": 2,
+            "commands": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "GPIO": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "active": 1,
+            "blocked": 0,
+            "frame_at": 1714422,
+            "tick": 1723102
+          }
+        ]
+      }
+    }
+  ],
+  "writes": [
+    {
+      "at": "2026-11-26T10:11:23.509+08:00",
+      "address": 388,
+      "value": 4
+    },
+    {
+      "at": "2026-11-26T10:11:41.425+08:00",
+      "address": 1300,
+      "value": 1
+    },
+    {
+      "at": "2026-11-26T10:11:56.762+08:00",
+      "address": 1300,
+      "value": 0
+    },
+    {
+      "at": "2026-11-26T10:11:57.229+08:00",
+      "address": 388,
+      "value": 2
+    }
+  ],
+  "events": [
+    {
+      "at": "2026-11-26T10:11:23.050+08:00",
+      "t": 677958.953,
+      "label": "baseline all outputs off",
+      "boards": [
+        {
+          "board": "330",
+          "gate": 0,
+          "extended": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "state": 0,
+          "count": 2,
+          "feedback": [
+            255,
+            255,
+            0,
+            0
+          ],
+          "online": [
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "board": "316_WJ1",
+          "gate": 0,
+          "station": 1,
+          "commands": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "GPIO": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "active": 0,
+          "blocked": 0,
+          "frame_at": 1008944,
+          "tick": 1698703
+        },
+        {
+          "board": "316_WJ2",
+          "gate": 0,
+          "station": 2,
+          "commands": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "GPIO": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "active": 0,
+          "blocked": 0,
+          "frame_at": 998178,
+          "tick": 1687758
+        }
+      ]
+    },
+    {
+      "at": "2026-11-26T10:11:41.429+08:00",
+      "t": 677977.328,
+      "label": "both316 granted factory sessions",
+      "boards": [
+        {
+          "board": "330",
+          "gate": 1,
+          "extended": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "state": 0,
+          "count": 4,
+          "feedback": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "online": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "board": "316_WJ1",
+          "gate": 0,
+          "station": 3,
+          "commands": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "GPIO": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "active": 0,
+          "blocked": 0,
+          "frame_at": 1008944,
+          "tick": 1717082
+        },
+        {
+          "board": "316_WJ2",
+          "gate": 0,
+          "station": 4,
+          "commands": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "GPIO": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "active": 0,
+          "blocked": 0,
+          "frame_at": 998178,
+          "tick": 1706137
+        }
+      ]
+    },
+    {
+      "at": "2026-11-26T10:11:46.773+08:00",
+      "t": 677982.671,
+      "label": "both316 granted factory sessions",
+      "boards": [
+        {
+          "board": "330",
+          "gate": 1,
+          "extended": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "state": 0,
+          "count": 4,
+          "feedback": [
+            0,
+            0,
+            255,
+            255
+          ],
+          "online": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "board": "316_WJ1",
+          "gate": 1,
+          "station": 3,
+          "commands": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "GPIO": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "active": 1,
+          "blocked": 0,
+          "frame_at": 1722350,
+          "tick": 1722426
+        },
+        {
+          "board": "316_WJ2",
+          "gate": 0,
+          "station": 4,
+          "commands": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "GPIO": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "active": 0,
+          "blocked": 0,
+          "frame_at": 998178,
+          "tick": 1711481
+        }
+      ]
+    },
+    {
+      "at": "2026-11-26T10:11:49.807+08:00",
+      "t": 677985.703,
+      "label": "both316 granted factory sessions",
+      "boards": [
+        {
+          "board": "330",
+          "gate": 1,
+          "extended": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "state": 0,
+          "count": 4,
+          "feedback": [
+            0,
+            0,
+            255,
+            255
+          ],
+          "online": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "board": "316_WJ1",
+          "gate": 1,
+          "station": 3,
+          "commands": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "GPIO": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "active": 1,
+          "blocked": 0,
+          "frame_at": 1722350,
+          "tick": 1725460
+        },
+        {
+          "board": "316_WJ2",
+          "gate": 1,
+          "station": 4,
+          "commands": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "GPIO": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "active": 1,
+          "blocked": 0,
+          "frame_at": 1714422,
+          "tick": 1714516
+        }
+      ]
+    },
+    {
+      "at": "2026-11-26T10:11:56.736+08:00",
+      "t": 677992.64,
+      "label": "fourunit refresh lease observation",
+      "boards": [
+        {
+          "board": "330",
+          "gate": 1,
+          "extended": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "state": 0,
+          "count": 4,
+          "feedback": [
+            0,
+            0,
+            255,
+            255
+          ],
+          "online": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "board": "316_WJ1",
+          "gate": 0,
+          "station": 3,
+          "commands": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "GPIO": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "active": 0,
+          "blocked": 1,
+          "frame_at": 1722350,
+          "tick": 1732390
+        },
+        {
+          "board": "316_WJ2",
+          "gate": 1,
+          "station": 4,
+          "commands": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "GPIO": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "active": 1,
+          "blocked": 0,
+          "frame_at": 1714422,
+          "tick": 1721445
+        }
+      ]
+    },
+    {
+      "at": "2026-11-26T10:11:56.766+08:00",
+      "t": 677992.671,
+      "label": "cleanup outputs off before station restore",
+      "boards": [
+        {
+          "board": "330",
+          "gate": 0,
+          "extended": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "state": 0,
+          "count": 4,
+          "feedback": [
+            0,
+            0,
+            255,
+            255
+          ],
+          "online": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "board": "316_WJ1",
+          "gate": 0,
+          "station": 3,
+          "commands": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "GPIO": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "active": 0,
+          "blocked": 1,
+          "frame_at": 1722350,
+          "tick": 1732421
+        },
+        {
+          "board": "316_WJ2",
+          "gate": 1,
+          "station": 4,
+          "commands": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "GPIO": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "active": 1,
+          "blocked": 0,
+          "frame_at": 1714422,
+          "tick": 1721477
+        }
+      ]
+    }
+  ],
+  "before": {
+    "2622": [
+      330,
+      10,
+      79,
+      2026,
+      11,
+      26,
+      316,
+      12,
+      58,
+      2026,
+      11,
+      26,
+      316,
+      12,
+      58,
+      2026,
+      11,
+      26
+    ],
+    "1298": [
+      300,
+      0
+    ],
+    "700": [
+      0,
+      0,
+      0,
+      0,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      310,
+      197,
+      0,
+      0
+    ],
+    "163": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "398": [
+      0
+    ],
+    "1352": [
+      0
+    ],
+    "1388": [
+      0
+    ],
+    "814": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "1366": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "914": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "594": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "1555": [
+      0,
+      0
+    ],
+    "1625": [
+      0,
+      0
+    ],
+    "1300": [
+      0
+    ]
+  },
+  "count_before": 2,
+  "station_before": {
+    "316_WJ1": 1,
+    "316_WJ2": 2
+  },
+  "error": "Traceback (most recent call last):\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\board_factory_io34_20261126.py\", line 72, in main\n    assert all(r['gate']==1 and not r['blocked'] for r in z['boards'][1:]),('lease expired under4unit scan',z)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('lease expired under4unit scan', {'at': '2026-11-26T10:11:56.736+08:00', 't': 677992.64, 'label': 'fourunit refresh lease observation', 'boards': [{'board': '330', 'gate': 1, 'extended': [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], 'state': 0, 'count': 4, 'feedback': [0, 0, 255, 255], 'online': [0, 0, 1, 1]}, {'board': '316_WJ1', 'gate': 0, 'station': 3, 'commands': [0, 0, 0, 0, 0, 0, 0, 0], 'GPIO': [0, 0, 0, 0, 0, 0, 0, 0], 'active': 0, 'blocked': 1, 'frame_at': 1722350, 'tick': 1732390}, {'board': '316_WJ2', 'gate': 1, 'station': 4, 'commands': [0, 0, 0, 0, 0, 0, 0, 0], 'GPIO': [0, 0, 0, 0, 0, 0, 0, 0], 'active': 1, 'blocked': 0, 'frame_at': 1714422, 'tick': 1721445}]})\n",
+  "after": {
+    "at": "2026-11-26T10:11:58.418+08:00",
+    "t": 677994.328,
+    "label": "final normal stopped",
+    "boards": [
+      {
+        "board": "330",
+        "gate": 0,
+        "extended": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "state": 0,
+        "count": 2,
+        "feedback": [
+          0,
+          0,
+          255,
+          255
+        ],
+        "online": [
+          1,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "board": "316_WJ1",
+        "gate": 0,
+        "station": 1,
+        "commands": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "GPIO": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "active": 0,
+        "blocked": 1,
+        "frame_at": 1722350,
+        "tick": 1734073
+      },
+      {
+        "board": "316_WJ2",
+        "gate": 1,
+        "station": 2,
+        "commands": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "GPIO": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "active": 1,
+        "blocked": 0,
+        "frame_at": 1714422,
+        "tick": 1723129
+      }
+    ]
+  },
+  "restored": true,
+  "finished": "2026-11-26T10:11:58.456+08:00"
+}

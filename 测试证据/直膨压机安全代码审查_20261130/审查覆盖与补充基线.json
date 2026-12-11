@@ -1,0 +1,192 @@
+{
+  "date": "2026-11-30",
+  "firmware_modified": false,
+  "hardware_access": false,
+  "initial_90_file_baseline_unchanged": true,
+  "initial_source_matches_build": true,
+  "note": "Initial build-manifest match covers its recorded inventory only. Additional source hashes are review provenance, not proof each precompiled object was built from that source.",
+  "areas": [
+    {
+      "board": "316",
+      "path": "PSC316RK-V12-外机/WELLTHINKER/User/moduleAction.c",
+      "sha256": "b0d42be051c77a8f94ecb9e4fc3a2a1876e16dc016c4b0d9bc44de158c1a0766",
+      "coverage": "关键启动/计时路径逐段审阅，普通启动及化霜扫描对照",
+      "focus": "普通最低停机、风机/EEV门禁、启动间隔"
+    },
+    {
+      "board": "316",
+      "path": "PSC316RK-V12-外机/WELLTHINKER/User/DefAction.c",
+      "sha256": "90aac7f75653b1c687dae781bbcc44aacd638532b94d2044a012c13804f4cdcf",
+      "coverage": "当前化霜状态机关键路径审阅及ARM时序反例；未穷尽旧遗留分支",
+      "focus": "资格、授权、补开、退出及恢复"
+    },
+    {
+      "board": "316",
+      "path": "PSC316RK-V12-外机/WELLTHINKER/User/ErrorCheck.c",
+      "sha256": "117fd8199e42a90b336db4f61c219013ca9e76e31c608514237d7a72f89193b7",
+      "coverage": "活动保护与最终DO链审阅及定点ARM对照",
+      "focus": "高低压、排温、探头、故障范围、急停"
+    },
+    {
+      "board": "316",
+      "path": "PSC316RK-V12-外机/WELLTHINKER/User/eevCTRL.c",
+      "sha256": "c761e7a17107f62b7d40c003e67f3ce7552cdc5aec1840fac8d01e59901502d9",
+      "coverage": "预开/初始保持/PID/关阀关键路径审阅及ARM对照",
+      "focus": "软件位置、低过热度、有效输入"
+    },
+    {
+      "board": "316",
+      "path": "PSC316RK-V12-外机/WELLTHINKER/User/UserAction.c",
+      "sha256": "41dec9649321da242a274bfc262c8b0589969546961fc567af7ae86767897f63",
+      "coverage": "温压换算、风机算法、环温许可、最终输出路径审阅；其他支路部分审阅",
+      "focus": "风机、四通阀、温压转换、正常与工厂点检边界"
+    },
+    {
+      "board": "316",
+      "path": "PSC316RK-V12-外机/WELLTHINKER/User/TempFilter.c",
+      "sha256": "fd2b67275d3433bccc0488b3fb6aaa619fecad15b35d266e28d46fab91d96026",
+      "coverage": "压力滤波及各冷媒PT查表审阅，失效压力ARM执行",
+      "focus": "无效值向过热度链传播"
+    },
+    {
+      "board": "316",
+      "path": "PSC316RK-V12-外机/WELLTHINKER/NTC16bit/NTC16bit.c",
+      "sha256": "1f920e36e6305f1262a1aaab94e3c2e025e4604f32c8e542faaee7289cfeb086",
+      "coverage": "换算路径完整审阅及当前ARM高温边界执行",
+      "focus": "高温溢出、断短路判据"
+    },
+    {
+      "board": "316",
+      "path": "PSC316RK-V12-外机/WELLTHINKER/User/user.c",
+      "sha256": "1958da94b226290925b4051ae53df94f45c5a05046c6453e23631a483557d3f6",
+      "coverage": "初始化与主扫描顺序审阅",
+      "focus": "保护相对EEV/DO执行顺序"
+    },
+    {
+      "board": "316",
+      "path": "PSC316RK-V12-外机/WELLTHINKER/User/FanControl.c",
+      "sha256": "fb2f228259ea1ca2a7b775ce41588378a6cefc18e1c197e60a70d3ac62977c57",
+      "coverage": "串口风机接口源码审阅，未做真实风机协议测试",
+      "focus": "通讯异常路径与既有AO风机模式区分"
+    },
+    {
+      "board": "316",
+      "path": "PSC316RK-V12-外机/WELLTHINKER/User/VVFAction.c",
+      "sha256": "393372452c85af523e1c5865debfc8ded5846d6b242fa535ddbb99777c9bf82c",
+      "coverage": "频率输出限幅源码审阅，未做真实变频压机验收",
+      "focus": "启停门禁之后的频率输出"
+    },
+    {
+      "board": "316",
+      "path": "PSC316RK-V12-外机/WELLTHINKER/User/DispAction.c",
+      "sha256": "cb82496bad010c32f379b17d76a5f85594791dcada9ac178b582dd5ccc5848a8",
+      "coverage": "状态与故障映射部分审阅",
+      "focus": "软件状态与物理输出区别"
+    },
+    {
+      "board": "330",
+      "path": "PSC330RK-V10-内机/User/UserSrc/CompAction.c",
+      "sha256": "427db9b762fddc8228bac5a00dc003569f80aa014e8824032c32f05b0b14b7bd",
+      "coverage": "能力加载、准备及卸载关键路径审阅及ARM请求对照",
+      "focus": "参与资格、最小停机、运行跟踪"
+    },
+    {
+      "board": "330",
+      "path": "PSC330RK-V10-内机/User/UserSrc/eevCTRL.c",
+      "sha256": "9fd27303dcd0d3975d21c2577782c34e51ee59aad43e57fb0c44fb67ba589135",
+      "coverage": "活动EEV关键路径审阅，预开及负过热度保持ARM执行",
+      "focus": "预开许可、保持、PID及停机"
+    },
+    {
+      "board": "330",
+      "path": "PSC330RK-V10-内机/User/UserSrc/ErrorCheck.c",
+      "sha256": "e4b9dcfc545ec6aa88c12c443738f1917a76a27db2537b63321aa5591e17a67c",
+      "coverage": "活动保护关键路径审阅；未穷尽所有DI组合",
+      "focus": "蒸发低温、风压、传感器、故障撤销"
+    },
+    {
+      "board": "330",
+      "path": "PSC330RK-V10-内机/User/UserSrc/UserAction.c",
+      "sha256": "83a77991033f782fe4add56e0b282dc2b80894903bc7fa23481d904a8e5675ae",
+      "coverage": "启停、模式、风阀最终输出、配置冲突关键路径审阅；加热加湿支路部分审阅",
+      "focus": "送风实际输出与压机许可"
+    },
+    {
+      "board": "330",
+      "path": "PSC330RK-V10-内机/User/UserSrc/modulecontrol.c",
+      "sha256": "e225a96b012c3b073bf98d0faf5f68761e3f18a2225aa667691200d1e2b06516",
+      "coverage": "压机下发、缓存和通讯判故障关键段审阅及实际ARM组帧",
+      "focus": "请求到正式控制帧、EEV与同步门禁"
+    },
+    {
+      "board": "330",
+      "path": "PSC330RK-V10-内机/User/UserSrc/user.c",
+      "sha256": "83b4325f4706653a00e7ac044fa96f898b8f2d45fc6ccf89bb911a2c17d1ad0a",
+      "coverage": "初始化与主扫描顺序审阅",
+      "focus": "模式与保护最终执行顺序"
+    },
+    {
+      "board": "330",
+      "path": "PSC330RK-V10-内机/User/UserSrc/NergryAdjust.c",
+      "sha256": "1021f44d60fa96334b6f219f2563037193035f649c6d088b157999ece60576a7",
+      "coverage": "能力/PID关键路径审阅，未做全参数空间穷尽",
+      "focus": "室温湿度/环温需求"
+    },
+    {
+      "board": "330",
+      "path": "PSC330RK-V10-内机/User/UserSrc/FanControl.c",
+      "sha256": "3059352f829a23253f347fce55117448a88c488b4888effc8c896bcd31c6a15f",
+      "coverage": "活动风机逻辑审阅",
+      "focus": "风机调速输出"
+    },
+    {
+      "board": "330",
+      "path": "PSC330RK-V10-内机/User/UserSrc/Switch.c",
+      "sha256": "5fcf2857792cfc4a5d470fd28ea7cb6fac6d8d4e71bcc7ff21aa65507fbb40ab",
+      "coverage": "模式/开关入口审阅",
+      "focus": "远程、本地与停机请求"
+    },
+    {
+      "board": "330",
+      "path": "PSC330RK-V10-内机/User/UserSrc/pid.c",
+      "sha256": "28156f40f3235b0f5a9fb9f08598c7197ac535a930a1323dece6370d68b08863",
+      "coverage": "源码审阅；不同控制用途分别判断",
+      "focus": "与EEV独立保护区分"
+    },
+    {
+      "board": "330",
+      "path": "PSC330RK-V10-内机/User/NTC16bit/NTC16bit.c",
+      "sha256": "3a4d9fc621a6a180a2ddd2217a4a21b971efc708fbeb64c97019e11483597316",
+      "coverage": "换算路径完整审阅及当前ARM高温边界执行",
+      "focus": "高温溢出与通道屏蔽"
+    },
+    {
+      "board": "330",
+      "path": "PSC330RK-V10-内机/User/NTC16bit/Adciic.c",
+      "sha256": "68f53c2246c28048db1ae304b1830de56d30bfa3a81da73eecd4e159dbcea0f9",
+      "coverage": "采样接口部分源码审阅，预编译对象来源限制",
+      "focus": "源码不等于已证明当前对象来源"
+    },
+    {
+      "board": "330",
+      "path": "PSC330RK-V10-内机/User/UserSrc/VVFAction.c",
+      "sha256": "9b4182e11b24002be73d953516ede6cee38e0b8db1892375ec4924c256bcc1fc",
+      "coverage": "源码审阅，未做真实变频压机/回油负载验证",
+      "focus": "频率限幅、回油及保护性降频"
+    },
+    {
+      "board": "330",
+      "path": "PSC330RK-V10-内机/User/UserSrc/DispAction.c",
+      "sha256": "8d95b6f41722d93e79b8e24ca310d36803096df4f31ef75ada89982046f3f2b0",
+      "coverage": "映射和配置同步部分审阅",
+      "focus": "显示值不代表实体反馈"
+    }
+  ],
+  "not_claimed": [
+    "所有供应商库与汇编逐行审计",
+    "所有参数/状态组合穷尽",
+    "当前板上实测",
+    "真实负载安全认证",
+    "预编译对象源代码完整溯源"
+  ]
+}

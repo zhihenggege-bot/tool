@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "offline_ARM": true,
+  "clock_memory_reads": [
+    {
+      "address": "0x20000080",
+      "bytes": 4,
+      "primask": 1
+    },
+    {
+      "address": "0x20000084",
+      "bytes": 4,
+      "primask": 1
+    }
+  ],
+  "interrupt_mask_restored": true
+}

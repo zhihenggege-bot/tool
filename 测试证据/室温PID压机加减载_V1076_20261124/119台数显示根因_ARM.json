@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "hardware_access": false,
+  "actual_running_four_count": 4,
+  "legacy_max119": 2,
+  "save_shadow119": 2,
+  "after_save_validation119": 2,
+  "after_refresh119": 4,
+  "cause": "119 is a runtime count inside persistent parameter range. Its max remains2. Save validation treats a correct count3/4 as out of range and restores prior shadow (often2). Next scan recomputes correct count; repeated rollback yields inconsistent monitor snapshots.",
+  "distinction": "Target-vs-actual may differ while safety/timing gates execute;this separate119 rollback is a confirmed code defect,not a legitimate waiting condition.",
+  "firmware_changed": false
+}

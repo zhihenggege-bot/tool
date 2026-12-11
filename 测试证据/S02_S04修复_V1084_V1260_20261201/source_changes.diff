@@ -1,0 +1,228 @@
+--- PSC330RK-V10-内机/User/UserHead/User.h before
++++ PSC330RK-V10-内机/User/UserHead/User.h after
+@@ -1673,10 +1673,10 @@
+ #define PSC330_VERSION_MODEL        330
+ #define PSC330_VERSION_MAJOR        10
+ #define PSC316_BUS_BAUD               19200
+-#define PSC330_VERSION_MINOR        83
++#define PSC330_VERSION_MINOR        84
+ #define PSC330_VERSION_YEAR         2026
+-#define PSC330_VERSION_MONTH        11
+-#define PSC330_VERSION_DAY          27
++#define PSC330_VERSION_MONTH        12
++#define PSC330_VERSION_DAY          1
+ #define PSC316_HMI_DIAG_OFFSET   42
+ #define PSC316_HMI_UNIT_NUM      4
+ 
+@@ -1741,6 +1741,7 @@
+ #define NTC_MASK_COUNT 4
+ #define NtcMaskSet(ch) (((ch)<NTC_MASK_COUNT) ? Parameter[NTC_MASK_BASE+(ch)] : 0)
+ unsigned char IndoorNtcRequired(unsigned char ch);
++unsigned char IndoorAiChannelFault(unsigned char ch);
+ #define SupplyFanFallbackStateDisp Parameter[954]
+ unsigned char PSC316UnitSettingsReady(unsigned int module);
+ extern unsigned short ReadBackFlag[18];
+--- PSC330RK-V10-内机/User/UserSrc/ErrorCheck.c before
++++ PSC330RK-V10-内机/User/UserSrc/ErrorCheck.c after
+@@ -242,7 +242,9 @@
+ 	{
+         if(i>=5 && i<9 && NtcMaskSet(i-5) && !IndoorNtcRequired((unsigned char)(i-5)))
+         {SensorErr[i]=0;SensorErrCount[i]=0;continue;}
+-		if(SensorStatus[i]==1)	SensorErrCount[i] +=uc100ms;else SensorErrCount[i]=0;
++		if((i<INDOOR_AI_CFG_CHANNELS) ? IndoorAiChannelFault((unsigned char)i) : (SensorStatus[i]==1))
++            SensorErrCount[i] +=uc100ms;
++        else SensorErrCount[i]=0;
+ 		if(SensorErrCount[i]>=((GErrCheckSet+3)*10))
+ 		{
+ 			SensorErrCount[i]=((GErrCheckSet+3)*10);
+--- PSC330RK-V10-内机/User/UserSrc/UserAction.c before
++++ PSC330RK-V10-内机/User/UserSrc/UserAction.c after
+@@ -83,6 +83,16 @@
+ 	if((AiCfgFaultLow(ch) > 0) && (raw < AiCfgFaultLow(ch) * 10))return 1;
+ 	return 0;
+ }
++/* S04: custom-invalid enabled inputs enter the existing delayed fault chain. */
++unsigned char IndoorAiChannelFault(unsigned char ch)
++{
++    if(ch >= INDOOR_AI_CFG_CHANNELS)return 1;
++    if(SensorStatus[ch])return 1;
++    if(!AiCfgEnable(ch))return 0;
++    return (IndoorAiChannelInvalid(ch, AI[ch]) ||
++            (AiCfgSigHigh(ch) == AiCfgSigLow(ch))) ? 1 : 0;
++}
++
+ static int IndoorScaleAiChannel(unsigned char ch, int raw)
+ {
+ 	if(IndoorAiChannelInvalid(ch, raw))return 0;
+--- PSC316RK-V12-外机/WELLTHINKER/User/DefAction.c before
++++ PSC316RK-V12-外机/WELLTHINKER/User/DefAction.c after
+@@ -41,6 +41,27 @@
+ static uint32_t PSC316DefrostRunMs[2]={0,0};
+ static unsigned char PSC316DefrostRunTiming[2]={0,0};
+ static unsigned char PSC316DefrostTimedMode=0;
++/* S02: elapsed OFF time from actual output, independent of the global second phase. */
++static uint64_t PSC316DefrostOffTick[2]={0,0};
++static unsigned char PSC316DefrostOffTiming[2]={0,0};
++static void PSC316DefrostTrackOffTime(void)
++{
++    unsigned char i;
++    for(i=0;i<2;i++)
++    {
++        unsigned char running=(i==0) ? (Comp1Y05 ? 1 : 0) : (Comp2Y06 ? 1 : 0);
++        if(running)PSC316DefrostOffTiming[i]=0;
++        else if(!PSC316DefrostOffTiming[i])
++        {PSC316DefrostOffTiming[i]=1;PSC316DefrostOffTick[i]=Systick_1ms;}
++    }
++}
++static unsigned char PSC316DefrostMinStopReady(unsigned int i)
++{
++    unsigned int seconds=(MinStopTimeSet > PSC_COMP_MIN_STOP_SECONDS) ?
++        (unsigned int)MinStopTimeSet : PSC_COMP_MIN_STOP_SECONDS;
++    return (i<2 && PSC316DefrostOffTiming[i] && CompStopTime[i]>=seconds &&
++        Systick_1ms-PSC316DefrostOffTick[i]>=(uint64_t)seconds*1000U) ? 1 : 0;
++}
+ /* A cancelled cycle requires the old indoor permit to be withdrawn. */
+ static unsigned char PSC316DefrostRearmRequired=0;
+ 
+@@ -895,6 +916,7 @@
+ 	unsigned char StartIssued=0;
+ 	unsigned char ActualRun[2];
+ 
++    PSC316DefrostTrackOffTime();
+ 	if(UserWorkModeSet!=1)
+ 	{
+ 		if(PSC316DefrostState)
+@@ -1029,7 +1051,8 @@
+ 
+ 		for(i=0;i<2;i++)
+ 		{
+-			if(PSC316DefrostEligible[i] && !PSC316DefrostEnded[i] && !PSC316DefrostStarted[i])
++			if(PSC316DefrostEligible[i] && !PSC316DefrostEnded[i] && !PSC316DefrostStarted[i]
++                && PSC316DefrostMinStopReady(i))
+ 			{
+ 				if((!AnyStarted && !StartIssued)
+ 					||(AnyStarted && !StartIssued
+--- PSC316RK-V12-外机/WELLTHINKER/User/eevCTRL.c before
++++ PSC316RK-V12-外机/WELLTHINKER/User/eevCTRL.c after
+@@ -222,8 +222,8 @@
+ static unsigned char EEVSpecSensorValid(unsigned int comp)
+ {
+ 	if((PressSensor != 1) && (PressSensor != 2))return 0;
+-	if(comp == 0)return (!SensorStatus[2] && !SensorStatus[11]) ? 1 : 0;
+-	if(comp == 1)return (!SensorStatus[3] && !SensorStatus[12]) ? 1 : 0;
++	if(comp == 0)return (AiCfgEnable(2) && !OutdoorAiChannelFault(2) && !SensorStatus[11]) ? 1 : 0;
++	if(comp == 1)return (AiCfgEnable(3) && !OutdoorAiChannelFault(3) && !SensorStatus[12]) ? 1 : 0;
+ 	return 0;
+ }
+ 
+@@ -417,6 +417,13 @@
+ 		}
+      for(i=0;i<2;i++)
+ 		{
++            /* Do not feed invalid low-pressure derived values into legacy regulation. */
++            if(!EEVSpecSensorValid(i))
++            {
++                EEVNergryWorkCount[i]=0;
++                Parameter[EEV_EnergryNeed+i]=KEEP1;
++                continue;
++            }
+ 			RealSuperheat[0] = MainOverHeat1Disp;//实际过热度
+ 			RealSuperheat[1] = MainOverHeat2Disp;//实际过热度
+ 				
+--- PSC316RK-V12-外机/WELLTHINKER/User/ErrorCheck.c before
++++ PSC316RK-V12-外机/WELLTHINKER/User/ErrorCheck.c after
+@@ -406,7 +406,7 @@
+ 	{
+ 		for(i=0;i<4;i++)
+ 		{
+-			if(SensorStatus[i]==1) SensorErrCount[i] +=uc100ms;
++			if(OutdoorAiChannelFault((unsigned char)i)) SensorErrCount[i] +=uc100ms;
+ 			else
+ 			{
+ 				SensorErrCount[i]=0;
+@@ -433,7 +433,7 @@
+ 		}
+ 		for(i=2;i<4;i++)
+ 		{
+-			if(SensorStatus[i]==1) SensorErrCount[i] +=uc100ms;
++			if(OutdoorAiChannelFault((unsigned char)i)) SensorErrCount[i] +=uc100ms;
+ 			else
+ 			{
+ 				SensorErrCount[i]=0;
+--- PSC316RK-V12-外机/WELLTHINKER/User/TempFilter.c before
++++ PSC316RK-V12-外机/WELLTHINKER/User/TempFilter.c after
+@@ -112,6 +112,9 @@
+ 	int16_t Temp_ValMin[4];  	//数组最小数
+ 	int32_t tempPara[4],i,j;
+ 	static unsigned char TempNum=0;
++    unsigned char LowInvalid[2];
++    LowInvalid[0]=(!AiCfgEnable(2) || OutdoorAiChannelFault(2)) ? 1 : 0;
++    LowInvalid[1]=(!AiCfgEnable(3) || OutdoorAiChannelFault(3)) ? 1 : 0;
+ 
+ 
+ 
+@@ -119,8 +122,8 @@
+ 	if(TempNum>=10)	TempNum = 0;
+ 	if(uc100ms==0) return;						//每100个毫秒读一次
+ 	
+-   	Temp_Val_Filter0[TempNum] = LowPressDisp1;	//AI0实际压力  /* V12.21: this is AI[2] = 1# low pressure (comment said AI0) */
+-    Temp_Val_Filter1[TempNum] = LowPressDisp2;	//AI2实际压力  /* V12.21: this is AI[3] = 2# low pressure (comment said AI2) */
++   	Temp_Val_Filter0[TempNum] = LowInvalid[0] ? 0 : LowPressDisp1;	//AI0实际压力  /* V12.21: this is AI[2] = 1# low pressure (comment said AI0) */
++    Temp_Val_Filter1[TempNum] = LowInvalid[1] ? 0 : LowPressDisp2;	//AI2实际压力  /* V12.21: this is AI[3] = 2# low pressure (comment said AI2) */
+ 
+ 	TempNum++;
+ 
+@@ -235,6 +238,9 @@
+ 	}	
+  	
+ 	
++    if(LowInvalid[0])CompEva1Disp=9999;
++    if(LowInvalid[1])CompEva2Disp=9999;
++
+ }
+ /****************Temp_Real***********************/
+ 
+--- PSC316RK-V12-外机/WELLTHINKER/User/User.h before
++++ PSC316RK-V12-外机/WELLTHINKER/User/User.h after
+@@ -33,10 +33,10 @@
+ #define PSC316_VERSION_MODEL 316
+ #define PSC316_VERSION_MAJOR 12
+ #define PSC316_BUS_BAUD               19200
+-#define PSC316_VERSION_MINOR 59
++#define PSC316_VERSION_MINOR 60
+ #define PSC316_VERSION_YEAR 2026
+-#define PSC316_VERSION_MONTH 11
+-#define PSC316_VERSION_DAY 30
++#define PSC316_VERSION_MONTH 12
++#define PSC316_VERSION_DAY 1
+ #define  ParameterSaveSize	   500       //锟斤拷锟斤拷锟睫改ｏ拷锟斤拷锟斤拷删锟斤拷锟斤拷锟斤拷锟�500锟斤拷锟斤拷锟界保锟斤拷锟斤拷锟斤拷锟阶拷獠灰拷锟斤拷锟斤拷薷锟�
+ #define  ModuleNumMaxSet       8 		 //系统锟缴斤拷锟斤拷锟斤拷锟侥ｏ拷锟斤拷锟�		
+ 
+@@ -993,6 +993,7 @@
+ 
+ void IoOutAction(void);
+ void OutdoorUnitAction(void);
++unsigned char OutdoorAiChannelFault(unsigned char channel);
+ void OutdoorProtectOutputLimit(void);
+ void OutdoorFactoryIOFrameWritten(unsigned short addr,unsigned short count);
+ extern unsigned char AmbientLockout;
+--- PSC316RK-V12-外机/WELLTHINKER/User/UserAction.c before
++++ PSC316RK-V12-外机/WELLTHINKER/User/UserAction.c after
+@@ -19,6 +19,17 @@
+ 
+ /****************System_Real***********************/
+ //锟斤拷锟节达拷锟斤拷实时锟斤拷锟捷ｏ拷锟斤拷锟斤拷锟解部锟斤拷锟斤拷锟斤拷锟斤拷锟斤拷锟叫硷拷锟斤拷锟斤拷锟?
++/* S04: preserve raw acquisition status; include configured validity in safety checks.
++   Disabled channels keep their existing alarm policy. EEV rejects them separately. */
++unsigned char OutdoorAiChannelFault(unsigned char channel)
++{
++    if(channel >= OUTDOOR_AI_CFG_CHANNELS)return 1;
++    if(SensorStatus[channel])return 1;
++    if(!AiCfgEnable(channel))return 0;
++    return (((AiCfgFaultLow(channel) > 0) && (AI[channel] < AiCfgFaultLow(channel))) ||
++            (AiCfgSigHigh(channel) == AiCfgSigLow(channel))) ? 1 : 0;
++}
++
+ static int OutdoorScaleAiChannel(unsigned char channel, int raw)
+ {
+ 	signed long value;

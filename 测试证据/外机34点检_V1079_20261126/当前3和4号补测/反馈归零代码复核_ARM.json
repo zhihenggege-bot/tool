@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "hardware_access": false,
+  "checks": [
+    {
+      "unit": 3,
+      "initial_IO_word": 4351,
+      "IO_after_commfault_clear": 0,
+      "response_marks_online": true,
+      "IO_stays_zero_until_IOread": true,
+      "passed": true
+    },
+    {
+      "unit": 4,
+      "initial_IO_word": 8447,
+      "IO_after_commfault_clear": 0,
+      "response_marks_online": true,
+      "IO_stays_zero_until_IOread": true,
+      "passed": true
+    }
+  ],
+  "conclusion": "ARM confirms existing ErrorCheck clears IOcache on UnitCommErr; a laterresponse clears offline immediately but IOcache remains0 until actualIOread. Supports a possible mechanism; not proof that physicalDO dropped or exact benchcause."
+}

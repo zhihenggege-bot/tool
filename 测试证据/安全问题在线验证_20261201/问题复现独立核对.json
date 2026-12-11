@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-01",
+  "S04_indoor_missing_alarms_reproduced": 2,
+  "S04_outdoor_invalid_pressure_with_running_GPIO_reproduced": 4,
+  "S05_paired_observations": 8,
+  "S02_off_seconds": [
+    37.85899999993853,
+    38.21899999980815
+  ],
+  "S02_minimum_stop": 120,
+  "S06_simultaneous_defrost_reproduced": true,
+  "interpretation": "Assertions confirm known-defect reproductions, not acceptance passes; restoration and power-cycle completion tracked separately."
+}

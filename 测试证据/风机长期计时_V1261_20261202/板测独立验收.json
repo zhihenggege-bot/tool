@@ -1,0 +1,97 @@
+{
+  "passed": true,
+  "board_report": "板测_1796191503860932900.json",
+  "cycles": 4,
+  "versions": "330 V10.88 /two316 V12.61 PRODUCTION",
+  "units": {
+    "1": {
+      "start_pair_gaps_ms": [
+        15002,
+        15003
+      ],
+      "stop_pair_gaps_ms": [
+        15003,
+        15003
+      ],
+      "run_times_ms": [
+        30002,
+        60007,
+        45007,
+        45007
+      ],
+      "repeated_stop_times_ms": [
+        185301,
+        215307,
+        30006,
+        30006
+      ]
+    },
+    "2": {
+      "start_pair_gaps_ms": [
+        15002,
+        15003
+      ],
+      "stop_pair_gaps_ms": [
+        15002,
+        15004
+      ],
+      "run_times_ms": [
+        30003,
+        60007,
+        45006,
+        45007
+      ],
+      "repeated_stop_times_ms": [
+        30004,
+        30005
+      ]
+    }
+  },
+  "samples": 1372,
+  "max_sample_gap_seconds": 1.2650000001303852,
+  "fan_on_edges": 8,
+  "fan_off_edges": 8,
+  "all_compressor_and_fourway_GPIO_zero": true,
+  "profile1300_1299_zero": true,
+  "restored": true,
+  "final_aggregate_alarm": 1,
+  "fault_read_rechecks": 1,
+  "prior_attempts": [
+    {
+      "file": "板测_1796190597975381600.json",
+      "passed": false,
+      "restored": false,
+      "finished": null,
+      "error": ""
+    },
+    {
+      "file": "板测_1796190688375149500.json",
+      "passed": false,
+      "restored": true,
+      "finished": "2026-12-02T13:52:08.580+08:00",
+      "error": "Traceback (most recent call last):\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\board_fan_clock_v1261_20261202.py\", line 156, in main\n    try:b.run()\n        ^^^^^^^\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\board_fan_clock_v1261_20261202.py\", line 117, in run\n    self.write(258,120);self.write(160,80)\n                        ^^^^^^^^^^^^^^^^^"
+    },
+    {
+      "file": "板测_1796190848308561500.json",
+      "passed": false,
+      "restored": true,
+      "finished": "2026-12-02T13:54:48.631+08:00",
+      "error": "Traceback (most recent call last):\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\board_fan_clock_v1261_20261202.py\", line 160, in main\n    try:b.run()\n        ^^^^^^^\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\board_fan_clock_v1261_20261202.py\", line 124, in run\n    self.write(2534+(u-1)*16,offset)\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\b"
+    },
+    {
+      "file": "板测_1796191005810818800.json",
+      "passed": false,
+      "restored": false,
+      "finished": "2026-12-02T13:59:18.626+08:00",
+      "error": "Traceback (most recent call last):\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\board_fan_clock_v1261_20261202.py\", line 176, in main\n    try:b.run()\n        ^^^^^^^\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\board_fan_clock_v1261_20261202.py\", line 149, in run\n    on=self.wait(label+' normal preparation two fans on',lambda z:z['outdoor'][str(u"
+    },
+    {
+      "file": "板测_1796191259636620300.json",
+      "passed": false,
+      "restored": true,
+      "finished": "2026-12-02T14:04:45.048+08:00",
+      "error": "Traceback (most recent call last):\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\board_fan_clock_v1261_20261202.py\", line 194, in main\n    try:b.run()\n        ^^^^^^^\n  File \"D:\\Companty\\WEll thinker\\F\\code\\tools\\board_fan_clock_v1261_20261202.py\", line 168, in run\n    off=self.wait(label+' withdrawn demand normal fan stop complete',lambda z:z['ind"
+    }
+  ],
+  "scope": "Normal heating preparation/cancelled demand on isolated relay bench; actual GPIO latches and software timestamps. No actual49-day wait, contact voltage,loaded compressor or fan rotation claim."
+}

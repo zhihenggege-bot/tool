@@ -1,0 +1,215 @@
+{
+  "passed_GPIO_interlocks": true,
+  "samples": 1627,
+  "mismatches": [
+    {
+      "at": "2026-11-26T11:19:53.020+08:00",
+      "unit": 3,
+      "gpio": "0x100",
+      "masterIO": 0,
+      "sourceIO": "0x1ff",
+      "comm": 0
+    },
+    {
+      "at": "2026-11-26T11:20:03.866+08:00",
+      "unit": 3,
+      "gpio": "0x200",
+      "masterIO": 0,
+      "sourceIO": "0x2ff",
+      "comm": 0
+    },
+    {
+      "at": "2026-11-26T11:20:15.563+08:00",
+      "unit": 3,
+      "gpio": "0x400",
+      "masterIO": 0,
+      "sourceIO": "0x4ff",
+      "comm": 0
+    },
+    {
+      "at": "2026-11-26T11:20:19.592+08:00",
+      "unit": 3,
+      "gpio": "0x400",
+      "masterIO": 0,
+      "sourceIO": "0x4ff",
+      "comm": 0
+    },
+    {
+      "at": "2026-11-26T11:20:19.802+08:00",
+      "unit": 3,
+      "gpio": "0x400",
+      "masterIO": 0,
+      "sourceIO": "0x4ff",
+      "comm": 0
+    },
+    {
+      "at": "2026-11-26T11:20:20.008+08:00",
+      "unit": 3,
+      "gpio": "0x400",
+      "masterIO": 0,
+      "sourceIO": "0x4ff",
+      "comm": 0
+    },
+    {
+      "at": "2026-11-26T11:20:20.217+08:00",
+      "unit": 3,
+      "gpio": "0x400",
+      "masterIO": 0,
+      "sourceIO": "0x4ff",
+      "comm": 0
+    },
+    {
+      "at": "2026-11-26T11:20:20.424+08:00",
+      "unit": 3,
+      "gpio": "0x400",
+      "masterIO": 0,
+      "sourceIO": "0x4ff",
+      "comm": 0
+    },
+    {
+      "at": "2026-11-26T11:20:20.634+08:00",
+      "unit": 3,
+      "gpio": "0x400",
+      "masterIO": 0,
+      "sourceIO": "0x4ff",
+      "comm": 0
+    },
+    {
+      "at": "2026-11-26T11:20:20.840+08:00",
+      "unit": 3,
+      "gpio": "0x400",
+      "masterIO": 0,
+      "sourceIO": "0x4ff",
+      "comm": 0
+    },
+    {
+      "at": "2026-11-26T11:20:21.046+08:00",
+      "unit": 3,
+      "gpio": "0x400",
+      "masterIO": 0,
+      "sourceIO": "0x4ff",
+      "comm": 0
+    },
+    {
+      "at": "2026-11-26T11:20:21.252+08:00",
+      "unit": 3,
+      "gpio": "0x400",
+      "masterIO": 0,
+      "sourceIO": "0x4ff",
+      "comm": 0
+    },
+    {
+      "at": "2026-11-26T11:20:28.141+08:00",
+      "unit": 3,
+      "gpio": "0x800",
+      "masterIO": 0,
+      "sourceIO": "0x8ff",
+      "comm": 0
+    },
+    {
+      "at": "2026-11-26T11:20:43.787+08:00",
+      "unit": 3,
+      "gpio": "0x1000",
+      "masterIO": 0,
+      "sourceIO": "0x10ff",
+      "comm": 0
+    },
+    {
+      "at": "2026-11-26T11:21:51.895+08:00",
+      "unit": 4,
+      "gpio": "0x200",
+      "masterIO": 0,
+      "sourceIO": "0x2ff",
+      "comm": 1
+    },
+    {
+      "at": "2026-11-26T11:22:45.289+08:00",
+      "unit": 4,
+      "gpio": "0x2000",
+      "masterIO": 0,
+      "sourceIO": "0x20ff",
+      "comm": 1
+    },
+    {
+      "at": "2026-11-26T11:23:22.524+08:00",
+      "unit": 4,
+      "gpio": "0x400",
+      "masterIO": 0,
+      "sourceIO": "0x4ff",
+      "comm": 0
+    },
+    {
+      "at": "2026-11-26T11:23:39.857+08:00",
+      "unit": 3,
+      "gpio": "0x400",
+      "masterIO": 0,
+      "sourceIO": "0x4ff",
+      "comm": 1
+    },
+    {
+      "at": "2026-11-26T11:23:45.794+08:00",
+      "unit": 3,
+      "gpio": "0x400",
+      "masterIO": 0,
+      "sourceIO": "0x4ff",
+      "comm": 0
+    },
+    {
+      "at": "2026-11-26T11:23:57.588+08:00",
+      "unit": 4,
+      "gpio": "0x400",
+      "masterIO": 0,
+      "sourceIO": "0x4ff",
+      "comm": 0
+    },
+    {
+      "at": "2026-11-26T11:24:14.987+08:00",
+      "unit": 3,
+      "gpio": "0x8000",
+      "masterIO": 0,
+      "sourceIO": "0x80ff",
+      "comm": 0
+    },
+    {
+      "at": "2026-11-26T11:24:39.175+08:00",
+      "unit": 3,
+      "gpio": "0x800",
+      "masterIO": 0,
+      "sourceIO": "0x8ff",
+      "comm": 0
+    },
+    {
+      "at": "2026-11-26T11:24:56.555+08:00",
+      "unit": 3,
+      "gpio": "0x800",
+      "masterIO": 0,
+      "sourceIO": "0x8ff",
+      "comm": 1
+    },
+    {
+      "at": "2026-11-26T11:25:03.475+08:00",
+      "unit": 4,
+      "gpio": "0x800",
+      "masterIO": 0,
+      "sourceIO": "0x8ff",
+      "comm": 0
+    },
+    {
+      "at": "2026-11-26T11:25:14.246+08:00",
+      "unit": 4,
+      "gpio": "0x800",
+      "masterIO": 0,
+      "sourceIO": "0x8ff",
+      "comm": 0
+    },
+    {
+      "at": "2026-11-26T11:25:31.783+08:00",
+      "unit": 4,
+      "gpio": "0x800",
+      "masterIO": 0,
+      "sourceIO": "0x8ff",
+      "comm": 1
+    }
+  ],
+  "clashes": []
+}

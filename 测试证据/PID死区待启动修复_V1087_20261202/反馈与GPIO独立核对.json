@@ -1,0 +1,24 @@
+[
+  {
+    "report": "板上复测_1796174642241125300.json",
+    "completed_report": true,
+    "isolated_actual_count_mismatches": [],
+    "near_transition_count_mismatches": [
+      {
+        "at": "2026-12-02T09:32:23.106+08:00",
+        "actual_count119": 0,
+        "GPIO_count": 1,
+        "seconds_from_nearest_compressor_edge": 0.3130000000819564
+      },
+      {
+        "at": "2026-12-02T09:35:23.951+08:00",
+        "actual_count119": 1,
+        "GPIO_count": 0,
+        "seconds_from_nearest_compressor_edge": 0.2809999999590218
+      }
+    ],
+    "configured_unit_communication_errors": [],
+    "stable_actual_count_consistent": true,
+    "note": "Comparisons within5seconds of an actual compressor GPIO edge are retained as transport/scan latency, not asserted exact simultaneity."
+  }
+]

@@ -1,0 +1,187 @@
+{
+  "cycles": [
+    {
+      "unit": 4,
+      "entry": "2026-11-27T09:59:50.706+08:00",
+      "exit": "2026-11-27T10:00:11.598+08:00",
+      "idle": "2026-11-27T10:01:11.635+08:00",
+      "type": "普通/手动",
+      "ambient10": 80,
+      "fin_end10": 300,
+      "duration_counter": [
+        8,
+        21
+      ],
+      "active_phase_interval_s": [
+        20.765999999945052,
+        21.015999999945052
+      ],
+      "recovery_bracket_ms": [
+        59959,
+        60208
+      ],
+      "gpio_sample_limit_s": 0.1720000000204891
+    },
+    {
+      "unit": 4,
+      "entry": "2026-11-27T10:23:05.016+08:00",
+      "exit": "2026-11-27T10:26:04.165+08:00",
+      "idle": "2026-11-27T10:27:04.144+08:00",
+      "type": "普通/手动",
+      "ambient10": -10,
+      "fin_end10": 400,
+      "duration_counter": [
+        180,
+        180
+      ],
+      "active_phase_interval_s": [
+        179.01600000006147,
+        179.26600000006147
+      ],
+      "recovery_bracket_ms": [
+        59880,
+        60127
+      ],
+      "gpio_sample_limit_s": 0.1720000000204891
+    },
+    {
+      "unit": 4,
+      "entry": "2026-11-27T10:49:04.902+08:00",
+      "exit": "2026-11-27T10:51:04.973+08:00",
+      "idle": "2026-11-27T10:52:04.975+08:00",
+      "type": "普通/手动",
+      "ambient10": -10,
+      "fin_end10": 400,
+      "duration_counter": [
+        120,
+        120
+      ],
+      "active_phase_interval_s": [
+        119.95400000002701,
+        120.20400000002701
+      ],
+      "recovery_bracket_ms": [
+        59924,
+        60173
+      ],
+      "gpio_sample_limit_s": 0.1720000000204891
+    },
+    {
+      "unit": 1,
+      "entry": "2026-11-27T09:56:32.789+08:00",
+      "exit": "2026-11-27T09:57:14.884+08:00",
+      "idle": "2026-11-27T09:58:14.928+08:00",
+      "type": "普通/手动",
+      "ambient10": 80,
+      "fin_end10": 300,
+      "duration_counter": [
+        10,
+        42
+      ],
+      "active_phase_interval_s": [
+        41.96899999992456,
+        42.21899999992456
+      ],
+      "recovery_bracket_ms": [
+        59952,
+        60199
+      ],
+      "gpio_sample_limit_s": 0.1869999999180436
+    },
+    {
+      "unit": 1,
+      "entry": "2026-11-27T10:20:04.436+08:00",
+      "exit": "2026-11-27T10:22:04.267+08:00",
+      "idle": "2026-11-27T10:23:04.276+08:00",
+      "type": "普通/手动",
+      "ambient10": 90,
+      "fin_end10": 400,
+      "duration_counter": [
+        120,
+        120
+      ],
+      "active_phase_interval_s": [
+        119.70299999997951,
+        119.95299999997951
+      ],
+      "recovery_bracket_ms": [
+        59884,
+        60134
+      ],
+      "gpio_sample_limit_s": 0.1869999999180436
+    },
+    {
+      "unit": 1,
+      "entry": "2026-11-27T10:44:05.008+08:00",
+      "exit": "2026-11-27T10:48:04.250+08:00",
+      "idle": "2026-11-27T10:49:04.204+08:00",
+      "type": "普通/手动",
+      "ambient10": 90,
+      "fin_end10": 400,
+      "duration_counter": [
+        240,
+        240
+      ],
+      "active_phase_interval_s": [
+        239.125,
+        239.375
+      ],
+      "recovery_bracket_ms": [
+        59864,
+        60111
+      ],
+      "gpio_sample_limit_s": 0.1869999999180436
+    },
+    {
+      "unit": 1,
+      "entry": "2026-11-27T11:18:39.751+08:00",
+      "exit": "2026-11-27T11:19:39.327+08:00",
+      "idle": "2026-11-27T11:20:39.267+08:00",
+      "type": "定时降级",
+      "ambient10": 120,
+      "fin_end10": 300,
+      "duration_counter": [
+        0,
+        60
+      ],
+      "active_phase_interval_s": [
+        59.453000000095926,
+        59.703000000095926
+      ],
+      "recovery_bracket_ms": [
+        59868,
+        60120
+      ],
+      "gpio_sample_limit_s": 0.1410000000614673
+    },
+    {
+      "unit": 1,
+      "entry": "2026-11-27T11:42:00.464+08:00",
+      "exit": "2026-11-27T11:45:00.186+08:00",
+      "idle": "2026-11-27T11:46:00.078+08:00",
+      "type": "定时降级",
+      "ambient10": 30,
+      "fin_end10": 300,
+      "duration_counter": [
+        0,
+        180
+      ],
+      "active_phase_interval_s": [
+        179.59399999992456,
+        179.85899999993853
+      ],
+      "recovery_bracket_ms": [
+        59866,
+        60115
+      ],
+      "gpio_sample_limit_s": 0.1410000000614673
+    }
+  ],
+  "checks": 91,
+  "functional_checks_passed": true,
+  "strict_duration_accepted": false,
+  "manual_modbus_interface_accepted": false,
+  "final_restoration_passed": true,
+  "firmware_modified": false,
+  "firmware_flashed": false
+}

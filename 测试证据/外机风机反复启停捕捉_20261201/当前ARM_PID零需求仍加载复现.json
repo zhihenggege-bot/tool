@@ -1,0 +1,84 @@
+{
+  "hardware_access": false,
+  "image": "<_io.BytesIO object at 0x000002160225FCE0>",
+  "parameters": {
+    "120": 30,
+    "125": 0,
+    "126": 0,
+    "127": 0,
+    "160": 160,
+    "315": 0,
+    "332": 0,
+    "412": 5,
+    "416": 5,
+    "417": 100,
+    "418": 0
+  },
+  "sequence": [
+    {
+      "room": 12.3,
+      "target": 0,
+      "N": 0,
+      "Zdisplay": 0,
+      "error": -37,
+      "sign": 0,
+      "residualMilli": 0
+    },
+    {
+      "room": 12.3,
+      "target": 0,
+      "N": 0,
+      "Zdisplay": 0,
+      "error": -37,
+      "sign": 0,
+      "residualMilli": 0
+    },
+    {
+      "room": 12.5,
+      "target": 1,
+      "N": 0,
+      "Zdisplay": 0,
+      "error": -35,
+      "sign": 1,
+      "residualMilli": 125
+    },
+    {
+      "room": 12.4,
+      "target": 0,
+      "N": 0,
+      "Zdisplay": -1,
+      "error": -36,
+      "sign": 4294967295,
+      "residualMilli": 0
+    },
+    {
+      "room": 12.3,
+      "target": 0,
+      "N": 0,
+      "Zdisplay": -1,
+      "error": -37,
+      "sign": 4294967295,
+      "residualMilli": 0
+    },
+    {
+      "room": 12.5,
+      "target": 1,
+      "N": 0,
+      "Zdisplay": 0,
+      "error": -35,
+      "sign": 1,
+      "residualMilli": 125
+    },
+    {
+      "room": 12.4,
+      "target": 0,
+      "N": 0,
+      "Zdisplay": -1,
+      "error": -36,
+      "sign": 4294967295,
+      "residualMilli": 0
+    }
+  ],
+  "reproduced": true,
+  "explanation": "At E=-3.5C after -3.7C, proportional recovery +0.2C outweighs negative integral -0.175C. Positive fractional Z (0.125 per mille), truncated N=0, lastZCool positive triggers forced target1 branch."
+}
