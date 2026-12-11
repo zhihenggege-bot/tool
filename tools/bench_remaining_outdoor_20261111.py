@@ -40,13 +40,23 @@ def acquisition(board,sy,values,stop,stream,adc_values=None):
                 faults=list(struct.unpack('<28H',bytes(t.read_memory_block8(p+1200,56))))
                 s=dict(at=now(),t=nt,input_gap_s=gap,params={str(1400+i):v for i,v in enumerate(words)},
                     alarms=faults,output=list(t.read_memory_block8(*sy['output'])))
+                # Current316 WriteOutput mapsY00..03 toPB12..15 andY04..07 toPD8..11.
+                # Read peripheral latches independently of mid-scan RAM assignments.
+                pb=t.read16(0x40010C0C);pd=t.read16(0x4001140C)
+                s['gpio_odr']={'B':pb,'D':pd}
+                s['gpio_output']=[(pb>>(12+i))&1 for i in range(4)]+[(pd>>(8+i))&1 for i in range(4)]
+                s['active_mode']=t.read16(p+2)
+                s['settings_165_180']=list(struct.unpack('<16H',bytes(t.read_memory_block8(p+330,32))))
+                s['analog_output_914']=list(struct.unpack('<4H',bytes(t.read_memory_block8(p+1828,8))))
+                if 'FourWayCoilOn' in sy:s['fourway_coil_latch']=list(t.read_memory_block8(*sy['FourWayCoilOn']))
                 for name in ('CompRunTime','DefGapCount','PSC316DefrostState','PSC316DefrostRunTime',
                              'OutdoorFanTotalRun','OutdoorVfdSpeed','OutdoorFanStage','OutdoorHeatTwoFan',
                              'OutdoorFanRunSeconds','OutdoorFanStopSeconds','OutdoorFanChangeSeconds','OutdoorPrestartOwnsFans',
                              'OutdoorTypeIILowFanOff','OutdoorTypeIILowCount','OutdoorTypeIIRecoverCount',
                              'OutdoorTypeIILowOffCount','OutdoorTypeIILowRecoverCount',
                              'SensorStatus','EnableCheckLow','NormalEnvLowCount','TimedEnvLowCount',
-                             'TimerDefrostMode','FinLowCount'):
+                             'TimerDefrostMode','FinLowCount','AmbientLockout','AmbientWaitActive',
+                             'AmbientPermitTick','AmbientPermitTiming','HighStopCount','LowStopCount'):
                     if name in sy:
                         address,n=sy[name];raw=bytes(t.read_memory_block8(address,n))
                         if name=='OutdoorVfdSpeed':
