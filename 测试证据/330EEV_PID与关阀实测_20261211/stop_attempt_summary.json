@@ -1,0 +1,15 @@
+{
+  "test": "stop attempt (inconclusive)",
+  "duration_s": 130,
+  "sysstep": 3,
+  "ctrl": 99,
+  "eev_start": [
+    197,
+    200
+  ],
+  "eev_end": [
+    178,
+    182
+  ],
+  "note": "stop sequence stayed at SysStep=3 for 130s; EEVs drifted ~0.2 steps/s, not the 20 steps/s close path"
+}

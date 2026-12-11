@@ -1,0 +1,14 @@
+{
+  "firmware": "PSC330 V10.93",
+  "test": "cooling PID scan period",
+  "start_step_2_s": 20.1,
+  "counter_address": "0x200081c8 (EEVSpecPidCount[8])",
+  "channel": "EEV1 (index 0)",
+  "resets_s": [
+    18.914,
+    23.885
+  ],
+  "interval_s": 4.97,
+  "tp_set_s": 5,
+  "note": "EEV1 PID active; EEV2 still preopening during capture"
+}
