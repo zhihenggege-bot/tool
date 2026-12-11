@@ -1,0 +1,39 @@
+'用途：只控制首页温湿度显示，不写任何设备寄存器。
+'创建下列内部变量，均不掉电保存：
+'bTHEnabled、bTHShowHumidity、nTHTicks、nTHLastMode、nTHLastEnabled
+'设备连接变量：R0236_运行模式、R0125_制冷类型、R0126_制热类型
+'本段放入一个独立的1000ms循环策略，仅保留一份计数脚本。
+
+'按当前选择的冷热模式判断是否具备恒温恒湿功能。
+bTHEnabled = 0
+If R0236_运行模式 = 0 And R0125_制冷类型 = 1 Then
+    bTHEnabled = 1
+EndIf
+If R0236_运行模式 = 1 And R0126_制热类型 = 1 Then
+    bTHEnabled = 1
+EndIf
+
+'普通恒温／通风／消排毒固定显示温度。
+'模式或能力配置改变时先显示温度，再重新计时。
+If bTHEnabled = 0 Then
+    bTHShowHumidity = 0
+    nTHTicks = 0
+Else
+    If nTHLastMode <> R0236_运行模式 Or nTHLastEnabled <> bTHEnabled Then
+        bTHShowHumidity = 0
+        nTHTicks = 0
+    Else
+        nTHTicks = nTHTicks + 1
+        If nTHTicks >= 3 Then
+            nTHTicks = 0
+            If bTHShowHumidity = 0 Then
+                bTHShowHumidity = 1
+            Else
+                bTHShowHumidity = 0
+            EndIf
+        EndIf
+    EndIf
+EndIf
+
+nTHLastMode = R0236_运行模式
+nTHLastEnabled = bTHEnabled

@@ -1,0 +1,65 @@
+[
+  {
+    "page": "home",
+    "width": 800,
+    "height": 480,
+    "bodyWidth": 800,
+    "bodyHeight": 480,
+    "title": "运行总览",
+    "overflow": []
+  },
+  {
+    "page": "user",
+    "width": 800,
+    "height": 480,
+    "bodyWidth": 800,
+    "bodyHeight": 480,
+    "title": "日常参数",
+    "overflow": []
+  },
+  {
+    "page": "service",
+    "width": 800,
+    "height": 480,
+    "bodyWidth": 800,
+    "bodyHeight": 480,
+    "title": "维修参数 / 授权调试",
+    "overflow": []
+  },
+  {
+    "page": "factory",
+    "width": 800,
+    "height": 480,
+    "bodyWidth": 800,
+    "bodyHeight": 480,
+    "title": "工厂参数 / 机组配置",
+    "overflow": []
+  },
+  {
+    "page": "monitor",
+    "width": 800,
+    "height": 480,
+    "bodyWidth": 800,
+    "bodyHeight": 480,
+    "title": "运行状态 / 只读",
+    "overflow": []
+  },
+  {
+    "page": "alarms",
+    "width": 800,
+    "height": 480,
+    "bodyWidth": 800,
+    "bodyHeight": 480,
+    "title": "报警与诊断",
+    "overflow": []
+  },
+  {
+    "page": "schedule",
+    "width": 800,
+    "height": 480,
+    "bodyWidth": 800,
+    "bodyHeight": 480,
+    "title": "用户设置 / 每周定时",
+    "overflow": []
+  }
+]
